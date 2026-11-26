@@ -1,0 +1,33 @@
+namespace: letzai
+name: upscaler
+title: LetzAI Upscaler
+description: "LetzAI's tiled image upscaler. Takes a photo or render to 4K, 8K, 12K, 16K, 24K, 32K or 36K on the long edge with fine detail reconstruction."
+metadata:
+    provider: letzai
+    tags:
+        - image-upscaling
+        - super-resolution
+category: image
+images:
+    card: ""
+    thumbnail: ""
+    banner: ""
+env: {}
+kernel: python-3.11
+credentials:
+    letzai:
+        secrets: [LETZAI_API_KEY]
+        provider: {name: LetzAI, website: letz.ai, docs_uri: https://letz.ai/docs/api}
+        display_name: LetzAI API key
+        docs_url: https://letz.ai/docs/api
+        instructions: |
+            1. Sign in at [letz.ai](https://letz.ai). The API needs an active LetzAI subscription.
+            2. Create an integration token at [letz.ai/subscription](https://letz.ai/subscription).
+            3. Paste it into `LETZAI_API_KEY`.
+            Upscales are paid in LetzAI credits from that account: 315 credits at 4K up to 13,650 at 36K.
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 2000000000

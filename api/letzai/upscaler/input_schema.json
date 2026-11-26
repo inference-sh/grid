@@ -1,0 +1,43 @@
+{
+  "$defs": {
+    "ResolutionEnum": {
+      "enum": [
+        "4k",
+        "8k",
+        "12k",
+        "16k",
+        "24k",
+        "32k",
+        "36k"
+      ],
+      "title": "ResolutionEnum",
+      "type": "string"
+    }
+  },
+  "properties": {
+    "image": {
+      "description": "Image to upscale (jpeg, png or webp; other formats are converted to png).",
+      "format": "file",
+      "title": "Image",
+      "type": "string"
+    },
+    "resolution": {
+      "$ref": "#/$defs/ResolutionEnum",
+      "default": "4k",
+      "description": "Output resolution on the long edge: 4k (4096 px) up to 36k (36864 px)."
+    },
+    "strength": {
+      "default": 1,
+      "description": "Detail reconstruction. 1 stays closest to the source, 3 adds the most micro-detail.",
+      "maximum": 3,
+      "minimum": 1,
+      "title": "Strength",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "image"
+  ],
+  "title": "AppInput",
+  "type": "object"
+}
