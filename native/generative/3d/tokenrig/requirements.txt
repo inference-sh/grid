@@ -1,7 +1,7 @@
 pydantic >= 2.0.0 # required for inference.sh
 inferencesh
-torch==2.14.1 # must match the prebuilt flash-attn wheel below (built for torch 2.14 / CUDA 13.0); a mismatch fails with an undefined c10_cuda_check symbol
-https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3+cu130torch2.14-cp311-cp311-linux_x86_64.whl
+torch==2.15.0 # must match the prebuilt flash-attn wheel below (built for torch 2.15 / CUDA 13.2); a mismatch fails with an undefined c10_cuda_check symbol
+https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu132torch2.15-cp311-cp311-linux_x86_64.whl
 transformers==5.22.1
 diffusers>=0.35.0
 lightning

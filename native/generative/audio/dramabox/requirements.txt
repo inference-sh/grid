@@ -2,7 +2,7 @@ pydantic >= 2.0.0 # required for inference.sh
 inferencesh # required for inference.sh
 
 # Upstream DramaBox pins (github.com/resemble-ai/DramaBox requirements.txt, minus gradio/spaces)
-torch==2.14.1
+torch==2.15.0
 # last torchaudio release; py3-none wheel requires torch>=2.11. The app uses only transforms and
 # resample from it (ta.save/load would need torchcodec); audio is written with soundfile.
 torchaudio==2.11.1

@@ -23,7 +23,7 @@ pytorch_lightning==2.6.6
 PyWavelets>=1.8.0 # 1.4.1 is built against numpy 1.x and has no cp312 wheel
 safetensors
 sentencepiece>=0.2.0
-torch==2.14.1
+torch==2.15.0
 torchvision==0.29.1
 torchaudio==2.11.1
 torchmetrics==1.5.2

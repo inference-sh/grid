@@ -1,6 +1,6 @@
 pydantic >= 2.0.0 # required for inference.sh
 inferencesh >= 0.39.3 # File download logs the URL without its query (CIVITAI_TOKEN)
-torch==2.14.1
+torch==2.15.0
 gguf>=0.13.0
 tqdm
 diffusers>=0.38.0
@@ -16,4 +16,4 @@ python-dateutil
 peft
 hf_transfer
 
-https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.10.0/flash_attn-2.8.3+cu130torch2.14-cp312-cp312-linux_x86_64.whl
+https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v1.5.0/flash_attn-2.8.3+cu132torch2.15-cp312-cp312-linux_x86_64.whl

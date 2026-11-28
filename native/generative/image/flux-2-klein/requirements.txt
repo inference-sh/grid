@@ -1,6 +1,6 @@
 pydantic >= 2.0.0 # required for inference.sh
 inferencesh
-torch==2.14.1
+torch==2.15.0
 gguf>=0.13.0
 tqdm
 diffusers==0.42.1
