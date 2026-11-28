@@ -7,7 +7,6 @@ native/generative/audio/dramabox urllib3  # held at the pin the staged GPU build
 native/generative/text/recursive/flint numpy  # sglang 0.5.20 pins numba==0.65.1 (numpy<2.5) and needs mistral-common (numpy<2.4 on Python <= 3.12)
 native/generative/3d/tokenrig numpy  # bpy 4.2.0 needs Python 3.11 and numpy 1.x; the next bpy (5.1) needs Python 3.13
 native/generative/text/jev/jev-27b-vl numpy  # vllm 0.32.0: numba==0.65.0 (numpy<2.5), mistral-common (numpy<2.4 on Python <= 3.12)
-api/falai/gemini-3-pro-image-preview websockets  # google-genai 1.56.0: websockets<15.1
 native/generative/text/jev/jev-27b-v1-1 numpy  # vllm 0.31.0: numba==0.65.0 (numpy<2.5), mistral-common (numpy<2.4 on Python <= 3.12)
 native/generative/text/jev/jev-9b numpy  # vllm 0.32.0: numba==0.65.0 (numpy<2.5), mistral-common (numpy<2.4 on Python <= 3.12)
 native/generative/text/recursive/flint transformers  # sglang 0.5.20 pins transformers==5.12.1
@@ -15,3 +14,4 @@ native/generative/3d/tokenrig scipy  # scipy 1.18 needs Python 3.12; bpy 4.2.0 h
 native/generative/text/recursive/flint timm  # sglang 0.5.20 pins timm==1.0.16; the flint_sglang kit imports against 0.5.20 only
 native/generative/text/recursive/flint tokenizers  # sglang 0.5.20 pins tokenizers==0.22.2; the flint_sglang kit imports against 0.5.20 only
 native/generative/video/pika-h3-flex-oss tokenizers  # transformers==5.15.0 caps tokenizers<=0.23.0
+native/generative/audio/live-transcribe numpy  # kernel python-3.11; numpy 2.5 needs Python >= 3.12
