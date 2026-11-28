@@ -1,0 +1,175 @@
+{
+  "$defs": {
+    "OutputFormatEnum": {
+      "enum": [
+        "mp4",
+        "mov"
+      ],
+      "title": "OutputFormatEnum",
+      "type": "string"
+    },
+    "RatioEnum": {
+      "enum": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "title": "RatioEnum",
+      "type": "string"
+    },
+    "ResolutionEnum": {
+      "enum": [
+        "480p",
+        "720p"
+      ],
+      "title": "ResolutionEnum",
+      "type": "string"
+    },
+    "TaskTypeEnum": {
+      "enum": [
+        "auto",
+        "video_editing",
+        "video_extension",
+        "video_reference"
+      ],
+      "title": "TaskTypeEnum",
+      "type": "string"
+    }
+  },
+  "description": "Input schema for Seedance 2.5 Flash Studio video generation.\n\nSame as Seedance 2.5 Flash, but all references are automatically uploaded to the\nprivate virtual portrait library for enhanced character consistency.\n\nThree task categories (auto-detected from parameters):\n- First frame / First & last frame: set image (and optionally end_image)\n- Multi-reference: set reference_images / reference_videos / reference_audios (audio-only supported)\n- Text-to-video: provide prompt only\n\nThe API determines the specific task type (Video Editing, Video Extension,\nor Video Reference) automatically. For Video Editing tasks, duration must\nbe -1. For First & Last Frame, Video Editing, Video Extension, and\nfirst-frame image-to-video tasks, ratio must be 'adaptive'.",
+  "properties": {
+    "prompt": {
+      "default": "",
+      "description": "Text prompt describing the video content. Use @Image1, @Image2, @Video1, @Video2, @Audio1 to reference inputs in order (e.g. '@Image1 is the style reference, @Video1 provides the motion'). For video editing, use editing verbs ('Edit @Video1 to remove...'). Supports English, Spanish, Indonesian, Portuguese, Japanese, Malay, Thai, Arabic, Vietnamese, and Korean.",
+      "examples": [
+        "@Image1 is the character reference. @Video1 provides the motion. A marble statue stands in a sunlit hall, camera slowly orbiting."
+      ],
+      "title": "Prompt",
+      "type": "string"
+    },
+    "image": {
+      "anyOf": [
+        {
+          "format": "file",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "First-frame image for image-to-video generation. Ratio must be 'adaptive'. Mutually exclusive with reference inputs.",
+      "title": "Image"
+    },
+    "end_image": {
+      "anyOf": [
+        {
+          "format": "file",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Last-frame image for first+last frame video generation. Requires image to be set as the first frame. Ratio must be 'adaptive'.",
+      "title": "End Image"
+    },
+    "reference_images": {
+      "default": [],
+      "description": "Reference images for multimodal generation (up to 10). Use prompt to describe how to use each, e.g. 'Image 1', 'Image 2'. Mutually exclusive with image/end_image.",
+      "items": {
+        "format": "file",
+        "type": "string"
+      },
+      "maxItems": 10,
+      "title": "Reference Images",
+      "type": "array"
+    },
+    "reference_videos": {
+      "default": [],
+      "description": "Reference videos for multimodal generation (up to 5). Each 2-30s, total max 30s. Formats: mp4/mov (MOV recommended for best quality). Mutually exclusive with image/end_image.",
+      "items": {
+        "format": "file",
+        "type": "string"
+      },
+      "maxItems": 5,
+      "title": "Reference Videos",
+      "type": "array"
+    },
+    "reference_audios": {
+      "default": [],
+      "description": "Reference audios for multimodal generation (up to 5). Each 2-30s, total max 30s. Formats: wav/mp3. Audio-only input is supported.",
+      "items": {
+        "format": "file",
+        "type": "string"
+      },
+      "maxItems": 5,
+      "title": "Reference Audios",
+      "type": "array"
+    },
+    "resolution": {
+      "$ref": "#/$defs/ResolutionEnum",
+      "default": "720p",
+      "description": "Video resolution. 720p for balanced, 480p for fastest."
+    },
+    "ratio": {
+      "$ref": "#/$defs/RatioEnum",
+      "default": "adaptive",
+      "description": "Aspect ratio. Must be 'adaptive' for image-to-video, first+last frame, video editing, and video extension tasks. 'adaptive' auto-selects based on input content."
+    },
+    "duration": {
+      "default": -1,
+      "description": "Duration in seconds (4-30), or -1 for auto-select. Must be -1 for Video Editing tasks.",
+      "title": "Duration",
+      "type": "integer"
+    },
+    "output_format": {
+      "$ref": "#/$defs/OutputFormatEnum",
+      "default": "mp4",
+      "description": "Output video format. MOV provides higher color precision (YUV 4:4:4); recommended for professional workflows and when using video references."
+    },
+    "generate_audio": {
+      "default": true,
+      "description": "Whether to generate synchronized audio with the video.",
+      "title": "Generate Audio",
+      "type": "boolean"
+    },
+    "seed": {
+      "default": -1,
+      "description": "Seed for reproducibility (-1 for random).",
+      "title": "Seed",
+      "type": "integer"
+    },
+    "watermark": {
+      "default": false,
+      "description": "Whether to add watermark to the output video.",
+      "title": "Watermark",
+      "type": "boolean"
+    },
+    "task_type": {
+      "$ref": "#/$defs/TaskTypeEnum",
+      "default": "auto",
+      "description": "Guide the generation task type. 'auto' lets the API detect from prompt content. Set explicitly to avoid misdetection errors \u2014 e.g. when the API wrongly classifies a reference task as video editing and rejects duration/ratio settings."
+    },
+    "safety_identifier": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Unique identifier of end user for platform safety policy. Must be fixed and unique per user, max 64 chars. Recommended: hash of username, user ID, or email. Also used to namespace asset groups.",
+      "title": "Safety Identifier"
+    }
+  },
+  "title": "AppInput",
+  "type": "object"
+}

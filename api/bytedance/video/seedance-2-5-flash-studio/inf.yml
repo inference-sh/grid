@@ -1,0 +1,32 @@
+namespace: bytedance
+name: seedance-2-5-flash-studio
+description: Fast, lower-cost Seedance 2.5 Flash video generation with private asset library support. Automatically uploads reference images to BytePlus virtual portrait library for enhanced character consistency. Supports 480p and 720p, durations up to 30s, MOV output, and multimodal reference-to-video with synchronized audio.
+metadata:
+    provider: bytedance
+    tags:
+        - text-to-video
+        - image-to-video
+        - reference-to-video
+        - native-audio
+category: video
+images:
+    card: https://cloud.inference.sh/app/files/t/65hmp52a/j2k54hwe.png
+    thumbnail: https://cloud.inference.sh/app/files/t/65hmp52a/g4xh18hz.png
+    banner: https://cloud.inference.sh/app/files/t/65hmp52a/41amkae4.png
+env: {}
+kernel: python-3.11
+secrets:
+    - key: BYTEPLUS_AK
+      description: BytePlus Access Key for asset library operations
+    - key: BYTEPLUS_SK
+      description: BytePlus Secret Key for asset library operations
+credentials:
+    bytedance:
+        secrets: [ARK_API_KEY]
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 4000000000
+title: Seedance 2.5 Flash Studio

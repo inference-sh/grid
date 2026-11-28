@@ -1,0 +1,27 @@
+namespace: bytedance
+name: seedance-2-5-flash
+description: Professional multimodal video generation from text, images, video, and audio references using ByteDance's Seedance 2.5 Flash model via BytePlus ARK API, with near-flagship quality at 2x speed and lower cost. Supports 480p and 720p, durations up to 30s, MOV output, and multimodal reference-to-video with synchronized audio.
+metadata:
+    provider: bytedance
+    tags:
+        - text-to-video
+        - image-to-video
+        - reference-to-video
+        - native-audio
+category: video
+images:
+    card: https://cloud.inference.sh/app/files/t/65hmp52a/xiwpq9v1.png
+    thumbnail: https://cloud.inference.sh/app/files/t/65hmp52a/t1vt8ypg.png
+    banner: https://cloud.inference.sh/app/files/t/65hmp52a/nnkvrb3w.png
+env: {}
+kernel: python-3.11
+credentials:
+    bytedance:
+        secrets: [ARK_API_KEY]
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 4000000000
+title: Seedance 2.5 Flash
