@@ -10,7 +10,7 @@ diffusers @ https://github.com/huggingface/diffusers/archive/d0b9b1b5a540e5f9df2
 transformers==5.15.0
 peft==0.20.0
 accelerate==1.14.0
-av==18.1.0
+av==19.0.2
 safetensors==0.8.0
 huggingface_hub>=1.32.0
 numpy
