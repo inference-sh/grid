@@ -10,7 +10,7 @@ annotated-types==0.8.0
     # via pydantic
 anyio==4.16.0
     # via httpx
-av==18.1.0
+av==19.0.2
     # via -r requirements.txt
 certifi==2026.10.23
     # via
@@ -61,7 +61,7 @@ idna==3.20
     #   requests
 importlib-metadata==10.1.0
     # via diffusers
-inferencesh==0.39.0
+inferencesh==0.43.1
     # via -r requirements.txt
 jinja2==3.1.6
     # via torch

@@ -27,7 +27,7 @@ attrs==26.1.0
     #   twisted
 automat==25.4.16
     # via twisted
-av==18.1.0
+av==19.0.2
     # via -r requirements.txt
 backports-zstd==1.8.0
     # via scrapy
@@ -159,7 +159,7 @@ imageio==2.38.1
     #   -r requirements.txt
     #   moviepy
     #   scikit-image
-imageio-ffmpeg==0.7.0
+imageio-ffmpeg==0.8.2
     # via
     #   -r requirements.txt
     #   moviepy
@@ -167,7 +167,7 @@ importlib-metadata==10.1.0
     # via dash
 incremental==24.11.0
     # via twisted
-inferencesh==0.37.5
+inferencesh==0.43.1
     # via -r requirements.txt
 iniconfig==2.3.1
     # via pytest

@@ -21,8 +21,6 @@ cuda-pathfinder==1.8.5
     # via cuda-bindings
 cuda-toolkit==13.2.2
     # via torch
-decorator==4.4.2
-    # via moviepy
 einops==0.9.0.dev0
     # via -r requirements.txt
 filelock==4.2.7
@@ -50,18 +48,12 @@ idna==3.18
     #   anyio
     #   httpx
     #   requests
-imageio==2.37.4
-    # via moviepy
-imageio-ffmpeg==0.6.0
-    # via moviepy
-inferencesh==0.42.0
+inferencesh==0.43.1
     # via -r requirements.txt
 jinja2==3.1.6
     # via torch
 markupsafe==3.0.3
     # via jinja2
-moviepy==2.0.0.dev2
-    # via -r requirements.txt
 mpmath==1.3.0
     # via sympy
 networkx==3.4.2
@@ -70,8 +62,6 @@ numpy==2.5.5
     # via
     #   -r requirements.txt
     #   accelerate
-    #   imageio
-    #   moviepy
     #   opencv-python
     #   torchvision
 nvidia-cublas==13.4.1.3
@@ -124,10 +114,7 @@ packaging==26.2
 pillow==13.0.0
     # via
     #   -r requirements.txt
-    #   imageio
     #   torchvision
-proglog==0.1.12
-    # via moviepy
 psutil==7.2.2
     # via accelerate
 pydantic==2.14.0a1
@@ -141,9 +128,7 @@ pyyaml==6.0.3
     #   accelerate
     #   huggingface-hub
 requests==2.34.2
-    # via
-    #   inferencesh
-    #   moviepy
+    # via inferencesh
 safetensors==0.8.0
     # via accelerate
 setuptools==84.2.1
@@ -162,7 +147,6 @@ tqdm==4.70.0
     #   -r requirements.txt
     #   huggingface-hub
     #   inferencesh
-    #   proglog
 triton==3.9.0
     # via torch
 typing-extensions==4.16.0
