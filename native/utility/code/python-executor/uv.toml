@@ -1,0 +1,5 @@
+# moviepy 2.2.1 caps pillow below 12; moviepy's master has dropped that cap
+# (pillow>=9.2.0) and the app needs pillow>=12.3.0 for its advisories.
+override-dependencies = [
+    "pillow>=12.3.0",
+]

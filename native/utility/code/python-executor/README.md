@@ -72,7 +72,7 @@ Execute Python code with access to popular libraries for data processing, web sc
 - **imageio-ffmpeg** (>=0.4.9) - Video handling
 
 ### Video Processing & Creation
-- **moviepy** (1.0.3) - Video editing and composition (pinned for stability)
+- **moviepy** (2.2.1) - Video editing and composition (2.x API: `from moviepy import ...`, `with_*` methods)
 - **av** (>=11.0.0) - PyAV - Advanced video/audio processing
 - **ffmpeg-python** (>=0.2.0) - Python bindings for FFmpeg
 - **vidgear** (>=0.3.2) - High-performance video processing
@@ -337,20 +337,15 @@ print("\nChart saved to outputs/salary_chart.png")
 ### Video Processing
 
 ```python
-from moviepy.editor import VideoFileClip, TextClip, CompositeVideoClip
-import numpy as np
-
-# Create a simple video with text overlay
-# Note: For this example, we'll create a color clip
-from moviepy.editor import ColorClip
+from moviepy import ColorClip, TextClip, CompositeVideoClip
 
 # Create a 5-second red video
 duration = 5
 clip = ColorClip(size=(640, 480), color=(255, 0, 0), duration=duration)
 
-# Add text overlay
-txt_clip = TextClip("Hello World!", fontsize=70, color='white')
-txt_clip = txt_clip.set_position('center').set_duration(duration)
+# Add text overlay (moviepy 2.x: text=, font_size=, with_* instead of set_*)
+txt_clip = TextClip(text="Hello World!", font_size=70, color='white')
+txt_clip = txt_clip.with_position('center').with_duration(duration)
 
 # Composite the video
 video = CompositeVideoClip([clip, txt_clip])
