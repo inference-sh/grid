@@ -1,0 +1,16 @@
+namespace: infsh
+name: audioseal
+description: embed or detect an inaudible 16-bit watermark in audio (Meta AudioSeal).
+metadata:
+    tags:
+        - media-utilities
+category: audio
+env: {}
+kernel: python-3.12
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 4000000000
+title: AudioSeal Watermarking

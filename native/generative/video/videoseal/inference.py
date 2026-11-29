@@ -1,4 +1,5 @@
 import os
+import sys
 import logging
 import tempfile
 from typing import Optional, List
@@ -10,6 +11,10 @@ from PIL import Image
 from pydantic import Field
 
 from inferencesh import BaseApp, BaseAppSetup, BaseAppInput, BaseAppOutput, File, OutputMeta, ImageMeta, VideoMeta
+
+# The vendored videoseal package sits next to this file; the engine loads the app as
+# src.inference with only the version root on sys.path, so put this directory first.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 # Directory containing model card YAML files
 CARDS_DIR = Path("videoseal/cards")
@@ -94,8 +99,8 @@ class App(BaseApp):
         # Map model names to card files
         model_card_mapping = {
             "videoseal": "videoseal_1.0.yaml",
-            "pixelseal": "pixelseal_1.0.yaml",
-            "chunkyseal": "chunkyseal_1.0.yaml",
+            "pixelseal": "pixelseal.yaml",
+            "chunkyseal": "chunkyseal.yaml",
         }
         
         # Load the selected model from local card file

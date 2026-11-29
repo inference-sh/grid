@@ -1,0 +1,9 @@
+pydantic>=2.0.0
+inferencesh
+torch==2.15.0
+numpy>=1.23.5
+audioseal==0.2.1
+omegaconf==2.3.0
+einops==0.8.1
+av>=19.0.2
+huggingface-hub==2.4.0 # audioseal downloads its checkpoints through it

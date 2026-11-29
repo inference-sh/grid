@@ -1,0 +1,68 @@
+{
+  "$defs": {
+    "FormatEnum": {
+      "enum": [
+        "wav",
+        "flac",
+        "mp3"
+      ],
+      "title": "FormatEnum",
+      "type": "string"
+    },
+    "ModeEnum": {
+      "enum": [
+        "embed",
+        "detect"
+      ],
+      "title": "ModeEnum",
+      "type": "string"
+    }
+  },
+  "description": "Embed an inaudible AudioSeal watermark into audio, or detect one.",
+  "properties": {
+    "file": {
+      "description": "Input audio file (wav, mp3, flac, ogg, m4a; a video file's audio track also works)",
+      "format": "file",
+      "title": "File",
+      "type": "string"
+    },
+    "mode": {
+      "$ref": "#/$defs/ModeEnum",
+      "default": "embed",
+      "description": "'embed' to add a watermark, 'detect' to check for one"
+    },
+    "message": {
+      "anyOf": [
+        {
+          "maximum": 65535,
+          "minimum": 0,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "16-bit message to embed, as a number 0-65535. Detect returns it in detection.message. Random when not given.",
+      "title": "Message"
+    },
+    "strength": {
+      "default": 1.0,
+      "description": "Watermark strength. Higher is more robust and more audible. Default 1.0",
+      "maximum": 2.0,
+      "minimum": 0.1,
+      "title": "Strength",
+      "type": "number"
+    },
+    "output_format": {
+      "$ref": "#/$defs/FormatEnum",
+      "default": "wav",
+      "description": "Format of the watermarked file (embed mode)"
+    }
+  },
+  "required": [
+    "file"
+  ],
+  "title": "AppInput",
+  "type": "object"
+}
