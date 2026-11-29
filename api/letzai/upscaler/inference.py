@@ -16,7 +16,7 @@ from typing import Any, Dict, Optional
 
 import httpx
 from PIL import Image
-from inferencesh import BaseApp, BaseAppInput, BaseAppOutput, File, ImageMeta, OutputMeta, RawMeta
+from inferencesh import BaseApp, BaseAppInput, BaseAppOutput, File, ImageMeta, OutputMeta, RawMeta, function
 from inferencesh.images import ImageLimits, fit_image
 from pydantic import Field
 
@@ -98,7 +98,9 @@ def _error_text(resp: httpx.Response) -> str:
 
 class App(BaseApp):
     async def setup(self):
+        logging.basicConfig(level=logging.INFO)
         self.logger = logging.getLogger(__name__)
+        logging.getLogger("httpx").setLevel(logging.WARNING)
         key = os.environ.get("LETZAI_API_KEY")
         if not key:
             raise RuntimeError("LETZAI_API_KEY is not set")
@@ -198,7 +200,17 @@ class App(BaseApp):
         self.logger.info(f"Downloaded result: {size / 1e6:.1f} MB in {time.monotonic() - t0:.1f}s")
         return path
 
+    @function(
+        annotations={
+            "title": "Upscale image",
+            "readOnlyHint": False,
+            "destructiveHint": False,
+            "idempotentHint": False,
+            "openWorldHint": True,
+        }
+    )
     async def run(self, input_data: AppInput) -> AppOutput:
+        """Upscale an image to 4K-36K with LetzAI's tiled upscaler."""
         tier = input_data.resolution.value
         t0 = time.monotonic()
 

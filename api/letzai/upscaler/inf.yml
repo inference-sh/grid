@@ -18,6 +18,12 @@ credentials:
     letzai:
         secrets: [LETZAI_API_KEY]
         provider: {name: LetzAI, website: letz.ai, docs_uri: https://letz.ai/docs/api}
+        auth:
+            kind: api_key
+            in: header
+            param_name: Authorization
+            value_prefix: "Bearer "
+            hosts: [api.letz.ai]
         display_name: LetzAI API key
         docs_url: https://letz.ai/docs/api
         instructions: |

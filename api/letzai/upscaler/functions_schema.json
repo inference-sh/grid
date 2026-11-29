@@ -1,8 +1,15 @@
 {
   "run": {
-    "description": "",
+    "description": "Upscale an image to 4K-36K with LetzAI's tiled upscaler.",
     "kind": "run",
     "capabilities": [],
+    "annotations": {
+      "title": "Upscale image",
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "idempotentHint": false,
+      "openWorldHint": true
+    },
     "input_schema": {
       "$defs": {
         "ResolutionEnum": {
