@@ -26,9 +26,9 @@ idna==3.11
     #   anyio
     #   httpx
     #   requests
-inferencesh==0.6.31
+inferencesh==0.43.1
     # via -r requirements.txt
-msgpack==1.1.2
+msgpack==1.2.4
     # via fal-client
 pillow==13.0.0
     # via -r requirements.txt
