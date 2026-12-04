@@ -16,9 +16,15 @@ images:
     banner: https://cloud.inference.sh/app/files/t/71ckmsn3/mez3fkgj.png
 env: {}
 kernel: python-3.11
-secrets:
-    - key: BFL_KEY
-      description: BFL API key from dashboard.bfl.ai
+credentials:
+    black-forest-labs:
+        secrets: [BFL_KEY]
+        auth:
+            kind: api_key
+            in: header
+            param_name: x-key
+            hosts:
+                - .bfl.ai
 resources:
     gpu:
         count: 0
