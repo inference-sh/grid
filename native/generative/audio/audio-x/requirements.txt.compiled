@@ -45,12 +45,8 @@ audioread==3.1.0
     # via librosa
 auraloss==0.4.0
     # via -r requirements.txt
-bleach==6.4.0
-    # via panel
 bokeh==3.10.0.dev5
-    # via
-    #   aeiou
-    #   panel
+    # via aeiou
 braceexpand==0.1.7
     # via webdataset
 certifi==2026.10.23
@@ -70,8 +66,6 @@ click==8.4.2
     #   wandb
 clip-anytorch==2.6.0
     # via k-diffusion
-colorcet==3.2.1
-    # via holoviews
 configparser==7.2.0
     # via prefigure
 contourpy==1.3.3
@@ -158,7 +152,7 @@ gin-config==0.5.0
     # via prefigure
 googleapis-common-protos==1.76.0
     # via opentelemetry-exporter-otlp-proto-http
-grpcio==1.83.0
+grpcio==1.86.0
     # via tensorboard
 h11==0.16.0
     # via
@@ -166,15 +160,15 @@ h11==0.16.0
     #   httpcore2
 hf-xet==1.8.0
     # via huggingface-hub
-holoviews==1.18.0a6
+holoviews==1.12.7
     # via aeiou
 httpcore==1.0.9
     # via httpx
-httpcore2==2.16.0
+httpcore2==2.18.0
     # via httpx2
 httpx==0.28.1
     # via cwevals
-httpx2==2.16.0
+httpx2==2.18.0
     # via huggingface-hub
 huggingface-hub==2.4.0
     # via
@@ -250,9 +244,7 @@ llvmlite==0.49.0rc1
 local-attention==1.8.6
     # via -r requirements.txt
 markdown==3.10.2
-    # via
-    #   panel
-    #   tensorboard
+    # via tensorboard
 markdown-it-py==4.2.0
     # via rich
 markdown2==2.5.5
@@ -271,7 +263,7 @@ mdurl==0.1.2
     # via markdown-it-py
 mpmath==1.3.0
     # via sympy
-msgpack==1.2.1
+msgpack==1.2.4
     # via librosa
 multidict==6.7.1
     # via
@@ -399,7 +391,6 @@ packaging==26.2
     # via
     #   accelerate
     #   bokeh
-    #   holoviews
     #   huggingface-hub
     #   kornia
     #   lazy-loader
@@ -417,15 +408,9 @@ pandas==3.1.1
     # via
     #   -r requirements.txt
     #   aeiou
-    #   holoviews
-    #   panel
-panel==1.0.0a3
-    # via holoviews
-param==2.4.1
+param==1.13.0
     # via
     #   holoviews
-    #   panel
-    #   pyct
     #   pyviz-comms
 parso==0.8.7
     # via jedi
@@ -447,7 +432,7 @@ pillow==13.0.0
     #   tensorboard
     #   torchvision
     #   v-diffusion-pytorch
-platformdirs==4.11.0
+platformdirs==4.14.9
     # via
     #   pooch
     #   wandb
@@ -481,8 +466,6 @@ pure-eval==0.2.3
     # via stack-data
 pycparser==3.0
     # via cffi
-pyct==0.6.0
-    # via panel
 pydantic==2.14.0a1
     # via
     #   -r requirements.txt
@@ -515,9 +498,7 @@ pytorch-lightning==2.6.6
     #   -r requirements.txt
     #   prefigure
 pyviz-comms==3.0.6
-    # via
-    #   holoviews
-    #   panel
+    # via holoviews
 pywavelets==1.10.0
     # via -r requirements.txt
 pyyaml==6.0.3
@@ -547,7 +528,6 @@ requests==2.34.2
     #   clean-fid
     #   inferencesh
     #   opentelemetry-exporter-otlp-proto-http
-    #   panel
     #   pooch
     #   v-diffusion-pytorch
     #   wandb
@@ -594,7 +574,6 @@ sentencepiece==0.2.2
 setuptools==84.2.1
     # via
     #   -r requirements.txt
-    #   panel
     #   tensorboard
     #   torch
 shellingham==1.5.4
@@ -683,7 +662,7 @@ torchvision==0.29.1
     #   clip-anytorch
     #   k-diffusion
     #   v-diffusion-pytorch
-tornado==6.5.7
+tornado==6.6.2
     # via bokeh
 tqdm==4.70.0
     # via
@@ -696,7 +675,6 @@ tqdm==4.70.0
     #   huggingface-hub
     #   inferencesh
     #   k-diffusion
-    #   panel
     #   pytorch-lightning
     #   transformers
     #   umap-learn
@@ -732,7 +710,6 @@ typing-extensions==4.16.0
     #   opentelemetry-exporter-otlp-proto-http
     #   opentelemetry-sdk
     #   opentelemetry-semantic-conventions
-    #   panel
     #   pydantic
     #   pydantic-core
     #   pytorch-lightning
@@ -765,8 +742,6 @@ webdataset==0.2.48
     # via
     #   -r requirements.txt
     #   aeiou
-webencodings==0.5.1
-    # via bleach
 werkzeug==3.1.8
     # via tensorboard
 x-transformers==1.42.11

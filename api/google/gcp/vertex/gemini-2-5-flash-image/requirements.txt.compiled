@@ -11,14 +11,11 @@ annotated-types==0.7.0
 anyio==4.14.2
     # via
     #   google-genai
-    #   httpx
+    #   httpx2
 attrs==26.1.0
     # via aiohttp
 certifi==2026.10.23
-    # via
-    #   httpcore
-    #   httpx
-    #   requests
+    # via requests
 cffi==2.0.0
     # via cryptography
 charset-normalizer==3.4.7
@@ -31,20 +28,20 @@ frozenlist==1.8.0
     # via
     #   aiohttp
     #   aiosignal
-google-auth==2.49.1
+google-auth==2.63.3
     # via google-genai
-google-genai==1.70.0
+google-genai==3.7.0
     # via -r requirements.txt
 h11==0.16.0
-    # via httpcore
-httpcore==1.0.9
-    # via httpx
-httpx==0.28.1
+    # via httpcore2
+httpcore2==2.18.0
+    # via httpx2
+httpx2==2.18.0
     # via google-genai
-idna==3.11
+idna==3.21
     # via
     #   anyio
-    #   httpx
+    #   httpx2
     #   requests
     #   yarl
 inferencesh==0.38.10
@@ -83,12 +80,17 @@ tenacity==9.1.4
     # via google-genai
 tqdm==4.67.3
     # via inferencesh
+truststore==0.10.5
+    # via
+    #   httpcore2
+    #   httpx2
 typing-extensions==4.15.0
     # via
     #   aiohttp
     #   aiosignal
     #   anyio
     #   google-genai
+    #   httpx2
     #   pydantic
     #   pydantic-core
     #   typing-inspection
@@ -96,7 +98,7 @@ typing-inspection==0.4.2
     # via pydantic
 urllib3==2.8.0
     # via requests
-websockets==16.1.1
+websockets==17.4
     # via google-genai
 yarl==1.25.1
     # via aiohttp

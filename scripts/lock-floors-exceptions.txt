@@ -15,3 +15,9 @@ native/generative/text/recursive/flint timm  # sglang 0.5.20 pins timm==1.0.16; 
 native/generative/text/recursive/flint tokenizers  # sglang 0.5.20 pins tokenizers==0.22.2; the flint_sglang kit imports against 0.5.20 only
 native/generative/video/pika-h3-flex-oss tokenizers  # transformers==5.15.0 caps tokenizers<=0.23.0
 native/generative/audio/live-transcribe numpy  # kernel python-3.11; numpy 2.5 needs Python >= 3.12
+native/generative/text/jev/jev-27b-vl fastapi  # vllm 0.32.0 (and the latest, 0.34.0) caps fastapi[standard] < 0.137
+native/generative/text/jev/jev-27b-v1-1 fastapi  # vllm 0.31.0 (and the latest, 0.34.0) caps fastapi[standard] < 0.137
+native/generative/text/jev/jev-9b fastapi  # vllm 0.32.0 (and the latest, 0.34.0) caps fastapi[standard] < 0.137
+native/generative/text/recursive/flint xgrammar  # sglang 0.5.20 pins xgrammar==0.2.1; sglang 1.0.0 (xgrammar 0.2.7) is a major the flint_sglang kit is not ported to
+api/bytedance/vision/omnihuman-1-0 soupsieve  # soupsieve 4.1 needs Python >= 3.11.5; the lock compiles for --python-version 3.11 (byteplus-sdk -> google -> beautifulsoup4)
+api/bytedance/vision/omnihuman-1-5 soupsieve  # soupsieve 4.1 needs Python >= 3.11.5; the lock compiles for --python-version 3.11 (byteplus-sdk -> google -> beautifulsoup4)

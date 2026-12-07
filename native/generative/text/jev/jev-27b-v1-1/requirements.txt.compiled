@@ -48,7 +48,7 @@ blake3==1.0.11
     # via vllm
 cachetools==7.3.0
     # via vllm
-cbor2==6.2.0.post2
+cbor2==6.3.0
     # via vllm
 certifi==2026.10.23
     # via
@@ -163,7 +163,7 @@ hf-xet==1.8.0
     # via huggingface-hub
 httpcore==1.0.9
     # via httpx
-httpcore2==2.16.0
+httpcore2==2.18.0
     # via httpx2
 httptools==0.9.0
     # via uvicorn
@@ -174,7 +174,7 @@ httpx==0.28.1
     #   fastapi-cloud-cli
     #   huggingface-hub
     #   model-hosting-container-standards
-httpx2==2.16.0
+httpx2==2.18.0
     # via
     #   anthropic
     #   mcp

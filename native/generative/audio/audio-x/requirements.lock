@@ -14,7 +14,6 @@ asttokens==3.0.2
 attrs==26.1.0
 audioread==3.1.0
 auraloss==0.4.0
-bleach==6.4.0
 bokeh==3.10.0.dev5
 braceexpand==0.1.7
 certifi==2026.10.23
@@ -23,7 +22,6 @@ charset-normalizer==3.4.9
 clean-fid==0.1.35
 click==8.4.2
 clip-anytorch==2.6.0
-colorcet==3.2.1
 configparser==7.2.0
 contourpy==1.3.3
 cuda-bindings==13.4.4
@@ -58,14 +56,14 @@ ftfy==6.3.1
 future==1.0.0
 gin-config==0.5.0
 googleapis-common-protos==1.76.0
-grpcio==1.83.0
+grpcio==1.86.0
 h11==0.16.0
 hf-xet==1.8.0
-holoviews==1.18.0a6
+holoviews==1.12.7
 httpcore==1.0.9
-httpcore2==2.16.0
+httpcore2==2.18.0
 httpx==0.28.1
-httpx2==2.16.0
+httpx2==2.18.0
 huggingface-hub==2.4.0
 idna==3.18
 imageio==2.37.4
@@ -97,7 +95,7 @@ matplotlib==3.11.1
 matplotlib-inline==0.2.2
 mdurl==0.1.2
 mpmath==1.3.0
-msgpack==1.2.1
+msgpack==1.2.4
 multidict==6.7.1
 narwhals==2.24.0
 networkx==3.6.1
@@ -127,13 +125,12 @@ opentelemetry-sdk==1.44.0
 opentelemetry-semantic-conventions==0.65b0
 packaging==26.2
 pandas==3.1.1
-panel==1.0.0a3
-param==2.4.1
+param==1.13.0
 parso==0.8.7
 pedalboard==0.9.16
 pexpect==4.9.0
 pillow==13.0.0
-platformdirs==4.11.0
+platformdirs==4.14.9
 plotly==6.9.0
 pooch==1.9.0
 prefigure==0.0.9
@@ -144,7 +141,6 @@ psutil==7.2.2
 ptyprocess==0.7.0
 pure-eval==0.2.3
 pycparser==3.0
-pyct==0.6.0
 pydantic==2.14.0a1
 pydantic-core==2.47.0
 pygments==2.20.0
@@ -189,7 +185,7 @@ torchdiffeq==0.2.5
 torchmetrics==1.5.2
 torchsde==0.2.6
 torchvision==0.29.1
-tornado==6.5.7
+tornado==6.6.2
 tqdm==4.70.0
 traitlets==5.15.1
 trampoline==0.1.2
@@ -206,7 +202,6 @@ vector-quantize-pytorch==1.9.14
 wandb==0.31.0
 wcwidth==0.8.2
 webdataset==0.2.48
-webencodings==0.5.1
 werkzeug==3.1.8
 x-transformers==1.42.11
 xxhash==4.0.2

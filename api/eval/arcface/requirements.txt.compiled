@@ -61,7 +61,7 @@ numpy==2.5.5
     #   scikit-learn
     #   scipy
     #   tifffile
-onnx==1.21.0
+onnx==1.24.0rc1
     # via insightface
 onnxruntime-gpu==1.24.4
     # via -r requirements.txt
@@ -134,7 +134,6 @@ tqdm==4.67.3
     #   insightface
 typing-extensions==4.15.0
     # via
-    #   onnx
     #   pydantic
     #   pydantic-core
     #   typing-inspection

@@ -32,7 +32,7 @@ idna==3.13
     #   requests
 inferencesh==0.6.32
     # via -r requirements.txt
-msgpack==1.1.2
+msgpack==1.2.4
     # via fal-client
 pydantic==2.13.4
     # via
@@ -56,5 +56,5 @@ typing-inspection==0.4.2
     # via pydantic
 urllib3==2.8.0
     # via requests
-websockets==16.1.1
+websockets==17.4
     # via fal-client

@@ -35,7 +35,7 @@ SECURITY_FLOORS = {
     "matplotlib": Version("3.10.9"),  # AIKIDO-2026-10536 (eval in axes.prop_cycle)
     "requests": Version("2.34.0"),  # AIKIDO-2026-106840, CVE-2026-25645
     "urllib3": Version("2.8.0"),  # CVE-2026-44431 (2.7.0), CVE-2026-97687/97688/97689 (2.8.0)
-    "numpy": Version("2.5.3"),  # AIKIDO-2026-795744 (2.4.5), -125890 (2.5.2), -344675, -775417 (2.5.3); 2.5 needs Python 3.12
+    "numpy": Version("2.5.5"),  # AIKIDO-2026-795744 (2.4.5), -125890 (2.5.2), -344675, -775417 (2.5.3), Aikido group 36116263 (2.5.5); 2.5 needs Python 3.12
     "scipy": Version("1.18.1"),  # AIKIDO-2026-950571; 1.18 needs Python 3.12
     "timm": Version("1.0.28"),  # AIKIDO-2026-873810
     "tokenizers": Version("0.23.1"),  # AIKIDO-2026-10636
@@ -43,11 +43,29 @@ SECURITY_FLOORS = {
     "pandas": Version("3.0.4"),  # AIKIDO-2026-367021
     "filelock": Version("4.2.1"),  # AIKIDO-2026-190770 etc.; CVE-2026-112909 etc. fixed in 4.2.1
     "setuptools": Version("84.1.0"),  # GHSA-xmj3-9gf7-h52w
-    "websockets": Version("16.1"),  # AIKIDO-2026-118856, -625161
+    "websockets": Version("17.4"),  # AIKIDO-2026-118856, -625161 (16.1); Aikido group 67206057 (17.4)
     "regex": Version("2026.8.31"),  # AIKIDO-2026-447516
     "fsspec": Version("2026.6.0"),  # CVE-2026-104851
     "oauthlib": Version("4.0.0"),  # CVE-2026-118669
     "transformers": Version("5.15.0"),  # CVE-2026-4372 (5.3.0), AIKIDO-2026-295187 (5.13.0), -614493 (5.14.0), -391542 (5.15.0)
+    # Aikido groups open on 2026-12-07 (each line: the "update to" version Aikido names).
+    "grpcio": Version("1.84.2"),  # Aikido group 59388762
+    "scrapy": Version("2.20.0"),  # Aikido group 67208183
+    "sqlalchemy": Version("2.1.10"),  # Aikido group 67208216
+    "fastapi": Version("0.163.2"),  # Aikido group 67207635
+    "cbor2": Version("6.2.1"),  # Aikido group 67207633
+    "msgpack": Version("1.2.4"),  # GHSA-6v7p-g79w-8964, Aikido group 67206167
+    "soupsieve": Version("4.1.4"),  # GHSA-6c29-59v4-26r3 and the 4.1.x advisories, Aikido group 67205999; 4.1 needs Python >= 3.11.5
+    "truststore": Version("0.10.5"),  # Aikido group 67206640
+    "panel": Version("1.9.6"),  # Aikido group 67207017
+    "tornado": Version("6.6.2"),  # Aikido group 67206987
+    "python-discovery": Version("1.9.9"),  # Aikido group 67207071
+    "trio": Version("0.35.0"),  # Aikido group 64082026
+    "httpx2": Version("2.18.0"),  # Aikido group 67205892
+    "xgrammar": Version("0.2.6"),  # Aikido group 67207806
+    "virtualenv": Version("21.15.10"),  # Aikido group 67207082
+    "onnx": Version("1.23.0"),  # Aikido group 67206137
+    "platformdirs": Version("4.14.0"),  # Aikido group 67206963
 }
 EXCEPTIONS = "scripts/lock-floors-exceptions.txt"
 

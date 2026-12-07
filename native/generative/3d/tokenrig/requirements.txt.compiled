@@ -90,9 +90,9 @@ hf-transfer==0.1.9
     # via -r requirements.txt
 hf-xet==1.8.0.dev0
     # via huggingface-hub
-httpcore2==2.16.0
+httpcore2==2.18.0
     # via httpx2
-httpx2==2.16.0
+httpx2==2.18.0
     # via huggingface-hub
 huggingface-hub==2.4.0
     # via
@@ -241,7 +241,7 @@ pexpect==4.9.0
     # via ipython
 pillow==13.0.0
     # via diffusers
-platformdirs==4.13.7
+platformdirs==4.14.9
     # via jupyter-core
 plotly==7.1.0
     # via dash
@@ -332,7 +332,7 @@ torchmetrics==1.9.0
     # via
     #   lightning
     #   pytorch-lightning
-tornado==6.6
+tornado==6.6.2
     # via -r requirements.txt
 tqdm==4.70.1
     # via

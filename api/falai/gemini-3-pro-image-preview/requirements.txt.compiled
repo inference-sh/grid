@@ -22,9 +22,9 @@ google-genai==3.6.1
     # via -r requirements.txt
 h11==0.16.0
     # via httpcore2
-httpcore2==2.16.2
+httpcore2==2.18.0
     # via httpx2
-httpx2==2.16.2
+httpx2==2.18.0
     # via google-genai
 idna==3.20
     # via

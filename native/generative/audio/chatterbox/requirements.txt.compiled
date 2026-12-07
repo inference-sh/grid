@@ -65,9 +65,9 @@ hf-transfer==0.1.9
     # via -r requirements.txt
 hf-xet==1.8.0
     # via huggingface-hub
-httpcore2==2.16.0
+httpcore2==2.18.0
     # via httpx2
-httpx2==2.16.0
+httpx2==2.18.0
     # via huggingface-hub
 huggingface-hub==2.4.0
     # via
@@ -227,7 +227,7 @@ pykakasi==2.3.0
     # via chatterbox-tts
 pyloudnorm==0.2.0
     # via chatterbox-tts
-python-discovery==1.9.4
+python-discovery==1.9.10
     # via virtualenv
 pyyaml==6.0.3
     # via
@@ -339,7 +339,7 @@ typing-inspection==0.4.4
     # via pydantic
 urllib3==2.8.0
     # via requests
-virtualenv==21.15.5
+virtualenv==21.16.0
     # via pre-commit
 wrapt==2.6.0.dev1
     # via deprecated

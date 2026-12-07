@@ -22,6 +22,7 @@ anthropic==2.0.0
 anyio==4.15.1
     # via
     #   anthropic
+    #   fastapi
     #   httpx
     #   httpx2
     #   openai
@@ -131,7 +132,7 @@ einops==0.9.0.dev0
     #   sglang
 executing==2.3.0
     # via stack-data
-fastapi==0.159.0
+fastapi==0.165.2
     # via
     #   sglang
     #   sglang-router
@@ -179,14 +180,14 @@ hf-xet==1.8.0.dev0
     # via huggingface-hub
 httpcore==1.0.9
     # via httpx
-httpcore2==2.16.0
+httpcore2==2.18.0
     # via httpx2
 httpx==0.28.1
     # via
     #   -r requirements.txt
     #   huggingface-hub
     #   openai
-httpx2==2.16.0
+httpx2==2.18.0
     # via anthropic
 huggingface-hub==1.33.0
     # via
