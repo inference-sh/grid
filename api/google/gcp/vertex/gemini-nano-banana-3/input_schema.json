@@ -33,11 +33,10 @@
       "type": "string"
     },
     "OutputFormatEnum": {
-      "description": "Output format options for images.",
+      "description": "Output formats Vertex emits for this model.",
       "enum": [
         "png",
-        "jpeg",
-        "webp"
+        "jpeg"
       ],
       "title": "OutputFormatEnum",
       "type": "string"
@@ -47,7 +46,8 @@
       "enum": [
         "1K",
         "2K",
-        "4K"
+        "4K",
+        "8K"
       ],
       "title": "ResolutionEnum",
       "type": "string"
@@ -61,6 +61,16 @@
         "BLOCK_ONLY_HIGH"
       ],
       "title": "SafetyToleranceEnum",
+      "type": "string"
+    },
+    "ThinkingLevelEnum": {
+      "description": "How much the model reasons before drawing. Thinking cannot be turned off.",
+      "enum": [
+        "minimal",
+        "medium",
+        "high"
+      ],
+      "title": "ThinkingLevelEnum",
       "type": "string"
     }
   },
@@ -99,7 +109,7 @@
         }
       ],
       "default": null,
-      "description": "Optional mask for the first input image. White pixels mark the area to edit. Must have the same dimensions as the first image. Requires at least one input image.",
+      "description": "Optional mask for the first input image. White pixels are edited, black pixels are kept. It is scaled to the first image's size. Requires at least one input image.",
       "title": "Mask"
     },
     "context_files": {
@@ -135,7 +145,12 @@
     "resolution": {
       "$ref": "#/$defs/ResolutionEnum",
       "default": "1K",
-      "description": "Output resolution: 1K, 2K, 4K."
+      "description": "Output resolution: 1K, 2K, 4K, 8K. 8K takes several minutes."
+    },
+    "thinking_level": {
+      "$ref": "#/$defs/ThinkingLevelEnum",
+      "default": "medium",
+      "description": "How much the model reasons before generating. 'high' helps dense layouts and complex edits; thinking tokens are billed as output."
     },
     "background": {
       "$ref": "#/$defs/BackgroundEnum",

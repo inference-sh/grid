@@ -1,14 +1,16 @@
 """
 Gemini Nano Banana 3 via Vertex AI.
 
-Image generation and editing with transparent backgrounds and mask-based editing.
-The request fields come from google-genai 3.8.0 (ImageConfig.background,
-Part.image_metadata.reference_type).
+Image generation and editing up to 8K, with transparent backgrounds, mask-based
+editing and configurable thinking. The request fields come from google-genai 3.8.0
+(ImageConfig.background, Part.image_metadata.reference_type).
 """
 
+import io
 import mimetypes
 from enum import Enum
 from google.genai import types
+from PIL import Image
 from inferencesh import BaseApp, BaseAppInput, BaseAppOutput, File, OutputMeta, ImageMeta, TextMeta, function
 from pydantic import Field, model_validator
 from typing import Optional, List
@@ -17,9 +19,8 @@ from .vertex_helper import (
     wrap_app_error,
     create_vertex_client,
     get_mime_type,
-    OutputFormatEnum,
     SafetyToleranceEnum,
-    calculate_dimensions,
+    get_image_dimensions,
     resize_image_to_max_pixels,
     build_image_generation_config,
     setup_logger,
@@ -28,7 +29,6 @@ from .vertex_helper import (
     RetryConfig,
     process_image_response,
     raise_no_images_error,
-    build_image_output_meta,
 )
 
 MODEL_ID = "gemini-nano-banana-3"
@@ -58,6 +58,20 @@ class ResolutionEnum(str, Enum):
     res_1k = "1K"
     res_2k = "2K"
     res_4k = "4K"
+    res_8k = "8K"
+
+
+class OutputFormatEnum(str, Enum):
+    """Output formats Vertex emits for this model."""
+    png = "png"
+    jpeg = "jpeg"
+
+
+class ThinkingLevelEnum(str, Enum):
+    """How much the model reasons before drawing. Thinking cannot be turned off."""
+    minimal = "minimal"
+    medium = "medium"
+    high = "high"
 
 
 class BackgroundEnum(str, Enum):
@@ -78,7 +92,7 @@ class AppInput(BaseAppInput):
     )
     mask: Optional[File] = Field(
         None,
-        description="Optional mask for the first input image. White pixels mark the area to edit. Must have the same dimensions as the first image. Requires at least one input image."
+        description="Optional mask for the first input image. White pixels are edited, black pixels are kept. It is scaled to the first image's size. Requires at least one input image."
     )
     context_files: Optional[List[File]] = Field(
         None,
@@ -91,7 +105,11 @@ class AppInput(BaseAppInput):
     )
     resolution: ResolutionEnum = Field(
         default=ResolutionEnum.res_1k,
-        description="Output resolution: 1K, 2K, 4K."
+        description="Output resolution: 1K, 2K, 4K, 8K. 8K takes several minutes."
+    )
+    thinking_level: ThinkingLevelEnum = Field(
+        default=ThinkingLevelEnum.medium,
+        description="How much the model reasons before generating. 'high' helps dense layouts and complex edits; thinking tokens are billed as output."
     )
     background: BackgroundEnum = Field(
         default=BackgroundEnum.auto,
@@ -130,15 +148,49 @@ class AppOutput(BaseAppOutput):
     description: str = Field(default="", description="Text description from the model")
 
 
-def _image_part(path: str, reference_type: Optional[str], logger) -> types.Part:
-    """Image part downsized to 1MP, tagged BASE_IMAGE or MASK for a masked edit."""
-    part = types.Part.from_bytes(
+def _image_part(path: str, logger) -> types.Part:
+    """Image part downsized to 1MP."""
+    return types.Part.from_bytes(
         data=resize_image_to_max_pixels(path, 1_000_000, logger),
         mime_type=get_mime_type(path, default="image/png"),
     )
-    if reference_type:
-        part.image_metadata = types.ImageMetadata(reference_type=reference_type)
+
+
+def _mask_part(mask_path: str, base_part: types.Part) -> types.Part:
+    """Binary PNG mask with the exact pixel size of the base image as it is sent."""
+    with Image.open(io.BytesIO(base_part.inline_data.data)) as base:
+        size = base.size
+    with Image.open(mask_path) as mask:
+        mask = mask.convert("L")
+        if mask.size != size:
+            mask = mask.resize(size, Image.Resampling.NEAREST)
+        mask = mask.point(lambda v: 255 if v > 127 else 0)
+        if mask.getextrema()[1] == 0:
+            raise RuntimeError("The mask has no white pixels, so there is nothing to edit")
+        out = io.BytesIO()
+        mask.save(out, format="PNG")
+    part = types.Part.from_bytes(data=out.getvalue(), mime_type="image/png")
+    part.image_metadata = types.ImageMetadata(reference_type="MASK")
     return part
+
+
+def _usage_tokens(results: list) -> tuple:
+    """(input tokens, text and thinking output tokens) summed over all generations.
+
+    candidates_token_count includes image tokens, which are billed per image, so
+    only the TEXT modality of the candidates is counted here.
+    """
+    input_tokens = output_tokens = 0
+    for r in results:
+        um = r.usage_metadata
+        if not um:
+            continue
+        input_tokens += getattr(um, "prompt_token_count", None) or 0
+        output_tokens += getattr(um, "thoughts_token_count", None) or 0
+        for d in getattr(um, "candidates_tokens_details", None) or []:
+            if "TEXT" in str(getattr(d, "modality", "")).upper():
+                output_tokens += getattr(d, "token_count", None) or 0
+    return input_tokens, output_tokens
 
 
 class App(BaseApp):
@@ -156,12 +208,13 @@ class App(BaseApp):
         for i, image in enumerate(images):
             if not image.exists():
                 raise RuntimeError(f"Input image {i+1} does not exist: {image.path}")
-            role = "BASE_IMAGE" if masked and i == 0 else None
-            contents.append(_image_part(image.path, role, self.logger))
+            contents.append(_image_part(image.path, self.logger))
         if masked:
             if not input_data.mask.exists():
                 raise RuntimeError(f"Mask does not exist: {input_data.mask.path}")
-            contents.append(_image_part(input_data.mask.path, "MASK", self.logger))
+            base = contents[1]
+            base.image_metadata = types.ImageMetadata(reference_type="BASE_IMAGE")
+            contents.append(_mask_part(input_data.mask.path, base))
 
         for f in input_data.context_files or []:
             if f is None:
@@ -190,6 +243,7 @@ class App(BaseApp):
         )
         if input_data.background != BackgroundEnum.auto:
             config.image_config.background = input_data.background.value.upper()
+        config.thinking_config = types.ThinkingConfig(thinking_level=input_data.thinking_level.value.upper())
         return config
 
     @function(annotations={
@@ -214,6 +268,7 @@ class App(BaseApp):
                 f"model={self.model_id} images={len(images)} masked={masked} "
                 f"resolution={input_data.resolution.value} aspect={aspect_ratio_value} "
                 f"background={input_data.background.value} format={input_data.output_format.value} "
+                f"thinking={input_data.thinking_level.value} "
                 f"search={input_data.enable_google_search} prompt={input_data.prompt[:100]!r}"
             )
 
@@ -244,22 +299,25 @@ class App(BaseApp):
 
             self.logger.info(f"Generated {len(output_images)} image(s)")
 
-            width, height = calculate_dimensions(aspect_ratio_value, input_data.resolution.value)
-            meta = build_image_output_meta(results, width, height)
+            input_tokens, output_tokens = _usage_tokens(results)
+            sizes = [get_image_dimensions(f.path) for f in output_images]
+            self.logger.info(
+                f"usage: input_tokens={input_tokens} text_and_thinking_output_tokens={output_tokens} "
+                f"images={len(sizes)} sizes={sizes}"
+            )
 
             return AppOutput(
                 images=output_images,
                 description="\n".join(descriptions) if descriptions else "",
                 output_meta=OutputMeta(
-                    inputs=[TextMeta(**m) for m in meta["inputs"]],
-                    outputs=[
-                        TextMeta(**m) if m["type"] == "text" else ImageMeta(**{k: v for k, v in m.items() if k != "type"})
-                        for m in meta["outputs"]
-                    ],
+                    inputs=[TextMeta(tokens=input_tokens)],
+                    outputs=[TextMeta(tokens=output_tokens)] + [ImageMeta(width=w, height=h) for w, h in sizes],
                     extra={
                         "web_search": input_data.enable_google_search,
                         "background": input_data.background.value,
                         "masked": masked,
+                        "resolution": input_data.resolution.value,
+                        "thinking_level": input_data.thinking_level.value,
                     },
                 )
             )
