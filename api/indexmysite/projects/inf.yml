@@ -1,0 +1,40 @@
+namespace: indexmysite
+name: projects
+title: Index My Site Projects
+description: "Group Index My Site indexing jobs into projects and watch sitemaps that send new URLs for indexing automatically."
+metadata:
+    tags:
+        - seo
+        - indexing
+        - sitemap
+category: other
+images:
+    card: ""
+    thumbnail: ""
+    banner: ""
+env: {}
+kernel: python-3.11
+default_function: list_projects
+credentials:
+    indexmysite:
+        secrets: [INDEXMYSITE_API_KEY]
+        auth:
+            kind: api_key
+            in: header
+            param_name: Authorization
+            value_prefix: "Bearer "
+            hosts: [indexmysite.app]
+        provider: {name: Index My Site, website: indexmysite.app, docs_uri: https://indexmysite.app/docs/api}
+        display_name: Index My Site API key
+        docs_url: https://indexmysite.app/docs/api
+        instructions: |
+            1. Sign in at [indexmysite.app](https://indexmysite.app).
+            2. Open Settings, then Connections, and create an API key.
+            3. Paste it into `INDEXMYSITE_API_KEY`.
+            Submissions and checks use your Index My Site credits; buy credits or turn on auto reload in the app.
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 500000000

@@ -1,0 +1,134 @@
+# belt app init --openapi: how /work/indexmysite-openapi.json becomes apps.
+#
+# Edit and rerun "belt app init --openapi <this file>": every app's
+# _generated.py, test_requests and the credentials block of inf.yml are
+# rewritten from it; inference.py and the rest of inf.yml are written once
+# and then left to you. A function you drop here keeps its method in
+# inference.py and its row in pricing.md until you remove them (belt says
+# which).
+#   apps[].functions[]  move an entry between apps or rename it; "op" is the
+#                       spec's operationId (or "METHOD /path") and must stay.
+#   auth[].*_secret     the secret names the platform injects; match what
+#                       "belt credentials list" already holds for the vendor.
+#                       The vendor credential must hold every secret of every
+#                       scheme listed here, or the app stays "setup required":
+#                       drop a scheme nobody can provide, and the functions
+#                       that need it.
+#   credential.slug     the credential every app declares in inf.yml.
+spec: /work/indexmysite-openapi.json
+vendor: indexmysite
+title: Index My Site
+base_url: https://indexmysite.app
+credential:
+    slug: indexmysite
+    provider:
+        name: Index My Site
+        website: indexmysite.app
+auth:
+-   scheme: bearerAuth
+    kind: http
+    default: true
+    http_scheme: bearer
+    secret: INDEXMYSITE_API_KEY
+apps:
+-   name: indexing
+    title: Index My Site Indexing
+    functions:
+    -   name: list_jobs
+        op: listJobs
+        method: GET
+        path: /api/indexing/jobs
+    -   name: submit_urls
+        op: submitUrls
+        method: POST
+        path: /api/indexing/jobs
+    -   name: get_job
+        op: getJob
+        method: GET
+        path: /api/indexing/jobs/{id}
+    -   name: approve_job_urls
+        op: approveJobUrls
+        method: POST
+        path: /api/indexing/jobs/{id}/approve
+    -   name: recheck_job_urls
+        op: recheckJobUrls
+        method: POST
+        path: /api/indexing/jobs/{id}/recheck
+    -   name: submit_job_urls_unchecked
+        op: submitJobUrlsUnchecked
+        method: POST
+        path: /api/indexing/jobs/{id}/submit-unchecked
+    -   name: get_credits
+        op: getCredits
+        method: GET
+        path: /api/credits
+-   name: projects
+    title: Index My Site Projects
+    functions:
+    -   name: list_projects
+        op: listProjects
+        method: GET
+        path: /api/indexing/projects
+    -   name: create_project
+        op: createProject
+        method: POST
+        path: /api/indexing/projects
+    -   name: get_project
+        op: getProject
+        method: GET
+        path: /api/indexing/projects/{id}
+    -   name: rename_project
+        op: renameProject
+        method: PATCH
+        path: /api/indexing/projects/{id}
+    -   name: list_project_sitemaps
+        op: listProjectSitemaps
+        method: GET
+        path: /api/indexing/projects/{id}/sitemaps
+    -   name: watch_sitemap
+        op: watchSitemap
+        method: POST
+        path: /api/indexing/projects/{id}/sitemaps
+    -   name: delete_sitemap
+        op: deleteSitemap
+        method: DELETE
+        path: /api/indexing/sitemaps/{id}
+    -   name: update_sitemap
+        op: updateSitemap
+        method: PATCH
+        path: /api/indexing/sitemaps/{id}
+    -   name: check_sitemap_now
+        op: checkSitemapNow
+        method: POST
+        path: /api/indexing/sitemaps/{id}/check
+    -   name: dismiss_sitemap_urls
+        op: dismissSitemapUrls
+        method: POST
+        path: /api/indexing/sitemaps/{id}/dismiss
+    -   name: submit_sitemap_urls
+        op: submitSitemapUrls
+        method: POST
+        path: /api/indexing/sitemaps/{id}/submit
+    -   name: list_sitemap_urls
+        op: listSitemapUrls
+        method: GET
+        path: /api/indexing/sitemaps/{id}/urls
+-   name: tools
+    title: Index My Site Tools
+    functions:
+    -   name: get_ai_visibility_allowance
+        op: getAiVisibilityAllowance
+        method: GET
+        path: /api/tools/ai-visibility
+    -   name: check_ai_visibility
+        op: checkAiVisibility
+        method: POST
+        path: /api/tools/ai-visibility
+    -   name: get_index_check_allowance
+        op: getIndexCheckAllowance
+        method: GET
+        path: /api/tools/index-check
+    -   name: check_google_index
+        op: checkGoogleIndex
+        method: POST
+        path: /api/tools/index-check
