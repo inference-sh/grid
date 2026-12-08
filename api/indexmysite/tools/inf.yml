@@ -1,0 +1,40 @@
+namespace: indexmysite
+name: tools
+title: Index My Site Tools
+description: "Check whether URLs show up in Google search and whether ChatGPT and Google AI answers cite a site, with Index My Site credits."
+metadata:
+    tags:
+        - seo
+        - google-index-check
+        - ai-visibility
+category: other
+images:
+    card: ""
+    thumbnail: ""
+    banner: ""
+env: {}
+kernel: python-3.11
+default_function: get_index_check_allowance
+credentials:
+    indexmysite:
+        secrets: [INDEXMYSITE_API_KEY]
+        auth:
+            kind: api_key
+            in: header
+            param_name: Authorization
+            value_prefix: "Bearer "
+            hosts: [indexmysite.app]
+        provider: {name: Index My Site, website: indexmysite.app, docs_uri: https://indexmysite.app/docs/api}
+        display_name: Index My Site API key
+        docs_url: https://indexmysite.app/docs/api
+        instructions: |
+            1. Sign in at [indexmysite.app](https://indexmysite.app).
+            2. Open Settings, then Connections, and create an API key.
+            3. Paste it into `INDEXMYSITE_API_KEY`.
+            Submissions and checks use your Index My Site credits; buy credits or turn on auto reload in the app.
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 500000000
