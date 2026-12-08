@@ -1,0 +1,24 @@
+namespace: google
+name: gemini-nano-banana-3
+title: Gemini Nano Banana 3
+description: Gemini Nano Banana 3 via Vertex AI. Google's image model for generation and editing, with transparent PNG output, mask-based editing, up to 4K and web search grounding.
+metadata:
+    tags:
+        - text-to-image
+        - image-editing
+category: image
+images:
+    card: ""
+    thumbnail: ""
+    banner: ""
+env: {}
+kernel: python-3.11
+credentials:
+    - key: gcp.vertex_ai
+      description: Access Vertex AI models (Gemini, etc.)
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 0
