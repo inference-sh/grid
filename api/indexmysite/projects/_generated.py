@@ -9,6 +9,54 @@ from typing import Annotated, Literal
 from pydantic import BaseModel, ConfigDict, Field, RootModel
 
 
+class UrlId(RootModel[str]):
+    root: Annotated[str, Field(max_length=64)]
+
+
+class ApproveJobUrlsRequest(BaseModel):
+    model_config = ConfigDict(
+        populate_by_name=True,
+    )
+    id: str
+    url_ids: Annotated[
+        list[UrlId] | None,
+        Field(
+            alias="urlIds",
+            description="Ids of URLs in this job that are waiting as needs_review. Ids from other jobs or accounts, and URLs in any other status, are ignored.",
+            max_length=2000,
+            min_length=1,
+        ),
+    ] = None
+    all: Annotated[
+        Literal[True] | None,
+        Field(
+            description="Approve every URL in this job that is waiting as needs_review."
+        ),
+    ] = None
+
+
+class RecheckJobUrlsRequest(BaseModel):
+    model_config = ConfigDict(
+        populate_by_name=True,
+    )
+    id: str
+    url_ids: Annotated[
+        list[UrlId] | None, Field(alias="urlIds", max_length=2000, min_length=1)
+    ] = None
+    all: Literal[True] | None = None
+
+
+class SubmitJobUrlsUncheckedRequest(BaseModel):
+    model_config = ConfigDict(
+        populate_by_name=True,
+    )
+    id: str
+    url_ids: Annotated[
+        list[UrlId] | None, Field(alias="urlIds", max_length=2000, min_length=1)
+    ] = None
+    all: Literal[True] | None = None
+
+
 class ListProjectsRequest(BaseModel):
     model_config = ConfigDict(
         populate_by_name=True,
@@ -206,6 +254,41 @@ class ListSitemapUrlsRequest(BaseModel):
     )
     id: str
     state: Literal["waiting", "submitted", "skipped", "baseline"] | None = "waiting"
+
+
+class Plan(BaseModel):
+    model_config = ConfigDict(
+        populate_by_name=True,
+    )
+    id: str | None = None
+    name: str | None = None
+    monthly_cents: Annotated[int | float | None, Field(alias="monthlyCents")] = None
+    credits: int | float | None = None
+    status: str | None = None
+    renews_at: Annotated[int | None, Field(alias="renewsAt")] = None
+    cancels_at_period_end: Annotated[bool | None, Field(alias="cancelsAtPeriodEnd")] = (
+        None
+    )
+
+
+class Credits(BaseModel):
+    model_config = ConfigDict(
+        populate_by_name=True,
+    )
+    balance: int | float | None = None
+    has_purchased: Annotated[bool | None, Field(alias="hasPurchased")] = None
+    has_payment_method: Annotated[bool | None, Field(alias="hasPaymentMethod")] = None
+    auto_reload_enabled: Annotated[bool | None, Field(alias="autoReloadEnabled")] = None
+    auto_reload_amount_cents: Annotated[
+        int | float | None, Field(alias="autoReloadAmountCents")
+    ] = None
+    auto_reload_status: Annotated[str | None, Field(alias="autoReloadStatus")] = None
+    plan: Annotated[
+        Plan | None,
+        Field(
+            description="The monthly plan, or null. Each renewal adds its credits, and unused credits roll over."
+        ),
+    ] = None
 
 
 class Timing(BaseModel):
@@ -642,6 +725,19 @@ class SitemapUrl(BaseModel):
     job_id: Annotated[str | None, Field(alias="jobId")] = None
 
 
+class ListJobsResponse(BaseModel):
+    model_config = ConfigDict(
+        populate_by_name=True,
+    )
+    jobs: list[JobSummary] | None = None
+
+
+class GetCreditsResponse(Credits):
+    model_config = ConfigDict(
+        populate_by_name=True,
+    )
+
+
 class ListProjectsResponse(BaseModel):
     model_config = ConfigDict(
         populate_by_name=True,
@@ -738,6 +834,49 @@ class Job(JobSummary):
     guidance: Guidance | None = None
 
 
+class RecheckUrlsResult(BaseModel):
+    model_config = ConfigDict(
+        populate_by_name=True,
+    )
+    rechecking: Annotated[
+        int | float | None,
+        Field(description="Skipped URLs moved back to checking_page."),
+    ] = None
+    skipped_duplicates: Annotated[
+        int | float | None,
+        Field(
+            alias="skippedDuplicates",
+            description="URLs skipped instead because another of your jobs now holds the same URL and has not had its first indexing check.",
+        ),
+    ] = None
+    job: Job | None = None
+
+
+class SubmitUncheckedUrlsResult(BaseModel):
+    model_config = ConfigDict(
+        populate_by_name=True,
+    )
+    submitted_unchecked: Annotated[
+        int | float | None, Field(alias="submittedUnchecked")
+    ] = None
+    skipped_duplicates: Annotated[
+        int | float | None, Field(alias="skippedDuplicates")
+    ] = None
+    job: Job | None = None
+
+
+class RecheckJobUrlsResponse(RecheckUrlsResult):
+    model_config = ConfigDict(
+        populate_by_name=True,
+    )
+
+
+class SubmitJobUrlsUncheckedResponse(SubmitUncheckedUrlsResult):
+    model_config = ConfigDict(
+        populate_by_name=True,
+    )
+
+
 class SubmitSitemapUrlsResponse(BaseModel):
     model_config = ConfigDict(
         populate_by_name=True,
@@ -745,6 +884,32 @@ class SubmitSitemapUrlsResponse(BaseModel):
     job: Job | None = None
     submitted: int | float | None = None
     sitemap: Sitemap | None = None
+
+
+class ApproveJobUrlsResult(BaseModel):
+    model_config = ConfigDict(
+        populate_by_name=True,
+    )
+    approved: Annotated[
+        int | float | None,
+        Field(
+            description="URLs moved on to be sent, or checked again first when their pass was more than an hour old. Zero when nothing was waiting or the same URLs were already approved."
+        ),
+    ] = None
+    skipped_duplicates: Annotated[
+        int | float | None,
+        Field(
+            alias="skippedDuplicates",
+            description="URLs skipped instead because another of your jobs already holds the same URL and has not had its first indexing check.",
+        ),
+    ] = None
+    job: Job | None = None
+
+
+class ApproveJobUrlsResponse(ApproveJobUrlsResult):
+    model_config = ConfigDict(
+        populate_by_name=True,
+    )
 
 
 # --- operations (belt) ---------------------------------------------------------
@@ -761,6 +926,139 @@ AUTH = {
     "bearerAuth": Auth(kind="http", scheme="bearer", secret="INDEXMYSITE_API_KEY"),
 }
 DEFAULT_AUTH = "bearerAuth"
+
+
+# --- list_jobs: GET /api/indexing/jobs
+
+list_jobs = Operation(
+    name="list_jobs",
+    method="GET",
+    path="/api/indexing/jobs",
+    body="none",
+    annotations={"title": "List your latest 100 jobs", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True},
+    credentials=None,
+    summary="List your latest 100 jobs",
+)
+
+
+class ListJobsInput(BaseAppInput):
+    pass
+
+
+class ListJobsOutput(BaseAppOutput, ListJobsResponse):
+    raw: Any = Field(default=None, description="The vendor's response, unchanged.")
+
+    @classmethod
+    def from_response(cls, data: Any, output_meta: Optional[OutputMeta] = None) -> "ListJobsOutput":
+        body = data if isinstance(data, dict) else {}
+        return lenient_validate(cls, body, **{"raw": data, "output_meta": output_meta})
+
+
+# --- approve_job_urls: POST /api/indexing/jobs/{id}/approve
+
+approve_job_urls = Operation(
+    name="approve_job_urls",
+    method="POST",
+    path="/api/indexing/jobs/{id}/approve",
+    path_params=("id",),
+    body="json",
+    annotations={"title": "Approve URLs that are waiting for your review", "readOnlyHint": False, "destructiveHint": False, "idempotentHint": False, "openWorldHint": True},
+    credentials=None,
+    summary="Approve URLs that are waiting for your review",
+)
+
+
+class ApproveJobUrlsInput(BaseAppInput, ApproveJobUrlsRequest):
+    pass
+
+
+class ApproveJobUrlsOutput(BaseAppOutput, ApproveJobUrlsResponse):
+    raw: Any = Field(default=None, description="The vendor's response, unchanged.")
+
+    @classmethod
+    def from_response(cls, data: Any, output_meta: Optional[OutputMeta] = None) -> "ApproveJobUrlsOutput":
+        body = data if isinstance(data, dict) else {}
+        return lenient_validate(cls, body, **{"raw": data, "output_meta": output_meta})
+
+
+# --- recheck_job_urls: POST /api/indexing/jobs/{id}/recheck
+
+recheck_job_urls = Operation(
+    name="recheck_job_urls",
+    method="POST",
+    path="/api/indexing/jobs/{id}/recheck",
+    path_params=("id",),
+    body="json",
+    annotations={"title": "Check skipped URLs again", "readOnlyHint": False, "destructiveHint": False, "idempotentHint": False, "openWorldHint": True},
+    credentials=None,
+    summary="Check skipped URLs again",
+)
+
+
+class RecheckJobUrlsInput(BaseAppInput, RecheckJobUrlsRequest):
+    pass
+
+
+class RecheckJobUrlsOutput(BaseAppOutput, RecheckJobUrlsResponse):
+    raw: Any = Field(default=None, description="The vendor's response, unchanged.")
+
+    @classmethod
+    def from_response(cls, data: Any, output_meta: Optional[OutputMeta] = None) -> "RecheckJobUrlsOutput":
+        body = data if isinstance(data, dict) else {}
+        return lenient_validate(cls, body, **{"raw": data, "output_meta": output_meta})
+
+
+# --- submit_job_urls_unchecked: POST /api/indexing/jobs/{id}/submit-unchecked
+
+submit_job_urls_unchecked = Operation(
+    name="submit_job_urls_unchecked",
+    method="POST",
+    path="/api/indexing/jobs/{id}/submit-unchecked",
+    path_params=("id",),
+    body="json",
+    annotations={"title": "Submit URLs the page checker could not check", "readOnlyHint": False, "destructiveHint": False, "idempotentHint": False, "openWorldHint": True},
+    credentials=None,
+    summary="Submit URLs the page checker could not check",
+)
+
+
+class SubmitJobUrlsUncheckedInput(BaseAppInput, SubmitJobUrlsUncheckedRequest):
+    pass
+
+
+class SubmitJobUrlsUncheckedOutput(BaseAppOutput, SubmitJobUrlsUncheckedResponse):
+    raw: Any = Field(default=None, description="The vendor's response, unchanged.")
+
+    @classmethod
+    def from_response(cls, data: Any, output_meta: Optional[OutputMeta] = None) -> "SubmitJobUrlsUncheckedOutput":
+        body = data if isinstance(data, dict) else {}
+        return lenient_validate(cls, body, **{"raw": data, "output_meta": output_meta})
+
+
+# --- get_credits: GET /api/credits
+
+get_credits = Operation(
+    name="get_credits",
+    method="GET",
+    path="/api/credits",
+    body="none",
+    annotations={"title": "Check your credit balance", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True},
+    credentials=None,
+    summary="Check your credit balance",
+)
+
+
+class GetCreditsInput(BaseAppInput):
+    pass
+
+
+class GetCreditsOutput(BaseAppOutput, GetCreditsResponse):
+    raw: Any = Field(default=None, description="The vendor's response, unchanged.")
+
+    @classmethod
+    def from_response(cls, data: Any, output_meta: Optional[OutputMeta] = None) -> "GetCreditsOutput":
+        body = data if isinstance(data, dict) else {}
+        return lenient_validate(cls, body, **{"raw": data, "output_meta": output_meta})
 
 
 # --- list_projects: GET /api/indexing/projects

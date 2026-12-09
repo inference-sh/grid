@@ -57,7 +57,7 @@ async def main():
     except Exception as e:
         print("402 ->", type(e).__name__, str(e)[:100]); assert sum(1 for s in seen[n:] if s[0] == "POST") == 1, "create retried"
     print("get_job ->", (await a.get_job(ix.g.GetJobInput(id="job_1"))).raw["job"]["counts"])
-    print("get_credits ->", (await a.get_credits(ix.g.GetCreditsInput())).balance)
+    p0 = await mk(pj); print("get_credits (projects) ->", (await p0.get_credits(pj.g.GetCreditsInput())).balance)
     p = await mk(pj); print("list_projects ->", (await p.list_projects(pj.g.ListProjectsInput())).raw)
     t = await mk(tl); print("check_google_index ->", (await t.check_google_index(tl.g.CheckGoogleIndexInput(urls=["https://example.com/a"]))).raw["results"])
     for bad in ({"urls": []}, {"urls": ["https://e.com"] * 2001}, {"urls": ["https://e.com"], "source": "Bad Source!"}):

@@ -1,7 +1,8 @@
 namespace: indexmysite
 name: indexing
 title: Index My Site Indexing
-description: "Submit up to 2000 URLs for Google and Bing indexing with Index My Site, follow per-URL status and read your credit balance."
+description: "Submit URLs for Google and Bing indexing with Index My Site, and check a job's status by id."
+agent_description: "Submit 1 to 2000 public URLs for Google indexing (optionally Bing, and fast indexing) with submit_urls, then check the job's status with get_job using the returned job id. Uses Index My Site credits per URL sent; skipped URLs are free."
 metadata:
     tags:
         - seo
@@ -13,7 +14,7 @@ images:
     banner: ""
 env: {}
 kernel: python-3.11
-default_function: list_jobs
+default_function: submit_urls
 credentials:
     indexmysite:
         secrets: [INDEXMYSITE_API_KEY]
