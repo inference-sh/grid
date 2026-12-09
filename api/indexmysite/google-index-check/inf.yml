@@ -13,7 +13,7 @@ images:
     banner: ""
 env: {}
 kernel: python-3.11
-default_function: get_index_check_allowance
+default_function: check_google_index
 credentials:
     indexmysite:
         secrets: [INDEXMYSITE_API_KEY]
