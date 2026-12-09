@@ -1,11 +1,10 @@
 namespace: indexmysite
-name: tools
-title: Index My Site Tools
-description: "Check whether URLs show up in Google search and whether ChatGPT and Google AI answers cite a site, with Index My Site credits."
+name: ai-visibility-check
+title: Index My Site AI Visibility Check
+description: "Check whether ChatGPT, Google AI Mode and AI Overviews cite a site when asked a question, using Index My Site credits."
 metadata:
     tags:
         - seo
-        - google-index-check
         - ai-visibility
 category: other
 images:
@@ -14,7 +13,7 @@ images:
     banner: ""
 env: {}
 kernel: python-3.11
-default_function: get_index_check_allowance
+default_function: get_ai_visibility_allowance
 credentials:
     indexmysite:
         secrets: [INDEXMYSITE_API_KEY]

@@ -113,8 +113,19 @@ apps:
         op: listSitemapUrls
         method: GET
         path: /api/indexing/sitemaps/{id}/urls
--   name: tools
-    title: Index My Site Tools
+-   name: google-index-check
+    title: Index My Site Google Index Check
+    functions:
+    -   name: get_index_check_allowance
+        op: getIndexCheckAllowance
+        method: GET
+        path: /api/tools/index-check
+    -   name: check_google_index
+        op: checkGoogleIndex
+        method: POST
+        path: /api/tools/index-check
+-   name: ai-visibility-check
+    title: Index My Site AI Visibility Check
     functions:
     -   name: get_ai_visibility_allowance
         op: getAiVisibilityAllowance
@@ -124,11 +135,3 @@ apps:
         op: checkAiVisibility
         method: POST
         path: /api/tools/ai-visibility
-    -   name: get_index_check_allowance
-        op: getIndexCheckAllowance
-        method: GET
-        path: /api/tools/index-check
-    -   name: check_google_index
-        op: checkGoogleIndex
-        method: POST
-        path: /api/tools/index-check
