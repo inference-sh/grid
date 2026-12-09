@@ -18,6 +18,25 @@ from . import _generated as g
 # functions report what they consumed instead (see pricing.md).
 FREE = OutputMeta(inputs=[], outputs=[])
 
+# Vendor engine statuses that are an answer; "unavailable" means the engine failed.
+ANSWERED = {"cited", "mentioned", "not_cited", "no_answer"}
+
+
+def _int_or_none(v):
+    return v if isinstance(v, int) and not isinstance(v, bool) else None
+
+
+def usage(data, **counts) -> OutputMeta:
+    """Raw counts for pricing. No credit or price math here: the store's
+    pricing expression does it. upstream_credits (the vendor's creditsUsed)
+    is informational only."""
+    extra = dict(counts)
+    body = data if isinstance(data, dict) else {}
+    reported = _int_or_none(body.get("creditsUsed"))
+    if reported is not None:
+        extra["upstream_credits"] = reported
+    return OutputMeta(inputs=[], outputs=[RawMeta(extra=extra)])
+
 
 class App(BaseApp):
     async def setup(self, config):
@@ -36,11 +55,12 @@ class App(BaseApp):
     async def check_ai_visibility(self, input_data: g.CheckAiVisibilityInput) -> g.CheckAiVisibilityOutput:
         """Check whether AI answers cite a site for a question"""
         data = await self.client.call(g.check_ai_visibility, input_data)
-        # Bill the credits the vendor says it used (unsearched/failed items use none).
         body = data if isinstance(data, dict) else {}
-        credits = int(body.get("creditsUsed") or 0)
-        self.logger.info("usage: credits=%d mode=%s balance=%s", credits, body.get("mode"), body.get("balance"))
-        meta = OutputMeta(inputs=[], outputs=[RawMeta(extra={"credits": credits})])
+        engines = body.get("engines") if isinstance(body.get("engines"), list) else []
+        answered = sum(1 for e in engines if isinstance(e, dict) and e.get("status") in ANSWERED)
+        counts = {"questions_answered": 1 if answered > 0 else 0, "engines_answered": answered}
+        self.logger.info("usage: %s creditsUsed=%s mode=%s", counts, body.get("creditsUsed"), body.get("mode"))
+        meta = usage(data, **counts)
         return g.CheckAiVisibilityOutput.from_response(data, output_meta=meta)
 
     async def unload(self):

@@ -18,6 +18,25 @@ from . import _generated as g
 # functions report what they consumed instead (see pricing.md).
 FREE = OutputMeta(inputs=[], outputs=[])
 
+# Vendor result statuses that are a completed search (the ones it charges for).
+SEARCHED = {"found", "not_found"}
+
+
+def _int_or_none(v):
+    return v if isinstance(v, int) and not isinstance(v, bool) else None
+
+
+def usage(data, **counts) -> OutputMeta:
+    """Raw counts for pricing. No credit or price math here: the store's
+    pricing expression does it. upstream_credits (the vendor's creditsUsed)
+    is informational only."""
+    extra = dict(counts)
+    body = data if isinstance(data, dict) else {}
+    reported = _int_or_none(body.get("creditsUsed"))
+    if reported is not None:
+        extra["upstream_credits"] = reported
+    return OutputMeta(inputs=[], outputs=[RawMeta(extra=extra)])
+
 
 class App(BaseApp):
     async def setup(self, config):
@@ -36,11 +55,16 @@ class App(BaseApp):
     async def check_google_index(self, input_data: g.CheckGoogleIndexInput) -> g.CheckGoogleIndexOutput:
         """Check whether URLs show up in a Google search"""
         data = await self.client.call(g.check_google_index, input_data)
-        # Bill the credits the vendor says it used (unsearched/failed items use none).
         body = data if isinstance(data, dict) else {}
-        credits = int(body.get("creditsUsed") or 0)
-        self.logger.info("usage: credits=%d mode=%s balance=%s", credits, body.get("mode"), body.get("balance"))
-        meta = OutputMeta(inputs=[], outputs=[RawMeta(extra={"credits": credits})])
+        results = body.get("results") if isinstance(body.get("results"), list) else []
+        statuses = [r.get("status") for r in results if isinstance(r, dict)]
+        counts = {
+            "urls_searched": sum(1 for s in statuses if s in SEARCHED),
+            "urls_unsupported": sum(1 for s in statuses if s == "unsupported"),
+            "urls_unavailable": sum(1 for s in statuses if s == "unavailable"),
+        }
+        self.logger.info("usage: %s creditsUsed=%s mode=%s", counts, body.get("creditsUsed"), body.get("mode"))
+        meta = usage(data, **counts)
         return g.CheckGoogleIndexOutput.from_response(data, output_meta=meta)
 
     async def unload(self):

@@ -23,32 +23,40 @@ FREE = OutputMeta(inputs=[], outputs=[])
 
 POLL_SECONDS = 5
 SETTLE_SECONDS = 300
-# Statuses before a credit is reserved, and statuses that hold a reserved
-# (charged) credit. needs_review, skipped, awaiting_credits and failed use none.
+# Statuses in which the vendor has not decided yet whether a URL is sent
+# (and charged). Used only to know when to stop polling and for pending_urls.
 PENDING = {"checking_page", "queued"}
-CHARGED = {"funded", "submitting", "submitted", "checking", "not_indexed", "indexed", "refunded"}
 
 
-def _counts(job: dict) -> dict:
+def _vendor_counts(job: dict) -> dict:
+    """The job's `counts` object exactly as the vendor gives it (status -> URLs)."""
     counts = job.get("counts")
-    if isinstance(counts, dict) and counts:
-        return counts
-    out: dict = {}
-    for u in job.get("urls") or []:
-        out[u.get("status")] = out.get(u.get("status"), 0) + 1
-    return out
+    if not isinstance(counts, dict):
+        return {}
+    return {str(k): v for k, v in counts.items() if isinstance(v, int) and not isinstance(v, bool)}
 
 
 def _pending(job: dict) -> int:
-    return sum(int(n or 0) for s, n in _counts(job).items() if s in PENDING)
+    return sum(n for s, n in _vendor_counts(job).items() if s in PENDING)
 
 
-def _charged_credits(job: dict):
-    """Credits the job reserved: charged URLs x creditsPerUrl, less Bing credits returned at once."""
-    charged = sum(int(n or 0) for s, n in _counts(job).items() if s in CHARGED)
-    per_url = int(job.get("creditsPerUrl") or 1)
-    credits = max(charged * per_url - int(job.get("bingCreditsReturned") or 0), 0)
-    return credits, charged, _pending(job)
+def _int_or_zero(v) -> int:
+    return v if isinstance(v, int) and not isinstance(v, bool) else 0
+
+
+def usage(data, **counts) -> OutputMeta:
+    """Raw counts for pricing. No credit or price math here: the store's
+    pricing expression does it. upstream_credits is informational only."""
+    extra = dict(counts)
+    body = data if isinstance(data, dict) else {}
+    job = body.get("job") if isinstance(body.get("job"), dict) else {}
+    # The job response carries no charged/reserved credits figure today;
+    # pass one through verbatim if the vendor ever adds it.
+    for key in ("creditsCharged", "creditsReserved", "creditsUsed"):
+        if isinstance(job.get(key), int):
+            extra["upstream_credits"] = job[key]
+            break
+    return OutputMeta(inputs=[], outputs=[RawMeta(extra=extra)])
 
 
 class SubmitUrlsInput(g.SubmitUrlsInput):
@@ -98,12 +106,16 @@ class App(BaseApp):
             job = (got or {}).get("job") or job
         if job is not (data or {}).get("job"):
             data = {**data, "job": job}
-        credits, charged, pending = _charged_credits(job)
-        self.logger.info("usage: credits=%d charged_urls=%d credits_per_url=%s bing_returned=%s still_pending=%d counts=%s",
-                         credits, charged, job.get("creditsPerUrl"), job.get("bingCreditsReturned", 0), pending, job.get("counts"))
+        counts = _vendor_counts(job)
+        pending = _pending(job)
+        per_url = job.get("creditsPerUrl")
+        bing_returned = _int_or_zero(job.get("bingCreditsReturned"))
+        self.logger.info("usage: counts=%s credits_per_url=%s bing_credits_returned=%d pending_urls=%d",
+                         counts, per_url, bing_returned, pending)
         if pending:
-            self.logger.warning("%d URLs still in page checks after %ds; they are not billed in this task", pending, SETTLE_SECONDS)
-        meta = OutputMeta(inputs=[], outputs=[RawMeta(extra={"credits": credits, "charged_urls": charged, "credits_per_url": job.get("creditsPerUrl"), "pending_urls": pending})])
+            self.logger.warning("%d URLs still in page checks after %ds", pending, SETTLE_SECONDS)
+        meta = usage(data, **counts, credits_per_url=_int_or_zero(per_url),
+                     bing_credits_returned=bing_returned, pending_urls=pending)
         return g.SubmitUrlsOutput.from_response(data, output_meta=meta)
 
     @function(annotations=g.get_job.annotations, credentials=g.get_job.credentials)
