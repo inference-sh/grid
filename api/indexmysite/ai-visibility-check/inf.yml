@@ -13,7 +13,7 @@ images:
     banner: ""
 env: {}
 kernel: python-3.11
-default_function: get_ai_visibility_allowance
+default_function: check_ai_visibility
 credentials:
     indexmysite:
         secrets: [INDEXMYSITE_API_KEY]
