@@ -6,6 +6,7 @@ from pydantic import ValidationError
 os.environ["INDEXMYSITE_API_KEY"] = "test-key-123"
 ROOT = "/work/grid/api/indexmysite"
 seen = []
+lastpost = lambda: [s for s in seen if s[0] == "POST"][-1]
 
 
 def handler(req: httpx.Request):
@@ -44,17 +45,17 @@ async def main():
     ix, pj, tl = load("indexing"), load("projects"), load("google-index-check"); av = load("ai-visibility-check"); print("ai-visibility fns:", [m for m in dir(av.App) if m.endswith("visibility") or m.endswith("allowance")])
     a = await mk(ix)
     out = await a.submit_urls(ix.SubmitUrlsInput(urls=["https://example.com/post"], name="t"))
-    print("submit_urls ->", out.job.id if hasattr(out.job, "id") else out.raw["job"]["id"], "key:", seen[-1][3])
-    assert seen[-1][2] == "Bearer test-key-123" and seen[-1][3] and len(seen[-1][3]) >= 8
-    assert "Idempotency-Key" not in seen[-1][4] and "idempotency_key" not in seen[-1][4], seen[-1][4]
+    print("submit_urls ->", out.job.id if hasattr(out.job, "id") else out.raw["job"]["id"], "key:", lastpost()[3])
+    assert lastpost()[2] == "Bearer test-key-123" and lastpost()[3] and len(lastpost()[3]) >= 8
+    assert "Idempotency-Key" not in lastpost()[4] and "idempotency_key" not in lastpost()[4], lastpost()[4]
     out = await a.submit_urls(ix.SubmitUrlsInput(**{"urls": ["https://example.com/post"], "Idempotency-Key": "my-key-0001"}))
-    assert seen[-1][3] == "my-key-0001"
+    assert lastpost()[3] == "my-key-0001"
     n = len(seen)
     try:
         await a.submit_urls(ix.SubmitUrlsInput(urls=["https://example.com/nocredit"]))
         raise SystemExit("402 not raised")
     except Exception as e:
-        print("402 ->", type(e).__name__, str(e)[:100]); assert len(seen) == n + 1, "create retried"
+        print("402 ->", type(e).__name__, str(e)[:100]); assert sum(1 for s in seen[n:] if s[0] == "POST") == 1, "create retried"
     print("get_job ->", (await a.get_job(ix.g.GetJobInput(id="job_1"))).raw["job"]["counts"])
     print("get_credits ->", (await a.get_credits(ix.g.GetCreditsInput())).balance)
     p = await mk(pj); print("list_projects ->", (await p.list_projects(pj.g.ListProjectsInput())).raw)
