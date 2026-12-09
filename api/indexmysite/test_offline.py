@@ -41,7 +41,7 @@ async def mk(mod):
 
 
 async def main():
-    ix, pj, tl = load("indexing"), load("projects"), load("tools")
+    ix, pj, tl = load("indexing"), load("projects"), load("google-index-check"); av = load("ai-visibility-check"); print("ai-visibility fns:", [m for m in dir(av.App) if m.endswith("visibility") or m.endswith("allowance")])
     a = await mk(ix)
     out = await a.submit_urls(ix.SubmitUrlsInput(urls=["https://example.com/post"], name="t"))
     print("submit_urls ->", out.job.id if hasattr(out.job, "id") else out.raw["job"]["id"], "key:", seen[-1][3])
