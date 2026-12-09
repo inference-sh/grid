@@ -9,7 +9,7 @@ in output_meta here (see pricing.md).
 
 import logging
 
-from inferencesh import BaseApp, OutputMeta, function
+from inferencesh import BaseApp, OutputMeta, RawMeta, function
 from inferencesh.upstream import UpstreamClient
 
 from . import _generated as g
@@ -36,7 +36,12 @@ class App(BaseApp):
     async def check_google_index(self, input_data: g.CheckGoogleIndexInput) -> g.CheckGoogleIndexOutput:
         """Check whether URLs show up in a Google search"""
         data = await self.client.call(g.check_google_index, input_data)
-        return g.CheckGoogleIndexOutput.from_response(data, output_meta=FREE)
+        # Bill the credits the vendor says it used (unsearched/failed items use none).
+        body = data if isinstance(data, dict) else {}
+        credits = int(body.get("creditsUsed") or 0)
+        self.logger.info("usage: credits=%d mode=%s balance=%s", credits, body.get("mode"), body.get("balance"))
+        meta = OutputMeta(inputs=[], outputs=[RawMeta(extra={"credits": credits})])
+        return g.CheckGoogleIndexOutput.from_response(data, output_meta=meta)
 
     async def unload(self):
         await self.client.aclose()

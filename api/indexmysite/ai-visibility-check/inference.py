@@ -9,7 +9,7 @@ in output_meta here (see pricing.md).
 
 import logging
 
-from inferencesh import BaseApp, OutputMeta, function
+from inferencesh import BaseApp, OutputMeta, RawMeta, function
 from inferencesh.upstream import UpstreamClient
 
 from . import _generated as g
@@ -36,7 +36,12 @@ class App(BaseApp):
     async def check_ai_visibility(self, input_data: g.CheckAiVisibilityInput) -> g.CheckAiVisibilityOutput:
         """Check whether AI answers cite a site for a question"""
         data = await self.client.call(g.check_ai_visibility, input_data)
-        return g.CheckAiVisibilityOutput.from_response(data, output_meta=FREE)
+        # Bill the credits the vendor says it used (unsearched/failed items use none).
+        body = data if isinstance(data, dict) else {}
+        credits = int(body.get("creditsUsed") or 0)
+        self.logger.info("usage: credits=%d mode=%s balance=%s", credits, body.get("mode"), body.get("balance"))
+        meta = OutputMeta(inputs=[], outputs=[RawMeta(extra={"credits": credits})])
+        return g.CheckAiVisibilityOutput.from_response(data, output_meta=meta)
 
     async def unload(self):
         await self.client.aclose()
