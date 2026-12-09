@@ -98,5 +98,35 @@ class App(BaseApp):
         data = await self.client.call(g.list_sitemap_urls, input_data)
         return g.ListSitemapUrlsOutput.from_response(data, output_meta=FREE)
 
+    @function(annotations=g.list_jobs.annotations, credentials=g.list_jobs.credentials)
+    async def list_jobs(self, input_data: g.ListJobsInput) -> g.ListJobsOutput:
+        """List your latest 100 indexing jobs, newest first, with URL counts per status."""
+        data = await self.client.call(g.list_jobs, input_data)
+        return g.ListJobsOutput.from_response(data, output_meta=FREE)
+
+    @function(annotations=g.approve_job_urls.annotations, credentials=g.approve_job_urls.credentials)
+    async def approve_job_urls(self, input_data: g.ApproveJobUrlsInput) -> g.ApproveJobUrlsOutput:
+        """Approve URLs waiting as needs_review (by id, or all). Approved URLs use credits when sent."""
+        data = await self.client.call(g.approve_job_urls, input_data)
+        return g.ApproveJobUrlsOutput.from_response(data, output_meta=FREE)
+
+    @function(annotations=g.recheck_job_urls.annotations, credentials=g.recheck_job_urls.credentials)
+    async def recheck_job_urls(self, input_data: g.RecheckJobUrlsInput) -> g.RecheckJobUrlsOutput:
+        """Check skipped URLs again after fixing them. Free; URLs that pass are sent and use credits."""
+        data = await self.client.call(g.recheck_job_urls, input_data)
+        return g.RecheckJobUrlsOutput.from_response(data, output_meta=FREE)
+
+    @function(annotations=g.submit_job_urls_unchecked.annotations, credentials=g.submit_job_urls_unchecked.credentials)
+    async def submit_job_urls_unchecked(self, input_data: g.SubmitJobUrlsUncheckedInput) -> g.SubmitJobUrlsUncheckedOutput:
+        """Send URLs the page checker was blocked from (HTTP 403 or robots.txt) without checks."""
+        data = await self.client.call(g.submit_job_urls_unchecked, input_data)
+        return g.SubmitJobUrlsUncheckedOutput.from_response(data, output_meta=FREE)
+
+    @function(annotations=g.get_credits.annotations, credentials=g.get_credits.credentials)
+    async def get_credits(self, input_data: g.GetCreditsInput) -> g.GetCreditsOutput:
+        """Check your Index My Site credit balance and auto reload settings."""
+        data = await self.client.call(g.get_credits, input_data)
+        return g.GetCreditsOutput.from_response(data, output_meta=FREE)
+
     async def unload(self):
         await self.client.aclose()
