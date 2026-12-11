@@ -146,17 +146,20 @@ class SearchFilesOutput(BaseAppOutput):
 
 # --- App ---
 
+def _build_service():
+    """The drive client, built per call: the gateway closes a sandbox's
+    connections at each task's start, so one kept from an earlier task is
+    dead (a write to it fails with EPIPE)."""
+    token = os.environ.get("GOOGLE_OAUTH_ACCESS_TOKEN")
+    if not token:
+        raise ValueError("GOOGLE_OAUTH_ACCESS_TOKEN not found. Connect the Google integration in Settings.")
+    return build("drive", "v3", credentials=_GoogleToken(token=token))
+
+
 class App(BaseApp):
-    service: object = None
 
     async def setup(self):
         self.logger = logging.getLogger(__name__)
-        token = os.environ.get("GOOGLE_OAUTH_ACCESS_TOKEN")
-        if not token:
-            raise ValueError("GOOGLE_OAUTH_ACCESS_TOKEN not found in environment")
-        creds = _GoogleToken(token=token)
-        self.service = build("drive", "v3", credentials=creds)
-        self.logger.info("Google Drive service initialized")
 
     def _file_fields(self, extra: str = "") -> str:
         base = "id, name, mimeType, size, modifiedTime, webViewLink"
@@ -180,6 +183,7 @@ class App(BaseApp):
         annotations={"title": "List files", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True},
     )
     async def list_files(self, input_data: ListFilesInput) -> ListFilesOutput:
+        service = _build_service()
         self.logger.info(f"Listing files: query={input_data.query!r}, folder_id={input_data.folder_id!r}, max={input_data.max_results}")
 
         q_parts = []
@@ -201,7 +205,7 @@ class App(BaseApp):
             params["orderBy"] = "modifiedTime desc"
         if input_data.page_token:
             params["pageToken"] = input_data.page_token
-        results = self.service.files().list(**params).execute()
+        results = service.files().list(**params).execute()
 
         files = [self._to_file_info(f) for f in results.get("files", [])]
         self.logger.info(f"Found {len(files)} files, more={bool(results.get('nextPageToken'))}")
@@ -213,10 +217,11 @@ class App(BaseApp):
         annotations={"title": "Get file metadata", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True},
     )
     async def get_file(self, input_data: GetFileInput) -> GetFileOutput:
+        service = _build_service()
         self.logger.info(f"Getting file metadata: {input_data.file_id}")
 
         f = (
-            self.service.files()
+            service.files()
             .get(fileId=input_data.file_id, fields=self._file_fields("parents"))
             .execute()
         )
@@ -237,11 +242,12 @@ class App(BaseApp):
         annotations={"title": "Download file", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True},
     )
     async def download_file(self, input_data: DownloadFileInput) -> DownloadFileOutput:
+        service = _build_service()
         self.logger.info(f"Downloading file: {input_data.file_id}")
 
         # Get file metadata first to determine name and type
         meta = (
-            self.service.files()
+            service.files()
             .get(fileId=input_data.file_id, fields="id, name, mimeType")
             .execute()
         )
@@ -254,7 +260,7 @@ class App(BaseApp):
         if mime_type in EXPORT_MIME_TYPES:
             export_mime = EXPORT_MIME_TYPES[mime_type]
             self.logger.info(f"Exporting Google Workspace file as {export_mime}")
-            request = self.service.files().export_media(
+            request = service.files().export_media(
                 fileId=input_data.file_id, mimeType=export_mime
             )
             # Adjust extension for exported files
@@ -267,7 +273,7 @@ class App(BaseApp):
             if ext and not output_path.endswith(ext):
                 output_path += ext
         else:
-            request = self.service.files().get_media(fileId=input_data.file_id)
+            request = service.files().get_media(fileId=input_data.file_id)
 
         fh = io.FileIO(output_path, "wb")
         downloader = MediaIoBaseDownload(fh, request)
@@ -286,6 +292,7 @@ class App(BaseApp):
         annotations={"title": "Upload file", "readOnlyHint": False, "destructiveHint": False, "idempotentHint": False, "openWorldHint": True},
     )
     async def upload_file(self, input_data: UploadFileInput) -> UploadFileOutput:
+        service = _build_service()
         file_name = input_data.name or os.path.basename(input_data.file.path)
         self.logger.info(f"Uploading file: {file_name}")
 
@@ -297,7 +304,7 @@ class App(BaseApp):
         media = MediaFileUpload(input_data.file.path, mimetype=mime_type, resumable=True)
 
         result = (
-            self.service.files()
+            service.files()
             .create(body=file_metadata, media_body=media, fields="id, name, webViewLink")
             .execute()
         )
@@ -315,6 +322,7 @@ class App(BaseApp):
         annotations={"title": "Create folder", "readOnlyHint": False, "destructiveHint": False, "idempotentHint": False, "openWorldHint": True},
     )
     async def create_folder(self, input_data: CreateFolderInput) -> CreateFolderOutput:
+        service = _build_service()
         self.logger.info(f"Creating folder: {input_data.name}")
 
         file_metadata = {
@@ -325,7 +333,7 @@ class App(BaseApp):
             file_metadata["parents"] = [input_data.parent_id]
 
         result = (
-            self.service.files()
+            service.files()
             .create(body=file_metadata, fields="id, name, webViewLink")
             .execute()
         )
@@ -343,9 +351,10 @@ class App(BaseApp):
         annotations={"title": "Delete file", "readOnlyHint": False, "destructiveHint": True, "idempotentHint": True, "openWorldHint": True},
     )
     async def delete_file(self, input_data: DeleteFileInput) -> DeleteFileOutput:
+        service = _build_service()
         self.logger.info(f"Deleting file: {input_data.file_id}")
 
-        self.service.files().delete(fileId=input_data.file_id).execute()
+        service.files().delete(fileId=input_data.file_id).execute()
 
         self.logger.info(f"Deleted file: {input_data.file_id}")
         return DeleteFileOutput(success=True)
@@ -357,6 +366,7 @@ class App(BaseApp):
     )
     async def update_file(self, input_data: UpdateFileInput) -> UpdateFileOutput:
         """Rename a file or folder, move it to another folder, or both."""
+        service = _build_service()
         self.logger.info(f"Updating file: {input_data.file_id}, name={input_data.name!r}, folder_id={input_data.folder_id!r}")
         if not input_data.name and not input_data.folder_id:
             raise ValueError("give a new name, a folder_id to move into, or both")
@@ -365,10 +375,10 @@ class App(BaseApp):
         if input_data.name:
             params["body"] = {"name": input_data.name}
         if input_data.folder_id:
-            current = self.service.files().get(fileId=input_data.file_id, fields="parents").execute()
+            current = service.files().get(fileId=input_data.file_id, fields="parents").execute()
             params["addParents"] = input_data.folder_id
             params["removeParents"] = ",".join(p for p in current.get("parents", []) if p != input_data.folder_id)
-        f = self.service.files().update(**params).execute()
+        f = service.files().update(**params).execute()
 
         self.logger.info(f"Updated file: {f['id']} -> {f['name']}")
         return UpdateFileOutput(
@@ -384,6 +394,7 @@ class App(BaseApp):
         annotations={"title": "Search files", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True},
     )
     async def search_files(self, input_data: SearchFilesInput) -> SearchFilesOutput:
+        service = _build_service()
         self.logger.info(f"Searching files: query={input_data.query!r}, max={input_data.max_results}")
 
         params = dict(
@@ -393,7 +404,7 @@ class App(BaseApp):
         )
         if input_data.page_token:
             params["pageToken"] = input_data.page_token
-        results = self.service.files().list(**params).execute()
+        results = service.files().list(**params).execute()
 
         files = [self._to_file_info(f) for f in results.get("files", [])]
         self.logger.info(f"Search returned {len(files)} files, more={bool(results.get('nextPageToken'))}")
