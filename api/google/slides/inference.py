@@ -134,20 +134,20 @@ def _extract_slide_texts(slide: dict) -> List[str]:
 
 # --- App ---
 
+def _build_service():
+    """The slides client, built per call: the gateway closes a sandbox's
+    connections at each task's start, so one kept from an earlier task is
+    dead (a write to it fails with EPIPE)."""
+    token = os.environ.get("GOOGLE_OAUTH_ACCESS_TOKEN")
+    if not token:
+        raise ValueError("GOOGLE_OAUTH_ACCESS_TOKEN not found. Connect the Google integration in Settings.")
+    return build("slides", "v1", credentials=_GoogleToken(token=token))
+
+
 class App(BaseApp):
-    service: object = None
 
     async def setup(self):
         self.logger = logging.getLogger(__name__)
-        token = os.environ.get("GOOGLE_OAUTH_ACCESS_TOKEN")
-        if not token:
-            raise ValueError(
-                "GOOGLE_OAUTH_ACCESS_TOKEN not found. "
-                "Please ensure the Google Slides integration is connected in Settings."
-            )
-        creds = _GoogleToken(token=token)
-        self.service = build("slides", "v1", credentials=creds)
-        self.logger.info("Google Slides service initialized")
 
     @function(
         credentials=[{"key": "google.slides.readonly"}],
@@ -155,9 +155,10 @@ class App(BaseApp):
     )
     async def get_presentation(self, input_data: GetPresentationInput) -> GetPresentationOutput:
         """Get a presentation with slide content."""
+        service = _build_service()
         self.logger.info(f"Getting presentation id={input_data.presentation_id}")
 
-        presentation = self.service.presentations().get(
+        presentation = service.presentations().get(
             presentationId=input_data.presentation_id
         ).execute()
 
@@ -182,9 +183,10 @@ class App(BaseApp):
     )
     async def create_presentation(self, input_data: CreatePresentationInput) -> CreatePresentationOutput:
         """Create a new Google Slides presentation."""
+        service = _build_service()
         self.logger.info(f"Creating presentation title='{input_data.title}'")
 
-        presentation = self.service.presentations().create(
+        presentation = service.presentations().create(
             body={"title": input_data.title}
         ).execute()
 
@@ -204,6 +206,7 @@ class App(BaseApp):
     )
     async def add_slide(self, input_data: AddSlideInput) -> AddSlideOutput:
         """Add a new slide to a presentation."""
+        service = _build_service()
         self.logger.info(f"Adding slide to presentation={input_data.presentation_id} layout={input_data.layout}")
 
         slide_id = f"slide_{uuid.uuid4().hex[:8]}"
@@ -217,7 +220,7 @@ class App(BaseApp):
             }
         }]
 
-        self.service.presentations().batchUpdate(
+        service.presentations().batchUpdate(
             presentationId=input_data.presentation_id,
             body={"requests": requests},
         ).execute()
@@ -234,13 +237,14 @@ class App(BaseApp):
     )
     async def add_text(self, input_data: AddTextInput) -> AddTextOutput:
         """Add a text box to a slide in a presentation."""
+        service = _build_service()
         self.logger.info(
             f"Adding text to presentation={input_data.presentation_id} "
             f"slide_index={input_data.slide_index}"
         )
 
         # Get the presentation to find the slide object ID by index
-        presentation = self.service.presentations().get(
+        presentation = service.presentations().get(
             presentationId=input_data.presentation_id
         ).execute()
 
@@ -284,7 +288,7 @@ class App(BaseApp):
             },
         ]
 
-        self.service.presentations().batchUpdate(
+        service.presentations().batchUpdate(
             presentationId=input_data.presentation_id,
             body={"requests": requests},
         ).execute()
@@ -300,6 +304,7 @@ class App(BaseApp):
     )
     async def delete_slide(self, input_data: DeleteSlideInput) -> DeleteSlideOutput:
         """Delete a slide from a presentation."""
+        service = _build_service()
         self.logger.info(
             f"Deleting slide id={input_data.slide_id} from presentation={input_data.presentation_id}"
         )
@@ -311,7 +316,7 @@ class App(BaseApp):
         }]
 
         try:
-            self.service.presentations().batchUpdate(
+            service.presentations().batchUpdate(
                 presentationId=input_data.presentation_id,
                 body={"requests": requests},
             ).execute()
@@ -333,12 +338,13 @@ class App(BaseApp):
     )
     async def batch_update(self, input_data: BatchUpdateInput) -> BatchUpdateOutput:
         """Execute a raw batch update on a presentation for advanced use."""
+        service = _build_service()
         self.logger.info(
             f"Batch update on presentation={input_data.presentation_id} "
             f"with {len(input_data.requests)} requests"
         )
 
-        result = self.service.presentations().batchUpdate(
+        result = service.presentations().batchUpdate(
             presentationId=input_data.presentation_id,
             body={"requests": input_data.requests},
         ).execute()
@@ -352,4 +358,3 @@ class App(BaseApp):
 
     async def unload(self):
         """Cleanup resources."""
-        self.service = None

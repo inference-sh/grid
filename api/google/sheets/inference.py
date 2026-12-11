@@ -110,23 +110,29 @@ class ClearRangeOutput(BaseAppOutput):
 
 # --- App ---
 
+def _build_service():
+    """The sheets client, built per call: the gateway closes a sandbox's
+    connections at each task's start, so one kept from an earlier task is
+    dead (a write to it fails with EPIPE)."""
+    token = os.environ.get("GOOGLE_OAUTH_ACCESS_TOKEN")
+    if not token:
+        raise ValueError("GOOGLE_OAUTH_ACCESS_TOKEN not found. Connect the Google integration in Settings.")
+    return build("sheets", "v4", credentials=_GoogleToken(token=token))
+
+
 class App(BaseApp):
 
     async def setup(self):
         self.logger = logging.getLogger(__name__)
-        token = os.environ.get("GOOGLE_OAUTH_ACCESS_TOKEN")
-        if not token:
-            raise ValueError("GOOGLE_OAUTH_ACCESS_TOKEN not found")
-        creds = _GoogleToken(token=token)
-        self.service = build("sheets", "v4", credentials=creds)
 
     @function(
         credentials=[{"key": "google.sheets.readonly"}],
         annotations={"title": "Read range", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True},
     )
     async def read_sheet(self, input_data: ReadSheetInput) -> ReadSheetOutput:
+        service = _build_service()
         self.logger.info(f"Reading spreadsheet {input_data.spreadsheet_id} range={input_data.range}")
-        result = self.service.spreadsheets().values().get(
+        result = service.spreadsheets().values().get(
             spreadsheetId=input_data.spreadsheet_id,
             range=input_data.range,
         ).execute()
@@ -141,9 +147,10 @@ class App(BaseApp):
         annotations={"title": "Write range", "readOnlyHint": False, "destructiveHint": True, "idempotentHint": True, "openWorldHint": True},
     )
     async def write_sheet(self, input_data: WriteSheetInput) -> WriteSheetOutput:
+        service = _build_service()
         self.logger.info(f"Writing to spreadsheet {input_data.spreadsheet_id} range={input_data.range}")
         body = {"values": input_data.values}
-        result = self.service.spreadsheets().values().update(
+        result = service.spreadsheets().values().update(
             spreadsheetId=input_data.spreadsheet_id,
             range=input_data.range,
             valueInputOption="USER_ENTERED",
@@ -161,9 +168,10 @@ class App(BaseApp):
         annotations={"title": "Append rows", "readOnlyHint": False, "destructiveHint": False, "idempotentHint": False, "openWorldHint": True},
     )
     async def append_rows(self, input_data: AppendRowsInput) -> AppendRowsOutput:
+        service = _build_service()
         self.logger.info(f"Appending to spreadsheet {input_data.spreadsheet_id} range={input_data.range}")
         body = {"values": input_data.values}
-        result = self.service.spreadsheets().values().append(
+        result = service.spreadsheets().values().append(
             spreadsheetId=input_data.spreadsheet_id,
             range=input_data.range,
             valueInputOption="USER_ENTERED",
@@ -182,9 +190,10 @@ class App(BaseApp):
         annotations={"title": "Create spreadsheet", "readOnlyHint": False, "destructiveHint": False, "idempotentHint": False, "openWorldHint": True},
     )
     async def create_spreadsheet(self, input_data: CreateSpreadsheetInput) -> CreateSpreadsheetOutput:
+        service = _build_service()
         self.logger.info(f"Creating spreadsheet: {input_data.title}")
         body = {"properties": {"title": input_data.title}}
-        result = self.service.spreadsheets().create(body=body).execute()
+        result = service.spreadsheets().create(body=body).execute()
         spreadsheet_id = result["spreadsheetId"]
         url = f"https://docs.google.com/spreadsheets/d/{spreadsheet_id}/edit"
         self.logger.info(f"Created spreadsheet {spreadsheet_id}")
@@ -195,8 +204,9 @@ class App(BaseApp):
         annotations={"title": "Get spreadsheet", "readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": True},
     )
     async def get_spreadsheet(self, input_data: GetSpreadsheetInput) -> GetSpreadsheetOutput:
+        service = _build_service()
         self.logger.info(f"Getting spreadsheet metadata: {input_data.spreadsheet_id}")
-        result = self.service.spreadsheets().get(
+        result = service.spreadsheets().get(
             spreadsheetId=input_data.spreadsheet_id,
         ).execute()
         sheets = []
@@ -223,8 +233,9 @@ class App(BaseApp):
         annotations={"title": "Clear range", "readOnlyHint": False, "destructiveHint": True, "idempotentHint": True, "openWorldHint": True},
     )
     async def clear_range(self, input_data: ClearRangeInput) -> ClearRangeOutput:
+        service = _build_service()
         self.logger.info(f"Clearing range {input_data.range} in {input_data.spreadsheet_id}")
-        result = self.service.spreadsheets().values().clear(
+        result = service.spreadsheets().values().clear(
             spreadsheetId=input_data.spreadsheet_id,
             range=input_data.range,
             body={},

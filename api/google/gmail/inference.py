@@ -268,20 +268,20 @@ def _build_mime_message(to: str, subject: str, body: str, cc: str = "", bcc: str
 
 # --- App ---
 
+def _build_service():
+    """The gmail client, built per call: the gateway closes a sandbox's
+    connections at each task's start, so one kept from an earlier task is
+    dead (a write to it fails with EPIPE)."""
+    token = os.environ.get("GOOGLE_OAUTH_ACCESS_TOKEN")
+    if not token:
+        raise ValueError("GOOGLE_OAUTH_ACCESS_TOKEN not found. Connect the Google integration in Settings.")
+    return build("gmail", "v1", credentials=_GoogleToken(token=token))
+
+
 class App(BaseApp):
-    service: object = None
 
     async def setup(self):
         self.logger = logging.getLogger(__name__)
-        token = os.environ.get("GOOGLE_OAUTH_ACCESS_TOKEN")
-        if not token:
-            raise ValueError(
-                "GOOGLE_OAUTH_ACCESS_TOKEN not found. "
-                "Please ensure the Google Gmail integration is connected in Settings."
-            )
-        creds = _GoogleToken(token=token)
-        self.service = build("gmail", "v1", credentials=creds)
-        self.logger.info("Gmail service initialized")
 
     @function(
         credentials=[{"key": "google.gmail.readonly"}],
@@ -289,9 +289,10 @@ class App(BaseApp):
     )
     async def list_messages(self, input_data: ListMessagesInput) -> ListMessagesOutput:
         """List Gmail messages matching a query."""
+        service = _build_service()
         self.logger.info(f"Listing messages with query='{input_data.query}' max_results={input_data.max_results}")
 
-        results = self.service.users().messages().list(
+        results = service.users().messages().list(
             userId="me",
             q=input_data.query or None,
             maxResults=input_data.max_results,
@@ -301,7 +302,7 @@ class App(BaseApp):
         summaries = []
 
         for msg_ref in message_ids:
-            msg = self.service.users().messages().get(
+            msg = service.users().messages().get(
                 userId="me",
                 id=msg_ref["id"],
                 format="metadata",
@@ -327,9 +328,10 @@ class App(BaseApp):
     )
     async def get_message(self, input_data: GetMessageInput) -> GetMessageOutput:
         """Get a single Gmail message with full body."""
+        service = _build_service()
         self.logger.info(f"Getting message id={input_data.message_id}")
 
-        msg = self.service.users().messages().get(
+        msg = service.users().messages().get(
             userId="me",
             id=input_data.message_id,
             format="full",
@@ -356,9 +358,10 @@ class App(BaseApp):
     )
     async def get_attachment(self, input_data: GetAttachmentInput) -> GetAttachmentOutput:
         """Download a file attached to a Gmail message."""
+        service = _build_service()
         self.logger.info(f"Getting attachment from message id={input_data.message_id}")
 
-        msg = self.service.users().messages().get(
+        msg = service.users().messages().get(
             userId="me",
             id=input_data.message_id,
             format="full",
@@ -371,7 +374,7 @@ class App(BaseApp):
             info = found[0]
         attachment_id = info.attachment_id if info else input_data.attachment_id
 
-        data = self.service.users().messages().attachments().get(
+        data = service.users().messages().attachments().get(
             userId="me",
             messageId=input_data.message_id,
             id=attachment_id,
@@ -395,6 +398,7 @@ class App(BaseApp):
     )
     async def send_message(self, input_data: SendMessageInput) -> SendMessageOutput:
         """Send an email via Gmail."""
+        service = _build_service()
         self.logger.info(f"Sending message to={input_data.to} subject='{input_data.subject}' attachments={len(input_data.attachments)}")
 
         raw = _build_mime_message(
@@ -406,7 +410,7 @@ class App(BaseApp):
             attachments=input_data.attachments,
         )
 
-        result = self.service.users().messages().send(
+        result = service.users().messages().send(
             userId="me",
             body={"raw": raw},
         ).execute()
@@ -423,6 +427,7 @@ class App(BaseApp):
     )
     async def create_draft(self, input_data: CreateDraftInput) -> CreateDraftOutput:
         """Create a draft email in Gmail."""
+        service = _build_service()
         self.logger.info(f"Creating draft to={input_data.to} subject='{input_data.subject}' attachments={len(input_data.attachments)}")
 
         raw = _build_mime_message(
@@ -434,7 +439,7 @@ class App(BaseApp):
             attachments=input_data.attachments,
         )
 
-        result = self.service.users().drafts().create(
+        result = service.users().drafts().create(
             userId="me",
             body={"message": {"raw": raw}},
         ).execute()
@@ -451,12 +456,13 @@ class App(BaseApp):
     )
     async def modify_message(self, input_data: ModifyMessageInput) -> ModifyMessageOutput:
         """Add or remove labels on a Gmail message."""
+        service = _build_service()
         self.logger.info(
             f"Modifying message id={input_data.message_id} "
             f"add={input_data.add_labels} remove={input_data.remove_labels}"
         )
 
-        result = self.service.users().messages().modify(
+        result = service.users().messages().modify(
             userId="me",
             id=input_data.message_id,
             body={
@@ -477,9 +483,10 @@ class App(BaseApp):
     )
     async def list_labels(self, input_data: ListLabelsInput) -> ListLabelsOutput:
         """List all Gmail labels."""
+        service = _build_service()
         self.logger.info("Listing labels")
 
-        results = self.service.users().labels().list(userId="me").execute()
+        results = service.users().labels().list(userId="me").execute()
         labels = results.get("labels", [])
 
         label_list = [
@@ -496,4 +503,3 @@ class App(BaseApp):
 
     async def unload(self):
         """Cleanup resources."""
-        self.service = None
