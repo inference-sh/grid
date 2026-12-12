@@ -84,17 +84,17 @@ class App(BaseApp):
 
         self.logger.info("Rodin 3D Generator initialized successfully")
 
-    def _upload_file_to_url(self, file_path: str) -> str:
+    def _upload_file_to_url(self, client: fal_client.SyncClient, file_path: str) -> str:
         """Upload a local file to temporary storage for processing."""
         try:
-            file_url = fal_client.upload_file(file_path)
+            file_url = client.upload_file(file_path)
             self.logger.info(f"File uploaded to temporary storage successfully")
             return file_url
         except Exception as e:
             self.logger.error(f"Failed to upload file {file_path}: {e}")
             raise RuntimeError(f"Failed to upload file: {e}")
 
-    def _prepare_model_request(self, input_data: AppInput) -> dict:
+    def _prepare_model_request(self, client: fal_client.SyncClient, input_data: AppInput) -> dict:
         """Prepare the request payload for model inference."""
         request_data = {
             "geometry_file_format": input_data.geometry_file_format.value,
@@ -115,7 +115,7 @@ class App(BaseApp):
         # Upload input images
         image_urls = []
         for img_file in input_data.input_images[:5]:  # Max 5 images
-            image_url = self._upload_file_to_url(img_file.path)
+            image_url = self._upload_file_to_url(client, img_file.path)
             image_urls.append(image_url)
         request_data["input_image_urls"] = image_urls
 
@@ -136,7 +136,9 @@ class App(BaseApp):
                     "FAL_KEY environment variable is required for model access."
                 )
 
-            fal_client.api_key = api_key
+            # A client per call: the module-level one caches the first task's
+            # key and the CDN token it buys for the life of the process.
+            client = fal_client.SyncClient(key=api_key)
 
             self.logger.info("Starting 3D model generation...")
             if input_data.prompt:
@@ -147,7 +149,7 @@ class App(BaseApp):
             self.logger.info(f"Mesh quality: {input_data.quality_mesh_option.value}")
 
             # Prepare request data for model
-            request_data = self._prepare_model_request(input_data)
+            request_data = self._prepare_model_request(client, input_data)
 
             self.logger.info("Initializing model inference...")
 
@@ -158,7 +160,7 @@ class App(BaseApp):
                         self.logger.info(f"Model: {log['message']}")
 
             # Run model inference with progress logging
-            result = fal_client.subscribe(
+            result = client.subscribe(
                 self.model_id,
                 arguments=request_data,
                 with_logs=True,
