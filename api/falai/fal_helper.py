@@ -22,13 +22,13 @@ logging.getLogger("httpx").setLevel(logging.WARNING)
 
 def setup_fal_client(api_key: Optional[str] = None) -> str:
     """
-    Configure fal.ai client with API key.
+    Check and return the fal.ai API key. Clients come from make_fal_client.
     
     Args:
         api_key: Optional API key. If not provided, reads from FAL_KEY env var.
         
     Returns:
-        The API key that was set.
+        The API key.
         
     Raises:
         RuntimeError: If no API key is available.
@@ -38,8 +38,17 @@ def setup_fal_client(api_key: Optional[str] = None) -> str:
         raise RuntimeError(
             "FAL_KEY environment variable is required for fal.ai API access."
         )
-    fal_client.api_key = key
     return key
+
+
+def make_fal_client(api_key: Optional[str] = None) -> fal_client.SyncClient:
+    """A fal client for this call only, keyed by FAL_KEY as it is now.
+
+    Don't use fal-client's module-level functions (subscribe, upload_file,
+    ...): their client keeps the first key it sees, and the CDN token bought
+    with it, for the life of the process.
+    """
+    return fal_client.SyncClient(key=setup_fal_client(api_key))
 
 
 def create_progress_callback(logger: logging.Logger) -> Callable:
@@ -79,7 +88,7 @@ def run_fal_model(
     """
     logger.info(f"Sending request to fal.ai model: {model_id}")
     
-    result = fal_client.subscribe(
+    result = make_fal_client().subscribe(
         model_id,
         arguments=arguments,
         with_logs=with_logs,

@@ -2,7 +2,7 @@ from inferencesh import BaseApp, BaseAppInput, BaseAppOutput, File, OutputMeta, 
 from pydantic import Field
 from typing import Optional
 from enum import Enum
-import fal_client
+from .fal_helper import run_fal_model
 import tempfile
 import os
 import logging
@@ -53,9 +53,6 @@ class App(BaseApp):
                     "FAL_KEY environment variable is required for model access."
                 )
 
-            # Configure client with API key
-            fal_client.api_key = api_key
-
             self.logger.info("Starting image-to-talking-video generation...")
             self.logger.info(f"Resolution: {input_data.resolution.value}")
 
@@ -66,19 +63,8 @@ class App(BaseApp):
                 "resolution": input_data.resolution.value,
             }
 
-            # Define progress callback
-            def on_queue_update(update):
-                if isinstance(update, fal_client.InProgress):
-                    for log in update.logs:
-                        self.logger.info(f"Model: {log['message']}")
-
             # Run model inference with progress logging
-            result = fal_client.subscribe(
-                self.model_id,
-                arguments=request_data,
-                with_logs=True,
-                on_queue_update=on_queue_update,
-            )
+            result = run_fal_model(self.model_id, request_data, self.logger)
 
             self.logger.info("Talking video generation completed successfully")
 

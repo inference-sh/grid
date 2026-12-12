@@ -1,7 +1,7 @@
 from inferencesh import BaseApp, BaseAppInput, BaseAppOutput, File, OutputMeta, ImageMeta
 from pydantic import Field, BaseModel
 from typing import Optional, List
-import fal_client
+from .fal_helper import run_fal_model
 import tempfile
 import os
 import logging
@@ -145,9 +145,6 @@ class App(BaseApp):
                     "FAL_KEY environment variable is required for model access."
                 )
 
-            # Configure client with API key
-            fal_client.api_key = api_key
-
             self.logger.info(f"Starting image editing with prompt: {input_data.prompt[:100]}...")
             self.logger.info(f"Processing {len(input_data.image_urls)} input image(s)")
             self.logger.info(f"Generating {input_data.num_images} output image(s)")
@@ -159,19 +156,8 @@ class App(BaseApp):
 
             self.logger.info("Initializing model inference...")
 
-            # Define progress callback
-            def on_queue_update(update):
-                if isinstance(update, fal_client.InProgress):
-                    for log in update.logs:
-                        self.logger.info(f"Model: {log['message']}")
-
             # Run model inference with progress logging
-            result = fal_client.subscribe(
-                self.model_id,
-                arguments=request_data,
-                with_logs=True,
-                on_queue_update=on_queue_update,
-            )
+            result = run_fal_model(self.model_id, request_data, self.logger)
 
             self.logger.info("Image editing completed successfully")
             self.logger.info(f"Generation seed: {result.get('seed', 'N/A')}")
