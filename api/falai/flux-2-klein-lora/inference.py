@@ -12,7 +12,7 @@ from inferencesh import BaseApp, BaseAppInput, BaseAppOutput, File, OutputMeta, 
 from pydantic import Field
 from typing import Optional, List
 from enum import Enum
-import fal_client
+from .fal_helper import setup_fal_client, run_fal_model
 import tempfile
 import os
 import logging
@@ -154,14 +154,6 @@ class App(BaseApp):
 
         self.logger.info("FLUX.2 [klein] LoRA app initialized successfully")
 
-    def _setup_fal_client(self) -> str:
-        """Configure fal.ai client with API key."""
-        api_key = os.environ.get("FAL_KEY")
-        if not api_key:
-            raise RuntimeError("FAL_KEY environment variable is required for fal.ai API access.")
-        fal_client.api_key = api_key
-        return api_key
-
     def _build_request(self, input_data: AppInput, image_urls: Optional[List[str]] = None) -> dict:
         """Build the request payload for fal.ai."""
         arguments = {
@@ -219,7 +211,7 @@ class App(BaseApp):
     async def run(self, input_data: AppInput, metadata) -> AppOutput:
         """Generate images using FLUX.2 [klein] LoRA model via fal.ai."""
         try:
-            self._setup_fal_client()
+            setup_fal_client()
 
             # Determine which model endpoint to use based on images and model size
             endpoints = self.model_endpoints[input_data.model_size]
@@ -244,19 +236,8 @@ class App(BaseApp):
             self.logger.info(f"Generating image for prompt: '{input_data.prompt[:100]}...'")
             self.logger.info(f"Settings: {input_data.width}x{input_data.height}, steps={input_data.num_inference_steps}, guidance={input_data.guidance_scale}")
 
-            # Define progress callback
-            def on_queue_update(update):
-                if isinstance(update, fal_client.InProgress):
-                    for log in update.logs:
-                        self.logger.info(f"fal.ai: {log['message']}")
-
             # Run model inference
-            result = fal_client.subscribe(
-                model_id,
-                arguments=arguments,
-                with_logs=True,
-                on_queue_update=on_queue_update,
-            )
+            result = run_fal_model(model_id, arguments, self.logger)
 
             self.logger.info("Image generation completed successfully")
 
