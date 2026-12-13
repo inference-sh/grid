@@ -1,0 +1,79 @@
+{
+  "properties": {
+    "mark": {
+      "description": "SVG of the square-ish brand symbol.",
+      "format": "file",
+      "title": "Mark",
+      "type": "string"
+    },
+    "lockup": {
+      "anyOf": [
+        {
+          "format": "file",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Optional SVG of mark + wordmark, used on the og image.",
+      "title": "Lockup"
+    },
+    "name": {
+      "description": "Brand name, written into site.webmanifest.",
+      "maxLength": 100,
+      "minLength": 1,
+      "title": "Name",
+      "type": "string"
+    },
+    "tagline": {
+      "anyOf": [
+        {
+          "maxLength": 120,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "One line under the lockup on the og image.",
+      "title": "Tagline"
+    },
+    "color": {
+      "default": "#2F0D47",
+      "description": "Logo colour (#RRGGBB). Every non-white fill/stroke is recoloured to it.",
+      "pattern": "^#[0-9A-Fa-f]{6}$",
+      "title": "Color",
+      "type": "string"
+    },
+    "background": {
+      "default": "#F3EEE6",
+      "description": "Tile and og background (#RRGGBB).",
+      "pattern": "^#[0-9A-Fa-f]{6}$",
+      "title": "Background",
+      "type": "string"
+    },
+    "dark_background": {
+      "anyOf": [
+        {
+          "pattern": "^#[0-9A-Fa-f]{6}$",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "When set, also output dark variants: logo in the background colour on this (#RRGGBB).",
+      "title": "Dark Background"
+    }
+  },
+  "required": [
+    "mark",
+    "name"
+  ],
+  "title": "AppInput",
+  "type": "object"
+}

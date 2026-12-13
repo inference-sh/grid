@@ -1,0 +1,20 @@
+namespace: infsh
+name: brand-assets
+title: Brand Assets
+description: Turn an SVG logo into the standard web icon set. Favicons, apple-touch and PWA icons, og image, webmanifest and a zip of all of them.
+metadata:
+    tags:
+        - media-utilities
+category: image
+images:
+    card: ""
+    thumbnail: ""
+    banner: ""
+env: {}
+kernel: python-3.11
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 2
