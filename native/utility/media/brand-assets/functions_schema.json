@@ -1,6 +1,6 @@
 {
   "run": {
-    "description": "Render an SVG logo into favicons, app icons, an og image and a web manifest, plus a zip of all of them.",
+    "description": "Render an SVG logo into icon sets for web, PWA, iOS, Android, macOS, Windows and social images, plus a zip with one folder per platform.",
     "kind": "run",
     "capabilities": [],
     "annotations": {
@@ -29,11 +29,11 @@
             }
           ],
           "default": null,
-          "description": "Optional SVG of mark + wordmark, used on the og image.",
+          "description": "Optional SVG of mark + wordmark, used on og/social images and the Play feature graphic.",
           "title": "Lockup"
         },
         "name": {
-          "description": "Brand name, written into site.webmanifest.",
+          "description": "Brand name, written into the manifests.",
           "maxLength": 100,
           "minLength": 1,
           "title": "Name",
@@ -50,7 +50,7 @@
             }
           ],
           "default": null,
-          "description": "One line under the lockup on the og image.",
+          "description": "One line under the lockup on og and social images.",
           "title": "Tagline"
         },
         "color": {
@@ -80,6 +80,73 @@
           "default": null,
           "description": "When set, also output dark variants: logo in the background colour on this (#RRGGBB).",
           "title": "Dark Background"
+        },
+        "platforms": {
+          "description": "Which icon sets to build into the zip: web, pwa, ios, android, macos, windows, social.",
+          "items": {
+            "enum": [
+              "web",
+              "pwa",
+              "ios",
+              "android",
+              "macos",
+              "windows",
+              "social"
+            ],
+            "type": "string"
+          },
+          "maxItems": 7,
+          "minItems": 1,
+          "title": "Platforms",
+          "type": "array"
+        },
+        "padding": {
+          "anyOf": [
+            {
+              "maximum": 0.4,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Padding per side as a fraction of the icon (0-0.4). Overrides each icon's default; safe-zone icons (maskable, adaptive, iOS dark/tinted) keep their safe zone.",
+          "title": "Padding"
+        },
+        "corner_radius": {
+          "anyOf": [
+            {
+              "enum": [
+                "none",
+                "ios",
+                "android-squircle",
+                "circle"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Shape of tile icons (PWA any-purpose icons, Android legacy launcher, Windows tiles). Unset keeps each platform's default.",
+          "title": "Corner Radius"
+        },
+        "icon_background": {
+          "anyOf": [
+            {
+              "pattern": "^#[0-9A-Fa-f]{6}$",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Background of tile icons (#RRGGBB). Defaults to background.",
+          "title": "Icon Background"
         }
       },
       "required": [
@@ -489,11 +556,45 @@
           "title": "Webmanifest",
           "type": "string"
         },
+        "twitter_image": {
+          "anyOf": [
+            {
+              "format": "file",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "twitter-image.png 1200x600",
+          "title": "Twitter Image"
+        },
+        "twitter_image_dark": {
+          "anyOf": [
+            {
+              "format": "file",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "twitter-image-dark.png (only with dark_background)",
+          "title": "Twitter Image Dark"
+        },
         "zip": {
-          "description": "brand-assets.zip with every file above",
+          "description": "brand-assets.zip: one folder per platform (web/, pwa/, ios/, android/, macos/, windows/, social/) and README.txt",
           "format": "file",
           "title": "Zip",
           "type": "string"
+        },
+        "file_count": {
+          "default": 0,
+          "description": "Number of files in the zip",
+          "title": "File Count",
+          "type": "integer"
         },
         "output_meta": {
           "anyOf": [
