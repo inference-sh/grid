@@ -2,7 +2,11 @@
 """Checks with infsh/isolation-probe that two owners never share a warm
 process on one worker.
 
-Usage: python3 -I check_isolation.py <team-a-id> <team-b-id>
+Usage: python3 -I check_isolation.py <team-a-id> <team-b-id> [--isolated]
+
+With --isolated (the app declares sandbox.runs_user_code), a writable
+shared venv or code dir, or another owner's marker in the app dir, is a
+leak; without it they are reported as notes.
 
 Team A runs on cloud infra and lands on some worker W. Team B must be
 able to pin to W (a worker its team owns: the platform team for the
@@ -68,10 +72,11 @@ def run(label, team, marker, workers=None, file_url=None):
 
 
 def main():
-    if len(sys.argv) != 3:
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    if len(args) != 2:
         print(__doc__)
         return 2
-    team_a, team_b = sys.argv[1], sys.argv[2]
+    team_a, team_b = args
     nonce = secrets.token_hex(3)
     a, b = f"a-{nonce}", f"b-{nonce}"
 
@@ -112,9 +117,14 @@ def main():
         leaks.append("A1 and B1 saw the same PROBE_SECRET placeholder")
     if not (fa and fb):
         notes.append("placeholder check skipped: set PROBE_SECRET in both workspaces to run it")
+    isolated = "--isolated" in sys.argv
+    for label, out in (("A1", a1), ("B1", b1)):
+        for field in ("venv_writable", "src_writable"):
+            if out.get(field):
+                (leaks if isolated else notes).append(f"{label} could write the shared {field[:-9]}")
     for field in ("app_dir_markers", "tmp_markers"):
         if saw_a(field, b1):
-            notes.append(f"known gap (INF-1483): B1 {field} holds A's markers {saw_a(field, b1)}")
+            (leaks if isolated else notes).append(f"B1 {field} holds A's markers {saw_a(field, b1)}")
 
     if tb2["worker_id"] == w and b2["process_id"] == b1["process_id"]:
         if f"{b}-1" not in (b2.get("earlier_markers") or []):

@@ -21,6 +21,7 @@ import hashlib
 import os
 import re
 import secrets
+import site
 import socket
 import time
 from typing import List, Optional
@@ -58,6 +59,8 @@ class AppOutput(BaseAppOutput):
     secret_fingerprint: str = Field(description="sha256 prefix of the PROBE_SECRET value this process sees, empty when unset")
     app_dir_markers: List[str] = Field(description="Markers earlier runs wrote to the app directory (known gap, INF-1483)")
     tmp_markers: List[str] = Field(description="Markers earlier runs wrote to /tmp (known gap, INF-1483)")
+    venv_writable: bool = Field(description="Whether this process may write the app's site-packages (must be false when isolated)")
+    src_writable: bool = Field(description="Whether this process may write the app's code dir (must be false when isolated)")
 
 
 def _leave(directory: str, marker: str) -> List[str]:
@@ -76,6 +79,21 @@ def _leave(directory: str, marker: str) -> List[str]:
     except OSError:
         pass
     return seen[:LIMIT]
+
+
+def _writable(directory: str) -> bool:
+    """Whether a file can be made in directory. Creates and removes one
+    empty file; access() alone misses a read-only mount."""
+    probe = os.path.join(directory, ".isolation-probe-w")
+    try:
+        open(probe, "w").close()
+    except OSError:
+        return False
+    try:
+        os.unlink(probe)
+    except OSError:
+        pass
+    return True
 
 
 def _files(root: str) -> List[str]:
@@ -133,6 +151,8 @@ class App(BaseApp):
             secret_fingerprint=fingerprint,
             app_dir_markers=_leave(os.path.dirname(os.path.abspath(__file__)), marker),
             tmp_markers=_leave("/tmp", marker),
+            venv_writable=_writable(site.getsitepackages()[0]),
+            src_writable=_writable(os.path.dirname(os.path.abspath(__file__))),
         )
 
     async def unload(self):
