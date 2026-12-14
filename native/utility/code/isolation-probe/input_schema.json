@@ -1,0 +1,28 @@
+{
+  "properties": {
+    "marker": {
+      "description": "A label for this run, such as the caller's name and a number. Letters, digits, dot, dash, underscore.",
+      "title": "Marker",
+      "type": "string"
+    },
+    "file": {
+      "anyOf": [
+        {
+          "format": "file",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Optional input file: the run reports where it was cached.",
+      "title": "File"
+    }
+  },
+  "required": [
+    "marker"
+  ],
+  "title": "AppInput",
+  "type": "object"
+}

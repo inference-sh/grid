@@ -1,0 +1,21 @@
+namespace: infsh
+name: isolation-probe
+description: Reports which process served a run and what it can see from earlier runs, to check that two users never share a warm process.
+metadata:
+    tags:
+        - testing
+category: other
+env:
+    PYTHONUNBUFFERED: "1"
+kernel: python-3.12
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: any
+    ram: 0
+secrets:
+    - key: PROBE_SECRET
+      description: Any value. When set, the run reports a fingerprint of what the process sees, to check that a new process gets new placeholders.
+      optional: true
+title: Isolation Probe
