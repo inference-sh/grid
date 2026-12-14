@@ -18,3 +18,5 @@ resources:
         type: none
     ram: 0
 title: Inference Shell
+sandbox:
+    runs_user_code: true

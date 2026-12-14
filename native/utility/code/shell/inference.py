@@ -3,11 +3,12 @@ from pydantic import BaseModel, Field
 from typing import List, Optional
 import subprocess
 import os
+import tempfile
 
 
 class AppSetup(BaseAppSetup):
     """Shell app configuration."""
-    working_dir: str = Field(default=".", description="Default working directory")
+    working_dir: str = Field(default="", description="Default working directory (default: this caller's own data dir)")
     timeout: int = Field(default=30, description="Default timeout in seconds")
 
 
@@ -29,7 +30,9 @@ class RunOutput(BaseModel):
 class App(BaseApp):
 
     async def setup(self, config: AppSetup):
-        self.working_dir = config.working_dir
+        # The app's own dir is read-only and shared; a caller's files go to
+        # their own data dir (DATA_PATH, per caller when isolated).
+        self.working_dir = config.working_dir or os.environ.get("DATA_PATH") or tempfile.gettempdir()
         self.timeout = config.timeout
 
     async def run(self, input_data: RunInput) -> RunOutput:

@@ -19,3 +19,5 @@ secrets:
       description: Any value. When set, the run reports a fingerprint of what the process sees, to check that a new process gets new placeholders.
       optional: true
 title: Isolation Probe
+sandbox:
+    runs_user_code: true
