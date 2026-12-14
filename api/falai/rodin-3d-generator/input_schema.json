@@ -23,14 +23,16 @@
       "type": "string"
     },
     "QualityMeshEnum": {
-      "description": "Mesh quality and resolution options.",
+      "description": "Mesh quality and resolution options (fal-ai/hyper3d/rodin/v2 quality_mesh_option).",
       "enum": [
         "500K Triangle",
-        "200K Triangle",
-        "100K Triangle",
-        "4K Quad",
-        "2K Quad",
-        "1K Quad"
+        "150K Triangle",
+        "20K Triangle",
+        "2K Triangle",
+        "50K Quad",
+        "18K Quad",
+        "8K Quad",
+        "4K Quad"
       ],
       "title": "QualityMeshEnum",
       "type": "string"

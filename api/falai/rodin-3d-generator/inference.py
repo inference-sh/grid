@@ -22,13 +22,15 @@ class MaterialEnum(str, Enum):
     all = "All"
 
 class QualityMeshEnum(str, Enum):
-    """Mesh quality and resolution options."""
+    """Mesh quality and resolution options (fal-ai/hyper3d/rodin/v2 quality_mesh_option)."""
     triangle_500k = "500K Triangle"
-    triangle_200k = "200K Triangle"
-    triangle_100k = "100K Triangle"
+    triangle_150k = "150K Triangle"
+    triangle_20k = "20K Triangle"
+    triangle_2k = "2K Triangle"
+    quad_50k = "50K Quad"
+    quad_18k = "18K Quad"
+    quad_8k = "8K Quad"
     quad_4k = "4K Quad"
-    quad_2k = "2K Quad"
-    quad_1k = "1K Quad"
 
 class AppInput(BaseAppInput):
     prompt: Optional[str] = Field(
