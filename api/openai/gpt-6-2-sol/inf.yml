@@ -1,0 +1,36 @@
+namespace: openai
+name: gpt-6-2-sol
+title: GPT-6.2 Sol
+description: GPT-6.2 Sol — OpenAI Sol-family model. 1M context, 128k output, reasoning effort low to max, vision, file input and tool use via the Responses API. Direct API.
+metadata:
+    capabilities:
+        - reasoning
+        - image
+        - file
+    provider: openai
+    tags:
+        - vision
+        - reasoning
+category: chat
+functions:
+    - name: run
+      description: Chat completion (inference.sh LLMInput/LLMOutput)
+    - name: openai
+      description: OpenAI Chat Completions compatible entry point
+env: {}
+kernel: python-3.11
+credentials:
+    openai:
+        secrets: [OPENAI_KEY]
+        auth:
+            kind: api_key
+            in: header
+            param_name: Authorization
+            value_prefix: "Bearer "
+            hosts: [api.openai.com]
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 0
