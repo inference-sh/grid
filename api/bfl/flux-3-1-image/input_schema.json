@@ -1,0 +1,283 @@
+{
+  "$defs": {
+    "AspectRatio": {
+      "enum": [
+        "auto",
+        "match_first_image",
+        "21:9",
+        "2:1",
+        "16:9",
+        "3:2",
+        "7:5",
+        "4:3",
+        "5:4",
+        "1:1",
+        "4:5",
+        "3:4",
+        "5:7",
+        "2:3",
+        "9:16",
+        "1:2",
+        "9:21"
+      ],
+      "title": "AspectRatio",
+      "type": "string"
+    },
+    "BoundingBox": {
+      "properties": {
+        "id": {
+          "anyOf": [
+            {
+              "maxLength": 64,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Name of the object. Default obj_N.",
+          "title": "Id"
+        },
+        "desc": {
+          "anyOf": [
+            {
+              "maxLength": 1000,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Description of the object.",
+          "title": "Desc"
+        },
+        "bbox": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "number"
+              },
+              "maxItems": 4,
+              "minItems": 4,
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Box in the output as [y_min, x_min, y_max, x_max], 0-1 from the top-left corner.",
+          "title": "Bbox"
+        },
+        "from": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Edits only. ref_image_N for an object from input image N, or target for a new object.",
+          "title": "From"
+        },
+        "src_bbox": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "number"
+              },
+              "maxItems": 4,
+              "minItems": 4,
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Edits only. Box of the object in its input image.",
+          "title": "Src Bbox"
+        },
+        "tgt_bbox": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "number"
+              },
+              "maxItems": 4,
+              "minItems": 4,
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Edits only. Box of the object in the output.",
+          "title": "Tgt Bbox"
+        }
+      },
+      "title": "BoundingBox",
+      "type": "object"
+    },
+    "Grounding": {
+      "enum": [
+        "off",
+        "auto",
+        "force"
+      ],
+      "title": "Grounding",
+      "type": "string"
+    },
+    "Mode": {
+      "enum": [
+        "fast",
+        "quality"
+      ],
+      "title": "Mode",
+      "type": "string"
+    },
+    "OutputFormat": {
+      "enum": [
+        "jpeg",
+        "png"
+      ],
+      "title": "OutputFormat",
+      "type": "string"
+    },
+    "Resolution": {
+      "enum": [
+        "auto",
+        "match_first_image",
+        "1MP",
+        "2MP",
+        "4MP",
+        "8MP",
+        "12MP",
+        "16MP",
+        "1k",
+        "2k",
+        "4k",
+        "hd",
+        "fhd",
+        "qhd",
+        "uhd"
+      ],
+      "title": "Resolution",
+      "type": "string"
+    }
+  },
+  "properties": {
+    "prompt": {
+      "description": "Prompt describing the image to generate, or the edit to make.",
+      "minLength": 1,
+      "title": "Prompt",
+      "type": "string"
+    },
+    "images": {
+      "description": "Reference or input images for editing, up to 10 (9 when a mask is given). Image 1 is the edit target.",
+      "items": {
+        "format": "file",
+        "type": "string"
+      },
+      "maxItems": 10,
+      "title": "Images",
+      "type": "array"
+    },
+    "mask": {
+      "anyOf": [
+        {
+          "format": "file",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Black-and-white mask for a local edit of image 1. White may change, black is kept. Same aspect ratio as image 1.",
+      "title": "Mask"
+    },
+    "mode": {
+      "$ref": "#/$defs/Mode",
+      "default": "quality",
+      "description": "fast is cheaper and quicker; quality is better for text, fine detail and multi-reference work."
+    },
+    "aspect_ratio": {
+      "$ref": "#/$defs/AspectRatio",
+      "default": "auto",
+      "description": "Output aspect ratio. Ignored when width and height are set."
+    },
+    "resolution": {
+      "$ref": "#/$defs/Resolution",
+      "default": "auto",
+      "description": "Output size (megapixels, 1k/2k/4k squares, or hd/fhd/qhd/uhd). Ignored when width and height are set."
+    },
+    "width": {
+      "anyOf": [
+        {
+          "maximum": 16384,
+          "minimum": 177,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Exact output width in pixels; set together with height. 0.25 to 16.8 MP total, aspect within 8:1.",
+      "title": "Width"
+    },
+    "height": {
+      "anyOf": [
+        {
+          "maximum": 16384,
+          "minimum": 177,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Exact output height in pixels; set together with width.",
+      "title": "Height"
+    },
+    "grounding": {
+      "$ref": "#/$defs/Grounding",
+      "default": "off",
+      "description": "Web lookups for real-world references. off, auto (model decides) or force."
+    },
+    "bounding_boxes": {
+      "description": "Where objects go in the output, up to 32 boxes.",
+      "items": {
+        "$ref": "#/$defs/BoundingBox"
+      },
+      "maxItems": 32,
+      "title": "Bounding Boxes",
+      "type": "array"
+    },
+    "output_format": {
+      "$ref": "#/$defs/OutputFormat",
+      "default": "jpeg",
+      "description": "Output image format."
+    },
+    "safety_tolerance": {
+      "default": 2,
+      "description": "Moderation tolerance, 0 strictest to 4.",
+      "maximum": 4,
+      "minimum": 0,
+      "title": "Safety Tolerance",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "prompt"
+  ],
+  "title": "AppInput",
+  "type": "object"
+}

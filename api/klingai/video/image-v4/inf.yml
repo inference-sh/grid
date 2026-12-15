@@ -1,0 +1,32 @@
+namespace: klingai
+name: image-v4
+title: Kling Image V4
+description: Kling Image 4.0 text-to-image and image-to-image with up to 10 reference images. 2K, 4K or 8K output, as independent images or a related series of up to 10.
+metadata:
+    provider: klingai
+    tags:
+        - text-to-image
+        - image-to-image
+category: image
+images:
+    card: https://cloud.inference.sh/app/files/t/71ckmsn3/hpmgs7cc.png
+    thumbnail: https://cloud.inference.sh/app/files/t/71ckmsn3/555n600u.png
+    banner: https://cloud.inference.sh/app/files/t/71ckmsn3/zwk9ygyh.png
+env: {}
+kernel: python-3.11
+secrets:
+    - key: KLING_KEY
+      description: Kling AI API key (V2)
+      optional: true
+    - key: KLING_ACCESS_KEY
+      description: Kling AI API access key
+      optional: true
+    - key: KLING_SECRET_KEY
+      description: Kling AI API secret key
+      optional: true
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 4000000000

@@ -1379,6 +1379,7 @@ class V2Output:
     id: Optional[str] = None
     duration: Optional[str] = None
     watermark_url: Optional[str] = None
+    group_id: Optional[str] = None  # image series (Image 4.0 series mode)
 
 
 @dataclass
@@ -1446,6 +1447,22 @@ class KlingV2API:
         data = await self._client._request("POST", f"/omni-video/{model}", json_data=payload)
         return self._parse_create(data)
 
+    async def image_generation(
+        self,
+        model: str,
+        contents: List[Dict[str, Any]],
+        settings: Optional[Dict[str, Any]] = None,
+        options: Optional[Dict[str, Any]] = None,
+    ) -> V2TaskResult:
+        """POST /image-generation/{model} (Kling Image 4.0: text- and image-to-image)."""
+        payload = {"contents": contents}
+        if settings:
+            payload["settings"] = settings
+        if options:
+            payload["options"] = options
+        data = await self._client._request("POST", f"/image-generation/{model}", json_data=payload)
+        return self._parse_create(data)
+
     async def query_task(self, task_id: str) -> V2TaskResult:
         data = await self._client._request("GET", "/tasks", params={"task_ids": task_id})
         items = data.get("data", [])
@@ -1473,6 +1490,7 @@ class KlingV2API:
                     id=o.get("id"),
                     duration=o.get("duration"),
                     watermark_url=o.get("watermark_url"),
+                    group_id=o.get("group_id"),
                 )
                 for o in d["outputs"]
             ]
