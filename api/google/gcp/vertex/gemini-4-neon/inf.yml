@@ -1,0 +1,36 @@
+namespace: google
+name: gemini-4-neon
+description: "Gemini 4 Neon via Vertex AI. Frontier-level intelligence with fast end-to-end task completion for coding, knowledge work and science. 1M token context, thinking levels."
+metadata:
+    capabilities:
+        - reasoning
+        - image
+        - llm
+    tags:
+        - vision
+        - reasoning
+        - coding
+category: chat
+functions:
+    - name: run
+      description: Chat completion (inference.sh LLMInput/LLMOutput)
+    - name: openai
+      description: OpenAI Chat Completions compatible entry point
+env: {}
+kernel: python-3.11
+credentials:
+    gcp:
+        capabilities:
+            - gcp.vertex_ai
+        description: Access Vertex AI models (Gemini, etc.)
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 0
+title: Gemini 4 Neon
+images:
+    card: https://cloud.inference.sh/app/files/t/71ckmsn3/9o3jurer.png
+    thumbnail: https://cloud.inference.sh/app/files/t/71ckmsn3/11bop1o5.png
+    banner: https://cloud.inference.sh/app/files/t/71ckmsn3/wmihzo9o.png

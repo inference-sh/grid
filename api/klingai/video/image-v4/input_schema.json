@@ -1,0 +1,91 @@
+{
+  "description": "Kling Image 4.0 generation.\n\nModes follow the inputs:\n- Text-to-image: prompt only\n- Image-to-image: prompt + 1-10 reference images (refer to them as @image_1, @image_2, ...)",
+  "properties": {
+    "prompt": {
+      "description": "What to generate. Reference images can be named in the prompt as @image_1, @image_2, ... in the order given. Up to 50,000 English characters (21,000 for other languages).",
+      "examples": [
+        "A cozy reading nook by a rainy window, warm lamp light, film photography"
+      ],
+      "maxLength": 50000,
+      "minLength": 1,
+      "title": "Prompt",
+      "type": "string"
+    },
+    "images": {
+      "description": "Optional reference images (up to 10) for image-to-image. jpg or png, at least 300 px per side, aspect ratio between 2:5 and 5:2. Each one is billed as an input.",
+      "items": {
+        "format": "file",
+        "type": "string"
+      },
+      "maxItems": 10,
+      "title": "Images",
+      "type": "array"
+    },
+    "result_type": {
+      "default": "single",
+      "description": "single: n independent images. series: a set of related images (storyboard, character sheet, product set) sized by series_amount.",
+      "enum": [
+        "single",
+        "series"
+      ],
+      "title": "Result Type",
+      "type": "string"
+    },
+    "n": {
+      "default": 1,
+      "description": "Number of independent images in single mode (1-9). Ignored in series mode.",
+      "maximum": 9,
+      "minimum": 1,
+      "title": "N",
+      "type": "integer"
+    },
+    "series_amount": {
+      "anyOf": [
+        {
+          "maximum": 10,
+          "minimum": 2,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": 4,
+      "description": "Number of images in series mode (2-10). Leave empty to let the model choose 2-10. Ignored in single mode.",
+      "title": "Series Amount"
+    },
+    "resolution": {
+      "default": "2k",
+      "description": "Output resolution. Every output image is billed at this resolution.",
+      "enum": [
+        "2k",
+        "4k",
+        "8k"
+      ],
+      "title": "Resolution",
+      "type": "string"
+    },
+    "aspect_ratio": {
+      "default": "auto",
+      "description": "Aspect ratio of the output images (width:height). auto picks one from the prompt and references.",
+      "enum": [
+        "auto",
+        "16:9",
+        "9:16",
+        "1:1",
+        "4:3",
+        "3:4",
+        "3:2",
+        "2:3",
+        "21:9"
+      ],
+      "title": "Aspect Ratio",
+      "type": "string"
+    }
+  },
+  "required": [
+    "prompt"
+  ],
+  "title": "AppInput",
+  "type": "object"
+}

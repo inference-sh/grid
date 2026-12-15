@@ -1,0 +1,40 @@
+namespace: bfl
+name: flux-3-1-image
+title: FLUX 3.1 Image
+description: "FLUX 3.1 Image by Black Forest Labs. Fast text-to-image and editing up to 16MP, with up to 10 reference images, mask edits, bounding boxes and fast or quality mode."
+metadata:
+    provider: black-forest-labs
+    tags:
+        - text-to-image
+        - image-editing
+        - multi-reference
+        - inpainting
+category: image
+images:
+    card: https://cloud.inference.sh/app/files/t/71ckmsn3/mb6syocd.png
+    thumbnail: https://cloud.inference.sh/app/files/t/71ckmsn3/4kyhe42n.png
+    banner: https://cloud.inference.sh/app/files/t/71ckmsn3/640ugtu0.png
+env: {}
+kernel: python-3.11
+credentials:
+    black-forest-labs:
+        secrets: [BFL_KEY]
+        auth:
+            kind: api_key
+            in: header
+            param_name: x-key
+            hosts:
+                - .bfl.ai
+        provider:
+            name: Black Forest Labs
+            website: bfl.ai
+            logo_uri: https://cloud.inference.sh/logos/blackforestlabs.ai.png
+            docs_uri: https://docs.bfl.ai
+            tos_uri: https://bfl.ai/legal/terms-of-service
+            policy_uri: https://bfl.ai/legal/privacy-policy
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 4000000000
