@@ -1,0 +1,33 @@
+namespace: alibaba
+name: happywan
+title: HappyWan
+description: "HappyWan all-in-one video model. Text, first/last frame, or image/video/audio references to video, plus video edit and extend, up to 45s at 480P-1080P with native audio."
+metadata:
+    checksum: 634e7c11ae57829fd8f8bb190e1b318f840e91b424f4de7dfd99470b4783be28
+    tags:
+        - text-to-video
+        - image-to-video
+        - reference-to-video
+        - video-editing
+category: video
+images:
+    card: https://cloud.inference.sh/app/files/t/71ckmsn3/apvm947q.png
+    thumbnail: https://cloud.inference.sh/app/files/t/71ckmsn3/g5ikketm.png
+    banner: https://cloud.inference.sh/app/files/t/71ckmsn3/ffcw90zs.png
+env: {}
+kernel: python-3.11
+credentials:
+    dashscope:
+        secrets: [DASHSCOPE_API_KEY]
+        auth:
+            kind: api_key
+            in: header
+            param_name: Authorization
+            value_prefix: "Bearer "
+            hosts: [dashscope-intl.aliyuncs.com]
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 0

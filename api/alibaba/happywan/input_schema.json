@@ -1,0 +1,150 @@
+{
+  "description": "Input schema for HappyWan.",
+  "properties": {
+    "prompt": {
+      "anyOf": [
+        {
+          "maxLength": 25000,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "What the video should show. In reference mode, refer to assets as 'Image 1', 'Video 1', 'Audio 1' (numbered per type, in list order). Required unless media is given.",
+      "title": "Prompt"
+    },
+    "first_frame": {
+      "anyOf": [
+        {
+          "format": "file",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Image used as the first frame. Cannot be combined with reference images, videos or audio.",
+      "title": "First Frame"
+    },
+    "last_frame": {
+      "anyOf": [
+        {
+          "format": "file",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Image used as the last frame. Cannot be combined with reference images, videos or audio.",
+      "title": "Last Frame"
+    },
+    "reference_images": {
+      "description": "Reference images (characters, objects, scenes), up to 50. JPEG/PNG/WEBP/BMP/HEIC/TIFF/GIF, 240-8000 px per side, up to 30 MB.",
+      "items": {
+        "format": "file",
+        "type": "string"
+      },
+      "maxItems": 50,
+      "title": "Reference Images",
+      "type": "array"
+    },
+    "reference_videos": {
+      "description": "Reference videos, up to 10. MP4/MOV (H.264/H.265), 2-45 s each, 45 s total, 24-60 fps, up to 200 MB. Also the source for edit and extend.",
+      "items": {
+        "format": "file",
+        "type": "string"
+      },
+      "maxItems": 10,
+      "title": "Reference Videos",
+      "type": "array"
+    },
+    "reference_audios": {
+      "description": "Reference audio clips, up to 10. WAV/MP3, 2-45 s each, 45 s total, up to 15 MB.",
+      "items": {
+        "format": "file",
+        "type": "string"
+      },
+      "maxItems": 10,
+      "title": "Reference Audios",
+      "type": "array"
+    },
+    "video_task": {
+      "default": "auto",
+      "description": "What to do with reference media: auto (model decides), reference (new video from references), edit (edit the reference video), extend (extend the reference video). Must be auto for text and frame inputs.",
+      "enum": [
+        "auto",
+        "reference",
+        "edit",
+        "extend"
+      ],
+      "title": "Video Task",
+      "type": "string"
+    },
+    "resolution": {
+      "default": "1080P",
+      "description": "Output resolution. Input and output seconds are billed at this resolution's rate.",
+      "enum": [
+        "480P",
+        "720P",
+        "1080P"
+      ],
+      "title": "Resolution",
+      "type": "string"
+    },
+    "ratio": {
+      "default": "adaptive",
+      "description": "Aspect ratio. adaptive follows the input media; edit and extend require adaptive.",
+      "enum": [
+        "adaptive",
+        "21:9",
+        "16:9",
+        "4:3",
+        "1:1",
+        "3:4",
+        "9:16"
+      ],
+      "title": "Ratio",
+      "type": "string"
+    },
+    "duration": {
+      "anyOf": [
+        {
+          "maximum": 45,
+          "minimum": 2,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Duration in seconds (2-45). Leave empty to let the model choose. Ignored for edit.",
+      "title": "Duration"
+    },
+    "audio": {
+      "default": true,
+      "description": "Generate sound (dialogue, music, effects). Same price either way.",
+      "title": "Audio",
+      "type": "boolean"
+    },
+    "return_last_frame": {
+      "default": false,
+      "description": "Also return the last frame as a JPEG image.",
+      "title": "Return Last Frame",
+      "type": "boolean"
+    },
+    "watermark": {
+      "default": false,
+      "description": "Add a watermark.",
+      "title": "Watermark",
+      "type": "boolean"
+    }
+  },
+  "title": "AppInput",
+  "type": "object"
+}
