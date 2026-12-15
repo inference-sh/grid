@@ -1,0 +1,36 @@
+namespace: openai
+name: gpt-6-1-terra
+title: GPT-6.1 Terra
+description: "GPT-6.1 Terra, OpenAI's fast, efficient model for visual reasoning, computer use and writing. 1.05M context, 128K output, text and image input, reasoning effort none/low/medium/high, tools."
+metadata:
+    capabilities:
+        - reasoning
+        - image
+    provider: openai
+    tags:
+        - vision
+        - reasoning
+category: chat
+functions:
+    - name: run
+      description: Chat completion (inference.sh LLMInput/LLMOutput)
+    - name: openai
+      description: OpenAI Chat Completions compatible entry point
+env: {}
+kernel: python-3.11
+credentials:
+    openai:
+        secrets: [OPENAI_KEY]
+        auth:
+            kind: api_key
+            in: header
+            param_name: Authorization
+            value_prefix: "Bearer "
+            hosts:
+                - api.openai.com
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 1
