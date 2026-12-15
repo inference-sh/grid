@@ -386,6 +386,16 @@
       "title": "Tmp Markers",
       "type": "array"
     },
+    "venv_writable": {
+      "description": "Whether this process may write the app's site-packages (must be false when isolated)",
+      "title": "Venv Writable",
+      "type": "boolean"
+    },
+    "src_writable": {
+      "description": "Whether this process may write the app's code dir (must be false when isolated)",
+      "title": "Src Writable",
+      "type": "boolean"
+    },
     "output_meta": {
       "anyOf": [
         {
@@ -414,7 +424,9 @@
     "input_file_in_cache",
     "secret_fingerprint",
     "app_dir_markers",
-    "tmp_markers"
+    "tmp_markers",
+    "venv_writable",
+    "src_writable"
   ],
   "title": "AppOutput",
   "type": "object"
