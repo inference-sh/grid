@@ -2,8 +2,8 @@
   "description": "Shell app configuration.",
   "properties": {
     "working_dir": {
-      "default": ".",
-      "description": "Default working directory",
+      "default": "",
+      "description": "Default working directory (default: this caller's own data dir)",
       "title": "Working Dir",
       "type": "string"
     },

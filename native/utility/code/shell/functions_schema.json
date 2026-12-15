@@ -1,6 +1,8 @@
 {
   "run": {
     "description": "Execute a shell command.",
+    "kind": "run",
+    "capabilities": [],
     "input_schema": {
       "description": "Command execution input.",
       "properties": {
