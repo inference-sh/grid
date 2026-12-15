@@ -1,0 +1,34 @@
+namespace: openai
+name: chat-latest
+title: ChatGPT (chat-latest)
+description: "ChatGPT (chat-latest) — the Instant model OpenAI uses in ChatGPT, updated by OpenAI over time. 400k context, 128k output, vision, file input and tool use via the Responses API. Direct API."
+metadata:
+    capabilities:
+        - image
+        - file
+    provider: openai
+    tags:
+        - vision
+category: chat
+functions:
+    - name: run
+      description: Chat completion (inference.sh LLMInput/LLMOutput)
+    - name: openai
+      description: OpenAI Chat Completions compatible entry point
+env: {}
+kernel: python-3.11
+credentials:
+    openai:
+        secrets: [OPENAI_KEY]
+        auth:
+            kind: api_key
+            in: header
+            param_name: Authorization
+            value_prefix: "Bearer "
+            hosts: [api.openai.com]
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 1
