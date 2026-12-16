@@ -1,0 +1,80 @@
+{
+  "properties": {
+    "image": {
+      "description": "First frame of the clip: any picture (person, drawn character, animal, product or scene). JPG, PNG or WebP up to 10 MB; other images are converted.",
+      "format": "file",
+      "title": "Image",
+      "type": "string"
+    },
+    "prompt": {
+      "description": "The shot and the motion, e.g. 'she walks along the beach at sunset, the camera following'. The model reads about 5,000 characters of English (1,024 tokens).",
+      "examples": [
+        "he waves at the camera and laughs, the camera slowly pushing in"
+      ],
+      "maxLength": 5000,
+      "minLength": 1,
+      "title": "Prompt",
+      "type": "string"
+    },
+    "audio": {
+      "anyOf": [
+        {
+          "format": "file",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Optional speech or sound (mp3, wav, m4a, ogg, webm...). Speech drives the lips and face; other sound plays as given. Without it the clip is silent.",
+      "title": "Audio"
+    },
+    "duration_seconds": {
+      "anyOf": [
+        {
+          "maximum": 15,
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Clip length in whole seconds, 1 to 15. Default 8 for a silent clip; with audio, the audio's length rounded up (max 15). Longer audio is cut, shorter is padded with silence. Billed in tiers of up to 5, 10 and 15 s.",
+      "title": "Duration Seconds"
+    },
+    "resolution": {
+      "default": "480x480",
+      "description": "Output size (width x height). 480p: 480x480, 640x480, 480x640, 832x468, 468x832. 720p: 720x720, 960x720, 720x960, 1280x720, 720x1280. 16:9 and 9:16 cost more.",
+      "enum": [
+        "480x480",
+        "640x480",
+        "480x640",
+        "832x468",
+        "468x832",
+        "720x720",
+        "960x720",
+        "720x960",
+        "1280x720",
+        "720x1280"
+      ],
+      "title": "Resolution",
+      "type": "string"
+    },
+    "seed": {
+      "default": 0,
+      "description": "Render seed; another seed gives other motion from the same inputs.",
+      "minimum": 0,
+      "title": "Seed",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "image",
+    "prompt"
+  ],
+  "title": "AppInput",
+  "type": "object"
+}

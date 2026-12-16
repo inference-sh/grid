@@ -1,0 +1,41 @@
+namespace: atmee
+name: atmee-v2-video
+title: Atmee V2 Video
+description: "Atmee V2 image-to-video. Animate any picture from a prompt, with optional speech audio that drives lips and face. 1-15s mp4 at 25 fps, 480p or 720p in square, 4:3, 3:4, 16:9 or 9:16."
+metadata:
+    provider: atmee
+    tags:
+        - image-to-video
+        - talking-avatar
+        - lip-sync
+        - audio-to-video
+category: video
+images:
+    card: ""
+    thumbnail: ""
+    banner: ""
+env: {}
+kernel: python-3.11
+credentials:
+    atmee:
+        secrets: [ATMEE_API_KEY]
+        auth:
+            kind: api_key
+            in: header
+            param_name: X-Api-Key
+            hosts:
+                - api.atmanity.us
+        provider: {name: Atmee, website: atmee.ai, docs_uri: https://www.atmee.ai/docs/api}
+        display_name: Atmee API key
+        docs_url: https://www.atmee.ai/docs/api/api-keys
+        instructions: |
+            1. Sign in or create an account at [atmee.ai](https://www.atmee.ai). Video clips work on every plan, Free included, and spend credits (0.1 to 2 credits per clip by length and size).
+            2. Open Studio → API and click Create API Key. Give it the `generation:write` scope (Generate video clips). Set a spend cap or tick No limit.
+            3. Copy the secret (it starts with `sk_atmee_`, older keys `sk_live_`); it is shown once.
+            4. Paste it into `ATMEE_API_KEY`.
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 2
