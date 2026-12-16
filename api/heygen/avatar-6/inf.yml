@@ -18,6 +18,11 @@ kernel: python-3.11
 credentials:
     heygen:
         secrets: [HEYGEN_KEY]
+        auth:
+            kind: api_key
+            in: header
+            param_name: x-api-key
+            hosts: [api.heygen.com]
 resources:
     gpu:
         count: 0
