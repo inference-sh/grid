@@ -1,0 +1,488 @@
+{
+  "run": {
+    "description": "Turn text (with optional inline audio tags) into speech with a Seed TTS 3.0 voice.",
+    "kind": "run",
+    "capabilities": [],
+    "annotations": {
+      "title": "Generate speech",
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "idempotentHint": false,
+      "openWorldHint": true
+    },
+    "input_schema": {
+      "properties": {
+        "text": {
+          "description": "Text to speak (up to 10,000 characters). Inline audio tags in square brackets steer delivery, e.g. [whispering], [laughs], [excited].",
+          "examples": [
+            "[cheerful] Welcome to inference.sh! [whispering] Here is a little secret... [laughs] it just works."
+          ],
+          "maxLength": 10000,
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "voice": {
+          "default": "multi_female_jenny_v3_uranus_bigtts",
+          "description": "BytePlus Seed TTS 3.0 voice_id, e.g. multi_female_jenny_v3_uranus_bigtts (Jenny, English), multi_male_alex_v3_uranus_bigtts (Alex, English), multi_female_vv_v3_uranus_bigtts (Vivi, Chinese). Every preset voice speaks every supported language.",
+          "maxLength": 128,
+          "minLength": 1,
+          "pattern": "^[A-Za-z0-9_.\\-]+$",
+          "title": "Voice",
+          "type": "string"
+        },
+        "language_code": {
+          "default": "auto",
+          "description": "Language or dialect code (auto, en, zh-CN, ja, es, zh-CN-x-sichuan...). Setting it explicitly is recommended.",
+          "maxLength": 32,
+          "pattern": "^[A-Za-z0-9\\-]+$",
+          "title": "Language Code",
+          "type": "string"
+        },
+        "output_format": {
+          "default": "mp3",
+          "description": "Audio format. wav is 16-bit PCM in a WAV container; ogg_opus is always 48000 Hz.",
+          "enum": [
+            "mp3",
+            "wav",
+            "ogg_opus"
+          ],
+          "title": "Output Format",
+          "type": "string"
+        },
+        "sample_rate": {
+          "default": 24000,
+          "description": "Sample rate in Hz (ignored for ogg_opus).",
+          "enum": [
+            8000,
+            16000,
+            22050,
+            24000,
+            32000,
+            44100,
+            48000
+          ],
+          "title": "Sample Rate",
+          "type": "integer"
+        },
+        "bit_rate": {
+          "default": 64000,
+          "description": "Bit rate for mp3 and ogg_opus (mp3 at 8000 Hz supports only 64000).",
+          "enum": [
+            64000,
+            160000
+          ],
+          "title": "Bit Rate",
+          "type": "integer"
+        },
+        "speed": {
+          "default": 1.0,
+          "description": "Speech rate multiplier.",
+          "maximum": 2.0,
+          "minimum": 0.5,
+          "title": "Speed",
+          "type": "number"
+        },
+        "volume": {
+          "default": 1.0,
+          "description": "Volume multiplier.",
+          "maximum": 2.0,
+          "minimum": 0.5,
+          "title": "Volume",
+          "type": "number"
+        },
+        "pitch": {
+          "default": 0,
+          "description": "Pitch shift in semitones.",
+          "maximum": 12,
+          "minimum": -12,
+          "title": "Pitch",
+          "type": "integer"
+        },
+        "instructions": {
+          "description": "Delivery instructions, e.g. [\"Warm and natural\"].",
+          "items": {
+            "type": "string"
+          },
+          "maxItems": 10,
+          "title": "Instructions",
+          "type": "array"
+        },
+        "text_normalization": {
+          "default": true,
+          "description": "Normalize numbers, dates and similar before speaking.",
+          "title": "Text Normalization",
+          "type": "boolean"
+        },
+        "enable_markdown_filter": {
+          "default": false,
+          "description": "Parse Markdown in the text instead of reading it out.",
+          "title": "Enable Markdown Filter",
+          "type": "boolean"
+        },
+        "silence_duration": {
+          "default": 0,
+          "description": "Silence in ms appended after the last sentence.",
+          "maximum": 30000,
+          "minimum": 0,
+          "title": "Silence Duration",
+          "type": "integer"
+        },
+        "include_timestamps": {
+          "default": false,
+          "description": "Also return word-level timestamps as JSON (supported languages only).",
+          "title": "Include Timestamps",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "text"
+      ],
+      "title": "AppInput",
+      "type": "object"
+    },
+    "output_schema": {
+      "$defs": {
+        "AudioMeta": {
+          "description": "Metadata for audio inputs/outputs.",
+          "properties": {
+            "type": {
+              "default": "audio",
+              "title": "Type",
+              "type": "string"
+            },
+            "extra": {
+              "anyOf": [
+                {
+                  "additionalProperties": true,
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "App-specific key-value pairs for custom pricing factors",
+              "title": "Extra"
+            },
+            "seconds": {
+              "default": 0,
+              "description": "Duration in seconds",
+              "title": "Seconds",
+              "type": "number"
+            },
+            "sample_rate": {
+              "default": 0,
+              "description": "Sample rate in Hz",
+              "title": "Sample Rate",
+              "type": "integer"
+            }
+          },
+          "title": "AudioMeta",
+          "type": "object"
+        },
+        "ImageMeta": {
+          "description": "Metadata for image inputs/outputs.",
+          "properties": {
+            "type": {
+              "default": "image",
+              "title": "Type",
+              "type": "string"
+            },
+            "extra": {
+              "anyOf": [
+                {
+                  "additionalProperties": true,
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "App-specific key-value pairs for custom pricing factors",
+              "title": "Extra"
+            },
+            "width": {
+              "default": 0,
+              "description": "Image width in pixels",
+              "title": "Width",
+              "type": "integer"
+            },
+            "height": {
+              "default": 0,
+              "description": "Image height in pixels",
+              "title": "Height",
+              "type": "integer"
+            },
+            "resolution_mp": {
+              "default": 0,
+              "description": "Resolution in megapixels (width * height / 1_000_000)",
+              "title": "Resolution Mp",
+              "type": "number"
+            },
+            "steps": {
+              "default": 0,
+              "description": "Number of diffusion steps",
+              "title": "Steps",
+              "type": "integer"
+            },
+            "count": {
+              "default": 1,
+              "description": "Number of images",
+              "title": "Count",
+              "type": "integer"
+            }
+          },
+          "title": "ImageMeta",
+          "type": "object"
+        },
+        "OutputMeta": {
+          "description": "Structured metadata about task inputs and outputs for pricing calculation.\n\nApps include this in their output to report what was consumed (inputs)\nand what was produced (outputs). The backend uses this with CEL expressions\nto calculate app-level pricing.\n\nExample usage in an LLM app (or OutputMeta.from_llm_usage(usage)):\n    output_meta = OutputMeta(\n        inputs=[TextMeta(tokens=150, cached_tokens=100)],\n        outputs=[TextMeta(tokens=500)]\n    )\n\nExample usage in a video generation app:\n    output_meta = OutputMeta(\n        outputs=[VideoMeta(\n            resolution=\"1080p\",\n            resolution_mp=2.07,\n            seconds=10.5,\n            fps=30\n        )]\n    )",
+          "properties": {
+            "inputs": {
+              "description": "Metadata about consumed inputs",
+              "items": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/TextMeta"
+                  },
+                  {
+                    "$ref": "#/$defs/ImageMeta"
+                  },
+                  {
+                    "$ref": "#/$defs/VideoMeta"
+                  },
+                  {
+                    "$ref": "#/$defs/AudioMeta"
+                  },
+                  {
+                    "$ref": "#/$defs/RawMeta"
+                  }
+                ]
+              },
+              "title": "Inputs",
+              "type": "array"
+            },
+            "outputs": {
+              "description": "Metadata about produced outputs",
+              "items": {
+                "anyOf": [
+                  {
+                    "$ref": "#/$defs/TextMeta"
+                  },
+                  {
+                    "$ref": "#/$defs/ImageMeta"
+                  },
+                  {
+                    "$ref": "#/$defs/VideoMeta"
+                  },
+                  {
+                    "$ref": "#/$defs/AudioMeta"
+                  },
+                  {
+                    "$ref": "#/$defs/RawMeta"
+                  }
+                ]
+              },
+              "title": "Outputs",
+              "type": "array"
+            }
+          },
+          "title": "OutputMeta",
+          "type": "object"
+        },
+        "RawMeta": {
+          "description": "Metadata for raw inputs/outputs used for custom pricing.",
+          "properties": {
+            "type": {
+              "default": "raw",
+              "title": "Type",
+              "type": "string"
+            },
+            "extra": {
+              "anyOf": [
+                {
+                  "additionalProperties": true,
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "App-specific key-value pairs for custom pricing factors",
+              "title": "Extra"
+            },
+            "cost": {
+              "default": 0,
+              "description": "Cost in dollar cents",
+              "title": "Cost",
+              "type": "number"
+            }
+          },
+          "title": "RawMeta",
+          "type": "object"
+        },
+        "TextMeta": {
+          "description": "Metadata for text inputs/outputs (e.g., LLM tokens).",
+          "properties": {
+            "type": {
+              "default": "text",
+              "title": "Type",
+              "type": "string"
+            },
+            "extra": {
+              "anyOf": [
+                {
+                  "additionalProperties": true,
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "App-specific key-value pairs for custom pricing factors",
+              "title": "Extra"
+            },
+            "tokens": {
+              "default": 0,
+              "description": "Token count - in inputs[] = input tokens (cached ones included), in outputs[] = output tokens",
+              "title": "Tokens",
+              "type": "integer"
+            },
+            "cached_tokens": {
+              "default": 0,
+              "description": "Input tokens read from the provider's prompt cache, part of tokens",
+              "title": "Cached Tokens",
+              "type": "integer"
+            },
+            "cache_write_tokens": {
+              "default": 0,
+              "description": "Input tokens written to the provider's prompt cache, part of tokens",
+              "title": "Cache Write Tokens",
+              "type": "integer"
+            }
+          },
+          "title": "TextMeta",
+          "type": "object"
+        },
+        "VideoMeta": {
+          "description": "Metadata for video inputs/outputs.",
+          "properties": {
+            "type": {
+              "default": "video",
+              "title": "Type",
+              "type": "string"
+            },
+            "extra": {
+              "anyOf": [
+                {
+                  "additionalProperties": true,
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "App-specific key-value pairs for custom pricing factors",
+              "title": "Extra"
+            },
+            "width": {
+              "default": 0,
+              "description": "Video width in pixels",
+              "title": "Width",
+              "type": "integer"
+            },
+            "height": {
+              "default": 0,
+              "description": "Video height in pixels",
+              "title": "Height",
+              "type": "integer"
+            },
+            "resolution_mp": {
+              "default": 0,
+              "description": "Resolution in megapixels per frame",
+              "title": "Resolution Mp",
+              "type": "number"
+            },
+            "resolution": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Standard resolution preset (480p, 720p, 1080p, 1440p, 4k)",
+              "title": "Resolution"
+            },
+            "seconds": {
+              "default": 0,
+              "description": "Duration in seconds",
+              "title": "Seconds",
+              "type": "number"
+            },
+            "fps": {
+              "default": 0,
+              "description": "Frames per second",
+              "title": "Fps",
+              "type": "integer"
+            }
+          },
+          "title": "VideoMeta",
+          "type": "object"
+        }
+      },
+      "properties": {
+        "audio": {
+          "description": "The generated speech.",
+          "format": "file",
+          "title": "Audio",
+          "type": "string"
+        },
+        "timestamps": {
+          "anyOf": [
+            {
+              "format": "file",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Word-level timestamps (JSON), when requested.",
+          "title": "Timestamps"
+        },
+        "characters": {
+          "description": "Billable characters (Chinese characters count 2, everything else 1).",
+          "title": "Characters",
+          "type": "integer"
+        },
+        "output_meta": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/OutputMeta"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Structured metadata about inputs/outputs for pricing calculation"
+        }
+      },
+      "required": [
+        "audio",
+        "characters"
+      ],
+      "title": "AppOutput",
+      "type": "object"
+    }
+  }
+}

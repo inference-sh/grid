@@ -1,0 +1,131 @@
+{
+  "properties": {
+    "text": {
+      "description": "Text to speak (up to 10,000 characters). Inline audio tags in square brackets steer delivery, e.g. [whispering], [laughs], [excited].",
+      "examples": [
+        "[cheerful] Welcome to inference.sh! [whispering] Here is a little secret... [laughs] it just works."
+      ],
+      "maxLength": 10000,
+      "minLength": 1,
+      "title": "Text",
+      "type": "string"
+    },
+    "voice": {
+      "default": "multi_female_jenny_v3_uranus_bigtts",
+      "description": "BytePlus Seed TTS 3.0 voice_id, e.g. multi_female_jenny_v3_uranus_bigtts (Jenny, English), multi_male_alex_v3_uranus_bigtts (Alex, English), multi_female_vv_v3_uranus_bigtts (Vivi, Chinese). Every preset voice speaks every supported language.",
+      "maxLength": 128,
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9_.\\-]+$",
+      "title": "Voice",
+      "type": "string"
+    },
+    "language_code": {
+      "default": "auto",
+      "description": "Language or dialect code (auto, en, zh-CN, ja, es, zh-CN-x-sichuan...). Setting it explicitly is recommended.",
+      "maxLength": 32,
+      "pattern": "^[A-Za-z0-9\\-]+$",
+      "title": "Language Code",
+      "type": "string"
+    },
+    "output_format": {
+      "default": "mp3",
+      "description": "Audio format. wav is 16-bit PCM in a WAV container; ogg_opus is always 48000 Hz.",
+      "enum": [
+        "mp3",
+        "wav",
+        "ogg_opus"
+      ],
+      "title": "Output Format",
+      "type": "string"
+    },
+    "sample_rate": {
+      "default": 24000,
+      "description": "Sample rate in Hz (ignored for ogg_opus).",
+      "enum": [
+        8000,
+        16000,
+        22050,
+        24000,
+        32000,
+        44100,
+        48000
+      ],
+      "title": "Sample Rate",
+      "type": "integer"
+    },
+    "bit_rate": {
+      "default": 64000,
+      "description": "Bit rate for mp3 and ogg_opus (mp3 at 8000 Hz supports only 64000).",
+      "enum": [
+        64000,
+        160000
+      ],
+      "title": "Bit Rate",
+      "type": "integer"
+    },
+    "speed": {
+      "default": 1.0,
+      "description": "Speech rate multiplier.",
+      "maximum": 2.0,
+      "minimum": 0.5,
+      "title": "Speed",
+      "type": "number"
+    },
+    "volume": {
+      "default": 1.0,
+      "description": "Volume multiplier.",
+      "maximum": 2.0,
+      "minimum": 0.5,
+      "title": "Volume",
+      "type": "number"
+    },
+    "pitch": {
+      "default": 0,
+      "description": "Pitch shift in semitones.",
+      "maximum": 12,
+      "minimum": -12,
+      "title": "Pitch",
+      "type": "integer"
+    },
+    "instructions": {
+      "description": "Delivery instructions, e.g. [\"Warm and natural\"].",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 10,
+      "title": "Instructions",
+      "type": "array"
+    },
+    "text_normalization": {
+      "default": true,
+      "description": "Normalize numbers, dates and similar before speaking.",
+      "title": "Text Normalization",
+      "type": "boolean"
+    },
+    "enable_markdown_filter": {
+      "default": false,
+      "description": "Parse Markdown in the text instead of reading it out.",
+      "title": "Enable Markdown Filter",
+      "type": "boolean"
+    },
+    "silence_duration": {
+      "default": 0,
+      "description": "Silence in ms appended after the last sentence.",
+      "maximum": 30000,
+      "minimum": 0,
+      "title": "Silence Duration",
+      "type": "integer"
+    },
+    "include_timestamps": {
+      "default": false,
+      "description": "Also return word-level timestamps as JSON (supported languages only).",
+      "title": "Include Timestamps",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "text"
+  ],
+  "title": "AppInput",
+  "type": "object"
+}

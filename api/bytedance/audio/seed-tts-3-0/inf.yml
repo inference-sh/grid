@@ -1,0 +1,33 @@
+namespace: bytedance
+name: seed-tts-3-0
+title: Seed TTS 3.0
+description: ByteDance Seed TTS 3.0 text-to-speech on BytePlus Voice. 100+ preset voices across many languages, inline audio tags for emotion and delivery, speed, pitch and output format control.
+metadata:
+    provider: bytedance
+    tags:
+        - text-to-speech
+        - tts
+        - voice
+        - speech
+category: audio
+images:
+    card: ""
+    thumbnail: ""
+    banner: ""
+env: {}
+kernel: python-3.11
+default_function: run
+credentials:
+    bytedance:
+        secrets: [ARK_API_KEY]
+        auth:
+            kind: api_key
+            in: header
+            param_name: X-Api-Key
+            hosts: [voice.ap-southeast-1.bytepluses.com]
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 1
