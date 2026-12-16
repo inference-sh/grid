@@ -5,7 +5,7 @@ One Ark route, POST /contents/generations, does four mutually exclusive tasks,
 chosen by the roles of the content items. Each billing task is its own function
 so pricing can branch on task_function:
 
-  run                  video (+ prompt, + reference voices) -> audio   $0.90/min
+  video_to_audio       video (+ prompt, + reference voices) -> audio   $0.90/min
   text_to_audio        prompt -> audio                                 $0.15/min
   reference_to_audio   prompt + reference audio or image -> audio      $0.15/min
   dub_video            video -> translated, dubbed audio               $0.60/min
@@ -322,7 +322,7 @@ class App(BaseApp):
     # ------------------------------------------------------------ functions
 
     @function(annotations={"title": "Video to audio / SFX", **GEN})
-    async def run(self, input_data: VideoToAudioInput) -> AudioOutput:
+    async def video_to_audio(self, input_data: VideoToAudioInput) -> AudioOutput:
         """Generate sound effects, ambience, music and optional dialogue for a video (TV2A/TAV2A). Output length equals the video's. Billed per output minute at the video-reference rate."""
         _check_video(input_data.video)
         content = [{"type": "text", "text": input_data.prompt},
