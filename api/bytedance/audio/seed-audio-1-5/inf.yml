@@ -1,0 +1,35 @@
+namespace: bytedance
+name: seed-audio-1-5
+title: Seed Audio 1.5
+description: ByteDance Seed Audio 1.5 on BytePlus. Video to synced sound effects and music, text or voice-reference to audio, video translation and dubbing, and audio track separation.
+metadata:
+    provider: bytedance
+    tags:
+        - video-to-audio
+        - text-to-audio
+        - sound-effects
+        - dubbing
+        - audio-separation
+category: audio
+images:
+    card: ""
+    thumbnail: ""
+    banner: ""
+env: {}
+kernel: python-3.11
+default_function: run
+credentials:
+    bytedance:
+        secrets: [ARK_API_KEY]
+        auth:
+            kind: api_key
+            in: header
+            param_name: Authorization
+            value_prefix: "Bearer "
+            hosts: [ark.ap-southeast.bytepluses.com]
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 4
