@@ -17,7 +17,7 @@ images:
     banner: ""
 env: {}
 kernel: python-3.11
-default_function: run
+default_function: video_to_audio
 credentials:
     bytedance:
         secrets: [ARK_API_KEY]

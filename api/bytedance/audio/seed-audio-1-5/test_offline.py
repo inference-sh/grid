@@ -44,7 +44,7 @@ async def main():
     app.bare = httpx.AsyncClient(transport=httpx.MockTransport(cdn))
     vid = File(path="/work/sample.mp4"); vid.uri = "https://download.samplelib.com/mp4/sample-5s.mp4"
 
-    o = await app.run(m.VideoToAudioInput(video=vid, reference_audios=[File(path="/work/sample.wav")]))
+    o = await app.video_to_audio(m.VideoToAudioInput(video=vid, reference_audios=[File(path="/work/sample.wav")]))
     b = seen[-1][2]
     assert [c.get("role") for c in b["content"]] == [None, "reference_video", "reference_audio"]
     assert b["content"][2]["audio_url"]["url"].startswith("data:audio/wav;base64,")
