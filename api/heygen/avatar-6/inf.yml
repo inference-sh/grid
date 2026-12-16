@@ -1,0 +1,26 @@
+namespace: heygen
+name: avatar-6
+title: HeyGen Avatar 6
+description: Talking-head video from a photo or reference video plus speech audio with HeyGen Avatar 6 and Avatar 6 Turbo. Lip-synced, 1080p or 2K, optional motion prompt.
+metadata:
+    provider: heygen
+    tags:
+        - lip-sync
+        - talking-head
+        - avatar
+category: video
+images:
+    card: ""
+    thumbnail: ""
+    banner: ""
+env: {}
+kernel: python-3.11
+credentials:
+    heygen:
+        secrets: [HEYGEN_KEY]
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 1

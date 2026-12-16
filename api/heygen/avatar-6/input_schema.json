@@ -1,0 +1,110 @@
+{
+  "anyOf": [
+    {
+      "required": [
+        "image"
+      ]
+    },
+    {
+      "required": [
+        "reference_video"
+      ]
+    }
+  ],
+  "properties": {
+    "audio": {
+      "description": "Speech audio the avatar performs. The output video runs the length of the audio.",
+      "format": "file",
+      "title": "Audio",
+      "type": "string"
+    },
+    "image": {
+      "anyOf": [
+        {
+          "format": "file",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Photo of the person to animate (up to 32 MB). Provide an image, a reference video, or both.",
+      "title": "Image"
+    },
+    "reference_video": {
+      "anyOf": [
+        {
+          "format": "file",
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Reference video of the person, at least 2 seconds, up to 50 MB. Realistic humans need HeyGen enterprise video-reference access; animated characters work for everyone.",
+      "title": "Reference Video"
+    },
+    "model": {
+      "default": "heygen-avatar-6",
+      "description": "Avatar 6 (quality) or Avatar 6 Turbo.",
+      "enum": [
+        "heygen-avatar-6",
+        "heygen-avatar-6-turbo"
+      ],
+      "title": "Model",
+      "type": "string"
+    },
+    "resolution": {
+      "default": "1080p",
+      "description": "Output resolution: 1080p (short edge 1080 px) or 2k (short edge 1620 px). The aspect ratio follows the reference.",
+      "enum": [
+        "1080p",
+        "2k"
+      ],
+      "title": "Resolution",
+      "type": "string"
+    },
+    "service_tier": {
+      "default": "default",
+      "description": "fast renders up to 2.5x faster and is billed at 2x the default rate.",
+      "enum": [
+        "default",
+        "fast"
+      ],
+      "title": "Service Tier",
+      "type": "string"
+    },
+    "motion_prompt": {
+      "anyOf": [
+        {
+          "maxLength": 1200,
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Optional direction for gestures, expression, posture and camera. Overrides motion_expressiveness where they overlap.",
+      "title": "Motion Prompt"
+    },
+    "motion_expressiveness": {
+      "default": "default",
+      "description": "less gives fewer, smaller gestures and calmer expressions. Does not disable motion.",
+      "enum": [
+        "default",
+        "less"
+      ],
+      "title": "Motion Expressiveness",
+      "type": "string"
+    }
+  },
+  "required": [
+    "audio"
+  ],
+  "title": "AppInput",
+  "type": "object"
+}
