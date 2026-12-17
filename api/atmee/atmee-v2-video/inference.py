@@ -27,6 +27,13 @@ UPLOAD_POLL_DEADLINE_S = 120
 MAX_IMAGE_BYTES = 10 * 1024 * 1024
 MAX_VOICE_BYTES = 12 * 1024 * 1024
 IMAGE_TYPES = {"image/jpeg", "image/png", "image/webp"}
+MAX_PROMPT_CHARS = 5000
+# With speech audio the renderer only moves the lips when the prompt asks for talking; a prompt
+# that just describes the scene (or a face turned away) gives a subject that stares while the audio plays.
+SPEECH_DIRECTIVE = (
+    " The subject faces the camera and speaks the words of the audio,"
+    " lips and jaw moving clearly in sync with the speech."
+)
 
 Resolution = Literal[
     "480x480", "640x480", "480x640", "832x468", "468x832",
@@ -62,7 +69,7 @@ class AtmeeError(RuntimeError):
 
 class AppInput(BaseAppInput):
     image: File = Field(
-        description="First frame of the clip: any picture (person, drawn character, animal, product or scene). JPG, PNG or WebP up to 10 MB; other images are converted.",
+        description="First frame of the clip: any picture (person, drawn character, animal, product or scene). For a talking clip use a clear, front-facing face. JPG, PNG or WebP up to 10 MB; other images are converted.",
     )
     prompt: str = Field(
         min_length=1,
@@ -73,6 +80,10 @@ class AppInput(BaseAppInput):
     audio: Optional[File] = Field(
         default=None,
         description="Optional speech or sound (mp3, wav, m4a, ogg, webm...). Speech drives the lips and face; other sound plays as given. Without it the clip is silent.",
+    )
+    lip_sync: bool = Field(
+        default=True,
+        description="With audio: add a speaking direction to the prompt so the subject visibly talks in sync with the speech. Turn off when the audio is music or ambient sound.",
     )
     duration_seconds: Optional[int] = Field(
         default=None,
@@ -319,15 +330,25 @@ class App(BaseApp):
             secs = probe_seconds(input_data.audio.path)
             if not secs:
                 raise AtmeeError("Could not read the audio's length; set duration_seconds (1-15)")
-            duration = min(15, max(1, math.ceil(secs)))
+            # mp3 encoders pad a few tens of ms; don't let that push the clip a second (or a tier) longer.
+            duration = min(15, max(1, math.ceil(secs - 0.05)))
             self.logger.info("audio is %.2fs -> durationSeconds %d", secs, duration)
         if duration is None:
             duration = 8
 
+        prompt = input_data.prompt.strip()
+        directed = False
+        if input_data.audio is not None and input_data.lip_sync:
+            if len(prompt) + len(SPEECH_DIRECTIVE) <= MAX_PROMPT_CHARS:
+                prompt = prompt.rstrip(" .") + "." + SPEECH_DIRECTIVE
+                directed = True
+            else:
+                self.logger.warning("prompt too long to add the speech direction; sent as given")
+
         image_ref = await self._image_ref(input_data.image)
         body = {
             "image": image_ref,
-            "prompt": input_data.prompt,
+            "prompt": prompt,
             "durationSeconds": duration,
             "resolution": {"width": width, "height": height},
             "seed": input_data.seed,
@@ -335,8 +356,8 @@ class App(BaseApp):
         if input_data.audio is not None:
             body["audio"] = await self._audio_ref(input_data.audio)
 
-        self.logger.info("request: %dx%d %ds seed=%d audio=%s prompt_chars=%d",
-                         width, height, duration, input_data.seed, input_data.audio is not None, len(input_data.prompt))
+        self.logger.info("request: %dx%d %ds seed=%d audio=%s speech_direction=%s prompt_chars=%d",
+                         width, height, duration, input_data.seed, input_data.audio is not None, directed, len(prompt))
         data = await self._generate(body)
         key = self.request_id
         clip = data.get("clip") or {}

@@ -13,7 +13,7 @@
     "input_schema": {
       "properties": {
         "image": {
-          "description": "First frame of the clip: any picture (person, drawn character, animal, product or scene). JPG, PNG or WebP up to 10 MB; other images are converted.",
+          "description": "First frame of the clip: any picture (person, drawn character, animal, product or scene). For a talking clip use a clear, front-facing face. JPG, PNG or WebP up to 10 MB; other images are converted.",
           "format": "file",
           "title": "Image",
           "type": "string"
@@ -41,6 +41,12 @@
           "default": null,
           "description": "Optional speech or sound (mp3, wav, m4a, ogg, webm...). Speech drives the lips and face; other sound plays as given. Without it the clip is silent.",
           "title": "Audio"
+        },
+        "lip_sync": {
+          "default": true,
+          "description": "With audio: add a speaking direction to the prompt so the subject visibly talks in sync with the speech. Turn off when the audio is music or ambient sound.",
+          "title": "Lip Sync",
+          "type": "boolean"
         },
         "duration_seconds": {
           "anyOf": [

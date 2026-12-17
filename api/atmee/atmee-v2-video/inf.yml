@@ -11,9 +11,9 @@ metadata:
         - audio-to-video
 category: video
 images:
-    card: ""
-    thumbnail: ""
-    banner: ""
+    card: https://cloud.inference.sh/app/files/t/71ckmsn3/7coltr8n.png
+    thumbnail: https://cloud.inference.sh/app/files/t/71ckmsn3/wyd0t31g.png
+    banner: https://cloud.inference.sh/app/files/t/71ckmsn3/wv0mm42f.png
 env: {}
 kernel: python-3.11
 credentials:
@@ -25,7 +25,7 @@ credentials:
             param_name: X-Api-Key
             hosts:
                 - api.atmanity.us
-        provider: {name: Atmee, website: atmee.ai, docs_uri: https://www.atmee.ai/docs/api}
+        provider: {name: Atmee, website: atmee.ai, docs_uri: 'https://www.atmee.ai/docs/api'}
         display_name: Atmee API key
         docs_url: https://www.atmee.ai/docs/api/api-keys
         instructions: |
