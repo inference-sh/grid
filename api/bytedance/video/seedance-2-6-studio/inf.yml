@@ -1,0 +1,37 @@
+namespace: bytedance
+name: seedance-2-6-studio
+title: Seedance 2.6 Studio
+description: "Seedance 2.6 with a private asset library. References go to the BytePlus portrait library for character consistency. Generate, reference, edit, extend. 720p-4K, 4-30s, MP4 or MOV."
+metadata:
+    provider: bytedance
+    tags:
+        - text-to-video
+        - image-to-video
+        - reference-to-video
+        - video-editing
+        - video-extension
+        - native-audio
+category: video
+default_function: generate_video
+env: {}
+kernel: python-3.11
+secrets:
+    - key: BYTEPLUS_AK
+      description: BytePlus Access Key for asset library operations
+    - key: BYTEPLUS_SK
+      description: BytePlus Secret Key for asset library operations
+credentials:
+    bytedance:
+        secrets: [ARK_API_KEY]
+        auth:
+            kind: api_key
+            in: header
+            param_name: Authorization
+            value_prefix: "Bearer "
+            hosts: [ark.ap-southeast.bytepluses.com]
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 4
