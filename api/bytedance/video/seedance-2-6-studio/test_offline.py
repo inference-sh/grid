@@ -52,7 +52,7 @@ async def main():
     c = calls[-1]
     assert c["extra_body"] == {"output_format": "mov"}, c["extra_body"]
     assert uploads[-1] == ("group-seedance-studio-u1", "Image", True), uploads[-1]
-    assert c["model"] == "dreamina-seedance-2-6-261215"
+    assert c["model"] == "ep-20261219005926-j9jsk"
     assert out.output_meta.outputs[0].extra["studio"] is True
     print("mov/safety_filter=false/task_type=auto ok", c["extra_body"], uploads[-1])
     for bad in [dict(prompt="x", duration=3), dict(prompt="x", resolution="480p"), dict(prompt="x", duration=31)]:

@@ -9,8 +9,8 @@ Same functions as Seedance 2.6, plus the Studio features:
       character consistency; avoids the real-person input filter on raw URLs)
     - output_format: mp4 or mov
     - task_type override on reference_to_video
-    - safety_filter (false skips asset moderation; 2.6 has no unfiltered
-      generation endpoint yet, so generation stays on the standard model)
+    - safety_filter (false skips asset moderation and routes generation to
+      the custom endpoint ep-20261219005926-j9jsk, as seedance-2-5-studio does)
 
 Functions:
     generate_video      text-to-video, first-frame and first+last-frame image-to-video (default)
@@ -134,7 +134,7 @@ class VideoOutput(BaseAppOutput):
 class App(SeedanceStudioApp):
     display_name: ClassVar[str] = "Seedance 2.6 Studio"
     model_id: ClassVar[str] = "dreamina-seedance-2-6-261215"
-    unfiltered_model_id: ClassVar[Optional[str]] = None
+    unfiltered_model_id: ClassVar[Optional[str]] = "ep-20261219005926-j9jsk"
     supports_audio_only: ClassVar[bool] = True
     force_adaptive_ratio: ClassVar[bool] = True
     OutputType: ClassVar[Any] = VideoOutput
