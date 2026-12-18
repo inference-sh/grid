@@ -89,7 +89,7 @@
         },
         "safety_filter": {
           "default": true,
-          "description": "Moderate inputs uploaded to the asset library. Set false to skip asset moderation.",
+          "description": "Enable input safety filtering. Set to false to disable NSFW content filtering on inputs.",
           "title": "Safety Filter",
           "type": "boolean"
         },
@@ -527,7 +527,7 @@
         },
         "safety_filter": {
           "default": true,
-          "description": "Moderate inputs uploaded to the asset library. Set false to skip asset moderation.",
+          "description": "Enable input safety filtering. Set to false to disable NSFW content filtering on inputs.",
           "title": "Safety Filter",
           "type": "boolean"
         },
@@ -1005,7 +1005,7 @@
         },
         "safety_filter": {
           "default": true,
-          "description": "Moderate inputs uploaded to the asset library. Set false to skip asset moderation.",
+          "description": "Enable input safety filtering. Set to false to disable NSFW content filtering on inputs.",
           "title": "Safety Filter",
           "type": "boolean"
         },
@@ -1499,7 +1499,7 @@
         },
         "safety_filter": {
           "default": true,
-          "description": "Moderate inputs uploaded to the asset library. Set false to skip asset moderation.",
+          "description": "Enable input safety filtering. Set to false to disable NSFW content filtering on inputs.",
           "title": "Safety Filter",
           "type": "boolean"
         },

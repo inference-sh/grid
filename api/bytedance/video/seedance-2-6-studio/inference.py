@@ -82,7 +82,7 @@ class CommonOptions(BaseAppInput):
     watermark: bool = Field(default=False, description="Add a watermark to the output video.")
     safety_filter: bool = Field(
         default=True,
-        description="Moderate inputs uploaded to the asset library. Set false to skip asset moderation.",
+        description="Enable input safety filtering. Set to false to disable NSFW content filtering on inputs.",
     )
     safety_identifier: Optional[str] = Field(
         default=None, max_length=64,
