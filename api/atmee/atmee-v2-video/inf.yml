@@ -2,6 +2,7 @@ namespace: atmee
 name: atmee-v2-video
 title: Atmee V2 Video
 description: "Atmee V2 image-to-video. Animate any picture from a prompt, with optional speech audio that drives lips and face. 1-15s mp4 at 25 fps, 480p or 720p in square, 4:3, 3:4, 16:9 or 9:16."
+agent_description: "Use this to animate one still image into a short video clip, or a talking clip when given speech audio. Input: image (for talking clips a clear, front-facing face), prompt describing motion, optional audio (speech that drives lips and face; lip_sync true by default, set false to ignore the mouth), duration_seconds 1-15 (defaults to the audio length with audio, else 8), resolution as width x height: 480p 480x480, 640x480, 480x640, 832x468, 468x832 or 720p 720x720, 960x720, 720x960, 1280x720, 720x1280, optional seed. Output: mp4 video at 25 fps with duration_seconds, width, height, credits_charged. Cost per clip by length tier (up to 5, 10 or 15 s) and size: 480p about $0.015-$0.076, 720p $0.076-$0.23, 16:9 and 9:16 cost more (up to $0.30)."
 metadata:
     provider: atmee
     tags:
