@@ -123,6 +123,10 @@ class AppInput(BaseAppInput):
         default=None,
         description="Unique identifier of end user for platform safety policy. Must be fixed and unique per user, max 64 chars. Recommended: hash of username, user ID, or email. Also used to namespace asset groups."
     )
+    safety_filter: bool = Field(
+        default=True,
+        description="Enable input safety filtering. Set to false to disable NSFW content filtering on inputs."
+    )
 
 
 class AppOutput(BaseAppOutput):
@@ -132,6 +136,7 @@ class AppOutput(BaseAppOutput):
 class App(SeedanceStudioApp):
     display_name: ClassVar[str] = "Seedance 2.5 Flash Studio"
     model_id: ClassVar[str] = "dreamina-seedance-2-5-flash-261115"
+    unfiltered_model_id: ClassVar[Optional[str]] = "ep-20261219005807-9zdtm"
     supports_audio_only: ClassVar[bool] = True
     force_adaptive_ratio: ClassVar[bool] = True
     OutputType: ClassVar[Any] = AppOutput

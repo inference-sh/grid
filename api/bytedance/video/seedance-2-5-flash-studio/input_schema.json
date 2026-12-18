@@ -168,6 +168,12 @@
       "default": null,
       "description": "Unique identifier of end user for platform safety policy. Must be fixed and unique per user, max 64 chars. Recommended: hash of username, user ID, or email. Also used to namespace asset groups.",
       "title": "Safety Identifier"
+    },
+    "safety_filter": {
+      "default": true,
+      "description": "Enable input safety filtering. Set to false to disable NSFW content filtering on inputs.",
+      "title": "Safety Filter",
+      "type": "boolean"
     }
   },
   "title": "AppInput",
