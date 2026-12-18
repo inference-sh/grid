@@ -1,0 +1,32 @@
+namespace: bytedance
+name: seedance-2-6
+title: Seedance 2.6
+description: "ByteDance Seedance 2.6 video generation via BytePlus ModelArk. Text and image to video, multimodal references, video edit and extension, 720p to 4K, 4-30s, with or without audio."
+metadata:
+    provider: bytedance
+    tags:
+        - text-to-video
+        - image-to-video
+        - reference-to-video
+        - video-editing
+        - video-extension
+        - native-audio
+category: video
+default_function: generate_video
+env: {}
+kernel: python-3.11
+credentials:
+    bytedance:
+        secrets: [ARK_API_KEY]
+        auth:
+            kind: api_key
+            in: header
+            param_name: Authorization
+            value_prefix: "Bearer "
+            hosts: [ark.ap-southeast.bytepluses.com]
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 4
