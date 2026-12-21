@@ -453,6 +453,33 @@
       "type": "object"
     }
   },
+  "description": "response_format json_object/json_schema cannot be combined with tools on Gemini.",
+  "not": {
+    "properties": {
+      "tools": {
+        "minItems": 1,
+        "type": "array"
+      },
+      "response_format": {
+        "properties": {
+          "type": {
+            "enum": [
+              "json_object",
+              "json_schema"
+            ]
+          }
+        },
+        "required": [
+          "type"
+        ],
+        "type": "object"
+      }
+    },
+    "required": [
+      "tools",
+      "response_format"
+    ]
+  },
   "properties": {
     "text": {
       "default": "",

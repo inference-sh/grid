@@ -1,6 +1,6 @@
 import os
 from typing import AsyncGenerator, List, Optional, Union
-from pydantic import Field
+from pydantic import ConfigDict, Field
 
 from inferencesh import BaseApp, BaseAppOutput
 from inferencesh.models.llm import (
@@ -9,16 +9,41 @@ from inferencesh.models.llm import (
     LLMDelta,
 )
 from inferencesh.openai import OpenAIChatMixin
+from inferencesh.openai.types import ChatCompletion, ChatCompletionChunk, ChatCompletionInput
 from .gemini_chat_helper import create_vertex_client, setup_logger, stream_completion
 
 DEFAULT_MODEL = "gemini-3.6-flash"
 
+# Gemini does not combine structured (JSON) output with function calling.
+# Declared in the input schema so the API refuses the pair at submit time
+# (a client error) instead of the app failing the task (a 500).
+JSON_WITH_TOOLS_REFUSED = {
+    "not": {
+        "required": ["tools", "response_format"],
+        "properties": {
+            "tools": {"type": "array", "minItems": 1},
+            "response_format": {
+                "type": "object",
+                "required": ["type"],
+                "properties": {"type": {"enum": ["json_object", "json_schema"]}},
+            },
+        },
+    },
+    "description": "response_format json_object/json_schema cannot be combined with tools on Gemini.",
+}
+
 
 class AppInput(LLMInput):
+    model_config = ConfigDict(json_schema_extra=JSON_WITH_TOOLS_REFUSED)
+
     context_size: int = Field(default=1048576, description="The context size for the model.")
     temperature: float = Field(default=1.0, ge=0.0, le=2.0)
     top_k: int = Field(default=40, ge=-1, description="Top-k sampling. -1 to disable.")
     top_p: float = Field(default=0.95, ge=0.0, le=1.0)
+
+
+class OpenAIInput(ChatCompletionInput):
+    model_config = ConfigDict(json_schema_extra=JSON_WITH_TOOLS_REFUSED)
 
 
 class AppOutput(LLMOutput, BaseAppOutput):
@@ -40,6 +65,11 @@ class App(OpenAIChatMixin, BaseApp):
             last_output = output
         if last_output:
             yield AppOutput(**last_output)
+
+    async def openai(self, input_data: OpenAIInput) -> AsyncGenerator[Union[ChatCompletionChunk, ChatCompletion], None]:
+        """OpenAI Chat Completions compatible entry point."""
+        async for chunk in super().openai(input_data):
+            yield chunk
 
     async def unload(self):
         pass
