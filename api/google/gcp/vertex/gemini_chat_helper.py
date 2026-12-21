@@ -283,6 +283,35 @@ def convert_messages_to_gemini(
     return system_prompt, contents
 
 
+_SCHEMA_META_KEYS = ("$schema", "$id")
+# Keys whose value maps names to subschemas: the names are not keywords.
+_SCHEMA_NAME_MAPS = ("properties", "patternProperties", "$defs", "definitions", "dependentSchemas")
+
+
+def strip_schema_meta(schema: Any) -> Any:
+    """Drop JSON Schema `$schema` / `$id` at every level of a schema.
+
+    google-genai's Schema model forbids extra keys, so a caller's
+    `"$schema": "http://json-schema.org/draft-07/schema#"` (zod-to-json-schema,
+    pydantic and most MCP servers emit one) failed the whole request with
+    `parameters.$schema Extra inputs are not permitted`. A property that is
+    itself *named* `$id` inside `properties` is kept.
+    """
+    if isinstance(schema, list):
+        return [strip_schema_meta(s) for s in schema]
+    if not isinstance(schema, dict):
+        return schema
+    out: Dict[str, Any] = {}
+    for key, value in schema.items():
+        if key in _SCHEMA_META_KEYS:
+            continue
+        if key in _SCHEMA_NAME_MAPS and isinstance(value, dict):
+            out[key] = {name: strip_schema_meta(sub) for name, sub in value.items()}
+        else:
+            out[key] = strip_schema_meta(value)
+    return out
+
+
 def convert_tools_to_gemini(
     tools: Optional[List[Dict[str, Any]]],
 ) -> Optional[List[types.Tool]]:
@@ -293,7 +322,7 @@ def convert_tools_to_gemini(
     declarations = []
     for tool in tools:
         func_def = tool.get("function", tool) if "type" in tool else tool
-        params = func_def.get("parameters")
+        params = strip_schema_meta(func_def.get("parameters"))
 
         decl_kwargs = {
             "name": func_def.get("name", ""),
