@@ -1,0 +1,35 @@
+namespace: meta
+name: muse-video-2
+title: Muse Video 2
+description: Muse Video 2 by Meta. Cinematic 720p video with synced dialogue and sound, 4-30 s, from a prompt with reference images and audio. Continue a clip or edit a video. Direct API.
+metadata:
+    provider: meta
+    tags:
+        - text-to-video
+        - image-to-video
+        - video-to-video
+        - video-editing
+        - audio
+category: video
+default_function: generate_video
+images:
+    card: ""
+    thumbnail: ""
+    banner: ""
+env: {}
+kernel: python-3.11
+credentials:
+    meta-ai:
+        secrets: [META_AI_KEY]
+        auth:
+            kind: api_key
+            in: header
+            param_name: Authorization
+            value_prefix: "Bearer "
+            hosts: [api.meta.ai]
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 2
