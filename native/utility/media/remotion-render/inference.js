@@ -6,7 +6,7 @@ import {
   selectComposition,
   ensureBrowser,
 } from "@remotion/renderer";
-import { join } from "node:path";
+import { dirname, join } from "node:path";
 import { homedir, tmpdir } from "node:os";
 import { randomUUID } from "node:crypto";
 import { writeFileSync, mkdirSync, rmSync } from "node:fs";
@@ -63,15 +63,19 @@ function normalizeCode(code) {
   return result;
 }
 
-// The app's code dir (and its node_modules) is read-only to it: Chrome goes to
-// the cache home and each render's files to /tmp.
+// The app's code dir (and its node_modules) is read-only to it: Chrome goes
+// next to the Hugging Face cache, shared by every process of the app, and
+// each render's files to /tmp.
 export class App {
   async setup() {
     this.appDir = import.meta.dirname;
     // Remotion downloads Chrome next to the package.json above the working
     // directory (node_modules/.remotion), or to .remotion in it when there is
-    // none: a dir of its own in the cache home has none above it.
-    const browserDir = join(process.env.XDG_CACHE_HOME || join(homedir(), ".cache"), "remotion");
+    // none: a dir of its own beside HF_HOME has none above it. ensureBrowser()
+    // returns the executable's path (local-puppeteer-browser), which every
+    // render is given, so none looks in node_modules again.
+    const hfHome = process.env.HF_HOME || join(homedir(), ".cache", "huggingface");
+    const browserDir = join(dirname(hfHome.replace(/\/+$/, "")), "remotion");
     mkdirSync(browserDir, { recursive: true });
     const cwd = process.cwd();
     console.log("Downloading Chrome Headless Shell...");
@@ -165,7 +169,7 @@ registerRoot(Root);
         ...config,
         resolve: {
           ...config.resolve,
-          modules: [appModules, ...(config.resolve?.modules ?? ["node_modules"])],
+          modules: [...(config.resolve?.modules ?? ["node_modules"]), appModules],
         },
       }),
     });
