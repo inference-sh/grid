@@ -73,3 +73,92 @@ class TestReasoningState:
         assistants = [m for m in openrouter._build_request_body(inp, "anthropic/claude-haiku-4.5")["messages"] if m["role"] == "assistant"]
         assert assistants[0]["reasoning_details"] == self.BLOCK
         assert "reasoning_details" not in assistants[1]
+
+
+def _input(**kw):
+    from inferencesh.models.llm import LLMInput
+
+    class Input(LLMInput):
+        provider: openrouter.Optional[openrouter.ProviderRouting] = None
+
+    return Input(text="hi", **kw)
+
+
+HEALTH = {"order": ["deepinfra", "together"], "_name_to_slug": {"DeepInfra": "deepinfra"}}
+
+
+class TestProviderRouting:
+    def test_no_provider_keeps_health_order_with_fallbacks(self):
+        body = openrouter._build_request_body(_input(), "deepseek/deepseek-v4.1-flash", provider_routing=HEALTH)
+        assert body["provider"] == {"allow_fallbacks": True, "order": ["deepinfra", "together"]}
+
+    def test_caller_provider_sent_as_given_without_health_order(self):
+        inp = _input(provider={"only": ["deepinfra"], "allow_fallbacks": False, "max_price": {"prompt": 1}})
+        body = openrouter._build_request_body(inp, "deepseek/deepseek-v4.1-flash", provider_routing=HEALTH)
+        assert body["provider"] == {"only": ["deepinfra"], "allow_fallbacks": False, "max_price": {"prompt": 1}}
+
+    def test_empty_provider_leaves_routing_to_openrouter(self):
+        body = openrouter._build_request_body(_input(provider={}), "deepseek/deepseek-v4.1-flash", provider_routing=HEALTH)
+        assert "provider" not in body
+
+    def test_any_model_schema(self):
+        import importlib
+        import types
+        pkg = types.ModuleType("open_router")
+        pkg.__path__ = [str(Path(__file__).with_name("open-router"))]
+        sys.modules["open_router"] = pkg
+        sys.modules["open_router.openrouter"] = openrouter
+        app = importlib.import_module("open_router.inference")
+        props = app.AppInput.model_json_schema()["properties"]
+        assert props["context_size"]["default"] == 128000
+        assert props["provider"]["default"] is None
+        assert app.AppInput(text="hi").provider is None
+
+
+class TestContextLength:
+    def test_health_records_largest_endpoint_window(self, monkeypatch):
+        import asyncio
+        import httpx
+
+        def handler(request):
+            return httpx.Response(200, json={"data": {"endpoints": [
+                {"provider_name": "DeepInfra", "tag": "deepinfra/fp8", "status": 0, "uptime_last_5m": 100, "context_length": 1048576},
+                {"provider_name": "Alibaba", "tag": "alibaba", "status": 0, "uptime_last_5m": 100, "context_length": 1000000},
+            ]}})
+
+        real = httpx.AsyncClient
+        monkeypatch.setattr(httpx, "AsyncClient", lambda **kw: real(transport=httpx.MockTransport(handler), **kw))
+        cfg = asyncio.run(openrouter._fetch_provider_health("deepseek/deepseek-v4.1-flash"))
+        assert cfg["_context_length"] == 1048576
+        assert cfg["order"] == ["deepinfra", "alibaba"]
+
+    def test_caller_routing_429_retries_as_given(self, monkeypatch):
+        import asyncio
+        import json as _json
+        import httpx
+
+        sent = []
+
+        def handler(request):
+            if request.method == "GET":
+                return httpx.Response(200, json={"data": {"endpoints": [
+                    {"provider_name": "DeepInfra", "tag": "deepinfra", "status": 0, "uptime_last_5m": 100, "context_length": 1048576},
+                    {"provider_name": "Together", "tag": "together", "status": 0, "uptime_last_5m": 100, "context_length": 1048576},
+                ]}})
+            sent.append(_json.loads(request.content)["provider"])
+            if len(sent) == 1:
+                return httpx.Response(429, json={"error": {"code": 429, "message": "busy", "metadata": {"provider_name": "DeepInfra"}}})
+            return httpx.Response(200, text='data: {"provider": "DeepInfra", "choices": [{"delta": {"content": "ok"}, "finish_reason": "stop"}]}\n\ndata: [DONE]\n\n')
+
+        real = httpx.AsyncClient
+        monkeypatch.setattr(httpx, "AsyncClient", lambda **kw: real(transport=httpx.MockTransport(handler), **kw))
+        real_sleep = asyncio.sleep
+        monkeypatch.setattr(openrouter.asyncio, "sleep", lambda s: real_sleep(0))
+        openrouter._health_cache.clear()
+
+        async def go():
+            return [o async for o in openrouter.stream_completion("k", _input(provider={"only": ["deepinfra"]}), "m/x")]
+
+        outs = asyncio.run(go())
+        assert sent == [{"only": ["deepinfra"]}, {"only": ["deepinfra"]}]
+        assert outs[-1]["response"] == "ok"

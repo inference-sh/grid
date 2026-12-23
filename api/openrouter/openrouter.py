@@ -12,6 +12,7 @@ import time
 from typing import List, Optional, Dict, Any, AsyncGenerator, Type, Union
 
 import httpx
+from pydantic import BaseModel, ConfigDict, Field
 
 from inferencesh import BaseApp, File, OutputMeta
 from inferencesh.models.llm import LLMDelta, LLMOutput, LLMUsage, build_openai_messages, build_tools, merge_reasoning_details, openai_response_format, openai_tool_choice
@@ -59,7 +60,9 @@ async def _fetch_provider_health(model: str) -> Dict[str, Any]:
             endpoints = resp.json().get("data", {}).get("endpoints", [])
             healthy, unhealthy = [], []
             name_to_slug = {}
+            context_length = 0
             for ep in endpoints:
+                context_length = max(context_length, ep.get("context_length") or 0)
                 name = ep.get("provider_name", "")
                 tag = ep.get("tag", "")
                 slug = _slug_from_tag(tag)
@@ -75,6 +78,10 @@ async def _fetch_provider_health(model: str) -> Dict[str, Any]:
                     print(f"  OK   {name} ({slug}): status={status} uptime_5m={up_str}")
             print(f"Provider health for {model}: {len(healthy)} healthy, {len(unhealthy)} deprioritized")
             result: Dict[str, Any] = {"_name_to_slug": name_to_slug}
+            if context_length:
+                # Largest window any endpoint serves; OpenRouter routes a long
+                # prompt to the endpoints that fit it.
+                result["_context_length"] = context_length
             # Health is a soft preference: put healthy providers first in `order`
             # and let allow_fallbacks reach the rest. Never use `ignore` here —
             # a hard exclusion covering all endpoints (e.g. the single provider
@@ -105,6 +112,38 @@ async def get_provider_config(model: str) -> Dict[str, Any]:
     cfg = await _fetch_provider_health(model)
     _health_cache[model] = (now + PROVIDER_HEALTH_TTL, cfg)
     return cfg
+
+
+# ---------------------------------------------------------------------------
+# Caller provider routing
+# ---------------------------------------------------------------------------
+
+class ProviderRouting(BaseModel):
+    """OpenRouter's provider routing object, sent as given. The common fields
+    are typed; any other field OpenRouter accepts (max_price,
+    preferred_max_latency, ...) passes through."""
+    model_config = ConfigDict(extra="allow")
+
+    order: Optional[List[str]] = Field(default=None, description="Provider slugs to try in this order, e.g. [\"deepinfra\", \"together\"]. Turns OpenRouter's sticky routing off.")
+    only: Optional[List[str]] = Field(default=None, description="Provider slugs allowed for the request, e.g. [\"deepinfra\"].")
+    ignore: Optional[List[str]] = Field(default=None, description="Provider slugs never used for the request.")
+    allow_fallbacks: Optional[bool] = Field(default=None, description="Whether other providers may serve the request when the chosen ones fail. OpenRouter's default: true.")
+    sort: Optional[Union[str, Dict[str, Any]]] = Field(default=None, description="Prefer the cheapest, fastest or lowest-latency endpoints: \"price\", \"throughput\" or \"latency\".")
+    require_parameters: Optional[bool] = Field(default=None, description="Only use providers that support every parameter in the request.")
+    data_collection: Optional[str] = Field(default=None, description="\"deny\" to skip providers that may store data.")
+    zdr: Optional[bool] = Field(default=None, description="Only use Zero Data Retention endpoints.")
+    quantizations: Optional[List[str]] = Field(default=None, description="Quantization levels allowed, e.g. [\"fp8\"].")
+
+
+def _caller_provider_routing(input_data) -> Optional[Dict[str, Any]]:
+    """The provider object the caller gave, without unset fields; None when
+    the caller gave none (the app then routes by provider health)."""
+    provider = getattr(input_data, "provider", None)
+    if provider is None:
+        return None
+    if isinstance(provider, BaseModel):
+        return provider.model_dump(exclude_none=True)
+    return {k: v for k, v in dict(provider).items() if v is not None}
 
 
 # ---------------------------------------------------------------------------
@@ -500,11 +539,18 @@ def _build_request_body(
     if reasoning_config:
         body["reasoning"] = reasoning_config
 
-    # Provider routing from live health data
-    provider_config: Dict[str, Any] = {"allow_fallbacks": True}
-    if provider_routing:
-        provider_config.update({k: v for k, v in provider_routing.items() if not k.startswith("_")})
-    body["provider"] = provider_config
+    caller_routing = _caller_provider_routing(input_data)
+    if caller_routing is not None:
+        # The caller's routing, as given. An empty object sends none, so
+        # OpenRouter's default routing (sticky to a warm prompt cache) applies.
+        if caller_routing:
+            body["provider"] = caller_routing
+    else:
+        # Provider routing from live health data
+        provider_config: Dict[str, Any] = {"allow_fallbacks": True}
+        if provider_routing:
+            provider_config.update({k: v for k, v in provider_routing.items() if not k.startswith("_")})
+        body["provider"] = provider_config
 
     # Model-specific hooks (e.g. Qwen /no_think injection)
     body = _apply_model_hooks(body, input_data, model)
@@ -529,6 +575,12 @@ async def stream_completion(
     # .get, not .pop — routing is the cached dict, popping would drop the
     # name→slug map for every cache hit within the TTL.
     name_to_slug = routing.get("_name_to_slug", {})
+    caller_routing = _caller_provider_routing(input_data)
+
+    context_length = routing.get("_context_length")
+    context_size = getattr(input_data, "context_size", None)
+    if context_length and context_size and context_size > context_length:
+        print(f"context_size {context_size} exceeds {model}'s context window {context_length}; an agent compacting against it can overflow the model")
 
     headers = {
         "Authorization": f"Bearer {api_key}",
@@ -575,11 +627,14 @@ async def stream_completion(
                     # a truthful 429 into OpenRouter's misleading "All providers
                     # have been ignored" — back off and retry the same provider
                     # instead.
+                    # The caller's routing is sent as given: back off and retry
+                    # it rather than add an ignore list of our own.
                     known = set(name_to_slug.values()) or set(routing.get("order", []))
                     would_exclude = set(excluded_slugs) | {err.provider_slug}
-                    if known and would_exclude >= known:
+                    if caller_routing is not None or (known and would_exclude >= known):
                         backoff = 2 * attempt
-                        print(f"  429 from {err.provider_slug} (no alternative providers), backing off {backoff}s (attempt {attempt}/{MAX_PROVIDER_RETRIES})")
+                        reason = "caller routing" if caller_routing is not None else "no alternative providers"
+                        print(f"  429 from {err.provider_slug} ({reason}), backing off {backoff}s (attempt {attempt}/{MAX_PROVIDER_RETRIES})")
                         await asyncio.sleep(backoff)
                         continue
                     print(f"  429 from {err.provider_slug}, retrying without it (attempt {attempt}/{MAX_PROVIDER_RETRIES})")

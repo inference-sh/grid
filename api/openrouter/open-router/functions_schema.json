@@ -1698,6 +1698,147 @@
           "title": "ContextMessage",
           "type": "object"
         },
+        "ProviderRouting": {
+          "additionalProperties": true,
+          "description": "OpenRouter's provider routing object, sent as given. The common fields\nare typed; any other field OpenRouter accepts (max_price,\npreferred_max_latency, ...) passes through.",
+          "properties": {
+            "order": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Provider slugs to try in this order, e.g. [\"deepinfra\", \"together\"]. Turns OpenRouter's sticky routing off.",
+              "title": "Order"
+            },
+            "only": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Provider slugs allowed for the request, e.g. [\"deepinfra\"].",
+              "title": "Only"
+            },
+            "ignore": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Provider slugs never used for the request.",
+              "title": "Ignore"
+            },
+            "allow_fallbacks": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Whether other providers may serve the request when the chosen ones fail. OpenRouter's default: true.",
+              "title": "Allow Fallbacks"
+            },
+            "sort": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "additionalProperties": true,
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Prefer the cheapest, fastest or lowest-latency endpoints: \"price\", \"throughput\" or \"latency\".",
+              "title": "Sort"
+            },
+            "require_parameters": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Only use providers that support every parameter in the request.",
+              "title": "Require Parameters"
+            },
+            "data_collection": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "\"deny\" to skip providers that may store data.",
+              "title": "Data Collection"
+            },
+            "zdr": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Only use Zero Data Retention endpoints.",
+              "title": "Zdr"
+            },
+            "quantizations": {
+              "anyOf": [
+                {
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "description": "Quantization levels allowed, e.g. [\"fp8\"].",
+              "title": "Quantizations"
+            }
+          },
+          "title": "ProviderRouting",
+          "type": "object"
+        },
         "ReasoningEffortEnum": {
           "enum": [
             "low",
@@ -2022,6 +2163,18 @@
           "title": "Model",
           "type": "string"
         },
+        "provider": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ProviderRouting"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "OpenRouter provider routing (https://openrouter.ai/docs/features/provider-routing), sent as given. Pin a provider with {\"only\": [\"deepinfra\"]}, or {\"order\": [\"deepinfra\"], \"allow_fallbacks\": false}. An empty object {} leaves routing to OpenRouter, which keeps a conversation on the provider whose prompt cache is warm (sticky routing). Omitted: the app orders providers by live uptime with fallbacks allowed, which turns OpenRouter's sticky routing off."
+        },
         "text": {
           "default": "",
           "title": "Text",
@@ -2117,7 +2270,8 @@
           "type": "string"
         },
         "context_size": {
-          "default": 4096,
+          "default": 128000,
+          "description": "Context window, in tokens, that agents compact the conversation against; the app does not truncate. Default 128000: at or below the window of nearly every tool-capable OpenRouter model (the default model has about 1M). Set it to the chosen model's context_length (https://openrouter.ai/api/v1/models) to use more of a larger window, or lower for a model with a smaller one.",
           "title": "Context Size",
           "type": "integer"
         },
