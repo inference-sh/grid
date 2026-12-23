@@ -1,4 +1,4 @@
-namespace: infsh
+namespace: maku
 name: isolation-probe
 description: Reports which process served a run and what it can see from earlier runs, to check that two users never share a warm process.
 metadata:
