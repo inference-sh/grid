@@ -1,0 +1,17 @@
+namespace: infsh
+name: state-probe
+title: State Probe
+description: Reports where an app's data, cache home and Hugging Face token file are, and what earlier runs left there, to check how app state is kept between runs.
+metadata:
+    tags:
+        - testing
+category: other
+env:
+    PYTHONUNBUFFERED: "1"
+kernel: python-3.12
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: any
+    ram: 0
