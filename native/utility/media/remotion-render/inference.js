@@ -7,7 +7,7 @@ import {
   ensureBrowser,
 } from "@remotion/renderer";
 import { join } from "node:path";
-import { tmpdir } from "node:os";
+import { homedir, tmpdir } from "node:os";
 import { randomUUID } from "node:crypto";
 import { writeFileSync, mkdirSync, rmSync } from "node:fs";
 
@@ -63,12 +63,27 @@ function normalizeCode(code) {
   return result;
 }
 
+// The app's code dir (and its node_modules) is read-only to it: Chrome goes to
+// the cache home and each render's files to /tmp.
 export class App {
   async setup() {
-    console.log("Downloading Chrome Headless Shell...");
-    await ensureBrowser();
-    console.log("Browser ready");
     this.appDir = import.meta.dirname;
+    // Remotion downloads Chrome next to the package.json above the working
+    // directory (node_modules/.remotion), or to .remotion in it when there is
+    // none: a dir of its own in the cache home has none above it.
+    const browserDir = join(process.env.XDG_CACHE_HOME || join(homedir(), ".cache"), "remotion");
+    mkdirSync(browserDir, { recursive: true });
+    const cwd = process.cwd();
+    console.log("Downloading Chrome Headless Shell...");
+    let status;
+    try {
+      process.chdir(browserDir);
+      status = await ensureBrowser();
+    } finally {
+      process.chdir(cwd);
+    }
+    this.browserExecutable = status && "path" in status ? status.path : null;
+    console.log(`Browser ready: ${this.browserExecutable}`);
   }
 
   async run(input) {
@@ -85,9 +100,9 @@ export class App {
 
     const durationInFrames = Math.round(duration_seconds * fps);
 
-    // Write user code into a subdirectory of the app so webpack
-    // resolves remotion/react from the app's node_modules naturally
-    const renderDir = join(this.appDir, `.render-${randomUUID()}`);
+    // The user's code goes to /tmp; webpack resolves remotion and react
+    // from the app's node_modules (webpackOverride below).
+    const renderDir = join(tmpdir(), `remotion-render-${randomUUID()}`);
     mkdirSync(renderDir, { recursive: true });
 
     try {
@@ -139,8 +154,20 @@ registerRoot(Root);
     writeFileSync(join(renderDir, "index.tsx"), entryCode);
 
     console.log(`Bundling composition "${composition_id}" (${width}x${height} @ ${fps}fps, ${duration_seconds}s)...`);
+    const appModules = join(this.appDir, "node_modules");
     const bundleLocation = await bundle({
       entryPoint: join(renderDir, "index.tsx"),
+      // Its root (and webpack's cache, which would go in the app's
+      // node_modules) is the render's dir; the cache is no use across renders.
+      rootDir: renderDir,
+      enableCaching: false,
+      webpackOverride: (config) => ({
+        ...config,
+        resolve: {
+          ...config.resolve,
+          modules: [appModules, ...(config.resolve?.modules ?? ["node_modules"])],
+        },
+      }),
     });
     console.log("Bundle complete");
 
@@ -148,6 +175,7 @@ registerRoot(Root);
       serveUrl: bundleLocation,
       id: composition_id,
       inputProps: props,
+      browserExecutable: this.browserExecutable,
     });
 
     const ext = codec === "gif" ? "gif" : codec === "prores" ? "mov" : "mp4";
@@ -160,6 +188,7 @@ registerRoot(Root);
       codec,
       outputLocation: outputPath,
       inputProps: props,
+      browserExecutable: this.browserExecutable,
     });
     console.log("Render complete");
 

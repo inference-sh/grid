@@ -15,6 +15,7 @@
 
 import os
 import math
+import tempfile
 from typing import Literal, Optional
 from torch import Tensor
 
@@ -304,7 +305,8 @@ class USOPipeline:
             siglip_inputs=ref_style_imgs,
         )
 
-        filename = f"output/gradio/{seed}_{prompt[:20]}.png"
+        # /tmp, not the working directory: the app's code dir is read-only to it.
+        filename = os.path.join(tempfile.gettempdir(), "uso", f"{seed}_{prompt[:20]}.png")
         os.makedirs(os.path.dirname(filename), exist_ok=True)
         exif_data = Image.Exif()
         exif_data[ExifTags.Base.Make] = "USO"

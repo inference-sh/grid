@@ -8,6 +8,12 @@ from pydantic import Field
 from typing import Optional, Union, List, Dict, Any
 import soundfile as sf
 
+def model_cache_dir(name):
+    """A model cache next to the Hugging Face cache (HF_HOME), which every process of the app
+    shares; the cache home (XDG_CACHE_HOME, whisper's default) is not shared."""
+    hf_home = os.environ.get("HF_HOME") or os.path.join(os.path.expanduser("~"), ".cache", "huggingface")
+    return os.path.join(os.path.dirname(hf_home.rstrip("/")), name)
+
 def get_duration_in_seconds(audio_path):
     f = sf.SoundFile(audio_path)
     return f.frames / f.samplerate
@@ -55,7 +61,7 @@ class App(BaseApp):
     async def setup(self, metadata):
         """Initialize Whisper model with whisper-timestamped"""
         # Load model with CUDA device
-        self.model = whisper.load_model("large-v3", device="cuda")
+        self.model = whisper.load_model("large-v3", device="cuda", download_root=model_cache_dir("whisper"))
 
     async def run(self, input_data: AppInput, metadata) -> AppOutput:
         """Run transcription/translation on the input audio"""

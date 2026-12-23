@@ -21,12 +21,27 @@ from .utils import draw_kps, load_and_resize_image, align_images
 import cv2
 import numpy as np
 
+
+def antelopev2_root():
+    """insightface loads a model from <root>/models/<name>. The model stays in the Hugging Face
+    cache; the root, in the cache home, holds only a link to it (the app's code dir, the working
+    directory, is read-only to it)."""
+    snapshot = snapshot_download("okaris/antelopev2")
+    cache_home = os.environ.get("XDG_CACHE_HOME") or os.path.join(os.path.expanduser("~"), ".cache")
+    root = os.path.join(cache_home, "omni-zero", "insightface")
+    link = os.path.join(root, "models", "antelopev2")
+    os.makedirs(os.path.dirname(link), exist_ok=True)
+    if os.path.realpath(link) != os.path.realpath(snapshot):
+        tmp = f"{link}.{os.getpid()}"
+        os.symlink(snapshot, tmp)
+        os.replace(tmp, link)
+    return root
+
 class OmniZeroSingle():
     def __init__(self,
         base_model="stabilityai/stable-diffusion-xl-base-1.0",
     ):
-        snapshot_download("okaris/antelopev2", local_dir="./models/antelopev2")
-        self.face_analysis = FaceAnalysis(name='antelopev2', root='./', providers=['CUDAExecutionProvider', 'CPUExecutionProvider'])
+        self.face_analysis = FaceAnalysis(name='antelopev2', root=antelopev2_root(), providers=['CUDAExecutionProvider', 'CPUExecutionProvider'])
         self.face_analysis.prepare(ctx_id=0, det_size=(640, 640))
 
         dtype = torch.float16
@@ -163,8 +178,7 @@ class OmniZeroCouple():
     def __init__(self,
         base_model="stabilityai/stable-diffusion-xl-base-1.0",
     ):
-        snapshot_download("okaris/antelopev2", local_dir="./models/antelopev2")
-        self.face_analysis = FaceAnalysis(name='antelopev2', root='./', providers=['CUDAExecutionProvider', 'CPUExecutionProvider'])
+        self.face_analysis = FaceAnalysis(name='antelopev2', root=antelopev2_root(), providers=['CUDAExecutionProvider', 'CPUExecutionProvider'])
         self.face_analysis.prepare(ctx_id=0, det_size=(640, 640))
 
         dtype = torch.float16
