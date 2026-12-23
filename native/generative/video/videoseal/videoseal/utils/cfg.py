@@ -259,6 +259,13 @@ def is_url(string):
         return False
 
 
+def checkpoint_dir():
+    """Downloaded checkpoints go next to the Hugging Face cache (HF_HOME), which every process
+    of the app shares; the working directory (the app's code dir) is read-only to it."""
+    hf_home = os.environ.get("HF_HOME") or os.path.join(os.path.expanduser("~"), ".cache", "huggingface")
+    return os.path.join(os.path.dirname(hf_home.rstrip("/")), "videoseal", "ckpts")
+
+
 def maybe_download_checkpoint(url):
     try:
         # Extract path components to create unique filename
@@ -269,8 +276,8 @@ def maybe_download_checkpoint(url):
             basename = f"{path_parts[-2]}_{path_parts[-1]}"
         else:
             basename = path_parts[-1]
-        os.makedirs("ckpts", exist_ok=True)
-        filename = os.path.abspath(os.path.join("ckpts", basename))
+        os.makedirs(checkpoint_dir(), exist_ok=True)
+        filename = os.path.join(checkpoint_dir(), basename)
 
         if os.path.exists(filename):
             print(f"File {filename} exists, skipping download")
@@ -278,8 +285,11 @@ def maybe_download_checkpoint(url):
 
         response = requests.get(url)
         response.raise_for_status()  # Raise an exception for HTTP errors
-        with open(filename, 'wb') as file:
+        # Written beside it and renamed: the dir is shared by every process of the app.
+        partial = f"{filename}.{os.getpid()}"
+        with open(partial, 'wb') as file:
             file.write(response.content)
+        os.replace(partial, filename)
         print(f"File {url} downloaded successfully to {filename}")
     except requests.exceptions.RequestException as e:
         print(f"Error downloading file: {e}")
