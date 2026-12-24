@@ -12,7 +12,7 @@ from typing import Any, Optional
 
 from inferencesh import BaseApp, OutputMeta, function
 from inferencesh import BaseAppInput, BaseAppOutput
-from inferencesh.upstream import Operation, UpstreamClient
+from inferencesh.upstream import Operation, UpstreamClient, lenient_validate
 from pydantic import Field, field_validator
 
 from . import _generated as g
@@ -89,7 +89,7 @@ class App(BaseApp):
         """List the container repositories Aikido scans: id, name, registry, tag filter and the last scan's time, tag and digest."""
         data = await self.client.call(g.list_containers, input_data)
         items = data if isinstance(data, list) else (data or {}).get("containers") or (data or {}).get("items") or []
-        return ListContainersOutput(containers=[g.GetContainerResponse.model_validate(i) for i in items if isinstance(i, dict)], raw=data, output_meta=FREE)
+        return ListContainersOutput(containers=[lenient_validate(g.GetContainerResponse, i) for i in items if isinstance(i, dict)], raw=data, output_meta=FREE)
 
     @function(annotations=g.get_container.annotations, credentials=g.get_container.credentials)
     async def get_container(self, input_data: g.GetContainerInput) -> g.GetContainerOutput:
