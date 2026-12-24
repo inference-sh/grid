@@ -1397,12 +1397,6 @@
         "filter_severities": {
           "anyOf": [
             {
-              "enum": [
-                "critical",
-                "high",
-                "medium",
-                "low"
-              ],
               "type": "string"
             },
             {
@@ -1410,7 +1404,7 @@
             }
           ],
           "default": null,
-          "description": "A filter to only export issues with the specified severities. Multiple values should be comma separated.",
+          "description": "Only issues with these severities, comma separated: critical,high. Any of critical, high, medium, low.",
           "title": "Filter Severities"
         },
         "sla_remediate_by_after": {

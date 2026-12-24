@@ -249,3 +249,18 @@ apps:
           op: getWalletBalance
           method: GET
           path: /workspace/wallet
+    - name: containers
+      title: Aikido Containers
+      functions:
+        - name: list_containers
+          op: listContainerRepos
+          method: GET
+          path: /containers
+        - name: get_container
+          op: getContainerRepo
+          method: GET
+          path: /containers/{container_repo_id}
+        - name: scan_container
+          op: scanContainer
+          method: POST
+          path: /containers/{container_repo_id}/scan
