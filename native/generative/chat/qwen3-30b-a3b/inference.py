@@ -10,6 +10,7 @@ from inferencesh.models.llm import (
     LLMDelta,
     build_messages,
     stream_generate,
+    sampling_params,
     ResponseTransformer,
 )
 from typing import AsyncGenerator, Union
@@ -21,6 +22,11 @@ import os.path
 
 MODEL_REPO = "lmstudio-community/Qwen3-30B-A3B-GGUF"
 MODEL_FILENAME = "Qwen3-30B-A3B-Q8_0.gguf"
+
+# Qwen3 model card, thinking mode (https://huggingface.co/Qwen/Qwen3-30B-A3B).
+SAMPLING_DEFAULTS = {"temperature": 0.6, "top_p": 0.95, "top_k": 20, "min_p": 0.0}
+# The LLMInput sampling fields llama.cpp's create_chat_completion takes by the same name.
+LLAMA_SAMPLING_FIELDS = ("temperature", "top_p", "top_k", "min_p", "frequency_penalty", "presence_penalty", "seed")
 
 class AppInput(LLMInput):
     """Qwen3 30B A3B input model with image and tools support."""
@@ -97,8 +103,9 @@ class App(OpenAIChatMixin, BaseApp):
             model=self.model,
             messages=messages,
             transformer=transformer,
-            temperature=input_data.temperature,
-            top_p=input_data.top_p,
+            # The caller's sampling over the model's recommended; llama.cpp's
+            # generic defaults never apply.
+            kwargs=sampling_params(input_data, SAMPLING_DEFAULTS, fields=LLAMA_SAMPLING_FIELDS),
             response_format=input_data.response_format,
             stop=['<end_of_turn>', '<eos>'],
             output_cls=AppOutput,
