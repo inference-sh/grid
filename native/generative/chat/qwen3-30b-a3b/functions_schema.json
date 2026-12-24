@@ -1221,7 +1221,7 @@
           "type": "object"
         },
         "OutputMeta": {
-          "description": "Structured metadata about task inputs and outputs for pricing calculation.\n\nApps include this in their output to report what was consumed (inputs)\nand what was produced (outputs). The backend uses this with CEL expressions\nto calculate app-level pricing.\n\nExample usage in an LLM app:\n    output_meta = OutputMeta(\n        inputs=[TextMeta(tokens=150)],\n        outputs=[TextMeta(tokens=500)]\n    )\n\nExample usage in a video generation app:\n    output_meta = OutputMeta(\n        outputs=[VideoMeta(\n            resolution=\"1080p\",\n            resolution_mp=2.07,\n            seconds=10.5,\n            fps=30\n        )]\n    )",
+          "description": "Structured metadata about task inputs and outputs for pricing calculation.\n\nApps include this in their output to report what was consumed (inputs)\nand what was produced (outputs). The backend uses this with CEL expressions\nto calculate app-level pricing.\n\nExample usage in an LLM app (or OutputMeta.from_llm_usage(usage)):\n    output_meta = OutputMeta(\n        inputs=[TextMeta(tokens=150, cached_tokens=100)],\n        outputs=[TextMeta(tokens=500)]\n    )\n\nExample usage in a video generation app:\n    output_meta = OutputMeta(\n        outputs=[VideoMeta(\n            resolution=\"1080p\",\n            resolution_mp=2.07,\n            seconds=10.5,\n            fps=30\n        )]\n    )",
           "properties": {
             "inputs": {
               "description": "Metadata about consumed inputs",
@@ -1390,8 +1390,20 @@
             },
             "tokens": {
               "default": 0,
-              "description": "Token count - in inputs[] = input tokens, in outputs[] = output tokens",
+              "description": "Token count - in inputs[] = input tokens (cached ones included), in outputs[] = output tokens",
               "title": "Tokens",
+              "type": "integer"
+            },
+            "cached_tokens": {
+              "default": 0,
+              "description": "Input tokens read from the provider's prompt cache, part of tokens",
+              "title": "Cached Tokens",
+              "type": "integer"
+            },
+            "cache_write_tokens": {
+              "default": 0,
+              "description": "Input tokens written to the provider's prompt cache, part of tokens",
+              "title": "Cache Write Tokens",
               "type": "integer"
             }
           },
@@ -1590,6 +1602,19 @@
               ],
               "default": null,
               "title": "Reasoning"
+            },
+            "reasoning_state": {
+              "anyOf": [
+                {
+                  "additionalProperties": true,
+                  "type": "object"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "default": null,
+              "title": "Reasoning State"
             },
             "images": {
               "anyOf": [
@@ -1991,6 +2016,95 @@
       },
       "description": "Qwen3 30B A3B input model with image and tools support.",
       "properties": {
+        "text": {
+          "default": "",
+          "title": "Text",
+          "type": "string"
+        },
+        "images": {
+          "anyOf": [
+            {
+              "items": {
+                "format": "file",
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Images"
+        },
+        "files": {
+          "anyOf": [
+            {
+              "items": {
+                "format": "file",
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Files"
+        },
+        "attachments": {
+          "anyOf": [
+            {
+              "items": {
+                "format": "file",
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Attachments"
+        },
+        "context": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/ContextMessage"
+          },
+          "title": "Context",
+          "type": "array"
+        },
+        "role": {
+          "$ref": "#/$defs/ChatMessageRole",
+          "default": "user"
+        },
+        "reasoning": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reasoning"
+        },
+        "tool_call_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Tool Call Id"
+        },
         "system_prompt": {
           "default": "You are Qwen3, a helpful and knowledgeable AI assistant.",
           "description": "The system prompt to use for the model",
@@ -2003,18 +2117,34 @@
           "type": "integer"
         },
         "temperature": {
-          "default": 0.7,
-          "maximum": 1.0,
-          "minimum": 0.0,
-          "title": "Temperature",
-          "type": "number"
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Sampling temperature. Unset: the model's default.",
+          "title": "Temperature"
         },
         "top_p": {
-          "default": 0.95,
-          "maximum": 1.0,
-          "minimum": 0.0,
-          "title": "Top P",
-          "type": "number"
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Nucleus sampling probability. Unset: the model's default.",
+          "title": "Top P"
         },
         "top_k": {
           "anyOf": [
@@ -2104,9 +2234,18 @@
           "title": "Stop"
         },
         "max_tokens": {
-          "default": 64000,
-          "title": "Max Tokens",
-          "type": "integer"
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Most tokens to generate. Unset: the model's maximum output.",
+          "title": "Max Tokens"
         },
         "reasoning_effort": {
           "$ref": "#/$defs/ReasoningEffortEnum",
@@ -2161,95 +2300,6 @@
             }
           ],
           "default": null
-        },
-        "context": {
-          "default": [],
-          "items": {
-            "$ref": "#/$defs/ContextMessage"
-          },
-          "title": "Context",
-          "type": "array"
-        },
-        "role": {
-          "$ref": "#/$defs/ChatMessageRole",
-          "default": "user"
-        },
-        "text": {
-          "default": "",
-          "title": "Text",
-          "type": "string"
-        },
-        "reasoning": {
-          "anyOf": [
-            {
-              "type": "string"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "default": null,
-          "title": "Reasoning"
-        },
-        "attachments": {
-          "anyOf": [
-            {
-              "items": {
-                "format": "file",
-                "type": "string"
-              },
-              "type": "array"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "default": null,
-          "title": "Attachments"
-        },
-        "images": {
-          "anyOf": [
-            {
-              "items": {
-                "format": "file",
-                "type": "string"
-              },
-              "type": "array"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "default": null,
-          "title": "Images"
-        },
-        "files": {
-          "anyOf": [
-            {
-              "items": {
-                "format": "file",
-                "type": "string"
-              },
-              "type": "array"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "default": null,
-          "title": "Files"
-        },
-        "tool_call_id": {
-          "anyOf": [
-            {
-              "type": "string"
-            },
-            {
-              "type": "null"
-            }
-          ],
-          "default": null,
-          "title": "Tool Call Id"
         }
       },
       "title": "AppInput",
@@ -2373,6 +2423,16 @@
               "title": "Prompt Tokens",
               "type": "integer"
             },
+            "cached_tokens": {
+              "default": 0,
+              "title": "Cached Tokens",
+              "type": "integer"
+            },
+            "cache_write_tokens": {
+              "default": 0,
+              "title": "Cache Write Tokens",
+              "type": "integer"
+            },
             "completion_tokens": {
               "default": 0,
               "title": "Completion Tokens",
@@ -2398,7 +2458,7 @@
           "type": "object"
         },
         "OutputMeta": {
-          "description": "Structured metadata about task inputs and outputs for pricing calculation.\n\nApps include this in their output to report what was consumed (inputs)\nand what was produced (outputs). The backend uses this with CEL expressions\nto calculate app-level pricing.\n\nExample usage in an LLM app:\n    output_meta = OutputMeta(\n        inputs=[TextMeta(tokens=150)],\n        outputs=[TextMeta(tokens=500)]\n    )\n\nExample usage in a video generation app:\n    output_meta = OutputMeta(\n        outputs=[VideoMeta(\n            resolution=\"1080p\",\n            resolution_mp=2.07,\n            seconds=10.5,\n            fps=30\n        )]\n    )",
+          "description": "Structured metadata about task inputs and outputs for pricing calculation.\n\nApps include this in their output to report what was consumed (inputs)\nand what was produced (outputs). The backend uses this with CEL expressions\nto calculate app-level pricing.\n\nExample usage in an LLM app (or OutputMeta.from_llm_usage(usage)):\n    output_meta = OutputMeta(\n        inputs=[TextMeta(tokens=150, cached_tokens=100)],\n        outputs=[TextMeta(tokens=500)]\n    )\n\nExample usage in a video generation app:\n    output_meta = OutputMeta(\n        outputs=[VideoMeta(\n            resolution=\"1080p\",\n            resolution_mp=2.07,\n            seconds=10.5,\n            fps=30\n        )]\n    )",
           "properties": {
             "inputs": {
               "description": "Metadata about consumed inputs",
@@ -2508,8 +2568,20 @@
             },
             "tokens": {
               "default": 0,
-              "description": "Token count - in inputs[] = input tokens, in outputs[] = output tokens",
+              "description": "Token count - in inputs[] = input tokens (cached ones included), in outputs[] = output tokens",
               "title": "Tokens",
+              "type": "integer"
+            },
+            "cached_tokens": {
+              "default": 0,
+              "description": "Input tokens read from the provider's prompt cache, part of tokens",
+              "title": "Cached Tokens",
+              "type": "integer"
+            },
+            "cache_write_tokens": {
+              "default": 0,
+              "description": "Input tokens written to the provider's prompt cache, part of tokens",
+              "title": "Cache Write Tokens",
               "type": "integer"
             }
           },
@@ -2616,6 +2688,19 @@
           ],
           "default": null,
           "title": "Reasoning"
+        },
+        "reasoning_state": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reasoning State"
         },
         "tool_calls": {
           "anyOf": [

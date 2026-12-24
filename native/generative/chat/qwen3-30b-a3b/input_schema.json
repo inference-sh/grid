@@ -42,6 +42,19 @@
           "default": null,
           "title": "Reasoning"
         },
+        "reasoning_state": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reasoning State"
+        },
         "images": {
           "anyOf": [
             {
@@ -442,6 +455,95 @@
   },
   "description": "Qwen3 30B A3B input model with image and tools support.",
   "properties": {
+    "text": {
+      "default": "",
+      "title": "Text",
+      "type": "string"
+    },
+    "images": {
+      "anyOf": [
+        {
+          "items": {
+            "format": "file",
+            "type": "string"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Images"
+    },
+    "files": {
+      "anyOf": [
+        {
+          "items": {
+            "format": "file",
+            "type": "string"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Files"
+    },
+    "attachments": {
+      "anyOf": [
+        {
+          "items": {
+            "format": "file",
+            "type": "string"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Attachments"
+    },
+    "context": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/ContextMessage"
+      },
+      "title": "Context",
+      "type": "array"
+    },
+    "role": {
+      "$ref": "#/$defs/ChatMessageRole",
+      "default": "user"
+    },
+    "reasoning": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reasoning"
+    },
+    "tool_call_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Tool Call Id"
+    },
     "system_prompt": {
       "default": "You are Qwen3, a helpful and knowledgeable AI assistant.",
       "description": "The system prompt to use for the model",
@@ -454,18 +556,34 @@
       "type": "integer"
     },
     "temperature": {
-      "default": 0.7,
-      "maximum": 1.0,
-      "minimum": 0.0,
-      "title": "Temperature",
-      "type": "number"
+      "anyOf": [
+        {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Sampling temperature. Unset: the model's default.",
+      "title": "Temperature"
     },
     "top_p": {
-      "default": 0.95,
-      "maximum": 1.0,
-      "minimum": 0.0,
-      "title": "Top P",
-      "type": "number"
+      "anyOf": [
+        {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Nucleus sampling probability. Unset: the model's default.",
+      "title": "Top P"
     },
     "top_k": {
       "anyOf": [
@@ -555,9 +673,18 @@
       "title": "Stop"
     },
     "max_tokens": {
-      "default": 64000,
-      "title": "Max Tokens",
-      "type": "integer"
+      "anyOf": [
+        {
+          "minimum": 1,
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Most tokens to generate. Unset: the model's maximum output.",
+      "title": "Max Tokens"
     },
     "reasoning_effort": {
       "$ref": "#/$defs/ReasoningEffortEnum",
@@ -612,95 +739,6 @@
         }
       ],
       "default": null
-    },
-    "context": {
-      "default": [],
-      "items": {
-        "$ref": "#/$defs/ContextMessage"
-      },
-      "title": "Context",
-      "type": "array"
-    },
-    "role": {
-      "$ref": "#/$defs/ChatMessageRole",
-      "default": "user"
-    },
-    "text": {
-      "default": "",
-      "title": "Text",
-      "type": "string"
-    },
-    "reasoning": {
-      "anyOf": [
-        {
-          "type": "string"
-        },
-        {
-          "type": "null"
-        }
-      ],
-      "default": null,
-      "title": "Reasoning"
-    },
-    "attachments": {
-      "anyOf": [
-        {
-          "items": {
-            "format": "file",
-            "type": "string"
-          },
-          "type": "array"
-        },
-        {
-          "type": "null"
-        }
-      ],
-      "default": null,
-      "title": "Attachments"
-    },
-    "images": {
-      "anyOf": [
-        {
-          "items": {
-            "format": "file",
-            "type": "string"
-          },
-          "type": "array"
-        },
-        {
-          "type": "null"
-        }
-      ],
-      "default": null,
-      "title": "Images"
-    },
-    "files": {
-      "anyOf": [
-        {
-          "items": {
-            "format": "file",
-            "type": "string"
-          },
-          "type": "array"
-        },
-        {
-          "type": "null"
-        }
-      ],
-      "default": null,
-      "title": "Files"
-    },
-    "tool_call_id": {
-      "anyOf": [
-        {
-          "type": "string"
-        },
-        {
-          "type": "null"
-        }
-      ],
-      "default": null,
-      "title": "Tool Call Id"
     }
   },
   "title": "AppInput",

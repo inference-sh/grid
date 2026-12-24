@@ -2276,18 +2276,34 @@
           "type": "integer"
         },
         "temperature": {
-          "default": 0.7,
-          "maximum": 1.0,
-          "minimum": 0.0,
-          "title": "Temperature",
-          "type": "number"
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Sampling temperature. Unset: the model's default.",
+          "title": "Temperature"
         },
         "top_p": {
-          "default": 0.95,
-          "maximum": 1.0,
-          "minimum": 0.0,
-          "title": "Top P",
-          "type": "number"
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Nucleus sampling probability. Unset: the model's default.",
+          "title": "Top P"
         },
         "top_k": {
           "anyOf": [
@@ -2377,9 +2393,18 @@
           "title": "Stop"
         },
         "max_tokens": {
-          "default": 64000,
-          "title": "Max Tokens",
-          "type": "integer"
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Most tokens to generate. Unset: the model's maximum output.",
+          "title": "Max Tokens"
         },
         "reasoning_effort": {
           "$ref": "#/$defs/ReasoningEffortEnum",
