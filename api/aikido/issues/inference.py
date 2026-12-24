@@ -8,15 +8,37 @@ in output_meta here (see pricing.md).
 """
 
 import logging
+from typing import Optional
 
 from inferencesh import BaseApp, OutputMeta, function
 from inferencesh.upstream import UpstreamClient
+from pydantic import Field, field_validator
 
 from . import _generated as g
 
 # Free to run as written: every function reports an empty OutputMeta. Metered
 # functions report what they consumed instead (see pricing.md).
 FREE = OutputMeta(inputs=[], outputs=[])
+
+
+SEVERITIES = ("critical", "high", "medium", "low")
+
+
+class ExportIssuesInput(g.ExportIssuesInput):
+    # The spec types filter_severities as one severity; the API takes several,
+    # comma separated (critical,high).
+    filter_severities: Optional[str] = Field(default=None, description="Only issues with these severities, comma separated: critical,high. Any of critical, high, medium, low.")
+
+    @field_validator("filter_severities")
+    @classmethod
+    def _severities(cls, v: Optional[str]) -> Optional[str]:
+        if v is None or not v.strip():
+            return None
+        parts = [p.strip().lower() for p in v.split(",") if p.strip()]
+        bad = [p for p in parts if p not in SEVERITIES]
+        if bad:
+            raise ValueError(f"unknown severities {bad}: use any of {', '.join(SEVERITIES)}, comma separated")
+        return ",".join(dict.fromkeys(parts))
 
 
 class App(BaseApp):
@@ -49,7 +71,7 @@ class App(BaseApp):
         return g.GetIssueDetailsBulkOutput.from_response(data, output_meta=FREE)
 
     @function(annotations=g.export_issues.annotations, credentials=g.export_issues.credentials)
-    async def export_issues(self, input_data: g.ExportIssuesInput) -> g.ExportIssuesOutput:
+    async def export_issues(self, input_data: ExportIssuesInput) -> g.ExportIssuesOutput:
         """Export all issues"""
         data = await self.client.call(g.export_issues, input_data)
         return g.ExportIssuesOutput.from_response(data, output_meta=FREE)
