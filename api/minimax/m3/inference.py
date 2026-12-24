@@ -13,6 +13,7 @@ from .minimax_llm import stream_completion
 
 MINIMAX_KEY = os.getenv("MINIMAX_KEY")
 DEFAULT_MODEL = "MiniMax-M3"
+MAX_OUTPUT_TOKENS = 512000  # the model's maximum output
 
 
 class AppInput(LLMInput):
@@ -33,7 +34,7 @@ class App(OpenAIChatMixin, BaseApp):
 
     async def run(self, input_data: AppInput) -> AsyncGenerator[Union[LLMDelta, AppOutput], None]:
         last_output = None
-        async for output, delta in stream_completion(MINIMAX_KEY, input_data, DEFAULT_MODEL, with_deltas=True):
+        async for output, delta in stream_completion(MINIMAX_KEY, input_data, DEFAULT_MODEL, with_deltas=True, max_output_tokens=MAX_OUTPUT_TOKENS):
             if delta:
                 yield LLMDelta(**delta)
             last_output = output

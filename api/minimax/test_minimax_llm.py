@@ -139,3 +139,20 @@ class TestReasoningState:
         ]), "MiniMax-M3")
         assistant = next(m for m in b["messages"] if m["role"] == "assistant")
         assert assistant["reasoning_details"] == mine
+
+
+class TestSamplingAndLength:
+    def test_unset_is_not_sent(self):
+        b = body()
+        for name in ("temperature", "top_p", "top_k", "max_tokens"):
+            assert name not in b
+
+    def test_set_is_sent(self):
+        b = body(temperature=0.5, top_k=-1)
+        assert b["temperature"] == 0.5 and "top_k" not in b
+
+    def test_declared_model_max(self):
+        b = minimax_llm._build_request_body(LLMInput(text="hi"), "MiniMax-M3", max_output_tokens=512000)
+        assert b["max_tokens"] == 512000
+        b = minimax_llm._build_request_body(LLMInput(text="hi", max_tokens=9000), "MiniMax-M3", max_output_tokens=512000)
+        assert b["max_tokens"] == 9000

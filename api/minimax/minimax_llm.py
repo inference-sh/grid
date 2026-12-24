@@ -11,7 +11,7 @@ import httpx
 
 from inferencesh import OutputMeta, TextMeta
 from inferencesh.llm_types_gen import ResponseFormatType, ToolChoiceMode
-from inferencesh.models.llm import build_openai_messages, build_tools, merge_reasoning_details
+from inferencesh.models.llm import build_openai_messages, build_tools, merge_reasoning_details, output_token_limit, sampling_params
 
 MINIMAX_BASE_URL = "https://api.minimax.io/v1"
 # This app's entry in an output's reasoning_state: the reasoning_details
@@ -23,8 +23,14 @@ STREAM_SILENCE_TIMEOUT = 60
 
 async def stream_completion(
     api_key: str, input_data, model: str, *, with_deltas: bool = False,
+    max_output_tokens: Optional[int] = None,
 ) -> AsyncGenerator[Any, None]:
     """Stream a completion from MiniMax.
+
+    max_output_tokens is the model's maximum output, as the app declares it:
+    the caller's max_tokens is capped at it and it is sent when the caller
+    sets none. Sampling goes only when the caller set it; MiniMax applies
+    the model's own defaults to the rest.
 
     with_deltas=False (default): yields accumulated output dicts.
     with_deltas=True: yields (output_dict, delta_dict | None) tuples, where
@@ -35,7 +41,7 @@ async def stream_completion(
         "Content-Type": "application/json",
     }
 
-    body = _build_request_body(input_data, model)
+    body = _build_request_body(input_data, model, max_output_tokens=max_output_tokens)
     print(f"Calling MiniMax model={model} max_tokens={body.get('max_tokens')}")
 
     async with httpx.AsyncClient(timeout=httpx.Timeout(connect=10, read=STREAM_SILENCE_TIMEOUT, write=10, pool=10)) as http:
@@ -86,7 +92,7 @@ async def stream_completion(
             await resp.aclose()
 
 
-def _build_request_body(input_data, model: str) -> Dict[str, Any]:
+def _build_request_body(input_data, model: str, *, max_output_tokens: Optional[int] = None) -> Dict[str, Any]:
     messages = build_openai_messages(input_data, file_mode="url", image_mode="url", reasoning_state_key=REASONING_STATE_KEY)
     tools = build_tools(input_data.tools) if input_data.tools else None
 
@@ -95,26 +101,23 @@ def _build_request_body(input_data, model: str) -> Dict[str, Any]:
         "messages": messages,
         "stream": True,
         "stream_options": {"include_usage": True},
-        "max_tokens": getattr(input_data, "max_tokens", 32768),
         # Thinking as reasoning_details instead of <think> inside content:
         # what the next turn sends back (MiniMax interleaved thinking).
         "reasoning_split": True,
     }
 
-    if input_data.temperature is not None:
-        body["temperature"] = input_data.temperature
-    if input_data.top_p is not None:
-        body["top_p"] = input_data.top_p
-    if input_data.top_k is not None and input_data.top_k >= 0:
-        body["top_k"] = input_data.top_k
-    if input_data.frequency_penalty is not None:
-        body["frequency_penalty"] = input_data.frequency_penalty
-    if input_data.presence_penalty is not None:
-        body["presence_penalty"] = input_data.presence_penalty
-    if input_data.seed is not None:
-        body["seed"] = input_data.seed
-    if input_data.stop:
-        body["stop"] = input_data.stop
+    max_tokens = output_token_limit(input_data, max_output_tokens)
+    if max_tokens is not None:
+        body["max_tokens"] = max_tokens
+
+    # What the caller set, and nothing else. top_k -1 means "disabled".
+    sampling = sampling_params(
+        input_data,
+        fields=("temperature", "top_p", "top_k", "frequency_penalty", "presence_penalty", "seed", "stop"),
+    )
+    if sampling.get("top_k", 0) < 0:
+        del sampling["top_k"]
+    body.update(sampling)
 
     # MiniMax does not document tool_choice or response_format on its
     # OpenAI-compatible endpoint. "auto" is the long-standing default and
