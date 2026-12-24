@@ -10,6 +10,7 @@ from inferencesh.models.llm import (
     LLMDelta,
     build_messages,
     stream_generate,
+    sampling_params,
     ResponseTransformer,
 )
 from pydantic import Field
@@ -36,6 +37,11 @@ with open(os.path.join(os.path.dirname(__file__), "templates/template.jinja"), "
 
 with open(os.path.join(os.path.dirname(__file__), "templates/system_prompt.txt"), "r") as f:
     SYSTEM_PROMPT = f.read()
+
+# Mistral recommended (https://huggingface.co/mistralai/Mistral-Small-3.2-24B-Instruct-2506).
+SAMPLING_DEFAULTS = {"temperature": 0.15}
+# The LLMInput sampling fields llama.cpp's create_chat_completion takes by the same name.
+LLAMA_SAMPLING_FIELDS = ("temperature", "top_p", "top_k", "min_p", "frequency_penalty", "presence_penalty", "seed")
 
 class AppInput(LLMInput):
     """Mistral Small 3.2 24B IT 2506 input model with image and tools support."""
@@ -143,8 +149,9 @@ class App(OpenAIChatMixin, BaseApp):
             model=self.model,
             messages=messages,
             transformer=transformer,
-            temperature=input_data.temperature,
-            top_p=input_data.top_p,
+            # The caller's sampling over the model's recommended; llama.cpp's
+            # generic defaults never apply.
+            kwargs=sampling_params(input_data, SAMPLING_DEFAULTS, fields=LLAMA_SAMPLING_FIELDS),
             response_format=input_data.response_format,
             stop=['<end_of_turn>', '<eos>'],
             output_cls=AppOutput,
