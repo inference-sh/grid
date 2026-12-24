@@ -27,12 +27,12 @@ handled here:
 - Files go as input_file with file_data as a data URL (file_url when there is
   no local copy). Documented types: pdf, mp4, mp3, wav, txt, json.
 - temperature, top_p, frequency_penalty and presence_penalty are documented
-  and sent when the caller set them (not the LLMInput defaults). top_k, seed
-  and stop are not supported and never sent.
-- max_output_tokens is the caller's max_tokens (platform default 64000),
-  capped at the model's limit: an over-limit value is HTTP 400, and reasoning
-  shares the budget. Nothing is sent when max_tokens is unset, so the model
-  budgets reasoning plus output itself.
+  and sent when the caller set them (sampling_params). top_k, seed and stop
+  are not supported and never sent.
+- max_output_tokens is the caller's max_tokens, capped at the model's limit:
+  an over-limit value is HTTP 400, and reasoning shares the budget. Nothing is
+  sent when max_tokens is unset, so the model budgets reasoning plus output
+  itself.
 - A stream-level `error` event with code server_shutting_down before any
   output means "retry the whole request", and is retried here.
 - Meta sheds load on its newest model with HTTP 404 model_not_found instead
@@ -62,6 +62,8 @@ from inferencesh.models.llm import (
     ContextMessageRole,
     LLMUsage,
     build_tools as _sdk_build_tools,
+    output_token_limit,
+    sampling_params,
 )
 
 META_BASE_URL = "https://api.meta.ai/v1"
@@ -367,8 +369,8 @@ def build_request_body(
     }
     # Capped at the model limit (above it is HTTP 400); unset means the model
     # budgets reasoning plus output itself.
-    if input_data.max_tokens:
-        body["max_output_tokens"] = max(16, min(int(input_data.max_tokens), max_output_tokens))
+    if input_data.max_tokens is not None:
+        body["max_output_tokens"] = max(16, output_token_limit(input_data, max_output_tokens))
 
     if instructions:
         body["instructions"] = instructions
@@ -378,13 +380,9 @@ def build_request_body(
         body["parallel_tool_calls"] = True
 
     # Sampling: documented on the Responses API and taken by reasoning models.
-    # Only what the caller set goes: LLMInput defaults temperature and top_p
-    # (0.7, 0.95), and the model's own defaults are the better ones.
+    # Only what the caller set goes; the model's own defaults apply to the rest.
     # top_k, seed and stop are not supported (stop is accepted and ignored).
-    for name in ("temperature", "top_p", "frequency_penalty", "presence_penalty"):
-        value = getattr(input_data, name, None)
-        if value is not None and name in input_data.model_fields_set:
-            body[name] = value
+    body.update(sampling_params(input_data, fields=("temperature", "top_p", "frequency_penalty", "presence_penalty")))
 
     text_format = responses_text_format(input_data.response_format)
     if text_format is not None:

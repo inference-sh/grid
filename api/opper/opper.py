@@ -3,7 +3,7 @@
 import asyncio
 from typing import List, Optional, Dict, Any, AsyncGenerator, Tuple
 from inferencesh import File
-from inferencesh.models.llm import LLMUsage, build_openai_messages, build_tools, merge_reasoning_details, openai_response_format, openai_tool_choice
+from inferencesh.models.llm import LLMUsage, build_openai_messages, build_tools, merge_reasoning_details, openai_response_format, openai_tool_choice, output_token_limit
 from inferencesh import OutputMeta
 from inferencesh.models.output_meta import RawMeta
 
@@ -245,6 +245,10 @@ def _convert_files_to_documents(messages: List[Dict[str, Any]]) -> List[Dict[str
     return messages
 
 
+# Claude Sonnet 4.5 and 4.6, the models served here: 64000 tokens maximum output.
+MAX_OUTPUT_TOKENS = 64000
+
+
 def _build_params(input_data, model: str, stream: bool) -> Dict[str, Any]:
     """Build common request parameters."""
     messages = build_openai_messages(input_data, file_mode="url", image_mode="url", reasoning_state_key=REASONING_STATE_KEY)
@@ -255,7 +259,9 @@ def _build_params(input_data, model: str, stream: bool) -> Dict[str, Any]:
         "model": model,
         "messages": messages,
         "stream": stream,
-        "max_tokens": 64000,
+        # The caller's max_tokens capped at the model's maximum output, or
+        # that maximum.
+        "max_tokens": output_token_limit(input_data, MAX_OUTPUT_TOKENS),
     }
 
     if stream:

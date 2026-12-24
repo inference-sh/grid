@@ -38,6 +38,7 @@ from inferencesh.models.llm import (
     LLMUsage,
     build_tools as _sdk_build_tools,
     image_to_base64_data_uri,
+    output_token_limit,
 )
 
 XAI_BASE_URL = "https://api.x.ai/v1"
@@ -314,15 +315,14 @@ def build_request_body(
     instructions, items = build_input(input_data)
     tools = build_tools(input_data.tools) if input_data.tools else None
 
-    # max_tokens capped at the model limit.
-    requested = input_data.max_tokens or max_output_tokens
+    # The caller's max_tokens capped at the model limit, or the limit.
 
     body: Dict[str, Any] = {
         "model": model,
         "input": items,
         "stream": True,
         "store": False,
-        "max_output_tokens": max(1, min(int(requested), max_output_tokens)),
+        "max_output_tokens": output_token_limit(input_data, max_output_tokens),
     }
     # temperature / top_p are rejected by reasoning models, so they are never sent.
 
