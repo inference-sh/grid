@@ -1,4 +1,4 @@
-from typing import AsyncGenerator, Union
+from typing import AsyncGenerator, Optional, Union
 from pydantic import Field
 
 from inferencesh.models.llm import LLMDelta, LLMInput
@@ -10,10 +10,8 @@ DEFAULT_MODEL = "z-ai/glm-5.2"
 class AppInput(LLMInput):
     """OpenRouter input model for GLM 5.2."""
     context_size: int = Field(default=1048576, description="The context size for the model.")
-    temperature: float = Field(default=0.7, ge=0.0, le=2.0)
-    top_p: float = Field(default=0.9, ge=0.0, le=1.0)
-    top_k: int = Field(default=-1, ge=-1, description="Top-k sampling. -1 to disable.")
-    min_p: float = Field(default=0.0, ge=0.0, le=1.0, description="Min-p sampling threshold.")
+    # Unset sampling is Z.ai's model default, which OpenRouter applies (temperature 1, top_p 0.95).
+    temperature: Optional[float] = Field(default=None, ge=0.0, le=2.0, description="Sampling temperature. Unset: the model's default.")
 
 
 class AppOutput(OpenRouterOutput):

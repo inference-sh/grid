@@ -2,6 +2,12 @@
 
 Uses direct HTTP + SSE parsing so we get all OpenRouter-specific fields
 (provider, cost, cost_details, reasoning_tokens) that the OpenAI SDK strips.
+
+Sampling and max_tokens go only when the caller set them, or when the app
+declares a default for its model (sampling_defaults, e.g. a model card's
+recommended sampling). Otherwise nothing is sent: OpenRouter applies the
+model author's default parameters, and each provider its own output limit
+(a max_tokens above a provider's limit would also route around it).
 """
 
 import asyncio
@@ -15,7 +21,18 @@ import httpx
 from pydantic import BaseModel, ConfigDict, Field
 
 from inferencesh import BaseApp, File, OutputMeta
-from inferencesh.models.llm import LLMDelta, LLMOutput, LLMUsage, build_openai_messages, build_tools, merge_reasoning_details, openai_response_format, openai_tool_choice
+from inferencesh.models.llm import (
+    LLMDelta,
+    LLMOutput,
+    LLMUsage,
+    build_openai_messages,
+    build_tools,
+    merge_reasoning_details,
+    openai_response_format,
+    openai_tool_choice,
+    output_token_limit,
+    sampling_params,
+)
 from inferencesh.openai import OpenAIChatMixin
 from inferencesh.models.output_meta import RawMeta
 
@@ -180,21 +197,13 @@ def _qwen_nothink_hook(body: Dict[str, Any], input_data) -> Dict[str, Any]:
     reasoning is disabled. OpenRouter's effort param isn't reliably mapped
     for Qwen — the model-level /no_think tag is authoritative.
 
-    Also adjusts sampling defaults for non-thinking mode per Qwen model card:
-      thinking:     temp=0.6, top_p=0.95, top_k=20, min_p=0
-      non-thinking: temp=0.7, top_p=0.8,  top_k=20, min_p=0
+    The per-mode sampling the Qwen model card recommends is the app's
+    sampling_defaults (see qwen3-32b), not adjusted here.
     """
     reasoning_effort = getattr(input_data, "reasoning_effort", None)
     if reasoning_effort != "none":
         return body
 
-    # Non-thinking mode: adjust sampling to Qwen-recommended values.
-    # Only override if the user hasn't explicitly set a non-default value
-    # (i.e. they're still on the thinking-mode defaults we set).
-    if body.get("temperature") == 0.6:
-        body["temperature"] = 0.7
-    if body.get("top_p") == 0.95:
-        body["top_p"] = 0.8
     messages = body.get("messages", [])
     # Find last user message and append /no_think
     for msg in reversed(messages):
@@ -491,8 +500,13 @@ def _build_request_body(
     input_data,
     model: str,
     provider_routing: Optional[Dict[str, Any]] = None,
+    sampling_defaults: Optional[Dict[str, Any]] = None,
 ) -> Dict[str, Any]:
-    """Build the JSON body for an OpenRouter chat completion request."""
+    """Build the JSON body for an OpenRouter chat completion request.
+
+    sampling_defaults: what the app declares for its model, sent where the
+    caller set nothing.
+    """
     messages = build_openai_messages(input_data, file_mode="url", image_mode="url", reasoning_state_key=REASONING_STATE_KEY)
     tools = build_tools(input_data.tools) if input_data.tools else None
 
@@ -502,30 +516,22 @@ def _build_request_body(
         "stream": True,
         "stream_options": {"include_usage": True},
         "stop": ["<end_of_turn>", "<eos>", "<|im_end|>"],
-        "max_tokens": getattr(input_data, "max_tokens", 32768),
     }
+    # The caller's limit, or none: each provider applies its own maximum.
+    max_tokens = output_token_limit(input_data, None)
+    if max_tokens is not None:
+        body["max_tokens"] = max_tokens
 
-    # Sampling parameters — always send explicitly so we don't inherit
-    # provider-specific defaults (which vary across OpenRouter providers).
-    if input_data.temperature is not None:
-        body["temperature"] = input_data.temperature
-    if input_data.top_p is not None:
-        body["top_p"] = input_data.top_p
-    if input_data.top_k is not None and input_data.top_k >= 0:
-        body["top_k"] = input_data.top_k
-    if input_data.min_p is not None and input_data.min_p > 0:
-        body["min_p"] = input_data.min_p
-    if input_data.frequency_penalty is not None:
-        body["frequency_penalty"] = input_data.frequency_penalty
-    if input_data.presence_penalty is not None:
-        body["presence_penalty"] = input_data.presence_penalty
-    if input_data.repetition_penalty is not None:
-        body["repetition_penalty"] = input_data.repetition_penalty
-    if input_data.seed is not None:
-        body["seed"] = input_data.seed
+    # What the caller set, over the app's declared model defaults; the rest
+    # is left to OpenRouter (the model author's default parameters). top_k
+    # -1 means "disabled", so it is not sent.
+    sampling = sampling_params(input_data, sampling_defaults)
+    if sampling.get("top_k", 0) < 0:
+        del sampling["top_k"]
     # Stop: merge user-provided stop sequences with built-in ones
-    if input_data.stop:
-        body["stop"] = list(set(body.get("stop", []) + input_data.stop))
+    if "stop" in sampling:
+        sampling["stop"] = list(set(body["stop"] + sampling["stop"]))
+    body.update(sampling)
 
     if tools:
         body["tools"] = tools
@@ -564,6 +570,7 @@ def _build_request_body(
 
 async def stream_completion(
     api_key: str, input_data, model: str, *, with_deltas: bool = False,
+    sampling_defaults: Optional[Dict[str, Any]] = None,
 ) -> AsyncGenerator[Any, None]:
     """Stream a completion from OpenRouter via raw httpx SSE.
 
@@ -603,7 +610,7 @@ async def stream_completion(
                 if order:
                     retry_routing["order"] = order
 
-            body = _build_request_body(input_data, model, provider_routing=retry_routing)
+            body = _build_request_body(input_data, model, provider_routing=retry_routing, sampling_defaults=sampling_defaults)
             sampling = {k: body[k] for k in ("temperature", "top_p", "top_k", "min_p") if k in body}
             print(f"Calling OpenRouter model={model} attempt={attempt} sampling={sampling} provider={body.get('provider', {})}")
 
@@ -723,9 +730,12 @@ class OpenRouterChatApp(OpenAIChatMixin, BaseApp):
 
     async def _stream(
         self, input_data, output_type: Type[OpenRouterOutput], model: str,
+        sampling_defaults: Optional[Dict[str, Any]] = None,
     ) -> AsyncGenerator[Union[LLMDelta, OpenRouterOutput], None]:
         last_output = None
-        async for output, delta in stream_completion(os.environ["OPENROUTER_API_KEY"], input_data, model, with_deltas=True):
+        async for output, delta in stream_completion(
+            os.environ["OPENROUTER_API_KEY"], input_data, model, with_deltas=True, sampling_defaults=sampling_defaults,
+        ):
             if delta:
                 yield LLMDelta(**delta)
             last_output = output

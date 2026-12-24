@@ -185,7 +185,7 @@ with open(os.path.join(out_dir, "__init__.py"), "w") as f:
 
 # requirements.txt
 with open(os.path.join(out_dir, "requirements.txt"), "w") as f:
-    f.write("pydantic >= 2.0.0\n\n\ninferencesh >= 0.7.36\nhttpx >= 0.27.0, < 1.0\n")
+    f.write("pydantic >= 2.0.0\n\n\ninferencesh >= 0.59.0\nhttpx >= 0.27.0, < 1.0\n")
 
 # Symlink openrouter.py (remove belt's default if exists)
 symlink_path = os.path.join(out_dir, "openrouter.py")

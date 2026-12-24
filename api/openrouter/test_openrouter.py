@@ -162,3 +162,54 @@ class TestContextLength:
         outs = asyncio.run(go())
         assert sent == [{"only": ["deepinfra"]}, {"only": ["deepinfra"]}]
         assert outs[-1]["response"] == "ok"
+
+
+def _app(app_dir):
+    """An app's inference module, with its openrouter.py the one under test."""
+    import importlib
+    import types
+    name = app_dir.replace("-", "_")
+    pkg = types.ModuleType(name)
+    pkg.__path__ = [str(Path(__file__).with_name(app_dir))]
+    sys.modules[name] = pkg
+    sys.modules[f"{name}.openrouter"] = openrouter
+    return importlib.import_module(f"{name}.inference")
+
+
+class TestSamplingAndLength:
+    """Only what the caller set, plus the app's declared model defaults;
+    OpenRouter applies the model author's defaults to the rest."""
+
+    @staticmethod
+    def _body(sampling_defaults=None, **kw):
+        return openrouter._build_request_body(_input(**kw), "qwen/qwen3-32b", provider_routing=HEALTH, sampling_defaults=sampling_defaults)
+
+    def test_unset_is_not_sent(self):
+        body = self._body()
+        for name in ("temperature", "top_p", "top_k", "min_p", "max_tokens"):
+            assert name not in body
+
+    def test_set_is_sent(self):
+        body = self._body(temperature=0.3, max_tokens=2048, stop=["END"])
+        assert body["temperature"] == 0.3 and body["max_tokens"] == 2048
+        assert "END" in body["stop"] and "<|im_end|>" in body["stop"]
+
+    def test_declared_default_is_sent_and_the_caller_wins(self):
+        body = self._body({"temperature": 0.6, "top_k": 20}, temperature=0.1)
+        assert body["temperature"] == 0.1 and body["top_k"] == 20
+
+    def test_qwen_modes(self):
+        app = _app("qwen3-32b")
+        thinking = self._body(app.sampling_defaults(app.AppInput(text="hi", reasoning_effort="low")), reasoning_effort="low")
+        assert (thinking["temperature"], thinking["top_p"], thinking["top_k"]) == (0.6, 0.95, 20)
+        plain = app.AppInput(text="hi")
+        body = openrouter._build_request_body(plain, "qwen/qwen3-32b", provider_routing=HEALTH, sampling_defaults=app.sampling_defaults(plain))
+        assert (body["temperature"], body["top_p"], body["top_k"]) == (0.7, 0.8, 20)
+        assert "/no_think" in body["messages"][-1]["content"]
+
+    def test_schema_declares_no_sampling_defaults(self):
+        for app_dir in ("qwen3-32b", "kimi-k2", "kimi-k25", "kimi-k26", "kimi-k2-thinking", "glm-5-2",
+                        "gemini-3-flash-preview", "gemini-3-1-pro-preview", "open-router"):
+            props = _app(app_dir).AppInput.model_json_schema()["properties"]
+            for name in ("temperature", "top_p", "top_k", "min_p", "max_tokens"):
+                assert props[name].get("default") is None, (app_dir, name)

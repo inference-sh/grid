@@ -52,49 +52,49 @@ openrouter/
 └── ...
 ```
 
-## Sampling parameters
+## Sampling parameters and max_tokens
 
-**Always send explicit sampling params.** OpenRouter is a passthrough router — if you omit
-`temperature`, `top_p`, `top_k`, or `min_p`, the routed provider fills in its own default.
-Different providers (e.g. AtlasCloud vs Alibaba for Qwen) default differently, which silently
-breaks reproducibility. The shared `openrouter.py` helper now forwards all sampling params from
-the app's `AppInput` to the API.
+A request carries only what the caller set, plus the defaults an app declares
+for its model. Nothing generic is filled in: `LLMInput` has no default for
+`temperature`, `top_p` or `max_tokens`, and an unset field is not sent.
 
-### Where to get the right values
+- **Unset and not declared:** OpenRouter applies the model author's
+  `default_parameters` (see `https://openrouter.ai/api/v1/models`), and the
+  routed provider its own defaults and output limit.
+- **Declared:** where the vendor documents a recommendation that OpenRouter
+  does not apply (its `default_parameters` are empty for the model), the app
+  passes it as `sampling_defaults`. The caller's values win field by field.
+- **max_tokens:** the caller's, or none. A limit above a provider's would also
+  route around that provider.
 
-1. **Model vendor's card** — authoritative. The vendor tuned the model with these values.
-2. **Paper / upstream repo** — for reproductions.
-3. **Generic fallbacks** (temp 0.7, top_p 0.9) — only when nothing model-specific exists.
-
-### Per-model recommendations
-
-Override defaults in each app's `AppInput` class. The shared helper forwards them.
-
-| Model | temperature | top_p | top_k | min_p | Source |
-|-------|------------|-------|-------|-------|--------|
-| **Qwen3 (thinking)** | 0.6 | 0.95 | 20 | 0 | [HF model card](https://huggingface.co/Qwen/Qwen3-8B) |
-| **Qwen3 (non-thinking)** | 0.7 | 0.8 | 20 | 0 | [HF model card](https://huggingface.co/Qwen/Qwen3-8B) |
-| **DeepSeek V3** | 0.0–0.7 | 0.95 | — | — | [DeepSeek docs](https://api-docs.deepseek.com) |
-| **Claude** | 1.0 | — | — | — | Anthropic default; top_k/min_p not applicable |
-| **Gemini** | 1.0 | 0.95 | 40 | — | Google AI Studio defaults |
-| **Kimi K2** | 0.6 | 0.95 | — | — | Moonshot docs |
-
-Qwen3 apps auto-switch between thinking/non-thinking defaults via the `_qwen_nothink_hook`
-in `openrouter.py`. For other models, add hooks in `_MODEL_HOOKS` as needed.
-
-### Adding sampling fields to a new app
+Declared defaults are not schema defaults: a schema default is sent as if the
+caller set it, and the agent form saves it into the agent. Declare them as a
+constant and pass them to `_stream`:
 
 ```python
+# Moonshot recommended (https://huggingface.co/moonshotai/Kimi-K2-Thinking).
+SAMPLING_DEFAULTS = {"temperature": 1.0}
+
 class AppInput(LLMInput):
-    # Override LLMInput defaults with vendor-recommended values
-    temperature: float = Field(default=0.6, ge=0.0, le=2.0)
-    top_p: float = Field(default=0.95, ge=0.0, le=1.0)
-    top_k: int = Field(default=20, ge=-1, description="Top-k sampling. -1 to disable.")
-    min_p: float = Field(default=0.0, ge=0.0, le=1.0, description="Min-p sampling threshold.")
+    temperature: Optional[float] = Field(default=None, ge=0.0, le=2.0, description="Sampling temperature. Unset: 1.0, Moonshot's recommendation.")
+
+class App(OpenRouterChatApp):
+    async def run(self, input_data: AppInput):
+        async for out in self._stream(input_data, AppOutput, DEFAULT_MODEL, sampling_defaults=SAMPLING_DEFAULTS):
+            yield out
 ```
 
-The shared helper reads these via `getattr` — if a field isn't defined, it falls back to
-`BaseLLMInput` defaults (temp=0.7, top_p=0.95) or skips the param (top_k, min_p).
+Mode-dependent recommendations (Qwen3 thinking / non-thinking, Kimi K2.5 and
+K2.6 thinking / instant) pick the dict from `input_data.reasoning_effort`; see
+qwen3-32b and kimi-k25.
+
+| Model | Declared | Source |
+|-------|----------|--------|
+| Qwen3 32B | thinking 0.6 / 0.95 / top_k 20 / min_p 0; non-thinking 0.7 / 0.8 / 20 / 0 | [HF model card](https://huggingface.co/Qwen/Qwen3-32B) |
+| Kimi K2 0905 | temperature 0.6 | [HF model card](https://huggingface.co/moonshotai/Kimi-K2-Instruct-0905) |
+| Kimi K2 Thinking | temperature 1.0 | [HF model card](https://huggingface.co/moonshotai/Kimi-K2-Thinking) |
+| Kimi K2.5, K2.6 | thinking 1.0, instant 0.6; top_p 0.95 | [K2.5](https://huggingface.co/moonshotai/Kimi-K2.5), [K2.6](https://huggingface.co/moonshotai/Kimi-K2.6) model cards |
+| Gemini, GLM, DeepSeek, others | none: OpenRouter applies the author's defaults | OpenRouter models API |
 
 ## See also
 
