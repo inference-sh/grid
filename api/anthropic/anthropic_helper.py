@@ -26,6 +26,7 @@ from inferencesh.models.llm import (
     LLMInput,
     ContextMessageRole,
     ReasoningEffortEnum,
+    output_token_limit,
 )
 
 logger = logging.getLogger(__name__)
@@ -683,13 +684,12 @@ def build_params(
     tool_choice = anthropic_tool_choice(input_data.tool_choice, model=model)
     output_format = anthropic_output_format(input_data.response_format)
 
-    # The caller's max_tokens (LLMInput defaults it to 64000), capped at the
-    # model's limit; thinking shares the budget.
-    requested = getattr(input_data, "max_tokens", None) or max_tokens
+    # The caller's max_tokens capped at the model's limit (max_tokens here),
+    # or that limit when the caller sets none; thinking shares the budget.
     params: Dict[str, Any] = {
         "model": model,
         "messages": messages,
-        "max_tokens": max(1, min(int(requested), max_tokens)),
+        "max_tokens": output_token_limit(input_data, max_tokens),
         "stream": True,
     }
 

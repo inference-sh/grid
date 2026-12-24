@@ -60,11 +60,10 @@ class TestReasoning:
 
 class TestRequest:
     def test_max_output_tokens_capped(self):
-        assert body()["max_output_tokens"] == 1000                  # platform default 64000, capped at the model limit
+        assert "max_output_tokens" not in body()                    # unset: the model budgets itself
+        assert body(max_tokens=5000)["max_output_tokens"] == 1000   # capped at the model limit
         assert body(max_tokens=500)["max_output_tokens"] == 500
         assert body(max_tokens=1)["max_output_tokens"] == 16        # API minimum
-        inp = LLMInput(text="hi"); inp.max_tokens = None
-        assert "max_output_tokens" not in meta_llm.build_request_body(inp, "m", max_output_tokens=1000, efforts=WONDER)
 
     def test_store_off(self):
         assert body()["store"] is False and body()["stream"] is True

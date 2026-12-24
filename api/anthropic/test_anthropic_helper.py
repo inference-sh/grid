@@ -204,7 +204,7 @@ class TestThinkingShapeByModel:
 
 class TestMaxTokens:
     def test_callers_value_capped_at_the_model_limit(self):
-        assert h.build_params(LLMInput(text="hi"), "claude-opus-5-5", 128000)["max_tokens"] == 64000  # LLMInput default
+        assert h.build_params(LLMInput(text="hi"), "claude-opus-5-5", 128000)["max_tokens"] == 128000  # unset: the model's limit
         assert h.build_params(LLMInput(text="hi", max_tokens=100000), "claude-opus-5-5", 128000)["max_tokens"] == 100000
         assert h.build_params(LLMInput(text="hi", max_tokens=500000), "claude-opus-5-5", 128000)["max_tokens"] == 128000
         assert h.build_params(LLMInput(text="hi", max_tokens=100000), "claude-haiku-4-5", 16000)["max_tokens"] == 16000
