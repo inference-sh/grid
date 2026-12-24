@@ -11,6 +11,11 @@ OpenAI-compatible /v1/chat/completions. Differences from OpenAI handled here:
   empty token when it gets reasoning_content (4/4 runs; fine without).
 - `reasoning_effort` takes low / medium / high, the same set as LLMInput. The
   platform default "none" sends nothing, so the model runs at its own default.
+- Sampling goes only when the caller set it (sampling_params): Melious then
+  applies the model's own defaults. max_tokens is the caller's, capped at the
+  model's maximum output where the app declares one (max_output_tokens), and
+  that maximum when the caller sets none; an app that declares none sends no
+  limit and Melious applies its own.
 - Usage arrives on a final chunk with empty choices; cached and reasoning
   tokens are in prompt_tokens_details / completion_tokens_details.
 - qwen3.6-27b's thinking is hidden upstream: reasoning_content stays null,
@@ -52,6 +57,8 @@ from inferencesh.models.llm import (
     build_tools,
     openai_response_format,
     openai_tool_choice,
+    output_token_limit,
+    sampling_params,
 )
 
 MELIOUS_BASE_URL = "https://api.melious.ai/v1"
@@ -107,7 +114,14 @@ def _effort(input_data) -> Optional[str]:
     return effort if effort and effort != "none" else None
 
 
-def build_request_body(input_data, model: str, *, vision: bool, replays_reasoning: bool = False) -> Dict[str, Any]:
+def build_request_body(
+    input_data,
+    model: str,
+    *,
+    vision: bool,
+    replays_reasoning: bool = False,
+    max_output_tokens: Optional[int] = None,
+) -> Dict[str, Any]:
     if _has_files(input_data):
         raise ValueError("File input is not supported by the Melious apps. Paste the text into the message instead.")
     if _has_images(input_data) and not vision:
@@ -124,25 +138,20 @@ def build_request_body(input_data, model: str, *, vision: bool, replays_reasonin
         "messages": messages,
         "stream": True,
         "stream_options": {"include_usage": True},
-        "max_tokens": input_data.max_tokens,
     }
+    max_tokens = output_token_limit(input_data, max_output_tokens)
+    if max_tokens is not None:
+        body["max_tokens"] = max_tokens
 
-    if input_data.temperature is not None:
-        body["temperature"] = input_data.temperature
-    if input_data.top_p is not None:
-        body["top_p"] = input_data.top_p
-    if input_data.top_k is not None and input_data.top_k >= 0:
-        body["top_k"] = input_data.top_k
-    if input_data.min_p is not None and input_data.min_p > 0:
-        body["min_p"] = input_data.min_p
-    if input_data.frequency_penalty is not None:
-        body["frequency_penalty"] = input_data.frequency_penalty
-    if input_data.presence_penalty is not None:
-        body["presence_penalty"] = input_data.presence_penalty
-    if input_data.seed is not None:
-        body["seed"] = input_data.seed
-    if input_data.stop:
-        body["stop"] = input_data.stop
+    # What the caller set, and nothing else: Melious applies the model's own
+    # defaults to the rest. top_k -1 means "disabled", so it is not sent.
+    sampling = sampling_params(
+        input_data,
+        fields=("temperature", "top_p", "top_k", "min_p", "frequency_penalty", "presence_penalty", "seed", "stop"),
+    )
+    if sampling.get("top_k", 0) < 0:
+        del sampling["top_k"]
+    body.update(sampling)
 
     tools = build_tools(input_data.tools) if input_data.tools else None
     if tools:
@@ -407,9 +416,14 @@ async def stream_completion(
     *,
     vision: bool = False,
     replays_reasoning: bool = False,
+    max_output_tokens: Optional[int] = None,
     with_deltas: bool = False,
 ) -> AsyncGenerator[Any, None]:
     """Stream a Melious chat completion.
+
+    max_output_tokens is the model's maximum output, as the app declares it:
+    the caller's max_tokens is capped at it, and it is sent when the caller
+    sets none. None sends no limit unless the caller sets one.
 
     with_deltas=False: yields accumulated output dicts (last one carries usage + output_meta).
     with_deltas=True:  yields (output_dict, delta_dict | None) tuples; delta_dict has
@@ -420,7 +434,9 @@ async def stream_completion(
     MAX_ATTEMPTS. Once output has been emitted a failure is raised: resending
     would duplicate what the caller already has.
     """
-    body = build_request_body(input_data, model, vision=vision, replays_reasoning=replays_reasoning)
+    body = build_request_body(
+        input_data, model, vision=vision, replays_reasoning=replays_reasoning, max_output_tokens=max_output_tokens,
+    )
     headers = {
         "Authorization": f"Bearer {get_api_key()}",
         "Content-Type": "application/json",
@@ -433,7 +449,7 @@ async def stream_completion(
             print(
                 f"Calling Melious model={model} attempt={attempt} messages={len(body['messages'])}"
                 f" tools={len(body.get('tools') or [])} reasoning_effort={body.get('reasoning_effort')}"
-                f" max_tokens={body['max_tokens']}"
+                f" max_tokens={body.get('max_tokens')}"
             )
             state = _create_initial_state()
             chunks = keepalives = 0

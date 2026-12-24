@@ -98,3 +98,32 @@ class TestJSONSchemaDowngrade:
             melious._handle_chunk({"error": err}, melious._create_initial_state())
         with pytest.raises(RuntimeError, match="rate_limited"):
             melious._handle_chunk({"error": {"code": "rate_limited", "message": "slow down"}}, melious._create_initial_state())
+
+
+class TestSamplingAndLength:
+    """Only what the caller set, plus the app's declared model maximum."""
+
+    @staticmethod
+    def _body(max_output_tokens=None, **kw):
+        from inferencesh.models.llm import LLMInput
+        return melious.build_request_body(LLMInput(text="hi", **kw), "deepseek-v4.1-flash", vision=False, max_output_tokens=max_output_tokens)
+
+    def test_unset_sampling_is_not_sent(self):
+        body = self._body()
+        for name in ("temperature", "top_p", "top_k", "min_p", "frequency_penalty", "presence_penalty", "seed", "stop"):
+            assert name not in body
+
+    def test_set_sampling_is_sent(self):
+        body = self._body(temperature=0.2, top_p=0.9, top_k=-1, min_p=0.0)
+        assert body["temperature"] == 0.2 and body["top_p"] == 0.9 and body["min_p"] == 0.0
+        assert "top_k" not in body  # -1 is "disabled"
+
+    def test_declared_model_max_is_sent_when_unset(self):
+        assert self._body(max_output_tokens=393216)["max_tokens"] == 393216
+
+    def test_callers_max_tokens_capped_at_the_model_max(self):
+        assert self._body(max_output_tokens=393216, max_tokens=1000)["max_tokens"] == 1000
+        assert self._body(max_output_tokens=393216, max_tokens=500000)["max_tokens"] == 393216
+
+    def test_no_declared_max_and_none_set_sends_no_limit(self):
+        assert "max_tokens" not in self._body()
