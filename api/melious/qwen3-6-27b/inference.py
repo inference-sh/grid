@@ -9,6 +9,7 @@ from .melious import stream_completion
 DEFAULT_MODEL = "qwen3.6-27b"
 VISION = True
 REPLAYS_REASONING = True
+MAX_OUTPUT_TOKENS = None  # no documented maximum output: no limit is sent unless the caller sets max_tokens
 
 
 class AppInput(LLMInput):
@@ -29,7 +30,7 @@ class App(OpenAIChatMixin, BaseApp):
     async def run(self, input_data: AppInput) -> AsyncGenerator[Union[LLMDelta, AppOutput], None]:
         last_output = None
 
-        async for output, delta in stream_completion(input_data, DEFAULT_MODEL, vision=VISION, replays_reasoning=REPLAYS_REASONING, with_deltas=True):
+        async for output, delta in stream_completion(input_data, DEFAULT_MODEL, vision=VISION, replays_reasoning=REPLAYS_REASONING, max_output_tokens=MAX_OUTPUT_TOKENS, with_deltas=True):
             if delta:
                 yield LLMDelta(**delta)
             last_output = output

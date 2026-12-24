@@ -9,6 +9,7 @@ from .melious import stream_completion
 DEFAULT_MODEL = "deepseek-v4-flash-0731"
 VISION = False
 REPLAYS_REASONING = True
+MAX_OUTPUT_TOKENS = 384000  # DeepSeek V4 Flash (0731) maximum output
 
 
 class AppInput(LLMInput):
@@ -29,7 +30,7 @@ class App(OpenAIChatMixin, BaseApp):
     async def run(self, input_data: AppInput) -> AsyncGenerator[Union[LLMDelta, AppOutput], None]:
         last_output = None
 
-        async for output, delta in stream_completion(input_data, DEFAULT_MODEL, vision=VISION, replays_reasoning=REPLAYS_REASONING, with_deltas=True):
+        async for output, delta in stream_completion(input_data, DEFAULT_MODEL, vision=VISION, replays_reasoning=REPLAYS_REASONING, max_output_tokens=MAX_OUTPUT_TOKENS, with_deltas=True):
             if delta:
                 yield LLMDelta(**delta)
             last_output = output
