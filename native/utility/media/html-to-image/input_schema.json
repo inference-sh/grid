@@ -1,9 +1,30 @@
 {
   "properties": {
     "html_content": {
-      "description": "The HTML string to render",
-      "title": "Html Content",
-      "type": "string"
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "The HTML string to render. Give this or url",
+      "title": "Html Content"
+    },
+    "url": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "The address of a page to open and render, http or https. Use it when the page loads files by relative address, which HTML given as a string cannot",
+      "title": "Url"
     },
     "width": {
       "default": 800,
@@ -50,7 +71,7 @@
     },
     "wait_until": {
       "default": "load",
-      "description": "When to capture: after the load event and web fonts, or after the network has also been idle for 500 ms (for pages that fetch content after load)",
+      "description": "When to capture: after the load event and web fonts, or after the network has also been idle for 500 ms, waiting at most 10 seconds (for pages that fetch content after load)",
       "enum": [
         "load",
         "networkidle"
@@ -59,9 +80,6 @@
       "type": "string"
     }
   },
-  "required": [
-    "html_content"
-  ],
   "title": "AppInput",
   "type": "object"
 }
