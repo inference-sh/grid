@@ -30,6 +30,8 @@ from inferencesh.models.llm import (
     LLMInput,
     ContextMessageRole,
     ReasoningEffortEnum,
+    output_token_limit,
+    sampling_params,
 )
 
 logger = logging.getLogger(__name__)
@@ -512,19 +514,18 @@ async def stream_completion(
     system_prompt, contents = convert_messages_to_gemini(input_data, model)
     tools = convert_tools_to_gemini(input_data.tools) if input_data.tools else None
 
+    # max_tokens is the model's maximum output: the caller's max_tokens is
+    # capped at it, and it is sent when the caller sets none.
     config_kwargs: Dict[str, Any] = {
-        "max_output_tokens": max_tokens,
+        "max_output_tokens": output_token_limit(input_data, max_tokens),
     }
 
-    temperature = getattr(input_data, "temperature", None)
-    if temperature is not None:
-        config_kwargs["temperature"] = temperature
-    top_p = getattr(input_data, "top_p", None)
-    if top_p is not None:
-        config_kwargs["top_p"] = top_p
-    top_k = getattr(input_data, "top_k", None)
-    if top_k is not None and top_k >= 0:
-        config_kwargs["top_k"] = top_k
+    # What the caller set, and nothing else: Gemini applies the model's own
+    # defaults to the rest. top_k -1 means "disabled".
+    sampling = sampling_params(input_data, fields=("temperature", "top_p", "top_k"))
+    if sampling.get("top_k", 0) < 0:
+        del sampling["top_k"]
+    config_kwargs.update(sampling)
 
     if system_prompt:
         config_kwargs["system_instruction"] = system_prompt

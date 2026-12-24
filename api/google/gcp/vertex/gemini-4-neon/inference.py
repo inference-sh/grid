@@ -37,9 +37,9 @@ class AppInput(LLMInput):
     model_config = ConfigDict(json_schema_extra=JSON_WITH_TOOLS_REFUSED)
 
     context_size: int = Field(default=1048576, description="The context size for the model.")
-    temperature: float = Field(default=1.0, ge=0.0, le=2.0)
-    top_k: int = Field(default=40, ge=-1, description="Top-k sampling. -1 to disable.")
-    top_p: float = Field(default=0.95, ge=0.0, le=1.0)
+    # Unset sampling is the model's default, which Vertex applies.
+    temperature: Optional[float] = Field(default=None, ge=0.0, le=2.0, description="Sampling temperature. Unset: the model's default.")
+    top_k: Optional[int] = Field(default=None, ge=-1, description="Top-k sampling. -1 to disable. Unset: the model's default.")
 
 
 class OpenAIInput(ChatCompletionInput):
