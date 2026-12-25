@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need lightweight video generation from a text prompt or an image.",
+  "the job needs an optional last frame, negative prompt, or audio support."
+ ],
+ "choose_other": [
+  "Pick `veo-3-1` when you need frame interpolation, reference images, video input, or the num_videos and person_generation controls.",
+  "Pick `veo-3-1-fast` when you want text or image video generation with optional audio plus reference images or video input.",
+  "Pick `gemini-omni-1-2-flash` when you need 3 to 15 second videos at resolutions from 360p to 4K, using up to 6 reference images."
+ ],
+ "dropped": [
+  "the input is a prompt or image and you want the veo 3.1 lite inputs only."
+ ],
+ "facts_hash": "e2d1a06a49f1",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 21240,
+  "discount": 0,
+  "charged": 21240
+ }
+}

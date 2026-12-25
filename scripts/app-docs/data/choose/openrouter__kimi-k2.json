@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 262K context window with text, image, and file input.",
+  "you want tool use and vision through the OpenRouter route.",
+  "you want reasoning effort set to low, medium, or high."
+ ],
+ "choose_other": [
+  "Pick `grok-build-0-1` when you need a 256K context window and a direct xAI API route.",
+  "Pick `kimi-k2-thinking` when you want the Kimi family with text, image, and file input via OpenRouter.",
+  "Pick `qwen3-6-27b` when you need a 27B parameter model with a 262K context window via direct melious API."
+ ],
+ "dropped": [],
+ "facts_hash": "2ca3984ea7ec",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 19390,
+  "discount": 0,
+  "charged": 19390
+ }
+}

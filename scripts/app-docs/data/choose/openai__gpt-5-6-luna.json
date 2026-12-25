@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast tier model with a 1M context window and up to 128K output.",
+  "the input includes text, images, or files and you want low, medium, or high reasoning effort.",
+  "you need tool use and vision through the direct OpenAI API route."
+ ],
+ "choose_other": [
+  "Pick `deepseek-v4-1-flash` when you need a fast tier model with 552B parameters and a 1M context window via the direct melious API.",
+  "Pick `gemini-3-1-flash-lite` when you need a fast tier Google model with a 1M context window, routed through Vertex AI.",
+  "Pick `minimax-m3` when your input includes video in addition to text, image, and file, with a 1M context window via the MiniMax API."
+ ],
+ "dropped": [],
+ "facts_hash": "d13b56b542c8",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 22370,
+  "discount": 0,
+  "charged": 22370
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to replace characters in an existing video using reference images.",
+  "the job must keep the original motion, timing, camera, and scene intact.",
+  "the input is a video plus reference images and an instruction prompt."
+ ],
+ "choose_other": [
+  "Pick `p-video` when you need fast text-to-video or image-to-video with audio support in 720p or 1080p, rather than replacing characters in an existing video.",
+  "Pick `p-video-2` when you need text-to-video or image-to-video up to 1080p and 20s, with last-frame control and 24 or 48 fps output."
+ ],
+ "dropped": [
+  "Pick `p-video-2-pro` when you need 5-15s text-to-video or first/last-frame image-to-video with generated audio, ranging from 480p to 4k in cost, speed, or quality mode."
+ ],
+ "facts_hash": "8bf1bc3d7f6a",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 23070,
+  "discount": 0,
+  "charged": 23070
+ }
+}

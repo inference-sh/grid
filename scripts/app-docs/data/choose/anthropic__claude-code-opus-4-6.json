@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need Claude Opus 4.6 running through Claude Code with BYOK.",
+  "the input includes text, images, or files and you want tool use.",
+  "you want reasoning effort set to low, medium, or high."
+ ],
+ "choose_other": [
+  "Pick `claude-code-opus-4-5` when you want the Claude Opus 4.5 version through Claude Code.",
+  "Pick `claude-code-opus-4-7` when you want the Claude Opus 4.7 version through Claude Code.",
+  "Pick `claude-opus-4-6` when you want Claude Opus 4.6 via the direct Anthropic API instead of Claude Code."
+ ],
+ "dropped": [],
+ "facts_hash": "92ee036a29e6",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 23220,
+  "discount": 0,
+  "charged": 23220
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need multi-step web research with source-backed citations",
+  "the job needs configurable effort levels via research_effort",
+  "the input is a single research query to investigate"
+ ],
+ "choose_other": [
+  "Pick `you-finance-research` when the job needs agentic financial research covering filings, macro data, and institutional-grade sources.",
+  "Pick `you-contents` when you already have specific urls and need clean markdown or html, batched up to 10 pages per request.",
+  "Pick `you-search` when you need web-scale knowledge with contextual snippets and fine-grained filters like domains and recency."
+ ],
+ "dropped": [],
+ "facts_hash": "01588c9ae37d",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 17210,
+  "discount": 0,
+  "charged": 17210
+ }
+}

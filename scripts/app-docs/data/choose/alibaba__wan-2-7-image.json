@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need fast image generation with up to 2K resolution.",
+  "the job involves text-to-image, image editing, or multi-reference image generation.",
+  "the input includes reference images or sequential generation options."
+ ],
+ "choose_other": [
+  "Pick `wan-2-7-image-pro` when you need professional image generation with up to 4K high-definition output.",
+  "Pick `qwen-image-2` when you need multimodal generation and editing with enhanced text-rendering and realistic textures.",
+  "Pick `qwen-image-2-pro` when you need fine-grained realism, stronger semantic adherence, and professional image generation and editing."
+ ],
+ "dropped": [],
+ "facts_hash": "6688de128f66",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 20280,
+  "discount": 0,
+  "charged": 20280
+ }
+}

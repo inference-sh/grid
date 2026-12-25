@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need fast image-to-video generation with text guidance.",
+  "the input is a still image you want animated into video.",
+  "you want to animate an image using prompt, ratio, duration, and seed inputs."
+ ],
+ "choose_other": [
+  "Pick `gen-4-5` when you need high-quality video from text or image with a 2-10 second duration.",
+  "Pick `aleph-2` when your input is an existing video that needs transformation, with up to 5 reference keyframes.",
+  "Pick `runway-act-two` when you want to transfer a reference performance video onto a character image or video."
+ ],
+ "dropped": [],
+ "facts_hash": "1e6bbd366715",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 19790,
+  "discount": 0,
+  "charged": 19790
+ }
+}

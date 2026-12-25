@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need native 4K output from a text or image prompt",
+  "you want multi-shot generation with flexible 3-15s duration",
+  "you need synchronized audio, element control, or motion control in one video"
+ ],
+ "choose_other": [
+  "Pick `kling-avatar` when you have a single face photo and want a digital human broadcast-style talking head video.",
+  "Pick `kling-lip-sync` when you already have a video and need mouth movements driven by text or audio for dubbing.",
+  "Pick `kling-video-o1` when you need video references for editing or style transfer, or a watermark option."
+ ],
+ "dropped": [],
+ "facts_hash": "58ddb80235f1",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 18960,
+  "discount": 0,
+  "charged": 18960
+ }
+}

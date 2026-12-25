@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text-to-image or image-to-image generation with custom LoRA weights from HuggingFace.",
+  "the job needs two LoRA inputs, lora and extra_lora, each with its own scale.",
+  "the input includes a megapixels setting and an output_format choice."
+ ],
+ "choose_other": [
+  "Pick `flux-dev` when you need multiple aspect ratios, speed optimizations, and an output_quality input without custom LoRA weights.",
+  "Pick `flux-2-klein-4b` when you want a lightweight 4B parameter model with a go_fast input and an output_megapixels setting.",
+  "Pick `flux-dev-lora` when you need FLUX.1 [dev] LoRA support with height and width inputs and a guidance_scale input."
+ ],
+ "dropped": [],
+ "facts_hash": "3545fb65b4f7",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 23260,
+  "discount": 0,
+  "charged": 23260
+ }
+}

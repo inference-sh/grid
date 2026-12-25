@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 1M context window with text, image, and file inputs.",
+  "you want low, medium, or high reasoning effort with tool use and vision.",
+  "you plan to bring your own OpenAI Daybreak key through the BYOK route."
+ ],
+ "choose_other": [
+  "Pick `gpt-6-luna-daybreak` when you want the same GPT-6 Daybreak setup with the Luna title over the Sol variant.",
+  "Pick `gpt-6-1-sol-daybreak` when you want the GPT-6.1 Sol Daybreak version reached through its Daybreak API key route.",
+  "Pick `gpt-6-2-sol` when you want a direct OpenAI API route with a 128K max output and the same 1M context window."
+ ],
+ "dropped": [],
+ "facts_hash": "aacdd2a5ae7a",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 24930,
+  "discount": 0,
+  "charged": 24930
+ }
+}

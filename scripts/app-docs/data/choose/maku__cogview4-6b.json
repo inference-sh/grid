@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to generate images from text prompts at up to 2048x2048 resolution.",
+  "the job requires detailed visuals with control over guidance_scale, num_inference_steps, and seed.",
+  "the input is a text prompt, with optional negative_prompt for excluding unwanted elements."
+ ],
+ "choose_other": [
+  "Pick `bagel` when you want image generation combined with advanced image editing using simple language.",
+  "Pick `birefnet` when your job is removing backgrounds from an existing image and you need a mask or a filled background.",
+  "Pick `bytedance-uso` when you need to combine a content image with a style image while preserving identity and consistency."
+ ],
+ "dropped": [],
+ "facts_hash": "78d10d13e442",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 18660,
+  "discount": 0,
+  "charged": 18660
+ }
+}

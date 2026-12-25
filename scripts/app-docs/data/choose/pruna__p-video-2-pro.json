@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need text-to-video or first/last-frame image-to-video with generated audio",
+  "the input includes a last_frame_image and you want MiniMax H3 output"
+ ],
+ "choose_other": [
+  "Pick `p-video` when you need fast text-to-video or image-to-video in 720p or 1080p with audio support.",
+  "Pick `p-video-2` when you need up to 20s at 1080p, audio conditioning, or 24/48 fps output built on LTX-2.",
+  "Pick `p-video-2-pro-avatar` when you have one portrait and want a talking video from audio or a script."
+ ],
+ "dropped": [
+  "the job needs 5-15s clips at 480p to 4k in cost, speed or quality mode"
+ ],
+ "facts_hash": "93abc7dadd14",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 22110,
+  "discount": 0,
+  "charged": 22110
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need web search results with contextual snippets for grounding answers",
+  "the job calls for filtering by country, language, domains, or recent time windows",
+  "you want to tune results with livecrawl, boost_domains, or exclude_domains"
+ ],
+ "choose_other": [
+  "Pick `you-contents` when you already have specific URLs and need clean markdown or html from up to 10 pages per request.",
+  "Pick `you-finance-research` when the job is agentic financial research involving filings, macro data, and institutional-grade sources.",
+  "Pick `you-research` when you need multi-step web research with source-backed citations and configurable effort levels."
+ ],
+ "dropped": [],
+ "facts_hash": "d38583fb6c46",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 17910,
+  "discount": 0,
+  "charged": 17910
+ }
+}

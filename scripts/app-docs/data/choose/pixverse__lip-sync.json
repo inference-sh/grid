@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to sync speech to mouth movement in an existing video.",
+  "the input is a video plus either an audio file or text-to-speech text.",
+  "you want to pick a selectable voice using tts_speaker_id."
+ ],
+ "choose_other": [
+  "Pick `kling-lip-sync` when you want to replace dialogue or add speech to a silent video using sound_volume or original_audio_volume controls.",
+  "Pick `minimax-h3-max-lip-sync` when you need to animate a portrait image to speak an audio track at 480P to 2K resolution.",
+  "Pick `pixverse-avatar` when you want a talking avatar video generated from a portrait image with audio file or text-to-speech input at up to 1080p."
+ ],
+ "dropped": [],
+ "facts_hash": "c9979f6a4074",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 20900,
+  "discount": 0,
+  "charged": 20900
+ }
+}

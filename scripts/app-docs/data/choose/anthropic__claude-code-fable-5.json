@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need Claude Code routing with BYOK access",
+  "you want image or file input alongside text",
+  "the job calls for tool use with low, medium, or high reasoning effort"
+ ],
+ "choose_other": [
+  "Pick `claude-code-fable-5-1` when you want the newer Claude Fable 5.1 model on the same Claude Code BYOK route.",
+  "Pick `claude-code-haiku-4-5` when you want a fast-tier Claude model with the same Claude Code BYOK route.",
+  "Pick `claude-code-haiku-5-5` when you want the newer fast-tier Claude Haiku 5.5 on the same Claude Code BYOK route.",
+  "Pick `claude-fable-5` when you need the flagship tier with a 1M context window and 128K max output, reached through the direct API."
+ ],
+ "dropped": [],
+ "facts_hash": "e224d71eaf8d",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 25590,
+  "discount": 0,
+  "charged": 25590
+ }
+}

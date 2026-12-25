@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to swap the background of an image using a text prompt or reference image.",
+  "the job is replacing the background with AI-generated content rather than editing or removing objects.",
+  "the input includes a reference image or a prompt to guide the new background content."
+ ],
+ "choose_other": [
+  "Pick `bria-ads-generate` when you need multiple ads in various sizes built from templates and brand assets.",
+  "Pick `bria-edit` when you want to change an image using natural language instructions instead of replacing its background.",
+  "Pick `bria-erase` when you need to remove unwanted objects from an image using a mask."
+ ],
+ "dropped": [],
+ "facts_hash": "fdb4026a5f2d",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 16600,
+  "discount": 0,
+  "charged": 16600
+ }
+}

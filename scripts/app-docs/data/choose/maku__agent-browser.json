@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to navigate pages and interact with @e refs in a browser",
+  "the job involves taking screenshots or recording video with a cursor indicator",
+  "you must run JavaScript in a page or route traffic through a proxy"
+ ],
+ "choose_other": [
+  "Pick `bounce-repeat-videos` when you need a video segment to play forward and then backward in a looping effect.",
+  "Pick `caption-videos` when you already have a caption file, such as one from a speech-to-text service, to add to a video.",
+  "Pick `deepseek-ocr` when the input is documents, images, photos, handwriting, charts, or graphs that need text extracted."
+ ],
+ "dropped": [],
+ "facts_hash": "5867c09c2acf",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 17640,
+  "discount": 0,
+  "charged": 17640
+ }
+}

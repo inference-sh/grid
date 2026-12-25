@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text-to-image generation with multiple reference images combined into one composition",
+  "the input includes several reference images and you want them merged for a complex scene",
+  "the job calls for prompt, image, negative_prompt, aspect_ratio, and n inputs without a resolution setting"
+ ],
+ "choose_other": [
+  "Pick `kling-image-v2` when you need 2K resolution, multi-image reference, or restyle output that matches the input resolution.",
+  "Pick `kling-image-3o` when you need native 4K output, series-image generation, or element control in one model.",
+  "Pick `kling-image-o1` when you need omni image generation with element control at 1K or 2K resolution, including image-to-image."
+ ],
+ "dropped": [],
+ "facts_hash": "e183368445b5",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 19840,
+  "discount": 0,
+  "charged": 19840
+ }
+}

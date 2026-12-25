@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a video that keeps a subject's look from up to 9 reference images",
+  "the job requires stable subject and scene referencing across the clip",
+  "you want reference images to guide the output rather than a single starting frame"
+ ],
+ "choose_other": [
+  "Pick `happyhorse-1-0-i2v` when you have a single image and want it animated into a physically realistic video with smooth motion.",
+  "Pick `happyhorse-1-0-video-edit` when you already have a video and want to change it through natural language instructions while keeping its original motion."
+ ],
+ "dropped": [
+  "Pick `happyhorse-1-0-t2v` when you have only a text prompt and need a video generated with no reference images or starting frame."
+ ],
+ "facts_hash": "8e53209064c1",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 21130,
+  "discount": 0,
+  "charged": 21130
+ }
+}

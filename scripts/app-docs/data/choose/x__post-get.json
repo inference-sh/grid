@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to fetch a single X post by its ID.",
+  "the job is reading post text, author ID, creation date, and engagement metrics.",
+  "the input includes a tweet_id and optional author or media details."
+ ],
+ "choose_other": [
+  "Pick `x-post-analytics` when you need impressions and engagements for specific posts over a time period.",
+  "Pick `x-post-create` when you need to publish a new post, reply, or quote with text or media.",
+  "Pick `x-post-delete` when you need to remove a post authored by the authenticated account."
+ ],
+ "dropped": [],
+ "facts_hash": "4bcc624c6fdd",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 16630,
+  "discount": 0,
+  "charged": 16630
+ }
+}

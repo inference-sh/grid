@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to post a sequential thread of 2 to 25 tweets as a reply chain",
+  "the input is a list of tweets, each with text and optional media",
+  "you want each tweet posted in order without manually chaining replies"
+ ],
+ "choose_other": [
+  "Pick `x-post-analytics` when you need engagement metrics such as impressions and engagements for specific posts over a time period.",
+  "Pick `x-post-create` when you need to publish a single post, reply to a post, or quote a post.",
+  "Pick `x-post-delete` when you need to remove a post you authored, using its post ID."
+ ],
+ "dropped": [],
+ "facts_hash": "2bd66e3433a6",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 17640,
+  "discount": 0,
+  "charged": 17640
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need audio generated from any input using a unified framework.",
+  "the job involves a video_file or audio_prompt_file as input alongside a prompt.",
+  "you want to tune seconds_total, cfg_scale, steps, or sampler_type for generation."
+ ],
+ "choose_other": [
+  "Pick `higgs-audio` when you need speech generated from text with expressive audio quality.",
+  "Pick `audioseal` when you need to embed or detect an inaudible 16-bit watermark in audio.",
+  "Pick `chatterbox` when you need written text converted into spoken audio, including voice cloning from a voice_reference."
+ ],
+ "dropped": [],
+ "facts_hash": "278a333f3f5b",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 19410,
+  "discount": 0,
+  "charged": 19410
+ }
+}

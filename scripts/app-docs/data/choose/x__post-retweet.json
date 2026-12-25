@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to retweet an existing X post by its post ID.",
+  "the job is amplifying a post without writing new text or media.",
+  "the input is a single tweet_id and you want no duplicate retweet error."
+ ],
+ "choose_other": [
+  "Pick `x-post-analytics` when you need impressions and engagement metrics for posts over a time period.",
+  "Pick `x-post-create` when you need to write new text, reply, quote, or attach up to four images or one video or GIF.",
+  "Pick `x-post-delete` when you need to remove a post authored by the authenticated account."
+ ],
+ "dropped": [],
+ "facts_hash": "e986975c9f3c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 16780,
+  "discount": 0,
+  "charged": 16780
+ }
+}

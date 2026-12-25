@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to create a new post on X.com with text up to 280 characters.",
+  "the job includes attaching up to 4 images or 1 video or GIF to a post.",
+  "the input includes a reply_to_tweet_id or quote_tweet_id to respond to or quote another post."
+ ],
+ "choose_other": [
+  "Pick `x-post-analytics` when you need engagement metrics such as impressions and engagements for specific posts over a time period.",
+  "Pick `x-post-get` when you need to look up an existing post by ID and read its text, author ID, creation date, and engagement metrics."
+ ],
+ "dropped": [
+  "Pick `x-post-delete` when you need to remove a post from X.com using its post ID, but only if the authenticated account authored it."
+ ],
+ "facts_hash": "15b8fa93b401",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 19530,
+  "discount": 0,
+  "charged": 19530
+ }
+}

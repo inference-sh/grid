@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to expand an image canvas with AI-generated content that matches the original scene.",
+  "the input includes a canvas_size or aspect_ratio and you want new content filling the added area.",
+  "the job requires keeping the original image location and size while extending the surrounding scene."
+ ],
+ "choose_other": [
+  "Pick `bria-edit` when you want to change an image using a natural language text instruction rather than extend its canvas.",
+  "Pick `bria-erase` when you need to remove objects from an image using a mask-based inpainting approach.",
+  "Pick `bria-ads-generate` when you need multiple ads in various sizes created from templates and brand assets."
+ ],
+ "dropped": [],
+ "facts_hash": "94c77d26c9ef",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 17530,
+  "discount": 0,
+  "charged": 17530
+ }
+}

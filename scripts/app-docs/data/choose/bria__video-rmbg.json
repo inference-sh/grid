@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to remove the background from a video and optionally replace it with a solid color.",
+  "the job is to keep or replace a video's backdrop while preserving audio if needed.",
+  "the input is a video_url and you want a background_color applied to the result."
+ ],
+ "choose_other": [
+  "Pick `bria-video-eraser` when you need to remove specific objects from a video using a mask_url.",
+  "Pick `bria-video-green-screen` when you want a green or blue screen effect applied to the video foreground.",
+  "Pick `bria-video-increase-resolution` when you need to upscale a video up to 8K using AI super-resolution."
+ ],
+ "dropped": [],
+ "facts_hash": "0658e3eccf3c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 17640,
+  "discount": 0,
+  "charged": 17640
+ }
+}

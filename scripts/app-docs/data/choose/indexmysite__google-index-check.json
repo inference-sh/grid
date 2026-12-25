@@ -1,0 +1,20 @@
+{
+ "choose_this": [
+  "you need to check whether exact URLs appear in a Google search.",
+  "the input is a list of up to 10 exact URLs per request.",
+  "you want to use Index My Site credits for a Google search presence check."
+ ],
+ "choose_other": [
+  "Pick `indexmysite-ai-visibility-check` when you need to see whether ChatGPT, Google AI Mode or AI Overviews cite a site for a question.",
+  "Pick `indexmysite-indexing` when you need to submit URLs for Google and Bing indexing or check a job's status by id."
+ ],
+ "dropped": [],
+ "facts_hash": "fc1b2103e3a4",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 17030,
+  "discount": 0,
+  "charged": 17030
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need one specific bioRxiv or medRxiv preprint and already have its DOI.",
+  "the input is a DOI and you may also want the PDF fetched.",
+  "you want the paper retrieved by DOI rather than found through a search."
+ ],
+ "choose_other": [
+  "Pick `biorxiv-search` when you need to find preprints by date range, with optional category filtering, rather than fetching one known DOI.",
+  "Pick `arxiv-paper` when you have an arXiv ID and want its title, authors, abstract, and links.",
+  "Pick `chemrxiv-paper` when you have a ChemRxiv DOI and want the paper retrieved through the Crossref API."
+ ],
+ "dropped": [],
+ "facts_hash": "33517332e419",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 18050,
+  "discount": 0,
+  "charged": 18050
+ }
+}

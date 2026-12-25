@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need Claude Opus 5.5 through Claude Code with BYOK routing.",
+  "the job needs image or file input alongside text with tool use.",
+  "the input includes screenshots or documents that must be read in a coding session."
+ ],
+ "choose_other": [
+  "Pick `claude-opus-5-5` when you want the direct API route from Anthropic instead of Claude Code.",
+  "Pick `claude-code-opus-4-7` when you want the earlier Opus 4.7 model through the same Claude Code BYOK route.",
+  "Pick `claude-code-opus-4-5` when you want the older Opus 4.5 model through Claude Code with the same supported inputs."
+ ],
+ "dropped": [],
+ "facts_hash": "88afaef0b65f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 23570,
+  "discount": 0,
+  "charged": 23570
+ }
+}

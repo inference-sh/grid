@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a portrait image and audio turned into a talking or singing avatar video",
+  "the job is audio-driven avatar video with one person speaking in sync with the audio",
+  "the input is a single portrait image plus an audio file"
+ ],
+ "choose_other": [
+  "Pick `omnihuman-1-5` when the scene has multiple characters and you must specify which one to drive.",
+  "Pick `seedance-1-0-pro` when you need text-prompt video up to 1080p with optional first-frame image control.",
+  "Pick `seedance-1-0-pro-fast` when you need text-prompt video up to 1080p generated with the faster Pro Fast model."
+ ],
+ "dropped": [],
+ "facts_hash": "65190f99bbf9",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 19170,
+  "discount": 0,
+  "charged": 19170
+ }
+}

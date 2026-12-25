@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a complete video generated from a single natural language prompt.",
+  "the job requires automatic avatar selection, scripting, and production without manual setup.",
+  "the input is a prompt plus optional avatar, voice, style, or orientation choices."
+ ],
+ "choose_other": [
+  "Pick `heygen-avatar-6` when you have a photo or reference video plus speech audio and want lip-synced talking-head output at 1080p or 2K.",
+  "Pick `heygen-avatar-video` when you supply your own script and need configurable engine, resolution up to 4K, and expressiveness controls.",
+  "Pick `heygen-create-avatar` when you first need to build a digital twin, photo avatar, or AI-generated avatar that returns a look ID."
+ ],
+ "dropped": [],
+ "facts_hash": "5a6b7be308c9",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 21380,
+  "discount": 0,
+  "charged": 21380
+ }
+}

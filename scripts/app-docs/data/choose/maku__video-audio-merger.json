@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to merge a separate audio file into a video file.",
+  "the job requires keeping the original audio from the video while adding new audio.",
+  "the input includes a preserve_original_audio option you want to control."
+ ],
+ "choose_other": [
+  "Pick `video-audio-extractor` when you need to extract audio from a video or create a silent video by removing its original audio.",
+  "Pick `agent-browser` when the task is browser automation, such as navigating pages, taking screenshots, or recording browser video.",
+  "Pick `bounce-repeat-videos` when you need a video segment played forward and then backward to create a looping bounce effect."
+ ],
+ "dropped": [],
+ "facts_hash": "46665a233ec0",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 17530,
+  "discount": 0,
+  "charged": 17530
+ }
+}

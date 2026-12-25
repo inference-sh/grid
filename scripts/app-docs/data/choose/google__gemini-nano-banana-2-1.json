@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need up to 4K output with web search grounding.",
+  "the job involves mask editing and subject consistency across images.",
+  "the input includes context_files and you want retry_count control."
+ ],
+ "choose_other": [
+  "Pick `gemini-nano-banana-3` when you need transparent PNG output, up to 8K resolution, or thinking_level control.",
+  "Pick `gemini-2-5-flash-image` when you need temperature, top_p, top_k, or max_output_tokens tuning.",
+  "Pick `gemini-3-1-flash-image` when you want the NanoBanana 2 model with resolution and retry_count inputs but no mask input."
+ ],
+ "dropped": [],
+ "facts_hash": "f8eddd0d8edc",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 22010,
+  "discount": 0,
+  "charged": 22010
+ }
+}

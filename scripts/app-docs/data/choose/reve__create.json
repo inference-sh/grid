@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to generate an image from a text prompt alone.",
+  "the job requires precise text rendering inside the generated image."
+ ],
+ "choose_other": [
+  "Pick `reve-edit` when you already have an image and need changes made through natural language instructions.",
+  "Pick `reve-remix` when you want a new image built from a text prompt combined with one to six reference images."
+ ],
+ "dropped": [
+  "the input is only a prompt, with optional aspect ratio or background removal."
+ ],
+ "facts_hash": "b6e0a6d7628e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 15620,
+  "discount": 0,
+  "charged": 15620
+ }
+}

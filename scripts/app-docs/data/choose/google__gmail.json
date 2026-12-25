@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to read, send, draft, or organize Gmail messages.",
+  "the job involves email in a Gmail account and no extra inputs are available.",
+  "the task needs message handling rather than calendars, documents, or analytics."
+ ],
+ "choose_other": [
+  "Pick `google-analytics` when you need to read Google Analytics 4 properties or run traffic, acquisition, and realtime reports.",
+  "Pick `google-calendar` when you need to manage events or calendars, including sharing calendars, and you have a calendar_id.",
+  "Pick `google-docs` when you need to read, create, or edit Google Docs documents, and you have a document_id."
+ ],
+ "dropped": [],
+ "facts_hash": "c506281076a0",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 16610,
+  "discount": 0,
+  "charged": 16610
+ }
+}

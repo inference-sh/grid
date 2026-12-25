@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to upscale an existing video to 1080p, 2K or 4K.",
+  "the input is a 480p or 768p video and every frame, the frame rate and the audio must be kept."
+ ],
+ "choose_other": [
+  "Pick `pika-h3-flex` when you need to generate a new video from a text prompt or from first and last frame images.",
+  "Pick `pika-h3-flex-oss` when you want Pika H3 Flex generation run on our GPUs from the open weights, using a soundscape, music or format prompt.",
+  "Pick `pika-h3-flex-reference` when you want to guide the video with up to 9 reference images, 3 reference videos or 3 audio clips."
+ ],
+ "dropped": [
+  "the job is upscaling only, with no new video generation from a prompt."
+ ],
+ "facts_hash": "8581aa4747e4",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 24900,
+  "discount": 0,
+  "charged": 24900
+ }
+}

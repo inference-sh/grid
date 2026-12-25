@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to delete a post from X.com by its post ID.",
+  "the job is removing a post that the authenticated account authored.",
+  "the input is a single tweet_id for the post to remove."
+ ],
+ "choose_other": [
+  "Pick `x-post-analytics` when you need engagement metrics like impressions and engagements for posts over a time period.",
+  "Pick `x-post-create` when you need to publish a new post, reply, or quote, with optional images or a video.",
+  "Pick `x-post-get` when you need to read a post's text, author ID, creation date, or likes, retweets, replies, and quotes."
+ ],
+ "dropped": [],
+ "facts_hash": "5c07c5cfa057",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 17530,
+  "discount": 0,
+  "charged": 17530
+ }
+}

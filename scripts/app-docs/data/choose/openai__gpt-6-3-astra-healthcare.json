@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need healthcare-focused GPT-6.3 Astra with text, image, and file input.",
+  "the job needs tool use, vision, and reasoning effort set to low, medium, or high.",
+  "the input includes files and you want a direct API route through openai."
+ ],
+ "choose_other": [
+  "Pick `gpt-6-2-astra-healthcare` when you want the earlier GPT-6.2 Astra healthcare version with the same listed features.",
+  "Pick `gpt-6-3-astra` when you want the general GPT-6.3 Astra flagship rather than the healthcare-specific version.",
+  "Pick `gpt-6-astra` when you want the GPT-6 Astra flagship, which lists a 1M context window instead of 1050K."
+ ],
+ "dropped": [],
+ "facts_hash": "4c2807a84a5e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 23220,
+  "discount": 0,
+  "charged": 23220
+ }
+}

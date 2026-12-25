@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to search arxiv papers by query with field prefixes or boolean operators",
+  "you want results filtered by arxiv category and sorted by a chosen field and order",
+  "the job requires paging through search results using max_results and start"
+ ],
+ "choose_other": [
+  "Pick `arxiv-paper` when you already have a specific arxiv id and need its full metadata or PDF.",
+  "Pick `archive-search` when the source you need is the internet archive rather than arxiv.",
+  "Pick `biorxiv-search` when you need biorxiv or medrxiv preprints filtered by a date range and server."
+ ],
+ "dropped": [],
+ "facts_hash": "d6ec1906763a",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 16460,
+  "discount": 0,
+  "charged": 16460
+ }
+}

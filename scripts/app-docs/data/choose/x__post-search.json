@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to search recent posts on X.com by any query.",
+  "you need replies to a specific tweet via conversation_id.",
+  "you need up to 100 posts with text, author, and engagement metrics."
+ ],
+ "choose_other": [
+  "Pick `x-post-analytics` when you need impressions and engagements for specific posts over a time period.",
+  "Pick `x-post-create` when you need to publish a post, reply, or quote with text and optional media.",
+  "Pick `x-post-delete` when you need to remove a post authored by the authenticated account, using its post ID."
+ ],
+ "dropped": [],
+ "facts_hash": "7a1a460c0215",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 16980,
+  "discount": 0,
+  "charged": 16980
+ }
+}

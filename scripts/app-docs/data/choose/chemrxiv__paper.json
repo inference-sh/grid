@@ -1,0 +1,20 @@
+{
+ "choose_this": [
+  "you need one specific chemrxiv paper and already have its doi.",
+  "the input is a doi and the goal is retrieving that paper's record via crossref."
+ ],
+ "choose_other": [
+  "Pick `chemrxiv-search` when you have a topic or query instead of a doi and want a list of matching chemrxiv preprints.",
+  "Pick `arxiv-paper` when the paper is on arxiv and you have its arxiv id, with optional pdf fetching.",
+  "Pick `biorxiv-paper` when the paper is on biorxiv or medrxiv and you have its doi, with a server choice and optional pdf fetching."
+ ],
+ "dropped": [],
+ "facts_hash": "e66f25726e1c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 17130,
+  "discount": 0,
+  "charged": 17130
+ }
+}

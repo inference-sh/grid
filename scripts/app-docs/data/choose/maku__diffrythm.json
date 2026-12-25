@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a complete song generated from lyrics and a style prompt",
+  "the job involves batch generation or chunked processing of full-length tracks",
+  "the input includes a reference song or reference audio to guide the result"
+ ],
+ "choose_other": [
+  "Pick `audio-x` when you need general audio generated from any input, such as video or a text prompt with seed and sampler control.",
+  "Pick `audioseal` when you need to embed or detect an inaudible 16-bit watermark in an existing audio file.",
+  "Pick `chatterbox` when you need written text converted into spoken audio or a voice cloned from reference audio."
+ ],
+ "dropped": [],
+ "facts_hash": "44fbead9beb2",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 18760,
+  "discount": 0,
+  "charged": 18760
+ }
+}

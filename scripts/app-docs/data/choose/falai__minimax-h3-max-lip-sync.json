@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a portrait image animated to speak a supplied audio track",
+  "the input is a still portrait plus audio and output must match audio length",
+  "you want resolution from 480P to 2K with optional transcription guidance"
+ ],
+ "choose_other": [
+  "Pick `minimax-h3-max` when you need text-to-video, end-frame control, reference inputs, or audio pinning rather than lip sync.",
+  "Pick `minimax-h3-max-3d-to-video` when your source is a Blender or 3D previs render whose layout and timing should be kept.",
+  "Pick `minimax-h3-max-camera-controls` when you have a single image and want keyframed camera orbit, elevation and distance with a frozen scene."
+ ],
+ "dropped": [],
+ "facts_hash": "30575654e6f3",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 22120,
+  "discount": 0,
+  "charged": 22120
+ }
+}

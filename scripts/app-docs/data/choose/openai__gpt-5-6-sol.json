@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 1M context window with up to 128K output.",
+  "you need text, image, or file input together with tool use.",
+  "you want reasoning effort set to low, medium, or high."
+ ],
+ "choose_other": [
+  "Pick `claude-opus-5-5` when you want the same 1M context and 128K output but routed through the direct Anthropic API.",
+  "Pick `gemini-4-argon` when you want a 1M context window with text, image, or file input routed through Vertex AI.",
+  "Pick `gemini-4-carbon` when you want a 1M context window with text, image, or file input routed through Vertex AI, from the Gemini family."
+ ],
+ "dropped": [],
+ "facts_hash": "945dc3bebc80",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 21130,
+  "discount": 0,
+  "charged": 21130
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast model with 1M context and text, image, or file input.",
+  "the job needs tool use and low, medium, or high reasoning effort on the direct Vertex AI route.",
+  "the input includes images or files and you want the Gemini family."
+ ],
+ "choose_other": [
+  "Pick `gemini-3-1-flash-lite` when you want the Gemini family with 1M context and the same modalities on the direct Vertex AI route.",
+  "Pick `melious-minimax-m3` when you want a 428B-parameter model with 1M context, tool use, and the direct melious route.",
+  "Pick `deepseek-v4-1-flash-1017` when you want a 552B-parameter fast model with 1M context and the direct melious route."
+ ],
+ "dropped": [],
+ "facts_hash": "9ac13a56fe41",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 22400,
+  "discount": 0,
+  "charged": 22400
+ }
+}

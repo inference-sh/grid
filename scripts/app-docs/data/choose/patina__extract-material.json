@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "the job requires PBR material maps such as basecolor, normal, or roughness from a prompted image region.",
+  "the input is an image and you want control over tiling_mode, tile_size, tile_stride, and strength."
+ ],
+ "choose_other": [
+  "Pick `patina-image-to-material` when you have a single input image and need basecolor, normal, roughness, metalness, and height maps predicted from it."
+ ],
+ "dropped": [
+  "you need a seamlessly tiling texture extracted from a region of a source image described by a text prompt.",
+  "Pick `patina-text-to-material` when you want to generate a seamlessly tiling PBR material up to 8K from a text prompt rather than extract from an image."
+ ],
+ "facts_hash": "ec88701f3cc8",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 20080,
+  "discount": 0,
+  "charged": 20080
+ }
+}

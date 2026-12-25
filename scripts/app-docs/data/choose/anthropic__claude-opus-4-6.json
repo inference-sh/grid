@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 1M context window with up to 128K output via the direct Anthropic API.",
+  "the input includes text, images, or files and you want low, medium, or high reasoning effort.",
+  "you need tool use and vision on the Claude family flagship tier."
+ ],
+ "choose_other": [
+  "Pick `claude-opus-4-7` when you want the same 1M context and 128K output but a different model version.",
+  "Pick `claude-opus-5` when you want the newer Claude Opus 5 with the same listed context window and output limits.",
+  "Pick `claude-code-opus-4-6` when you want this model through Claude Code using BYOK instead of the direct API route."
+ ],
+ "dropped": [],
+ "facts_hash": "8b89d5526cd8",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 23560,
+  "discount": 0,
+  "charged": 23560
+ }
+}

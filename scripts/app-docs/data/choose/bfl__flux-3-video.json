@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need video up to 20s at HD or Full HD with synchronized audio.",
+  "the job involves text-to-video, image-to-video with keyframes, or video continuation.",
+  "the input includes a draft_cache or you want draft mode."
+ ],
+ "choose_other": [
+  "Pick `flux-3-max` when the job needs a 720p or 1080p output with a duration of 5-20s.",
+  "Pick `flux-3-max` when the input includes an end_image for image-to-video with an end frame.",
+  "Pick `flux-3-max` when you want to set reasoning_level or seed for generation."
+ ],
+ "dropped": [],
+ "facts_hash": "f6565eda1c7c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 17040,
+  "discount": 0,
+  "charged": 17040
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a digital human talking head video generated from a single face photo.",
+  "the input is one face image plus text or audio for the avatar to speak.",
+  "you want a broadcast-style avatar with mode and aspect_ratio controls."
+ ],
+ "choose_other": [
+  "Pick `kling-lip-sync` when you need to drive mouth movements in an existing video using text or audio.",
+  "Pick `kling-video-o1` when you need unified video generation with image references, start and end frames, or video-based editing.",
+  "Pick `kling-video-v2-5` when you need fast text and image video generation with start and end frame interpolation at up to 1080p."
+ ],
+ "dropped": [],
+ "facts_hash": "be2557ecede7",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 21190,
+  "discount": 0,
+  "charged": 21190
+ }
+}

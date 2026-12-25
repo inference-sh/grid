@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to drive mouth movements in an existing video using text or audio.",
+  "the job is dubbing, adding speech to a silent video, or replacing dialogue.",
+  "the input includes a video and an audio track to sync to the mouth movements."
+ ],
+ "choose_other": [
+  "Pick `kling-avatar` when you want a digital human talking head generated from a single face photo instead of an existing video.",
+  "Pick `kling-video-o1` when you need unified video generation with text, image references, start and end frames, or video references for editing and style transfer.",
+  "Pick `kling-video-v2-5` when you need fast video generation from text and images, with start and end frame interpolation in pro mode and up to 1080p."
+ ],
+ "dropped": [],
+ "facts_hash": "fa235094d788",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 22190,
+  "discount": 0,
+  "charged": 22190
+ }
+}

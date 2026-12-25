@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a talking avatar video from a portrait image.",
+  "the input is an audio file or text-to-speech text for a portrait.",
+  "you want talking avatar output at up to 1080p resolution."
+ ],
+ "choose_other": [
+  "Pick `pixverse-c1` when you need text-to-video or image-to-video generation up to 15s duration.",
+  "Pick `pixverse-extend` when you already have a video and want a 5s or 8s continuation.",
+  "Pick `pixverse-fusion` when you want a video scene composed from 1-3 reference images with text-guided motion."
+ ],
+ "dropped": [],
+ "facts_hash": "aedd192eaf8e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 18760,
+  "discount": 0,
+  "charged": 18760
+ }
+}

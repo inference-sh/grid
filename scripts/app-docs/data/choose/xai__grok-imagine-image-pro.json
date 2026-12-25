@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text-to-image or editing with a single optional source image.",
+  "the job needs a choice of aspect ratios and a count of outputs.",
+  "the input is a prompt plus one image and no resolution setting is required."
+ ],
+ "choose_other": [
+  "Pick `grok-imagine-image-2-0` when you need editing with up to 5 source images, or 1K or 2K output.",
+  "Pick `xai-grok-imagine-image-quality` when you need 1K or 2K output resolution for text-to-image or editing.",
+  "Pick `xai-grok-imagine-image` when you need the same text-to-image and editing inputs with the Grok Imagine model."
+ ],
+ "dropped": [],
+ "facts_hash": "cd2a8dbe0d57",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 19590,
+  "discount": 0,
+  "charged": 19590
+ }
+}

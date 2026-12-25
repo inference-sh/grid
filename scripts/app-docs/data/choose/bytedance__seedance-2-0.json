@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need up to 4K output with 10-bit color.",
+  "the job combines text, image, video, or audio references with synchronized audio.",
+  "the input includes a safety_identifier or reference_videos for multimodal reference-to-video."
+ ],
+ "choose_other": [
+  "Pick `seedance-1-0-pro` when you need up to 1080p video from a prompt with optional first-frame image control and a fixed camera.",
+  "Pick `seedance-1-0-pro-fast` when you need fast 1080p generation from a text prompt with optional first-frame image control and camera_fixed.",
+  "Pick `seedance-2-0-fast` when you need the Seedance 2.0 multimodal inputs with faster generation and do not need the safety_identifier input."
+ ],
+ "dropped": [],
+ "facts_hash": "0c8429a5bc43",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 23120,
+  "discount": 0,
+  "charged": 23120
+ }
+}

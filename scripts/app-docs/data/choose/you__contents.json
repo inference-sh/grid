@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need clean markdown or html from specific known urls.",
+  "the job is batch fetching up to 10 pages in one request.",
+  "the input is a list of urls with an optional crawl timeout."
+ ],
+ "choose_other": [
+  "Pick `you-research` when you need multi-step web research with source-backed citations and configurable effort levels.",
+  "Pick `you-finance-research` when the task is financial research involving filings, macro data, and institutional-grade sources.",
+  "Pick `you-search` when you need a web search query returning contextual snippets rather than full page content."
+ ],
+ "dropped": [],
+ "facts_hash": "b7a852b08d35",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 16710,
+  "discount": 0,
+  "charged": 16710
+ }
+}

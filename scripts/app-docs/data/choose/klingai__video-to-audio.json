@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need sound effects, ambient audio, or music added to an existing video.",
+  "the input is a Kling-generated or user-uploaded video between 3 and 20 seconds.",
+  "you want to add audio to a video using sound_effect_prompt, bgm_prompt, or asmr_mode."
+ ],
+ "choose_other": [
+  "Pick `audio-x` when you need audio generated from a prompt with fine control over steps, seed, or sampler settings.",
+  "Pick `elevenlabs-text-to-dialogue` when you need multi-voice dialogue generated from a list of segments.",
+  "Pick `heygen-text-to-speech` when you need natural speech generated from text with a chosen voice, speed, or language."
+ ],
+ "dropped": [],
+ "facts_hash": "6d55164e436f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 21910,
+  "discount": 0,
+  "charged": 21910
+ }
+}

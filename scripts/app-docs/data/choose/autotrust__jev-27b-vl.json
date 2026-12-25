@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to process both text and images on an inference.sh GPU.",
+  "the input includes photos or screenshots alongside written prompts.",
+  "the job calls for a vision-capable model from AutoTrust."
+ ],
+ "choose_other": [
+  "Pick `decider-v1-1-27b` when you want a 27B vision-capable model from Perplexity on an inference.sh GPU.",
+  "Pick `jev-27b-v1-1` when you want the earlier AutoTrust 27B version with text and image input."
+ ],
+ "dropped": [
+  "Pick `decision-2-0-vega-27b` when the input is text only and a 32K context window is needed."
+ ],
+ "facts_hash": "34a5d5e9fc28",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 17860,
+  "discount": 0,
+  "charged": 17860
+ }
+}

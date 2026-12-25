@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast Claude model with tool use, vision, and file input.",
+  "the job needs low, medium, or high reasoning effort on text, images, or files.",
+  "you want to run through Claude Code using your own API key (BYOK)."
+ ],
+ "choose_other": [
+  "Pick `claude-code-haiku-4-5` when you want the earlier Haiku version with the same modalities, reasoning levels, and BYOK Claude Code route.",
+  "Pick `claude-code-fable-5` when you want the Fable model family through Claude Code with text, image, and file input and low to high reasoning.",
+  "Pick `claude-haiku-5-5` when you want this model through the direct Anthropic API route instead of Claude Code, with a 1M context window and 128K max output."
+ ],
+ "dropped": [],
+ "facts_hash": "45d0b4a322db",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 24840,
+  "discount": 0,
+  "charged": 24840
+ }
+}

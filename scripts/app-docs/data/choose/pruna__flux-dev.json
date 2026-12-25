@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text-to-image generation with multiple aspect ratios and high-quality outputs.",
+  "the job calls for speed optimizations with control over steps, guidance, and seed.",
+  "the input is a prompt plus output format and output quality settings."
+ ],
+ "choose_other": [
+  "Pick `pruna-flux-dev-lora` when you need custom LoRA weights from HuggingFace or image-to-image generation.",
+  "Pick `flux-2-klein-4b` when you want the lightweight 4B model with a speed-to-quality ratio and reference images.",
+  "Pick `flux-1-dev` when you need height and width inputs, a scheduler choice, or denoise control for non-commercial use."
+ ],
+ "dropped": [],
+ "facts_hash": "eb85465c1630",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 21250,
+  "discount": 0,
+  "charged": 21250
+ }
+}

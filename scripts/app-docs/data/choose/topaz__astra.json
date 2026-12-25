@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need creative video upscaling guided by a text prompt.",
+  "the job calls for adjusting creativity, realism, and sharpness during upscaling.",
+  "the input is a video and you want control over scale with AI-guided detail."
+ ],
+ "choose_other": [
+  "Pick `topaz-denoise` when the main goal is removing noise, compression artifacts, or grain from a video.",
+  "Pick `topaz-frame-interpolation` when you need slowmo effects or a higher frame rate through frame interpolation.",
+  "Pick `topaz-proteus` when you need precision upscaling, deinterlacing, face recovery, or CGI enhancement rather than prompt-guided creative upscaling."
+ ],
+ "dropped": [],
+ "facts_hash": "12d2d0f67587",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 20420,
+  "discount": 0,
+  "charged": 20420
+ }
+}

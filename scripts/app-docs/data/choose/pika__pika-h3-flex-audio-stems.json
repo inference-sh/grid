@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to split an existing audio or video soundtrack into separate Dialogue, Music and Effect stems",
+  "the input is a file up to 120s and you want WAV stems",
+  "the job is isolating one sound layer from a mixed soundtrack rather than generating new audio"
+ ],
+ "choose_other": [
+  "Pick `audio-x` when you need to generate new audio from a text prompt or a reference file rather than separate an existing soundtrack.",
+  "Pick `higgs-audio` when you need speech generated from text with expressive audio quality.",
+  "Pick `kling-video-to-audio` when you want sound effects, ambient audio or music added to a video clip of 3-20s."
+ ],
+ "dropped": [],
+ "facts_hash": "50deb7aee093",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 19350,
+  "discount": 0,
+  "charged": 19350
+ }
+}

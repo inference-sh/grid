@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text-to-image generation with strong typography and prompt understanding.",
+  "the job requires control over thinking, image_size, or output_quality settings.",
+  "the input includes a prompt with optional width and height values for the output image."
+ ],
+ "choose_other": [
+  "Pick `p-image` when you need fast text-to-image generation with multiple aspect ratios, prompt enhancement, or LoRA weights.",
+  "Pick `p-image-edit` when you need to edit existing images with text instructions, including multi-image input.",
+  "Pick `p-image-edit-lora` when you need fast image editing with custom LoRA styles or a lora_preset for unique transformations."
+ ],
+ "dropped": [],
+ "facts_hash": "41a8e407006f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 19900,
+  "discount": 0,
+  "charged": 19900
+ }
+}

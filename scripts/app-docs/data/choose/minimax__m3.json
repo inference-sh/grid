@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 1M context window with text, image, file, or video input.",
+  "you need tool use, vision, and file input through the direct minimax API.",
+  "you want low, medium, or high reasoning effort on one model."
+ ],
+ "choose_other": [
+  "Pick `deepseek-v4-1-flash-1017` when you need a fast tier model with 552B parameters and a 1M context window.",
+  "Pick `gpt-5-6-luna` when you need a fast OpenAI model with a 128K max output and text, image, or file input.",
+  "Pick `melious-minimax-m3` when you need the MiniMax M3 model with 428B parameters routed through melious."
+ ],
+ "dropped": [],
+ "facts_hash": "ce678e61db2c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 22860,
+  "discount": 0,
+  "charged": 22860
+ }
+}

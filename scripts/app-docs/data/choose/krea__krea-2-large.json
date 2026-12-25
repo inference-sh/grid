@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need photorealistic generation at 2K native resolution",
+  "the job calls for roughly 25s per generation",
+  "you want to steer output with styles and image style references"
+ ],
+ "choose_other": [
+  "Pick `krea-2-medium` when you need expressive illustrations at 1.5K native resolution in roughly 10s per generation.",
+  "Pick `krea-2-large-train` when you want to train custom LoRA styles for Krea 2 Large generation.",
+  "Pick `krea-2-medium-train` when you want to train custom LoRA styles for Krea 2 Medium generation."
+ ],
+ "dropped": [],
+ "facts_hash": "c3ac4283ec76",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 18370,
+  "discount": 0,
+  "charged": 18370
+ }
+}

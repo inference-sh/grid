@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to denoise video and remove compression or artifacts.",
+  "the job involves noise, halo, blur, or grain reduction on existing footage.",
+  "the input needs recovery of original detail without changing scale."
+ ],
+ "choose_other": [
+  "Pick `topaz-astra` when you want creative video upscaling guided by a prompt and creativity controls.",
+  "Pick `topaz-frame-interpolation` when the goal is slowmo or raising the frame rate using apollo, chronos, or aion models.",
+  "Pick `topaz-proteus` when you need precision upscaling, deinterlacing, face recovery, or CGI enhancement alongside the denoise-style controls."
+ ],
+ "dropped": [],
+ "facts_hash": "c64fb9f689d9",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 20120,
+  "discount": 0,
+  "charged": 20120
+ }
+}

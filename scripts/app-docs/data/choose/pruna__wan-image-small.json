@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need fast text-to-image for rapid prototyping or batch generation.",
+  "the job calls for many quick image generations with a small input set.",
+  "the input includes a prompt, aspect ratio, width, height, or seed for controlled sizing."
+ ],
+ "choose_other": [
+  "Pick `flux-2-klein-4b` when you want a lightweight 4B model and need images, output_megapixels, or output_format inputs.",
+  "Pick `flux-dev` when you need speed_mode, num_inference_steps, or guidance control over the generation process.",
+  "Pick `p-image` when you need LoRA weights, LoRA scale, or prompt_upsampling for prompt enhancement."
+ ],
+ "dropped": [],
+ "facts_hash": "f5482dd4214d",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 20590,
+  "discount": 0,
+  "charged": 20590
+ }
+}

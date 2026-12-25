@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text-to-image or image-to-image generation with LoRA support for custom style adaptation.",
+  "the job calls for a single image input with a strength setting and LoRA loads in the request.",
+  "you want control over height, width, seed, and num_images alongside a safety checker option."
+ ],
+ "choose_other": [
+  "Pick `flux-2-klein-lora` when you need a model_size choice between 4B and 9B parameter sizes.",
+  "Pick `pruna-flux-dev-lora` when you want a second LoRA input through extra_lora with its own extra_lora_scale.",
+  "Pick `flux-1-dev` when the job is non-commercial and you want a scheduler or denoise setting."
+ ],
+ "dropped": [],
+ "facts_hash": "a03bf5cbea36",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 23620,
+  "discount": 0,
+  "charged": 23620
+ }
+}

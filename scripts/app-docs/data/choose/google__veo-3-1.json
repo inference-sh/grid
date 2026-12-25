@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need frame interpolation, reference images, and generated audio in one video workflow.",
+  "the job calls for a video that uses reference images alongside prompt, image, or video inputs.",
+  "the input includes a last frame or a video that you want the output to build on."
+ ],
+ "choose_other": [
+  "Pick `veo-3-1-fast` when you want the same inputs as Veo 3.1 with optional audio from text prompts or images.",
+  "Pick `veo-3-1-lite` when you need lightweight generation from text and image input with audio support and a negative prompt.",
+  "Pick `gemini-omni-1-2-flash` when you want 3 to 15 second videos with native audio from up to 6 reference images, at 360p to 4K."
+ ],
+ "dropped": [],
+ "facts_hash": "81f3ac21274f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 21690,
+  "discount": 0,
+  "charged": 21690
+ }
+}

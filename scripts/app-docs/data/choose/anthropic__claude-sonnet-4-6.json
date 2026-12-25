@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 1M context window with up to 64K output tokens.",
+  "the input includes text, images, or files and you want tool use with low, medium, or high reasoning effort.",
+  "you want to call the model through the direct Anthropic API route."
+ ],
+ "choose_other": [
+  "Pick `gemini-4-neon` when you want a Google model with a 1M context window and the direct Vertex AI route.",
+  "Pick `kimi-k3` when you want a Moonshot model with 2.8T parameters and a 1M context window via melious.",
+  "Pick `claude-opus-5-5` when you need the flagship Claude tier with up to 128K output tokens instead of 64K."
+ ],
+ "dropped": [],
+ "facts_hash": "48bbb0f860d8",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 23460,
+  "discount": 0,
+  "charged": 23460
+ }
+}

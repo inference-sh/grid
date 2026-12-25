@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to generate new images from a text prompt",
+  "you want fine control over steps, guidance, seed, and LoRAs",
+  "the job is non-commercial image generation from descriptions"
+ ],
+ "choose_other": [
+  "Pick `flux-1-dev-controlnet-union` when you need to guide or modify images with edge, depth, or pose structure.",
+  "Pick `flux-1-dev-upscaler` when you need to increase the resolution of images or videos by up to 4x.",
+  "Pick `flux-1-kontext-dev` when you need to edit an existing image with text instructions while keeping coherence."
+ ],
+ "dropped": [],
+ "facts_hash": "2891a6b5a8ec",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 17160,
+  "discount": 0,
+  "charged": 17160
+ }
+}

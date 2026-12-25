@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a mid-tier GPT model with a 1M context window and up to 128K output.",
+  "the job needs text, image, or file input with tool use and reasoning effort set to low, medium, or high.",
+  "you want a direct OpenAI API route for this model."
+ ],
+ "choose_other": [
+  "Pick `gpt-6-1-sol` when you need the flagship tier with the same context window, output limit, and modalities.",
+  "Pick `gpt-5-6-terra` when you need a mid-tier GPT model with the same context and output limits but from an earlier generation.",
+  "Pick `gpt-6-sol-daybreak` when you need the same capabilities but routed through BYOK: OpenAI Daybreak instead of the direct API."
+ ],
+ "dropped": [],
+ "facts_hash": "296128a832ce",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 24780,
+  "discount": 0,
+  "charged": 24780
+ }
+}

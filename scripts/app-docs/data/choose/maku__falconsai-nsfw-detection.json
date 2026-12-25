@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to detect nsfw content in images or videos",
+  "the input is a video and you want frames sampled at set intervals",
+  "you want to tune detection with a configurable nsfw_threshold"
+ ],
+ "choose_other": [
+  "Pick `bagel` when you need image understanding combined with image creation or editing from simple language prompts.",
+  "Pick `birefnet` when your job is removing backgrounds from images, with optional mask return or background fill.",
+  "Pick `bytedance-uso` when you want to generate images by combining a subject with a style while preserving identity."
+ ],
+ "dropped": [],
+ "facts_hash": "f509186f77fa",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 17120,
+  "discount": 0,
+  "charged": 17120
+ }
+}

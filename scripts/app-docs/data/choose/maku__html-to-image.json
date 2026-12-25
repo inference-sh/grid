@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need web content turned into a PNG or JPEG image.",
+  "the job needs control over width, height, and output_format.",
+  "the input is html_content or a url and you want an image result."
+ ],
+ "choose_other": [
+  "Pick `markdown-to-word` when the source is Markdown text or files and the output must be a Word (.docx) document.",
+  "Pick `text-to-file` when you need a new document created from specified text and a specified file name.",
+  "Pick `agent-browser` when the task requires browser navigation, interaction, video recording, or proxy configuration."
+ ],
+ "dropped": [],
+ "facts_hash": "b055bdd98791",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 16420,
+  "discount": 0,
+  "charged": 16420
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need Claude Code routing with BYOK access.",
+  "the input includes images or files alongside text.",
+  "the job needs tool use with low, medium, or high reasoning effort."
+ ],
+ "choose_other": [
+  "Pick `claude-code-fable-5` when you want the same Claude Code setup with the earlier Fable 5 model.",
+  "Pick `claude-code-haiku-4-5` when you need a fast tier with image and file input under Claude Code.",
+  "Pick `claude-fable-5-1` when you need a flagship model through the direct Anthropic API instead of Claude Code."
+ ],
+ "dropped": [],
+ "facts_hash": "6e025517b9b2",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 22030,
+  "discount": 0,
+  "charged": 22030
+ }
+}

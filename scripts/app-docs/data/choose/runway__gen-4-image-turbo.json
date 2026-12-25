@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need fast text-to-image generation with reference image support.",
+  "the job needs a reference image as input alongside a text prompt.",
+  "the input includes a seed and aspect ratio control for generated images."
+ ],
+ "choose_other": [
+  "Pick `gen-4-image` when you need high-quality text-to-image generation with @tag syntax and reference images.",
+  "Pick `bria-gen-fill` when you need to replace masked regions of an image with AI-generated content guided by a prompt."
+ ],
+ "dropped": [
+  "Pick `krea-2-medium-turbo` when you need the fastest K2 model with about 3s per generation and 1.5K native resolution."
+ ],
+ "facts_hash": "d66b8466a0c2",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 19430,
+  "discount": 0,
+  "charged": 19430
+ }
+}

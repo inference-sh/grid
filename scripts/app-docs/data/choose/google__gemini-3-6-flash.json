@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast Gemini model with low, medium, or high reasoning effort.",
+  "the input includes text, images, or files and you want tool use and vision in one app.",
+  "you want a direct API route through Vertex AI."
+ ],
+ "choose_other": [
+  "Pick `gemini-3-7-flash` when you need a fast Gemini model with a 1M context window and the same input types.",
+  "Pick `gemini-3-8-flash` when you need a fast Gemini model with a 1M context window and tool use.",
+  "Pick `gemini-4-hydrogen` when you need a Gemini 4 model with a 1M context window and the same input types."
+ ],
+ "dropped": [],
+ "facts_hash": "0022455e12f2",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 20950,
+  "discount": 0,
+  "charged": 20950
+ }
+}

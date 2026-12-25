@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to submit URLs for Google and Bing indexing.",
+  "you need to check an indexing job's status by its id.",
+  "the job needs the optional fast, bing, or idempotency controls."
+ ],
+ "choose_other": [
+  "Pick `indexmysite-ai-visibility-check` when you need to see whether ChatGPT, Google AI Mode or AI Overviews cite a site for a question."
+ ],
+ "dropped": [
+  "Pick `indexmysite-google-index-check` when you only need to confirm whether exact URLs appear in a Google search, up to 10 per request."
+ ],
+ "facts_hash": "eff9df8e6423",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 15830,
+  "discount": 0,
+  "charged": 15830
+ }
+}

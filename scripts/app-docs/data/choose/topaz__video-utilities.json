@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need motion deblur, colorization, or sdr to hdr conversion.",
+  "the job involves recovering detail with the focus_fix, halo, or grain inputs.",
+  "the input is a video that needs the model and video_type settings tuned."
+ ],
+ "choose_other": [
+  "Pick `topaz-astra` when you want creative upscaling guided by a prompt and creativity controls.",
+  "Pick `topaz-denoise` when your main goal is noise, compression, or artifact removal using nyx models.",
+  "Pick `topaz-frame-interpolation` when you need slowmo or an fps boost using apollo, chronos, or aion models."
+ ],
+ "dropped": [],
+ "facts_hash": "ba7e16e7abb1",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 19350,
+  "discount": 0,
+  "charged": 19350
+ }
+}

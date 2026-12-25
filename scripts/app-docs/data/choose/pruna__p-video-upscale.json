@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to upscale an existing video to 720p, 1080p, 2k or 4k.",
+  "the job requires keeping the original aspect ratio and audio while raising resolution.",
+  "you want optional frame interpolation up to 60 fps added to a video you already have."
+ ],
+ "choose_other": [
+  "Pick `p-video` when you need to generate a new clip from a text prompt or image in 720p or 1080p.",
+  "Pick `p-video-2` when you are generating video from text or images and need last-frame control or 24/48 fps."
+ ],
+ "dropped": [
+  "Pick `p-video-2-pro` when you want generated video of 5-15s with audio at 480p to 4k in cost, speed or quality mode."
+ ],
+ "facts_hash": "eedb5a016ef2",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 21250,
+  "discount": 0,
+  "charged": 21250
+ }
+}

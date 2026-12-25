@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to combine one to six reference images with a text prompt into a new image.",
+  "the input includes multiple images that should be blended together.",
+  "you want optional controls like upscale_factor or remove_background on a remixed result."
+ ],
+ "choose_other": [
+  "Pick `reve-edit` when you start from one existing image and want to change it using a natural language edit_instruction.",
+  "Pick `reve-edit` when the main task is modifying a single picture rather than merging several references into one."
+ ],
+ "dropped": [
+  "Pick `reve-create` when you only have a text prompt and need an image generated from scratch, with no reference images."
+ ],
+ "facts_hash": "a77de70f877c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 16420,
+  "discount": 0,
+  "charged": 16420
+ }
+}

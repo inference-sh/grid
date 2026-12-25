@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need slowmo or a higher frame rate from an existing video.",
+  "the job is frame interpolation with apollo, chronos, or aion models.",
+  "the input needs duplicate frames removed using a duplicate threshold."
+ ],
+ "choose_other": [
+  "Pick `topaz-astra` when you want creative upscaling guided by a prompt, with creativity and realism controls.",
+  "Pick `topaz-denoise` when the main job is removing noise, compression artifacts, or grain from video.",
+  "Pick `topaz-proteus` when you need precision upscaling, deinterlacing, face recovery, or CGI enhancement."
+ ],
+ "dropped": [],
+ "facts_hash": "265428f7a69f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 19370,
+  "discount": 0,
+  "charged": 19370
+ }
+}

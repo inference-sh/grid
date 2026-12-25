@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to call a public URL and read the status, headers and body back",
+  "you must send JSON, form, text or multipart file uploads to an endpoint",
+  "you want to set timeouts, redirect limits or response size caps on a request",
+  "the job is an API call rather than interacting with a web page"
+ ],
+ "choose_other": [
+  "Pick `agent-browser` when you need to navigate a page, interact with elements, take screenshots, or route traffic through a proxy.",
+  "Pick `bounce-repeat-videos` when you need to loop a video segment by playing it forward and then backward.",
+  "Pick `caption-videos` when you already have a caption file, such as one from a speech-to-text service, and want it added to a video."
+ ],
+ "dropped": [],
+ "facts_hash": "56fdf6a999ef",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 19750,
+  "discount": 0,
+  "charged": 19750
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to animate a reference image using the motion and audio of a source video.",
+  "the job requires 720p or 1080p output with control over audio, fps and turbo mode.",
+  "the input is a source video plus a subject image rather than a text prompt."
+ ],
+ "choose_other": [
+  "Pick `p-video` when you want fast text-to-video or image-to-video with a prompt, duration and aspect ratio controls.",
+  "Pick `p-video-2` when you need up to 20s clips, last-frame control, or 24/48 fps output built on LTX-2."
+ ],
+ "dropped": [
+  "Pick `p-video-2-pro` when you need 5-15s clips with generated audio at resolutions from 480p to 4k, in cost, speed or quality mode."
+ ],
+ "facts_hash": "af6b27384861",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 22050,
+  "discount": 0,
+  "charged": 22050
+ }
+}

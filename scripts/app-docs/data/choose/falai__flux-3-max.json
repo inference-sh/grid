@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text-to-video, image-to-video with an end frame, or keyframes-to-video at 720p or 1080p.",
+  "the job needs clips between 5 and 20 seconds with native audio generated alongside the video.",
+  "the input is a prompt plus optional start image, end image or keyframes, with control over seed and reasoning level."
+ ],
+ "choose_other": [
+  "Pick `minimax-h3-max` when you need reference-to-video with reference images, reference videos or reference audios, or audio pinning via target_audio.",
+  "Pick `minimax-h3-max-3d-to-video` when the input is a Blender or 3D previs render you want turned into photorealistic video with its layout, camera and timing kept.",
+  "Pick `minimax-h3-max-camera-controls` when you have a single image and want keyframed camera orbit, elevation and distance movement while the scene stays frozen."
+ ],
+ "dropped": [],
+ "facts_hash": "d5048d411c1c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 25460,
+  "discount": 0,
+  "charged": 25460
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to rig and skin a T-posed character from an FBX or OBJ model.",
+  "you want an optional preset animation from 48 moves applied to the rigged character.",
+  "the input is an existing character model and you need a skeleton added to it."
+ ],
+ "choose_other": [
+  "Pick `hunyuan-3d-3-1` when you need to generate a new 3D model from a text prompt, an image, or up to seven side views.",
+  "Pick `hunyuan-image-to-3d` when you want quick, detailed, high-resolution 3D assets from simple text descriptions or reference images.",
+  "Pick `hunyuan-image-to-3d-2` when you want photorealistic 3D models and textures generated from simple text prompts or 2D images."
+ ],
+ "dropped": [],
+ "facts_hash": "d6423943f977",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 20050,
+  "discount": 0,
+  "charged": 20050
+ }
+}

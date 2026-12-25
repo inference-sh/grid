@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a video generated from a text prompt alone, with no image or video input.",
+  "the job needs 720P or 1080P output lasting up to 15 seconds.",
+  "the input is a prompt you want expanded or watermarked via prompt_extend and watermark settings."
+ ],
+ "choose_other": [
+  "Pick `wan-2-7-i2v` when you start from an image, need first or last frame control, driving audio, or video continuation.",
+  "Pick `wan-2-7-r2v` when the video must feature characters from reference images or videos, or needs voice timbre cloning.",
+  "Pick `wan-2-7-videoedit` when you have an existing video and need instruction-based editing or style transfer."
+ ],
+ "dropped": [],
+ "facts_hash": "19af24aea4da",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 22640,
+  "discount": 0,
+  "charged": 22640
+ }
+}

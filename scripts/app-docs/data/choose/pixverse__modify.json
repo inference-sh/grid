@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to edit existing video content with text prompts.",
+  "the job is to swap subjects, add elements, or restyle regions of a video.",
+  "the input includes a video, a prompt, and optional reference images."
+ ],
+ "choose_other": [
+  "Pick `pixverse-avatar` when you need a talking avatar video generated from a portrait image with audio or text-to-speech.",
+  "Pick `pixverse-c1` when you need to generate a new video from text or an image, with duration and aspect ratio controls.",
+  "Pick `pixverse-extend` when you need to continue an existing video with AI-generated 5s or 8s extensions."
+ ],
+ "dropped": [],
+ "facts_hash": "485a41af9e56",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 19290,
+  "discount": 0,
+  "charged": 19290
+ }
+}

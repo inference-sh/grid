@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a fast model with a 200K context window and a 64K max output.",
+  "the input includes text, images, or files and you want direct Anthropic API access.",
+  "you need tool use with low, medium, or high reasoning effort."
+ ],
+ "choose_other": [
+  "Pick `grok-build-0-1` when you need a 256K context window from xAI with the same text, image, and file inputs.",
+  "Pick `kimi-k2` when you need a 1T parameter model with a 262K context window routed through OpenRouter.",
+  "Pick `gpt-6-1-terra` when you need a 1050K context window and a 128K max output from OpenAI's direct API.",
+  "Pick `claude-code-haiku-4-5` when you want this Haiku 4.5 model through Claude Code using your own key (BYOK)."
+ ],
+ "dropped": [],
+ "facts_hash": "7c9bd23cb136",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 25560,
+  "discount": 0,
+  "charged": 25560
+ }
+}

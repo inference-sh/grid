@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 2000x2000 professional product packshot image.",
+  "the job is a finished packshot with a chosen background color.",
+  "the input is a product image and you want background color control."
+ ],
+ "choose_other": [
+  "Pick `bria-product-cutout` when you need the product cut out with a transparent background instead of a packshot.",
+  "Pick `bria-product-shadow` when you already have a product cutout and need realistic shadows added to it.",
+  "Pick `bria-ads-generate` when you need multiple ads in various sizes built from templates and brand assets."
+ ],
+ "dropped": [],
+ "facts_hash": "9ee1b5450b12",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 16250,
+  "discount": 0,
+  "charged": 16250
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text-to-video or image-to-video with a first and last frame.",
+  "the job needs output from 480P, 768P or 1080P lasting 1 to 15 seconds.",
+  "the input includes prompt expansion mode and audio pinning controls."
+ ],
+ "choose_other": [
+  "Pick `minimax-h3-max-turbo-extend-video` when you need to continue an existing video with new prompt-guided footage.",
+  "Pick `minimax-h3-max` when you need reference-to-video or reference images, videos or audios as inputs.",
+  "Pick `minimax-h3-max-3d-to-video` when you have a Blender or 3D previs render to turn into photorealistic video."
+ ],
+ "dropped": [],
+ "facts_hash": "63bc95f642f4",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 22470,
+  "discount": 0,
+  "charged": 22470
+ }
+}

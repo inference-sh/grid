@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to remove unwanted objects from an image using a mask.",
+  "the input includes a mask and you want quality preserved during object removal.",
+  "the job is erasing elements while keeping the rest of the image intact."
+ ],
+ "choose_other": [
+  "Pick `bria-ads-generate` when you need multiple ads in various sizes built from templates and brand assets.",
+  "Pick `bria-edit` when you want to change an image using natural language text instructions instead of a mask.",
+  "Pick `bria-expand` when you need to grow the canvas with AI-generated content matching the original scene."
+ ],
+ "dropped": [],
+ "facts_hash": "73f09fb750dd",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 16430,
+  "discount": 0,
+  "charged": 16430
+ }
+}

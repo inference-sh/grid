@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to combine several photos horizontally or vertically into one image.",
+  "the job is building a single collage from two or more input images.",
+  "you want control over orientation, squared output, max width, and max height."
+ ],
+ "choose_other": [
+  "Pick `bagel` when you need image generation or editing from simple language instructions rather than combining photos.",
+  "Pick `birefnet` when you need to remove or replace backgrounds, with options for masks and background color.",
+  "Pick `bytedance-uso` when you need to generate images by combining a subject with a style, preserving identity and consistency."
+ ],
+ "dropped": [],
+ "facts_hash": "64d7f62849de",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 17000,
+  "discount": 0,
+  "charged": 17000
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need fast image editing driven by text instructions.",
+  "the job involves combining multiple input images in one edit.",
+  "the input includes a prompt and images, with turbo or aspect ratio options."
+ ],
+ "choose_other": [
+  "Pick `p-image-edit-lora` when you need custom LoRA styles for unique transformations during editing.",
+  "Pick `p-image` when you need text-to-image generation with multiple aspect ratios and prompt enhancement.",
+  "Pick `p-image-ideogram` when you need high-quality text-to-image generation with strong typography and prompt understanding."
+ ],
+ "dropped": [],
+ "facts_hash": "e22bd075cf57",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 18800,
+  "discount": 0,
+  "charged": 18800
+ }
+}

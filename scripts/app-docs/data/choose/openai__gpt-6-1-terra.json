@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast tier model with a 1050K context window and 128K max output.",
+  "the input includes images or files and you want text, image, and file input supported.",
+  "you want low, medium, or high reasoning effort with tool use and vision via the direct API (openai) route."
+ ],
+ "choose_other": [
+  "Pick `glm-5-2` when you want a 744B parameter model with a 1M context window routed through the direct API (melious).",
+  "Pick `openrouter-glm-5-2` when you want the flagship GLM 5.2 model with a 1M context window routed through OpenRouter.",
+  "Pick `glm-5-3` when you want a 744B parameter model with a 1M context window and tool use via the direct API (melious)."
+ ],
+ "dropped": [],
+ "facts_hash": "e9dc3606df4f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 22190,
+  "discount": 0,
+  "charged": 22190
+ }
+}

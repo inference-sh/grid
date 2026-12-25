@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need self-hosted Pika H3 Flex video on our GPUs with synchronized stereo audio",
+  "the job is text-to-video or first/last-frame image-to-video at 5-15s with native 480p or 768p",
+  "the input is a prompt, optional start and end images, or a format_prompt and six sampling steps are acceptable"
+ ],
+ "choose_other": [
+  "Pick `pika-h3-flex` when you need 3-15s clips, optional dialogue, music and effect stems, or upscaled 1080p, 2K or 4K output.",
+  "Pick `pika-h3-flex-reference` when you want to guide the video with up to 9 images, 3 videos and 3 audio clips cited as @Image1, @Video1, @Audio1.",
+  "Pick `pika-h3-flex-upscale` when you already have a 480p or 768p video and need it upscaled to 1080p, 2K or 4K, keeping every frame and the audio."
+ ],
+ "dropped": [],
+ "facts_hash": "7acaf8e4619f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 26800,
+  "discount": 0,
+  "charged": 26800
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a mid-tier GPT model with a 1M context window and 128K max output.",
+  "you need text, image, and file input with tool use and reasoning efforts low, medium, or high.",
+  "the job runs through the direct API (openai) route."
+ ],
+ "choose_other": [
+  "Pick `gpt-6-sol` when you want the same mid-tier 1M context window and 128K max output as this app, but on the GPT-6 Sol model.",
+  "Pick `gpt-6-1-sol` when you need the flagship tier with the same 1M context window, 128K max output, and text, image, and file input.",
+  "Pick `gpt-6-2-sol` when you need a 1M context window, 128K max output, and text, image, and file input on the direct API (openai) route."
+ ],
+ "dropped": [],
+ "facts_hash": "91322b140293",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 23180,
+  "discount": 0,
+  "charged": 23180
+ }
+}

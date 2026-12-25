@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need expressive speech with audio tags for emotion and delivery",
+  "you want control over the model setting and the audio tags input",
+  "the job calls for a model choice plus per-request voice settings"
+ ],
+ "choose_other": [
+  "Pick `eleven-flash-v2-5` when you need speech for long texts and high volume.",
+  "Pick `eleven-multilingual-v2` when you need stable, high-quality multilingual speech for long-form content.",
+  "Pick `eleven-v3` when you need expressive speech in 70+ languages with audio tags."
+ ],
+ "dropped": [],
+ "facts_hash": "1663b1ac9cdd",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 18600,
+  "discount": 0,
+  "charged": 18600
+ }
+}

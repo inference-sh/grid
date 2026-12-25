@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to read, create, or edit a Google Docs document.",
+  "the job involves a document_id that identifies the Google Docs document.",
+  "the input is a Google Docs document rather than a calendar, analytics property, or file listing."
+ ],
+ "choose_other": [
+  "Pick `google-analytics` when you need to read Google Analytics 4 properties or run traffic, acquisition, or realtime reports.",
+  "Pick `google-calendar` when you need to manage events or calendars, including creating, updating, deleting, or sharing them.",
+  "Pick `google-drive` when you need to list, upload, download, or manage files in Google Drive."
+ ],
+ "dropped": [],
+ "facts_hash": "f9d243021f49",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 16800,
+  "discount": 0,
+  "charged": 16800
+ }
+}

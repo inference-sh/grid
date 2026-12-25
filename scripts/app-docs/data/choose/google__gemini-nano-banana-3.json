@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need transparent PNG output from an image generation or editing job.",
+  "you need mask-based editing or outputs up to 8K resolution.",
+  "you want thinking levels or web search grounding with a background control."
+ ],
+ "choose_other": [
+  "Pick `gemini-nano-banana-2-1` when you need up to 4K output with web search grounding but do not need transparent PNG or thinking levels.",
+  "Pick `gemini-2-5-flash-image` when you need to tune temperature, top_p, top_k, or max_output_tokens for generation.",
+  "Pick `gemini-3-1-flash-image` when you need resolution control and web search grounding but do not need mask-based editing or 8K output."
+ ],
+ "dropped": [],
+ "facts_hash": "a2de076492ad",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 24290,
+  "discount": 0,
+  "charged": 24290
+ }
+}

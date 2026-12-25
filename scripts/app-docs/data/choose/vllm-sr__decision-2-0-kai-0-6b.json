@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "the job is text input at a 0.60B parameter size, running on inference.sh GPU."
+ ],
+ "choose_other": [
+  "Pick `decision-2-0-sol-2b` when you need a 16,384-token context window and can use a larger 1.88B parameter model.",
+  "Pick `jev-9b` when the input includes images, since it accepts both text and image inputs."
+ ],
+ "dropped": [
+  "you need a fast text-only model with an 8,192-token context window.",
+  "the input is text only and you do not need image understanding.",
+  "Pick `decision-2-0-eos-0-8b` when you need a larger 16,384-token context window while keeping a fast text-only model."
+ ],
+ "facts_hash": "0b582dc04498",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 18690,
+  "discount": 0,
+  "charged": 18690
+ }
+}

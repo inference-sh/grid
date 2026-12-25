@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need ultra-fast turbo image generation with minimal latency.",
+  "the job requires control over go_fast, output_format, and output_quality settings.",
+  "the input includes width, height, and num_inference_steps for a single prompt-based image."
+ ],
+ "choose_other": [
+  "Pick `z-image-turbo-lora` when you need LoRA support with lora_weights and lora_scales for unique styles and personalized outputs.",
+  "Pick `flux-2-klein-4b` when you need aspect_ratio, images, or output_megapixels inputs with a lightweight 4B model.",
+  "Pick `flux-dev` when you need speed_mode, guidance, or image_size inputs with multiple aspect ratios and high-quality outputs."
+ ],
+ "dropped": [],
+ "facts_hash": "116476950a21",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 21650,
+  "discount": 0,
+  "charged": 21650
+ }
+}

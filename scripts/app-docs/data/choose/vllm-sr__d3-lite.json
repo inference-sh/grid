@@ -1,0 +1,20 @@
+{
+ "choose_this": [
+  "you need a fast 0.8B model that accepts text, image, and video input.",
+  "the input includes images or video and you want the 0.8B size tier."
+ ],
+ "choose_other": [
+  "Pick `d3-edge` when you need the smaller 0.6B model that still accepts text, image, and video input.",
+  "Pick `d3-mini` when you need a 4B model with text, image, and video input.",
+  "Pick `d3-flash` when you need the 9B model with text, image, and video input."
+ ],
+ "dropped": [],
+ "facts_hash": "2f0d26ea6cd3",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 18040,
+  "discount": 0,
+  "charged": 18040
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to rig an existing 3D model for animation.",
+  "the job needs bipeds, quadrupeds or other creatures with Mixamo, Unity, Unreal or VRM bone naming.",
+  "the output must be GLB or FBX with up to five preset animations."
+ ],
+ "choose_other": [
+  "Pick `tripo-3-1` when you need to generate a new 3D model from a text prompt, an image, or up to four views.",
+  "Pick `tripo-3-1` when you need PBR textures up to 8K, Ultra geometry, or quad and smart low-poly topology.",
+  "Pick `tripo-3-1` when you need part segmentation on a generated model instead of rigging one."
+ ],
+ "dropped": [],
+ "facts_hash": "65871985242a",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 18140,
+  "discount": 0,
+  "charged": 18140
+ }
+}

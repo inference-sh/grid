@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a profile by user_id or username",
+  "the job is to read bio, follower counts, or verified status",
+  "you want the profile image URL for an X account"
+ ],
+ "choose_other": [
+  "Pick `x-post-get` when you need the text, author ID, or engagement metrics of a specific post by tweet_id.",
+  "Pick `x-user-follow` when you need to follow a user on X.com by user ID.",
+  "Pick `x-user-mentions` when you need your recent posts that mention the authenticated user."
+ ],
+ "dropped": [],
+ "facts_hash": "196cbba83174",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.4,
+ "cost": {
+  "total": 15160,
+  "discount": 0,
+  "charged": 15160
+ }
+}

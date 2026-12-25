@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast model that accepts text, image, and file input.",
+  "you need tool use with low, medium, or high reasoning effort.",
+  "you need a 1M context window on the direct melious API route."
+ ],
+ "choose_other": [
+  "Pick `claude-haiku-5-5` when you need a 128K max output on the direct Anthropic API route.",
+  "Pick `gpt-6-luna` when you need a 128K max output on the direct OpenAI API route.",
+  "Pick `gemini-2-5-flash-lite` when you need a fast Gemini model on the direct Google Vertex AI route."
+ ],
+ "dropped": [],
+ "facts_hash": "6f32b105e413",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 20660,
+  "discount": 0,
+  "charged": 20660
+ }
+}

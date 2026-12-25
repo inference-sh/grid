@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need 1K or 2K output resolution with a resolution input",
+  "the job involves text-to-image generation or editing one image with a prompt",
+  "you want the quality-focused Grok Imagine Quality model for generation and editing"
+ ],
+ "choose_other": [
+  "Pick `grok-imagine-image-2-0` when you need editing with up to 5 source images or a quality input set to low or medium.",
+  "Pick `xai-grok-imagine-image-pro` when you need text-to-image or editing with aspect ratio control from the Grok Imagine Pro model."
+ ],
+ "dropped": [
+  "Pick `xai-grok-imagine-image` when you only need text-to-image or editing with aspect ratio control and no resolution input."
+ ],
+ "facts_hash": "51f0d9370407",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 20340,
+  "discount": 0,
+  "charged": 20340
+ }
+}

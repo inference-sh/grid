@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need expressive illustrations at about 10s per generation with 1.5K native resolution.",
+  "the job calls for prompt-based generation with style, creativity, and image reference controls.",
+  "the input includes a prompt, an aspect_ratio, or image_style_references you want to guide the output."
+ ],
+ "choose_other": [
+  "Pick `krea-2-medium-turbo` when you need the same inputs with a faster generation time of about 3s.",
+  "Pick `krea-2-medium-train` when you need to train a custom LoRA style using name, images, and trigger_word inputs.",
+  "Pick `krea-2-medium-turbo-train` when you need custom LoRA training for the Turbo generation model."
+ ],
+ "dropped": [],
+ "facts_hash": "5086fd57b1af",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 20540,
+  "discount": 0,
+  "charged": 20540
+ }
+}

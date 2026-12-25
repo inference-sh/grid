@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need clean, readable content from specified webpages",
+  "the job involves batch processing for multiple URLs",
+  "the input is a list of urls and you want text or images extracted"
+ ],
+ "choose_other": [
+  "Pick `tavily-search-assistant` when you need to search the web by query and receive results with AI-generated answers and sources.",
+  "Pick `exa-extract` when you need a single url's content with summaries, subpage crawling, or link extraction options.",
+  "Pick `tavily-search-assistant` when you need domain filters or configurable search depth instead of extracting known pages."
+ ],
+ "dropped": [],
+ "facts_hash": "2221150146c3",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 17420,
+  "discount": 0,
+  "charged": 17420
+ }
+}

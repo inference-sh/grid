@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need 1080p text-to-video generation with optional first-frame image control.",
+  "the job calls for the seedance 1.0 pro model rather than the fast or 2.0 variants.",
+  "the input is a text prompt, optionally with a first image, and resolution, duration, or fixed camera are set."
+ ],
+ "choose_other": [
+  "Pick `seedance-1-0-pro-fast` when you need the same 1080p prompt and first-frame image workflow with faster generation.",
+  "Pick `seedance-2-0` when you need 4K 10-bit output, end images, reference images, videos, audio, or synchronized audio generation.",
+  "Pick `seedance-2-0-fast` when you need multimodal reference inputs with synchronized audio and faster generation than seedance 2.0."
+ ],
+ "dropped": [],
+ "facts_hash": "8000c9ad7637",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.7,
+ "cost": {
+  "total": 23570,
+  "discount": 0,
+  "charged": 23570
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a flagship model with 29.37B parameters on inference.sh GPU.",
+  "the input is text and you want the Decision 2.0 Vega 27B family."
+ ],
+ "choose_other": [
+  "Pick `decision-2-0-nox-4b` when you need a smaller Decision model with 4.21B parameters and a 16,384 context window.",
+  "Pick `jev-27b-vl` when the input includes images and you want the AutoTrust provider.",
+  "Pick `decider-v1-1-27b` when the input includes images and you want the Perplexity provider with 27B parameters."
+ ],
+ "dropped": [
+  "the job is text-only and fits within a 32K context window."
+ ],
+ "facts_hash": "1af178b5c3f8",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 18550,
+  "discount": 0,
+  "charged": 18550
+ }
+}

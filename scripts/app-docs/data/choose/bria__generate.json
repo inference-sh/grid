@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to generate images from text prompts using Bria Fibo.",
+  "the job needs control over resolution, guidance_scale, or steps_num.",
+  "the input includes a prompt, optionally with images, and you want a seed."
+ ],
+ "choose_other": [
+  "Pick `bria-ads-generate` when you need multiple ads in various sizes from templates and brand assets.",
+  "Pick `bria-generate-lite` when you need fast image generation from text prompts using Bria Fibo Lite.",
+  "Pick `bria-edit` when you need to edit an existing image using natural language text instructions."
+ ],
+ "dropped": [],
+ "facts_hash": "229cb1b77c66",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 17040,
+  "discount": 0,
+  "charged": 17040
+ }
+}

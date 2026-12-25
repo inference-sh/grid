@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a BYOK route through an OpenAI Daybreak API key.",
+  "the input mixes text, image, and file content with tool use.",
+  "you want low, medium, or high reasoning effort on a 400K context window."
+ ],
+ "choose_other": [
+  "Pick `gpt-5-6-cyber` when you want the newer GPT-5.6 Cyber model on the same BYOK Daybreak route and specs.",
+  "Pick `openai-chat-latest` when you want ChatGPT through a direct OpenAI API route with up to 128K output.",
+  "Pick `grok-4-7` when you need a flagship xAI model with a 500K context window and a direct xAI API route."
+ ],
+ "dropped": [],
+ "facts_hash": "8152c4ea8075",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 21250,
+  "discount": 0,
+  "charged": 21250
+ }
+}

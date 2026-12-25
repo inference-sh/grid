@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast Gemini model with a 1M context window.",
+  "the input includes text, images, or files and you need tool use.",
+  "you want low, medium, or high reasoning effort options on a fast tier."
+ ],
+ "choose_other": [
+  "Pick `gemini-3-7-flash` when you need the earlier Gemini 3.7 Flash model with the same modalities and context window.",
+  "Pick `gemini-4-hydrogen` when you want the Gemini 4 Hydrogen model, which also has a fast tier and a 1M context window.",
+  "Pick `gemini-2-5-pro` when you need the flagship tier with the same 1M context window and modalities."
+ ],
+ "dropped": [],
+ "facts_hash": "511e8a1b9c3d",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 21570,
+  "discount": 0,
+  "charged": 21570
+ }
+}

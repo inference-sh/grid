@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need audio as an input modality alongside text and image.",
+  "the job involves text, image, and audio inputs in one model.",
+  "the input includes audio and you want a model with 587M parameters."
+ ],
+ "choose_other": [
+  "Pick `decider-v1-1-27b` when you need a 27B parameter model that accepts text and image inputs.",
+  "Pick `jev-27b-v1-1` when you need a 27B parameter model from AutoTrust that accepts text and image inputs."
+ ],
+ "dropped": [
+  "Pick `d1-3b` when the input is only text and image and you want a 3B parameter model."
+ ],
+ "facts_hash": "916ba4c55d14",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 17150,
+  "discount": 0,
+  "charged": 17150
+ }
+}

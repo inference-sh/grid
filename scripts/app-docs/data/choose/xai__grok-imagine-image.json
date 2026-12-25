@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need text-to-image or image editing with a choice of multiple aspect ratios.",
+  "the job needs a single image input plus a prompt and an n count."
+ ],
+ "choose_other": [
+  "Pick `grok-imagine-image-2-0` when you need editing with up to 5 source images, or 1K or 2K output.",
+  "Pick `xai-grok-imagine-image-pro` when you want the Grok Imagine Pro model for text-to-image or image editing with multiple aspect ratios.",
+  "Pick `xai-grok-imagine-image-quality` when you need 1K or 2K output resolution with text-to-image or image editing."
+ ],
+ "dropped": [
+  "you want a simple setup with prompt, image, aspect_ratio, and n inputs only."
+ ],
+ "facts_hash": "70733f46482b",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 22290,
+  "discount": 0,
+  "charged": 22290
+ }
+}

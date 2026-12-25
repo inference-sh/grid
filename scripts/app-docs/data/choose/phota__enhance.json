@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to automatically improve an existing photo's lighting, composition, color, and sharpness",
+  "the input is a single image and you want enhanced versions without writing a text prompt",
+  "you want to keep the original photo's content while improving its overall quality"
+ ],
+ "choose_other": [
+  "Pick `phota-edit` when you need to change specific content in an image using a text prompt while preserving known subjects.",
+  "Pick `phota-generate` when you want to create a new image from a text prompt, including identity-preserved subjects referenced by [[profile_id]].",
+  "Pick `phota-edit` when you have multiple input images to combine or modify and need control over aspect ratio and resolution."
+ ],
+ "dropped": [],
+ "facts_hash": "d684dfce4196",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 17580,
+  "discount": 0,
+  "charged": 17580
+ }
+}

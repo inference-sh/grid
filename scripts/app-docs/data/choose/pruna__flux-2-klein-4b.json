@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a lightweight 4B model for text-to-image generation with an excellent speed-to-quality ratio.",
+  "the job takes an optional images input, aspect_ratio, output_megapixels, or go_fast setting.",
+  "the input requires output_format or output_quality control alongside a seed for repeatable results."
+ ],
+ "choose_other": [
+  "Pick `flux-dev` when you need speed_mode, num_inference_steps, guidance, or image_size control over generation.",
+  "Pick `pruna-flux-dev-lora` when you need custom LoRA weights from HuggingFace or image-to-image with prompt_strength.",
+  "Pick `flux-2-klein-lora` when you need a 9B model size, negative_prompt support, or LoRA-based custom style adaptation."
+ ],
+ "dropped": [],
+ "facts_hash": "22f90bde4fe0",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 23560,
+  "discount": 0,
+  "charged": 23560
+ }
+}

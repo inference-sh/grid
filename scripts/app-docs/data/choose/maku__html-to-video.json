@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to render html, css, or js animations into a video file",
+  "the job uses gsap timelines, css animations, or web animations api",
+  "the input needs control over start_frame, end_frame, or transparent output"
+ ],
+ "choose_other": [
+  "Pick `fast-wan` when you want high-quality video generation with fewer steps and faster generation speed.",
+  "Pick `hyperframes-render` when your source is a heygen hyperframes composition that uses clips and track layering."
+ ],
+ "dropped": [
+  "Pick `extract-last-frame` when you only need one saved still image from the end of an existing video."
+ ],
+ "facts_hash": "f850739a56bd",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 17230,
+  "discount": 0,
+  "charged": 17230
+ }
+}

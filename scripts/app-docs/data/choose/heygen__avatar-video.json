@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a talking avatar video from a digital or photo avatar with a script and voice.",
+  "the job calls for Avatar IV or V engines with output resolution up to 4K.",
+  "the input includes a script, voice_id, and expressiveness settings for the avatar."
+ ],
+ "choose_other": [
+  "Pick `heygen-avatar-6` when you have a photo or reference video plus speech audio and want 1080p or 2K output.",
+  "Pick `heygen-create-avatar` when you must first build a digital twin, photo avatar, or AI-generated avatar from footage, a photo, or a prompt."
+ ],
+ "dropped": [
+  "Pick `heygen-lipsync` when you already have a video and only need its lip movements re-synced to new audio."
+ ],
+ "facts_hash": "72d152891a88",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 21270,
+  "discount": 0,
+  "charged": 21270
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a product cut out from an image with a transparent background",
+  "the input is a product photo and you want its background removed",
+  "you want to keep alpha in the result using the preserve_alpha option",
+  "you need content moderation or a forced background removal pass applied"
+ ],
+ "choose_other": [
+  "Pick `bria-product-packshot` when you want a 2000x2000 product packshot with a chosen background_color.",
+  "Pick `bria-product-shadow` when you already have a product cutout and need realistic shadows added to it.",
+  "Pick `bria-ads-generate` when you need multiple ads in various sizes built from templates and brand assets."
+ ],
+ "dropped": [],
+ "facts_hash": "c25155c026a4",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 17500,
+  "discount": 0,
+  "charged": 17500
+ }
+}

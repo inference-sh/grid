@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need web search with neural or keyword matching.",
+  "the job needs results filtered by domain, date, or text.",
+  "the input includes num_results, category, or search_type options."
+ ],
+ "choose_other": [
+  "Pick `exa-answer` when you need an LLM-generated answer informed by search results, with include_full_text or stream options.",
+  "Pick `exa-extract` when you already have a specific url and need its page content, summary, or links extracted.",
+  "Pick `archive-search` when you need to search the internet archive instead of the open web."
+ ],
+ "dropped": [],
+ "facts_hash": "cfd16132bc96",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 16290,
+  "discount": 0,
+  "charged": 16290
+ }
+}

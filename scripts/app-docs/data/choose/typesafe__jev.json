@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to process both text and image inputs in one app.",
+  "the job involves vision and you want a direct API route with no GPU setup.",
+  "the input includes images alongside text prompts."
+ ],
+ "choose_other": [
+  "Pick `jev-9b` when you need image input but want the AutoTrust provider on an inference.sh GPU route instead of the direct API."
+ ],
+ "dropped": [
+  "Pick `decision-2-0-sol-2b` when your input is text only and you want the smaller 1.88B parameter model on a GPU route.",
+  "Pick `decision-2-0-lux-9b` when your input is text only and you need the 7.94B parameter model with the same 16,384 context window."
+ ],
+ "facts_hash": "21718545d678",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 18250,
+  "discount": 0,
+  "charged": 18250
+ }
+}

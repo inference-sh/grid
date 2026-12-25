@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to animate a single portrait photo into a talking video",
+  "the input is a face image plus a script or audio_url for speech",
+  "you want control over voice_id, expressiveness, and motion_prompt"
+ ],
+ "choose_other": [
+  "Pick `heygen-avatar-6` when you want talking-head video from a photo or reference video with Avatar 6 or Avatar 6 Turbo at 1080p or 2K.",
+  "Pick `heygen-avatar-video` when you already have an avatar_id and need Avatar IV or V engines with resolution up to 4K.",
+  "Pick `heygen-create-avatar` when you must first build a new avatar from video footage, a photo, or a text prompt, returning a look ID."
+ ],
+ "dropped": [],
+ "facts_hash": "734a17d54581",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 21500,
+  "discount": 0,
+  "charged": 21500
+ }
+}

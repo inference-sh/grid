@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need the accounts a specific user follows, with bios, follower counts, and join dates.",
+  "the input includes a username or user_id and you want profiles of who that user follows.",
+  "you want to cap the number of returned profiles using max_results."
+ ],
+ "choose_other": [
+  "Pick `x-bookmarks-list` when you need your own saved posts with text, author, and engagement metrics.",
+  "Pick `x-dm-list` when you need recent direct message text, sender, and timestamps.",
+  "Pick `x-followers-list` when you need profiles of accounts that follow a user, not accounts that user follows."
+ ],
+ "dropped": [],
+ "facts_hash": "fe527f17aa26",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 16520,
+  "discount": 0,
+  "charged": 16520
+ }
+}

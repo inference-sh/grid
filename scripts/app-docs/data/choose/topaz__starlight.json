@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need generative video upscaling with a choice of precision, hq, mini, sharp, or fast models",
+  "the job calls for selecting a model and setting a scale or upscaling factor",
+  "the input needs low sharpness handling or you want to keep the original file"
+ ],
+ "choose_other": [
+  "Pick `topaz-astra` when you want creative upscaling guided by a prompt with creativity and realism controls.",
+  "Pick `topaz-denoise` when the main goal is removing noise, compression, or artifacts from video.",
+  "Pick `topaz-frame-interpolation` when you need slowmo or a higher frame rate through frame interpolation."
+ ],
+ "dropped": [],
+ "facts_hash": "a5d571b6202b",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 19080,
+  "discount": 0,
+  "charged": 19080
+ }
+}

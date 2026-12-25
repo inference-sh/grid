@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need Claude Sonnet 4.6 through Claude Code using your own key (BYOK).",
+  "the job needs text, image, or file input with tool use and reasoning effort set to low, medium, or high.",
+  "the input includes images or files that need vision or file input support."
+ ],
+ "choose_other": [
+  "Pick `claude-code-sonnet-5` when you want the Sonnet 5 title in Claude Code with the same input and reasoning options.",
+  "Pick `claude-code-fable-5` when you want the Fable 5 title in Claude Code, which lists no tier in its data.",
+  "Pick `claude-sonnet-4-6` when you want this model through the direct API (anthropic) route instead of Claude Code."
+ ],
+ "dropped": [],
+ "facts_hash": "75821a5d4d4e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 24300,
+  "discount": 0,
+  "charged": 24300
+ }
+}

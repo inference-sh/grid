@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need up to 4K high-definition output from text-to-image, editing, or multi-reference generation.",
+  "the job calls for professional image generation with the thinking_mode and enable_sequential inputs.",
+  "the input requires a seed, watermark control, and sizing options alongside a prompt and reference images."
+ ],
+ "choose_other": [
+  "Pick `wan-2-7-image` when you need fast image generation with up to 2K resolution instead of 4K.",
+  "Pick `qwen-image-2` when you want multimodal generation and editing with enhanced text-rendering and realistic textures.",
+  "Pick `qwen-image-2-pro` when you need stronger semantic adherence and fine-grained realism for professional image generation and editing."
+ ],
+ "dropped": [],
+ "facts_hash": "76aec133d47d",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 23680,
+  "discount": 0,
+  "charged": 23680
+ }
+}

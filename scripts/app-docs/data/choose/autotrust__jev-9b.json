@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to process both text and image inputs in one request.",
+  "the input includes images that the model must read alongside text.",
+  "you want a vision-capable model routed through inference.sh GPU."
+ ],
+ "choose_other": [
+  "Pick `typesafe-jev` when you want a vision-capable model reached through a direct API instead of inference.sh GPU."
+ ],
+ "dropped": [
+  "Pick `decision-2-0-eos-0-8b` when you only have text input and need a 16,384 context window.",
+  "Pick `decision-2-0-kai-0-6b` when you only have text input and a smaller 8,192 context window is enough."
+ ],
+ "facts_hash": "777ac35e3ce2",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 17580,
+  "discount": 0,
+  "charged": 17580
+ }
+}

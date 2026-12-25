@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a custom LoRA style trained for Krea 2 Large generation",
+  "the job involves training on your own images with a trigger word",
+  "the input includes name, images, type, trigger_word, and max_train_steps"
+ ],
+ "choose_other": [
+  "Pick `krea-2-large` when you want to generate photorealistic images at 2K native resolution without training a LoRA.",
+  "Pick `krea-2-medium-train` when you want to train a custom LoRA style for Krea 2 Medium generation instead.",
+  "Pick `krea-2-medium-turbo-train` when you want to train a custom LoRA style for Krea 2 Medium Turbo generation instead."
+ ],
+ "dropped": [],
+ "facts_hash": "12340398f92d",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 19320,
+  "discount": 0,
+  "charged": 19320
+ }
+}

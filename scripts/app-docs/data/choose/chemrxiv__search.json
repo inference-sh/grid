@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to search chemrxiv preprints by keyword query",
+  "the job requires limiting results with a rows value",
+  "you want results ordered using the sort input"
+ ],
+ "choose_other": [
+  "Pick `chemrxiv-paper` when you already have a chemrxiv DOI and need that specific paper retrieved.",
+  "Pick `archive-search` when you need to search the internet archive rather than chemrxiv preprints.",
+  "Pick `arxiv-search` when you need arxiv papers, with field prefixes, boolean operators, or category filtering."
+ ],
+ "dropped": [],
+ "facts_hash": "6718fe89a75c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 15420,
+  "discount": 0,
+  "charged": 15420
+ }
+}

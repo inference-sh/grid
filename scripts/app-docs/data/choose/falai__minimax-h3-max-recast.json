@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to replace the people in an existing video with people from reference photos.",
+  "the job must keep the original motion, camera moves, cuts and audio intact.",
+  "the input is a video with up to 4 people, and you want 768P or 1080P output."
+ ],
+ "choose_other": [
+  "Pick `minimax-h3-max` when you need text-to-video, image-to-video with an end frame, or reference-to-video generation from scratch.",
+  "Pick `minimax-h3-max-3d-to-video` when your source is a Blender or 3D previs render you want turned into photorealistic video.",
+  "Pick `minimax-h3-max-camera-controls` when you have a single image and want keyframed camera orbit, elevation and distance with the scene frozen."
+ ],
+ "dropped": [],
+ "facts_hash": "2c18a1407a4b",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 22550,
+  "discount": 0,
+  "charged": 22550
+ }
+}

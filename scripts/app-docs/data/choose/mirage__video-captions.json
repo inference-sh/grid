@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need animated, styled captions burned onto a vertical video.",
+  "the input is a video upload or an existing Mirage video ID and you want Mirage caption templates applied.",
+  "the job is adding captions with a chosen caption_style or caption_template_id."
+ ],
+ "choose_other": [
+  "Pick `mirage-avatar-x` when you need an expressive talking-head video from a portrait image or video reference and an audio track.",
+  "Pick `mirage-text-overlays` when you want to test up to 4 static text variants with per-variant font, size and colour on the same footage.",
+  "Pick `mirage-video-1` when you need a talking-head video generated from a portrait image and an audio track, without a video reference."
+ ],
+ "dropped": [],
+ "facts_hash": "9e867304db55",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 19590,
+  "discount": 0,
+  "charged": 19590
+ }
+}

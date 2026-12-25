@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to clone a voice from one short recording and speak new text in it in the same call.",
+  "the job needs a cloned voice ID reused with heygen/text-to-speech or avatar videos.",
+  "the input includes audio, text, voice_name, language, speed, remove_background_noise, or keep_voice settings."
+ ],
+ "choose_other": [
+  "Pick `elevenlabs-voice-clone` when you want to clone a voice from audio samples and supply a name, description, or preview_text.",
+  "Pick `elevenlabs-voice-changer` when you need to transform existing audio into a different voice rather than generate speech from text."
+ ],
+ "dropped": [
+  "Pick `heygen-text-to-speech` when you only need speech generated from text with a chosen voice_id, SSML input, or locale."
+ ],
+ "facts_hash": "4554a5d2ec47",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 21310,
+  "discount": 0,
+  "charged": 21310
+ }
+}

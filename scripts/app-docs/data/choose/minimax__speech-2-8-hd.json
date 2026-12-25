@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need high-quality text-to-speech with 40 languages and 9 emotions.",
+  "the job needs custom voices with control over speed, emotion, format, and language_boost.",
+  "the input is text that must be converted to speech through the direct MiniMax API."
+ ],
+ "choose_other": [
+  "Pick `minimax-speech-2-8-turbo` when you need fast text-to-speech with lower latency than HD.",
+  "Pick `minimax-music-3-0` when you need AI music up to 5 minutes, with vocals from lyrics or instrumentals.",
+  "Pick `minimax-music-cover` when you have a reference track and want a cover in a new style with optional new lyrics."
+ ],
+ "dropped": [],
+ "facts_hash": "12bf1c0c0337",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 20690,
+  "discount": 0,
+  "charged": 20690
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast 0.6B model that accepts text, image, and video input.",
+  "the job involves vision tasks and you want the d3-edge route on inference.sh GPU.",
+  "the input mixes text with images or video and the 0.6B size fits your needs."
+ ],
+ "choose_other": [
+  "Pick `d3-lite` when you want the 0.8B size from the same family, still with text, image, and video input.",
+  "Pick `d3-mini` when you need a 4B parameter model from the Decision family with text, image, and video input.",
+  "Pick `d3-flash` when you need the 9B parameter model from the Decision family with text, image, and video input."
+ ],
+ "dropped": [],
+ "facts_hash": "66edbbdc8292",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 19340,
+  "discount": 0,
+  "charged": 19340
+ }
+}

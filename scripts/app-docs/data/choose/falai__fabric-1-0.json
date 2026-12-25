@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a still image to appear to talk using audio input.",
+  "the job is lip-synced talking video built from one image and one audio track.",
+  "the input includes an image, audio and a chosen resolution."
+ ],
+ "choose_other": [
+  "Pick `flux-3-max` when you need text-to-video, keyframes-to-video, or native audio generation with durations of 5-20 seconds.",
+  "Pick `minimax-h3-max` when you need reference-to-video, reference audio or video inputs, or audio pinning for clips of 1-15 seconds.",
+  "Pick `minimax-h3-max-3d-to-video` when you have a Blender or 3D previs render and want it turned into photorealistic video with its layout and timing kept."
+ ],
+ "dropped": [],
+ "facts_hash": "de35ec91a50f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 22010,
+  "discount": 0,
+  "charged": 22010
+ }
+}

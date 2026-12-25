@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need image or file input with tool use through OpenRouter",
+  "the job needs low, medium, or high reasoning effort with vision support",
+  "the input includes text, images, or files and you want the OpenRouter route"
+ ],
+ "choose_other": [
+  "Pick `kimi-k25` when you want Kimi K2.5 from Moonshot AI with the same modalities and OpenRouter route.",
+  "Pick `melious-minimax-m3` when you need a 1M context window and a direct API route via melious.",
+  "Pick `deepseek-v4-1-flash-1017` when you need the fast tier, a 1M context window, and a direct API route via melious."
+ ],
+ "dropped": [],
+ "facts_hash": "edbef4df8460",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 20260,
+  "discount": 0,
+  "charged": 20260
+ }
+}

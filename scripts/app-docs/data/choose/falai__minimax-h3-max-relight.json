@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to relight an existing video from a lighting sphere reference image",
+  "the input is a video and you want subjects, motion, camera and audio kept",
+  "you want output between 480P and 2K"
+ ],
+ "choose_other": [
+  "Pick `minimax-h3-max` when you are generating video from a text prompt, an image with an end frame, or reference inputs rather than relighting an existing video.",
+  "Pick `minimax-h3-max-3d-to-video` when your input is a Blender or 3D previs render and you want it turned into photorealistic video.",
+  "Pick `minimax-h3-max-camera-controls` when you have a single image and want keyframed camera orbit, elevation and distance while the scene stays frozen."
+ ],
+ "dropped": [],
+ "facts_hash": "4194a9853a5e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 22040,
+  "discount": 0,
+  "charged": 22040
+ }
+}

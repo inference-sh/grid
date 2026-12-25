@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need native 4K output and series-image generation from one model.",
+  "the job requires element control with image or prompt inputs at 4K resolution.",
+  "the input is a prompt that must produce a multi-image set with consistent elements."
+ ],
+ "choose_other": [
+  "Pick `kling-image-o1` when you need omni image generation with element control at 1K or 2K resolution.",
+  "Pick `kling-image-v1-5` when you need to preserve a person's appearance using subject and face reference inputs."
+ ],
+ "dropped": [
+  "Pick `kling-image-v1` when you need basic text-to-image or image-to-image generation and the lowest per-image cost."
+ ],
+ "facts_hash": "7fdea0a34026",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 19500,
+  "discount": 0,
+  "charged": 19500
+ }
+}

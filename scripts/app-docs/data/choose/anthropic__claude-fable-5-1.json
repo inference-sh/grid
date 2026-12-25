@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a flagship model with a 1M context window and 128K max output.",
+  "the job involves text, image, or file input and tool use through the direct Anthropic API.",
+  "the input is a mix of text, images, and files that must be processed together."
+ ],
+ "choose_other": [
+  "Pick `claude-fable-5` when you want the same Anthropic flagship specs and route but the earlier model version.",
+  "Pick `gpt-6-astra` when you need an OpenAI-provided flagship with the same context window and max output, routed through the direct OpenAI API.",
+  "Pick `claude-code-fable-5-1` when you want this model through Claude Code using BYOK instead of the direct Anthropic API route."
+ ],
+ "dropped": [],
+ "facts_hash": "aeb1d0578107",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 24040,
+  "discount": 0,
+  "charged": 24040
+ }
+}

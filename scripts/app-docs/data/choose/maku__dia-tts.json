@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need dialogue with emotion control and natural nonverbals",
+  "the input includes ref_audio and ref_text for voice cloning",
+  "the job is generating realistic speech from text and a reference voice"
+ ],
+ "choose_other": [
+  "Pick `audio-x` when you need to generate audio from a prompt or video file using settings like seed, steps, and cfg_scale.",
+  "Pick `audioseal` when you need to embed or detect an inaudible 16-bit watermark in an audio file."
+ ],
+ "dropped": [
+  "Pick `maku-kokoro-tts` when you only need to convert plain text into spoken audio without emotion control or voice cloning."
+ ],
+ "facts_hash": "7f130d4eec76",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 19310,
+  "discount": 0,
+  "charged": 19310
+ }
+}

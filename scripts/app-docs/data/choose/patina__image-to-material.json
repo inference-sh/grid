@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need PBR material maps from a single input image",
+  "the input is one image and you want basecolor, normal, roughness, metalness, and height maps"
+ ],
+ "choose_other": [
+  "Pick `patina-text-to-material` when you need to generate a tiling PBR material from a text prompt instead of starting from an image.",
+  "Pick `patina-extract-material` when you need to pull a tiling texture and its PBR maps from a described region of a source image.",
+  "Pick `patina-text-to-material` when you want optional image-to-image or inpainting guided by a prompt and a mask."
+ ],
+ "dropped": [
+  "you want seamless high-resolution material outputs predicted from that image"
+ ],
+ "facts_hash": "3c2ccc360d56",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 19420,
+  "discount": 0,
+  "charged": 19420
+ }
+}

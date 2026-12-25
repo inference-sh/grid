@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need text-to-image generation at 1K or 2K resolution",
+  "the input is text and you do not need an image input"
+ ],
+ "choose_other": [
+  "Pick `kling-image-3o` when you need native 4K output, series-image generation, or element control.",
+  "Pick `kling-image-o1` when you need omni image generation with element control or an image input at 1K or 2K."
+ ],
+ "dropped": [
+  "the job takes only a prompt, negative prompt, aspect ratio, resolution, and count",
+  "Pick `kling-image-v1` when you need basic text-to-image or image-to-image generation and want the lowest-cost option."
+ ],
+ "facts_hash": "f16a5c3395b0",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 18750,
+  "discount": 0,
+  "charged": 18750
+ }
+}

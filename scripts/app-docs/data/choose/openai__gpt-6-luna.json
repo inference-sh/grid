@@ -1,0 +1,24 @@
+{
+ "choose_this": [
+  "you need a fast model with a 1M context window and up to 128K output.",
+  "you need text, image, or file input with tool use and reasoning efforts low, medium, or high.",
+  "you want to route directly through the openai api."
+ ],
+ "choose_other": [
+  "Pick `claude-haiku-5-5` when you want a fast Anthropic model with the same 1M context window and direct API route.",
+  "Pick `gemini-2-5-flash-lite` when you want a fast Google model with a 1M context window, routed through Vertex AI.",
+  "Pick `glm-5-3-flash` when you want a fast ZAI model with 320B parameters and a 1M context window, routed through melious.",
+  "Pick `gpt-6-luna-daybreak` when you want the same GPT-6 Luna capabilities but bring your own key through OpenAI Daybreak."
+ ],
+ "dropped": [
+  "Pick `openai-decisions` when you only need text and image input and vision, without tool use or file input."
+ ],
+ "facts_hash": "c95bab90fed5",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 31010,
+  "discount": 0,
+  "charged": 31010
+ }
+}

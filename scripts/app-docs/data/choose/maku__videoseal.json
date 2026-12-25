@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to embed an imperceptible watermark into an image or video",
+  "the job is to detect whether a file already carries a watermark",
+  "the input is a file plus a mode, scaling_w, and message value"
+ ],
+ "choose_other": [
+  "Pick `fast-wan` when you want to generate high-quality videos quickly using fewer distilled steps.",
+  "Pick `html-to-video` when you need to render HTML, CSS, or JS animations, including GSAP timelines, into a video."
+ ],
+ "dropped": [
+  "Pick `extract-last-frame` when you only need to save a specific frame from the end of a video as a static image."
+ ],
+ "facts_hash": "3600bb65107c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 17120,
+  "discount": 0,
+  "charged": 17120
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to automatically dub an audio or video file into another language",
+  "the input is existing audio and you provide a source_lang and target_lang",
+  "the job is dubbing media rather than generating speech from typed text"
+ ],
+ "choose_other": [
+  "Pick `eleven-flash-v2-5` when you have long texts or high volume and need text to speech from written input.",
+  "Pick `eleven-multilingual-v2` when you want stable, high-quality multilingual speech for long-form text to speech content.",
+  "Pick `eleven-v3` when you need expressive text to speech across 70+ languages with audio tags for emotion and delivery."
+ ],
+ "dropped": [],
+ "facts_hash": "5bad695285c5",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 19290,
+  "discount": 0,
+  "charged": 19290
+ }
+}

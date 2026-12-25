@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need realistic shadows added to an existing product cutout image",
+  "the job requires adjusting shadow_type, shadow_color, shadow_intensity, shadow_offset, or shadow_height",
+  "the input is a product cutout and you want a shadow effect rather than a new background"
+ ],
+ "choose_other": [
+  "Pick `bria-product-packshot` when you want a professional 2000x2000 packshot with a chosen background_color.",
+  "Pick `bria-ads-generate` when you need multiple ads in various sizes built from templates and brand assets."
+ ],
+ "dropped": [
+  "Pick `bria-product-cutout` when you only need the product isolated on a transparent background, with no shadow added."
+ ],
+ "facts_hash": "2d3220a1410e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 18250,
+  "discount": 0,
+  "charged": 18250
+ }
+}

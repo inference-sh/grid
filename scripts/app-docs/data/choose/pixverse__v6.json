@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text-to-video or image-to-video up to 1080p and 15s duration.",
+  "the job needs prompt, negative_prompt, seed, or motion_mode control over generated clips.",
+  "the input is a prompt or a single image with a chosen aspect_ratio."
+ ],
+ "choose_other": [
+  "Pick `pixverse-avatar` when you need a talking avatar generated from a portrait image with audio or text-to-speech.",
+  "Pick `pixverse-c1` when you need the same text-to-video or image-to-video inputs from an advanced generation model.",
+  "Pick `pixverse-extend` when you need to continue an existing video with a 5s or 8s AI-generated extension."
+ ],
+ "dropped": [],
+ "facts_hash": "219b50355eba",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 20840,
+  "discount": 0,
+  "charged": 20840
+ }
+}

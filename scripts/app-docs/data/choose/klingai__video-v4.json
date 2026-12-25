@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need 720p or 1080p video with optional end frame control",
+  "the job needs start and end frame image-to-video generation",
+  "the job needs clips of 3 to 30 seconds with native audio"
+ ],
+ "choose_other": [
+  "Pick `kling-avatar` when you want a talking head video made from a single face photo with text or audio speech.",
+  "Pick `kling-lip-sync` when you need to change mouth movements in an existing video using text or audio for dubbing."
+ ],
+ "dropped": [
+  "Pick `kling-video-v4-flash` when you need a faster, 720p-only generation with clips of 3 to 20 seconds."
+ ],
+ "facts_hash": "ebaa9a157819",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 19080,
+  "discount": 0,
+  "charged": 19080
+ }
+}

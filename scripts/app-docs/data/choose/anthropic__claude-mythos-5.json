@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a flagship model with a 1M context window and up to 128K output.",
+  "you need to send text, images, or files in the same request.",
+  "you need reasoning at low, medium, or high effort with tool use."
+ ],
+ "choose_other": [
+  "Pick `claude-fable-5` when you want the same Anthropic flagship specs and a direct Anthropic API route instead.",
+  "Pick `claude-fable-5-1` when you want the newer Claude Fable 5.1 model with the same specs and direct Anthropic API route.",
+  "Pick `gpt-6-astra` when you want an OpenAI flagship with the same context, output, and modality specs via the direct OpenAI API."
+ ],
+ "dropped": [],
+ "facts_hash": "cf724d1afbf2",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 22000,
+  "discount": 0,
+  "charged": 22000
+ }
+}

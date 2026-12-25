@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need full metadata for one specific arxiv paper by its id.",
+  "you also want the pdf fetched, using the fetch_pdf input.",
+  "the job is looking up a known arxiv_id rather than searching."
+ ],
+ "choose_other": [
+  "Pick `arxiv-search` when you have a query, not an arxiv id, and need field prefixes, boolean operators, or category filtering.",
+  "Pick `biorxiv-paper` when the paper is a biorxiv or medrxiv preprint identified by its doi.",
+  "Pick `chemrxiv-paper` when the paper is a chemrxiv preprint and you have its doi, retrieved via the crossref api."
+ ],
+ "dropped": [],
+ "facts_hash": "ea0488e50a5f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 18100,
+  "discount": 0,
+  "charged": 18100
+ }
+}

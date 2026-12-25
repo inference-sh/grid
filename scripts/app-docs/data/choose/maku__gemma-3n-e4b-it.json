@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need audio input alongside text, image, and file inputs.",
+  "the job needs tool use with low, medium, or high reasoning effort.",
+  "the input is a file, an image, or audio and the route is inference.sh GPU."
+ ],
+ "choose_other": [
+  "Pick `devstral-small-2505` when you need Mistral AI as the provider and your input is text, image, or file without audio.",
+  "Pick `gemma-3-12b-it` when you need the Google provider and your input is text, image, or file without audio.",
+  "Pick `gemma-3-27b-it` when you need the Gemma family model with 27B instruct tuning and your input is text, image, or file without audio."
+ ],
+ "dropped": [],
+ "facts_hash": "700a389bcd70",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 21950,
+  "discount": 0,
+  "charged": 21950
+ }
+}

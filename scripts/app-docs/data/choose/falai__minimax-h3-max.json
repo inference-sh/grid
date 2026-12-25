@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text-to-video, image-to-video with an end frame, or reference-to-video output.",
+  "the job requires 480P, 768P, or 1080P output lasting 1-15s with audio pinning.",
+  "the input is a prompt, image, reference images, or target audio for generating new footage."
+ ],
+ "choose_other": [
+  "Pick `minimax-h3-max-3d-to-video` when you have a Blender or 3D previs render to turn into photorealistic video.",
+  "Pick `minimax-h3-max-camera-controls` when you want a single image animated with keyframed camera orbit, elevation, and distance while the scene stays frozen.",
+  "Pick `minimax-h3-max-extend-video` when you need to extend an existing video with 1-15s of prompt-guided continuation."
+ ],
+ "dropped": [],
+ "facts_hash": "17afee97aa89",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 23580,
+  "discount": 0,
+  "charged": 23580
+ }
+}

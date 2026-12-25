@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast tier model that accepts text, image, and file input.",
+  "the job needs tool use and low, medium, or high reasoning effort through Claude Code.",
+  "you plan to bring your own key to Claude Code rather than call the direct API."
+ ],
+ "choose_other": [
+  "Pick `claude-code-haiku-5-5` when you want the same Claude Code route and fast tier with the newer Haiku 5.5 model.",
+  "Pick `claude-code-fable-5-1` when you want Claude Code with text, image, and file input but no fast tier label.",
+  "Pick `claude-haiku-4-5` when you want Haiku 4.5 through the direct Anthropic API route instead of Claude Code."
+ ],
+ "dropped": [],
+ "facts_hash": "b7d66a4c6c38",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 24040,
+  "discount": 0,
+  "charged": 24040
+ }
+}

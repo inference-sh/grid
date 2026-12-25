@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "the job runs on inference.sh GPU and needs the Decision family from vLLM Semantic Router."
+ ],
+ "choose_other": [
+  "Pick `decision-2-0-lux-9b` when you need a larger 7.94B-parameter text model with the same 16,384-token context window.",
+  "Pick `decision-2-0-nox-4b` when you need a 4.21B-parameter text model that sits between the Sol and Lux sizes."
+ ],
+ "dropped": [
+  "you need a text-only model with 1.88B parameters and a 16,384-token context window.",
+  "Pick `decision-2-0-eos-0-8b` when you need the fast tier at 0.75B parameters with the same text-only input and context window."
+ ],
+ "facts_hash": "9950a2d5543a",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 19760,
+  "discount": 0,
+  "charged": 19760
+ }
+}

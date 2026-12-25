@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need up to 4K output with 10-bit color.",
+  "you need durations up to 30s in MOV format.",
+  "you need multimodal reference-to-video with synchronized audio from images, video, or audio references."
+ ],
+ "choose_other": [
+  "Pick `seedance-2-5-flash` when you want the Seedance 2.5 multimodal inputs at 480p or 720p, up to 30s, with synchronized audio.",
+  "Pick `seedance-2-5-flash-studio` when you need the Seedance 2.5 Flash inputs plus a private asset library for character consistency via the BytePlus portrait library."
+ ],
+ "dropped": [
+  "Pick `seedance-1-5-pro` when you only need text-to-video with optional first-frame image control and a fixed camera option."
+ ],
+ "facts_hash": "79a944bd9e47",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 24130,
+  "discount": 0,
+  "charged": 24130
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need up to 4K output with 10-bit color.",
+  "you want reference images uploaded to a virtual portrait library for character consistency.",
+  "the job needs text-to-video, image-to-video, or multimodal reference-to-video with synchronized audio."
+ ],
+ "choose_other": [
+  "Pick `seedance-2-0-studio-fast` when you need fast multimodal video generation with reference images and synchronized audio, and do not need 4K output.",
+  "Pick `seedance-1-0-pro` when you want text-to-video up to 1080p with optional first-frame image control and a fixed camera setting."
+ ],
+ "dropped": [
+  "Pick `seedance-2-0-studio-mini` when you need multimodal video generation with the same asset library support and a cost-effective option."
+ ],
+ "facts_hash": "342d0fd08870",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 24240,
+  "discount": 0,
+  "charged": 24240
+ }
+}

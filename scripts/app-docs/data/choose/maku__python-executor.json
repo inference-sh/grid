@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to run or execute Python code in a safe environment",
+  "the input is a code string with an optional timeout, output capture, or working directory",
+  "the job requires running a Python snippet and returning its result"
+ ],
+ "choose_other": [
+  "Pick `agent-browser` when the job is browser automation, such as navigating a URL, taking screenshots, or recording video with a proxy.",
+  "Pick `bounce-repeat-videos` when you need a video segment played forward and then backward to create a looping bounce effect.",
+  "Pick `caption-videos` when you already have a caption file, such as one produced by a speech-to-text service, and need it added to a video."
+ ],
+ "dropped": [],
+ "facts_hash": "6ddcf19b87ad",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 17800,
+  "discount": 0,
+  "charged": 17800
+ }
+}

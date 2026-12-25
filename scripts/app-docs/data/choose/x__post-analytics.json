@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need engagement analytics for specific posts over a time period",
+  "the job is to see impressions and engagements across a date range",
+  "the input includes tweet_ids with start_time, end_time, and granularity"
+ ],
+ "choose_other": [
+  "Pick `x-post-create` when you need to publish a new post, reply, or quote with text and media.",
+  "Pick `x-post-delete` when you need to remove one of your own posts by its post ID.",
+  "Pick `x-post-get` when you need the text, author ID, creation date, and likes, retweets, replies, or quotes for a single post."
+ ],
+ "dropped": [],
+ "facts_hash": "f4d8b7334910",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 17230,
+  "discount": 0,
+  "charged": 17230
+ }
+}

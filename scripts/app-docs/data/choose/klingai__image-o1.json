@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text-to-image or image-to-image generation at 1K or 2K resolution.",
+  "the job needs element control with prompt, image, and negative_prompt inputs.",
+  "the input is an image or prompt and you want a 1K or 2K result."
+ ],
+ "choose_other": [
+  "Pick `kling-image-3o` when you need native 4K output or series-image generation.",
+  "Pick `kling-image-v1` when you need basic text-to-image or image-to-image without element control.",
+  "Pick `kling-image-v1-5` when you need to preserve a person's appearance using subject and face reference."
+ ],
+ "dropped": [],
+ "facts_hash": "39b350e2f61f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 18950,
+  "discount": 0,
+  "charged": 18950
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text, image, or file input with tool use on OpenRouter.",
+  "the job needs low, medium, or high reasoning effort with vision support.",
+  "the input includes files and you want a Tencent Hunyuan model."
+ ],
+ "choose_other": [
+  "Pick `glm-5-3-flash` when you need a fast tier with 320B parameters and a 1M context window via direct API.",
+  "Pick `claude-haiku-5-5` when you need a fast Anthropic model with a 1M context window and 128K max output.",
+  "Pick `deepseek-v32` when you want a DeepSeek family model with text, image, and file input routed through OpenRouter."
+ ],
+ "dropped": [],
+ "facts_hash": "bcfedf24ba85",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 20960,
+  "discount": 0,
+  "charged": 20960
+ }
+}

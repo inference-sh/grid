@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need image input alongside text in a 27B model on inference.sh GPU.",
+  "the input includes both text and images and you want the AutoTrust-JEV-27B v1.1 route.",
+  "the job calls for vision-capable inference through the inference.sh GPU route."
+ ],
+ "choose_other": [
+  "Pick `openai-decisions` when you want a direct OpenAI API route that also accepts text and image input."
+ ],
+ "dropped": [
+  "Pick `decision-2-0-nox-4b` when your input is text only and you want the 4.21B parameter model with a 16,384 context window.",
+  "Pick `decision-2-0-vega-27b` when your input is text only and you need the flagship 29.37B model with a 32K context window."
+ ],
+ "facts_hash": "8cedbaf29ba3",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 19540,
+  "discount": 0,
+  "charged": 19540
+ }
+}

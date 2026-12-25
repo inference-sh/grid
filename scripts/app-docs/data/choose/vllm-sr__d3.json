@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "the job involves text, image, or video input together.",
+  "you can run on inference.sh GPU and want the flagship tier."
+ ],
+ "choose_other": [
+  "Pick `d3-edge` when you need the fast tier with 0.6B parameters and accept text, image, or video input.",
+  "Pick `d3-lite` when you need a fast tier at 0.8B parameters that still handles text, image, or video input.",
+  "Pick `d1-3b` when the input is limited to text or image and you want a 3B parameter model from Liquid AI."
+ ],
+ "dropped": [
+  "you need the largest parameter count in this set of options, 27B."
+ ],
+ "facts_hash": "b985d50e000c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 18300,
+  "discount": 0,
+  "charged": 18300
+ }
+}

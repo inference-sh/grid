@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to animate a static image with an audio track and a prompt.",
+  "the job needs control over aspect ratio, resolution, duration, and seed.",
+  "the input includes a prompt, audio, or a negative prompt to refine motion."
+ ],
+ "choose_other": [
+  "Pick `fabric-1-0` when the goal is a talking image driven by audio using lip-sync.",
+  "Pick `flux-3-max` when you need end-frame, keyframe-based, or 20-second video generation."
+ ],
+ "dropped": [
+  "Pick `wan-2-5-i2v` when you only need image-to-video generation without aspect ratio or duration controls."
+ ],
+ "facts_hash": "6dfe808c83e7",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 20290,
+  "discount": 0,
+  "charged": 20290
+ }
+}

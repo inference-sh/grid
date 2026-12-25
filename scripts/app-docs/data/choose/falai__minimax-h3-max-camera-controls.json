@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "the job calls for keyframed camera orbit, elevation, and distance control over the shot.",
+  "the input is one still image and you want precise camera trajectory inputs."
+ ],
+ "choose_other": [
+  "Pick `minimax-h3-max` when you need text-to-video, an end frame, reference-to-video, or audio pinning.",
+  "Pick `minimax-h3-max-3d-to-video` when your input is a Blender or 3D previs render you want made photorealistic.",
+  "Pick `minimax-h3-max-extend-video` when you already have a video and need new prompt-guided footage appended to it."
+ ],
+ "dropped": [
+  "you need a single image turned into video with a frozen scene and only the camera moving."
+ ],
+ "facts_hash": "82d2e18893bf",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 21930,
+  "discount": 0,
+  "charged": 21930
+ }
+}

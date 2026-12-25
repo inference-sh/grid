@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need ultra-high-fidelity 4K visuals with lifelike realism and refined aesthetics.",
+  "the input is a text prompt and you want refined aesthetics from an advanced text-to-image model."
+ ],
+ "choose_other": [
+  "Pick `flux-2-klein-lora` when you need image-to-image generation, a choice of 4B or 9B model sizes, or custom LoRA style adaptation.",
+  "Pick `flux-dev-lora` when you need image-to-image generation with a strength setting, or custom LoRA style adaptation from Black Forest Labs.",
+  "Pick `gemini-2-5-flash-image` when you need Gemini 2.5 Flash Image through Vertex AI, with Google Cloud hosting and Google Search grounding enabled."
+ ],
+ "dropped": [
+  "the job is text-to-image and you only need prompt, aspect_ratio, or seed inputs."
+ ],
+ "facts_hash": "c91d7a158ed8",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 25510,
+  "discount": 0,
+  "charged": 25510
+ }
+}

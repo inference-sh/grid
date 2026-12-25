@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need the quote tweets that reference a specific post, with their text, author, and engagement metrics.",
+  "the job is listing quotes of one tweet_id, limited by max_results.",
+  "the input is a single tweet_id and you want up to max_results quoting posts returned."
+ ],
+ "choose_other": [
+  "Pick `x-post-analytics` when you need impressions and engagements for specific posts over a time period, using tweet_ids, start_time, end_time, and granularity.",
+  "Pick `x-post-create` when you need to publish a new post, reply, or quote on X.com, with text up to 280 characters and optional media."
+ ],
+ "dropped": [
+  "Pick `x-post-delete` when you need to remove a post from X.com by its post ID, but only if the authenticated account authored it."
+ ],
+ "facts_hash": "bcb3748a6135",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 21340,
+  "discount": 0,
+  "charged": 21340
+ }
+}

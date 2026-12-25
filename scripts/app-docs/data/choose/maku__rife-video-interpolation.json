@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to raise a video's frame rate by generating extra frames with AI.",
+  "the input is a video and you want smoother motion via a target_fps value.",
+  "you want slow motion or fast mode options applied during frame interpolation."
+ ],
+ "choose_other": [
+  "Pick `fast-wan` when you want high-quality video generation with faster speed from a distilled process.",
+  "Pick `html-to-video` when you need to render HTML, CSS, or JS animations into a video file."
+ ],
+ "dropped": [
+  "Pick `extract-last-frame` when you only need to save one frame from the end of a video as an image."
+ ],
+ "facts_hash": "4b7bd81636ee",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 18490,
+  "discount": 0,
+  "charged": 18490
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to merge or stitch several videos and images into one video.",
+  "the job requires transitions between clips with a custom output format and frame rate.",
+  "the input is a set of mp4, mov, webm, png, or jpg files built on FFmpeg."
+ ],
+ "choose_other": [
+  "Pick `fast-wan` when you want to generate a new video quickly using a distilled process with fewer steps.",
+  "Pick `html-to-video` when you need to render HTML, CSS, or JS animations such as GSAP timelines into video."
+ ],
+ "dropped": [
+  "Pick `extract-last-frame` when you only need a single frame saved from the end of one video as an image."
+ ],
+ "facts_hash": "bd0df1fb8290",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 18220,
+  "discount": 0,
+  "charged": 18220
+ }
+}

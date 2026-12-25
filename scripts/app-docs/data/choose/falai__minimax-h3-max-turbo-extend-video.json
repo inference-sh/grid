@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to extend an existing video with new prompt-guided footage.",
+  "the input is a video and you want 1-15s of continuation at 480P to 2K.",
+  "you want optional audio references included in the extension."
+ ],
+ "choose_other": [
+  "Pick `minimax-h3-max-extend-video` when you need the same video extension but prefer the standard H3 Max model over the Turbo variant.",
+  "Pick `minimax-h3-max-turbo` when you are generating new text-to-video or image-to-video clips with first/last frame control instead of extending a video.",
+  "Pick `minimax-h3-max` when you need reference-to-video with reference images or videos, or stronger prompt adherence and aesthetics."
+ ],
+ "dropped": [],
+ "facts_hash": "b227d3bca64a",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 23010,
+  "discount": 0,
+  "charged": 23010
+ }
+}

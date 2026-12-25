@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to render HeyGen Hyperframes compositions to video.",
+  "the job involves GSAP timelines or track layering in your composition.",
+  "the input is HTML with audio_url, transparent, or scale_factor settings."
+ ],
+ "choose_other": [
+  "Pick `remotion-render` when your source is React/Remotion component code in TSX that you want turned into an MP4.",
+  "Pick `fast-wan` when you want high-quality video generation with fewer steps for faster generation speed."
+ ],
+ "dropped": [
+  "Pick `extract-last-frame` when you only need one frame saved as a static image from the end of an existing video file."
+ ],
+ "facts_hash": "dc08480995ad",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 18900,
+  "discount": 0,
+  "charged": 18900
+ }
+}

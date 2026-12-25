@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need agentic financial research that draws on filings and macro data.",
+  "the job requires institutional-grade sources for finance research queries.",
+  "the input includes a query and a research_effort setting for financial work."
+ ],
+ "choose_other": [
+  "Pick `you-research` when you need general multi-step web research with source-backed citations rather than finance-specific sources.",
+  "Pick `you-contents` when you already have specific URLs and need clean markdown or html fetched from up to 10 pages per request.",
+  "Pick `you-search` when you need web-scale knowledge with contextual snippets and fine-grained filters such as domains and recency."
+ ],
+ "dropped": [],
+ "facts_hash": "b686dbc5615b",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 19210,
+  "discount": 0,
+  "charged": 19210
+ }
+}

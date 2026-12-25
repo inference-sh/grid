@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 262K context window with text, image, and file input.",
+  "you need tool use and vision with low, medium, or high reasoning effort.",
+  "the route should be a direct API through melious."
+ ],
+ "choose_other": [
+  "Pick `minimax-m-2-7` when you need a 200K context window with text, image, and file input routed through the direct MiniMax API.",
+  "Pick `minimax-m-2-7-highspeed` when you want the fast tier from MiniMax with a 200K context window and the same input and reasoning options.",
+  "Pick `deepseek-v4-1-flash` when you need a 1M context window and a fast tier, routed through the direct melious API."
+ ],
+ "dropped": [],
+ "facts_hash": "0d9380763ca4",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 22600,
+  "discount": 0,
+  "charged": 22600
+ }
+}

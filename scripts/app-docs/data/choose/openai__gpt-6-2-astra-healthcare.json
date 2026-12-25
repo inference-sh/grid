@@ -1,0 +1,20 @@
+{
+ "choose_this": [
+  "you need healthcare-focused reasoning with text, image, and file inputs at low, medium, or high effort.",
+  "the job requires tool use together with vision and file input over a 1050K context window."
+ ],
+ "choose_other": [
+  "Pick `gpt-6-3-astra-healthcare` when you want the GPT-6.3 Astra Healthcare variant with the same modalities and context window.",
+  "Pick `gpt-6-3-astra` when you want the flagship GPT-6.3 Astra tier with the same 1050K context window and 128K max output.",
+  "Pick `gpt-6-astra` when you want the flagship GPT-6 Astra tier, which has a 1M context window and 128K max output."
+ ],
+ "dropped": [],
+ "facts_hash": "1d836f6ef5aa",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 22570,
+  "discount": 0,
+  "charged": 22570
+ }
+}

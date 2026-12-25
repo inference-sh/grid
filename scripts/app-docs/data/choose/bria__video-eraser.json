@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to erase unwanted objects from a video using a mask.",
+  "the job requires inpainting to remove an object while keeping the rest of the footage.",
+  "the input includes a video_url and a mask_url for the region to erase."
+ ],
+ "choose_other": [
+  "Pick `bria-video-green-screen` when you need to apply a green or blue screen effect to the video foreground.",
+  "Pick `bria-video-increase-resolution` when you need to upscale video resolution up to 8K using AI super-resolution.",
+  "Pick `bria-video-replace-background` when you need to replace the video background with an image or another video."
+ ],
+ "dropped": [],
+ "facts_hash": "13fc36b2d3bc",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 17410,
+  "discount": 0,
+  "charged": 17410
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to replace the background of a video with an image or another video.",
+  "the job is swapping the scene behind a subject while keeping the original footage.",
+  "the input includes a video_url and a background_url to use as the new backdrop."
+ ],
+ "choose_other": [
+  "Pick `bria-video-eraser` when you need to remove unwanted objects from a video using a mask with inpainting.",
+  "Pick `bria-video-green-screen` when you need to apply a green or blue screen effect to the foreground of a video.",
+  "Pick `bria-video-increase-resolution` when you need to upscale a video up to 8K using AI super-resolution."
+ ],
+ "dropped": [],
+ "facts_hash": "2b60265b8e9c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 17710,
+  "discount": 0,
+  "charged": 17710
+ }
+}

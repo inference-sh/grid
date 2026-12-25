@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need fast text-to-video or image-to-video at 720p or 1080p with audio support.",
+  "the job needs a draft run, custom fps, or control over save_audio and seed.",
+  "the input is a prompt, an image, or audio with duration and aspect_ratio settings."
+ ],
+ "choose_other": [
+  "Pick `p-video-2` when you need up to 20s clips, last-frame control, or 24/48 fps output built on LTX-2.",
+  "Pick `p-video-2-pro-avatar` when you need a talking video from one portrait with lip sync and 30 voices in 10 languages."
+ ],
+ "dropped": [
+  "Pick `p-video-2-pro` when you need 5-15s clips with generated audio at 480p to 4k in cost, speed or quality mode."
+ ],
+ "facts_hash": "498da1c3084c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 23110,
+  "discount": 0,
+  "charged": 23110
+ }
+}

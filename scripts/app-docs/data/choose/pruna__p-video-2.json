@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need text-to-video or image-to-video up to 1080p and 20 seconds long.",
+  "the job needs last-frame control or 24 or 48 fps output.",
+  "the input includes audio conditioning, a first image, or a last_frame_image."
+ ],
+ "choose_other": [
+  "Pick `p-video` when you need fast text-to-video or image-to-video in 720p or 1080p with audio support.",
+  "Pick `p-video-2-pro-avatar` when you need a talking video from one portrait and uploaded audio or a script, with lip sync."
+ ],
+ "dropped": [
+  "Pick `p-video-2-pro` when you need 5 to 15 second clips with generated audio, from 480p to 4k, in cost, speed or quality mode."
+ ],
+ "facts_hash": "df8a9216c243",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 22680,
+  "discount": 0,
+  "charged": 22680
+ }
+}

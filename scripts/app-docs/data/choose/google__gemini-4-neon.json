@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 1M context window with text, image, and file inputs.",
+  "you need tool use and vision with reasoning efforts low, medium, or high.",
+  "the job routes through the direct API on Vertex AI."
+ ],
+ "choose_other": [
+  "Pick `kimi-k3` when you want a route through the direct API via melious, with 2.8T parameters.",
+  "Pick `claude-sonnet-4-6` when you need a mid-tier Anthropic model with a 64K max output.",
+  "Pick `gemini-4-argon` when you want the flagship Gemini tier with the same 1M context and Vertex AI route."
+ ],
+ "dropped": [],
+ "facts_hash": "1253225fb9f2",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 20660,
+  "discount": 0,
+  "charged": 20660
+ }
+}

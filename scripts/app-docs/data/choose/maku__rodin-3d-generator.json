@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 3D model generated from a text description or an uploaded image.",
+  "the job needs control over output format, material, mesh quality, or preview render.",
+  "the input is a prompt or reference image and you want the Rodin 3D Generator's inputs."
+ ],
+ "choose_other": [
+  "Pick `hunyuan-image-to-3d` when you want detailed, high-resolution 3D assets generated quickly from text or reference images.",
+  "Pick `hunyuan-image-to-3d-2` when you want photorealistic 3D models and textures created from simple text prompts or 2D images.",
+  "Pick `tokenrig` when you already have a 3D model and need automatic rigging with a predicted skeleton and skin weights."
+ ],
+ "dropped": [],
+ "facts_hash": "05da4c8e9bca",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 20060,
+  "discount": 0,
+  "charged": 20060
+ }
+}

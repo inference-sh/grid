@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a 1M context window with text, image, and file input.",
+  "the job needs tool use, vision, and low, medium, or high reasoning effort.",
+  "you can connect through BYOK with OpenAI Daybreak."
+ ],
+ "choose_other": [
+  "Pick `gpt-6-2-sol` when you want a direct OpenAI API route and a 128K max output.",
+  "Pick `gpt-6-luna` when you want the fast tier with a direct OpenAI API route."
+ ],
+ "dropped": [
+  "Pick `openai-decisions` when your input is only text and image and tool use is not required."
+ ],
+ "facts_hash": "5ea366779e7e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 23130,
+  "discount": 0,
+  "charged": 23130
+ }
+}

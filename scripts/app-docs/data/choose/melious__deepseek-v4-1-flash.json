@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast tier model with a 1M context window.",
+  "you need tool use, vision, or file input across text, image, and file modalities.",
+  "you need low, medium, or high reasoning effort on a direct API route via melious."
+ ],
+ "choose_other": [
+  "Pick `gpt-5-6-luna` when you need a fast OpenAI model with a 1M context window and a 128K max output.",
+  "Pick `deepseek-v4-1-flash-1017` when you need the same DeepSeek V4.1 Flash family with its 552B parameters and 1M context window.",
+  "Pick `gemini-3-1-flash-lite` when you need a fast Google model with a 1M context window and a direct Vertex AI route."
+ ],
+ "dropped": [],
+ "facts_hash": "6b51c5a66529",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 22610,
+  "discount": 0,
+  "charged": 22610
+ }
+}

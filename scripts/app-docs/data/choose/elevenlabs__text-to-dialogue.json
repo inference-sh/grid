@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need multi-voice dialogue generated from a list of segments",
+  "the job involves several speakers in one immersive audio scene",
+  "the input is structured as segments rather than a single block of text"
+ ],
+ "choose_other": [
+  "Pick `eleven-multilingual-v2` when you need stable, high-quality multilingual speech for long-form single-voice content.",
+  "Pick `eleven-v3` when you need expressive speech across 70+ languages with audio tags for emotion and delivery."
+ ],
+ "dropped": [
+  "Pick `eleven-flash-v2-5` when you need fast, low-cost speech for long texts or high volume of single-voice audio."
+ ],
+ "facts_hash": "b9e591529545",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 19290,
+  "discount": 0,
+  "charged": 19290
+ }
+}

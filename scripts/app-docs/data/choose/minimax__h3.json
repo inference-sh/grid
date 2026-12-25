@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text-to-video, image-to-video with end_image, or reference-based generation with native audio.",
+  "the job needs 2K resolution, 5-15s duration, and 24fps output.",
+  "the input includes a reference_video or reference_audio alongside the prompt."
+ ],
+ "choose_other": [
+  "Pick `minimax-h3-max` when you need 480P, 768P, or 1080P output, audio pinning, or a seed value.",
+  "Pick `minimax-h3-max-3d-to-video` when your input is a Blender or 3D previs render that should set layout, camera, and timing.",
+  "Pick `minimax-h3-max-camera-controls` when you have a single image and want keyframed camera orbit, elevation, and distance with a frozen scene."
+ ],
+ "dropped": [],
+ "facts_hash": "6e5fceb9bc7b",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 23310,
+  "discount": 0,
+  "charged": 23310
+ }
+}

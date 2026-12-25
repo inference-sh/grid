@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a video generated from a text prompt alone, with no source image.",
+  "the job calls for 720P or 1080P output of up to 15 seconds.",
+  "the input set includes a ratio setting for the output frame shape."
+ ],
+ "choose_other": [
+  "Pick `happyhorse-1-0-i2v` when you have a single starting image and want a video built from it.",
+  "Pick `happyhorse-1-0-r2v` when you need subject characters kept consistent using up to 9 reference images.",
+  "Pick `happyhorse-1-0-video-edit` when you want to change an existing video through natural language instructions while keeping its original motion."
+ ],
+ "dropped": [],
+ "facts_hash": "6e64193dfe08",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 20480,
+  "discount": 0,
+  "charged": 20480
+ }
+}

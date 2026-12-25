@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need reasoning at low, medium, or high effort through OpenRouter.",
+  "the input includes text, images, or files and you want tool use.",
+  "the job needs vision and file input alongside tool calling."
+ ],
+ "choose_other": [
+  "Pick `kimi-k2` when you need a model with 1T parameters and a 262K context window from Moonshot AI.",
+  "Pick `kimi-k26` when you want the Kimi K2.6 model with text, image, and file input through OpenRouter.",
+  "Pick `gemini-3-flash-preview` when you want the fast tier from the Gemini family with text, image, and file input."
+ ],
+ "dropped": [],
+ "facts_hash": "59803709b9c2",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 19750,
+  "discount": 0,
+  "charged": 19750
+ }
+}

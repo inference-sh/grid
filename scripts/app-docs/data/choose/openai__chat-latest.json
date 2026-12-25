@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 400K context window with text, image, and file inputs.",
+  "the job requires tool use and vision in one direct OpenAI API route.",
+  "the input includes images or files and a 128K max output is enough."
+ ],
+ "choose_other": [
+  "Pick `claude-opus-4-6` when you need a 1M context window with text, image, and file inputs.",
+  "Pick `claude-opus-4-7` when you need a 1M context window and selectable low, medium, or high reasoning effort.",
+  "Pick `claude-opus-4-8` when you need a 1M context window through the direct Anthropic API route with reasoning effort options."
+ ],
+ "dropped": [],
+ "facts_hash": "3d8092418010",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 20760,
+  "discount": 0,
+  "charged": 20760
+ }
+}

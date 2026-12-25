@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a flagship model with a 1M context window and 128K max output.",
+  "the job needs tool use, vision, or file input through the direct OpenAI API route.",
+  "the input includes text, images, or files and you want low, medium, or high reasoning effort."
+ ],
+ "choose_other": [
+  "Pick `gpt-6-2-sol` when you want the same 1M context, 128K output, and direct OpenAI route in its newer version.",
+  "Pick `gpt-6-sol` when you want a mid-tier option with the same 1M context and 128K output limits.",
+  "Pick `gpt-6-1-sol-daybreak` when you have your own OpenAI Daybreak API key and want to use the BYOK route instead."
+ ],
+ "dropped": [],
+ "facts_hash": "5c9dd303415b",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 17.3,
+ "cost": {
+  "total": 24540,
+  "discount": 0,
+  "charged": 24540
+ }
+}

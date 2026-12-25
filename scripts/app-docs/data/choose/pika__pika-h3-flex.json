@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text-to-video or first/last-frame image-to-video with synchronized audio at 3-15s.",
+  "the job needs optional dialogue, music and effect stems with native 480p or 768p, upscaled to 1080p, 2K or 4K.",
+  "the input is a prompt or a first and last frame image, with optional rewrite and stems channel mode settings."
+ ],
+ "choose_other": [
+  "Pick `pika-h3-flex-oss` when you want self-hosted Pika H3 Flex with soundscape, music and format prompt inputs at 5-15s.",
+  "Pick `pika-h3-flex-reference` when you need to guide the video with up to 9 images, 3 videos and 3 audio clips.",
+  "Pick `pika-h3-flex-upscale` when you already have a 480p or 768p video and need it upscaled to 1080p, 2K or 4K."
+ ],
+ "dropped": [],
+ "facts_hash": "709b8d479a18",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 25650,
+  "discount": 0,
+  "charged": 25650
+ }
+}

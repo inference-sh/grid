@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to turn audio into text with word timestamps.",
+  "the input is recorded speech and you want multi-provider transcription.",
+  "you need a language setting applied to the audio you are transcribing."
+ ],
+ "choose_other": [
+  "Pick `inworld-text-to-speech-1-5-max` when you need to convert text into low-latency speech across 15 languages.",
+  "Pick `inworld-text-to-speech-1-5-mini` when you need ultra-low-latency speech output across 15 languages.",
+  "Pick `inworld-text-to-speech-2` when you need high-quality multilingual speech across 100+ languages with natural-language steering."
+ ],
+ "dropped": [],
+ "facts_hash": "519a9a248dd6",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 21110,
+  "discount": 0,
+  "charged": 21110
+ }
+}

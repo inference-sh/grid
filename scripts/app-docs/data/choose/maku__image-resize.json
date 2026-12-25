@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to resize images by width, height, scale factor, or megapixel target.",
+  "the job is changing image dimensions with control over resample and output format.",
+  "the input is an image plus size settings such as width, height, scale, or megapixels."
+ ],
+ "choose_other": [
+  "Pick `birefnet` when you need to remove or replace image backgrounds rather than change image size.",
+  "Pick `bagel` when you want to generate or edit images from simple language instructions.",
+  "Pick `bytedance-uso` when you need to combine a subject with a style to generate a new image."
+ ],
+ "dropped": [],
+ "facts_hash": "ad4d2feb6df2",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 16820,
+  "discount": 0,
+  "charged": 16820
+ }
+}

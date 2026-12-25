@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need image generation or editing from a text prompt and optional reference images",
+  "the job requires near real-time image output at a chosen height and width",
+  "you want a seed value to make image results repeatable"
+ ],
+ "choose_other": [
+  "Pick `agent-browser` when the job is navigating web pages, interacting with elements, taking screenshots, or running JavaScript.",
+  "Pick `bounce-repeat-videos` when you need a video segment to play forward and then backward as a looping effect.",
+  "Pick `caption-videos` when you already have a caption file and need captions added to a video."
+ ],
+ "dropped": [],
+ "facts_hash": "25085e69b918",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 17560,
+  "discount": 0,
+  "charged": 17560
+ }
+}

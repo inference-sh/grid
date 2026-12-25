@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need multilingual text embeddings for retrieval, clustering, similarity, classification, or reranking",
+  "the input is texts or files and you want chunking controlled by chunk_strategy, chunk_size, or chunk_overlap",
+  "the job requires an instruction or prompt_name to shape how the embeddings are produced"
+ ],
+ "choose_other": [
+  "Pick `agent-browser` when the job is navigating web pages, interacting with elements, taking screenshots, or recording browser video.",
+  "Pick `bounce-repeat-videos` when you need a video segment played forward and then backward to create a looping bounce effect.",
+  "Pick `caption-videos` when you already have a caption file, such as one from a speech-to-text service, and need it added to a video."
+ ],
+ "dropped": [],
+ "facts_hash": "d99a1e8ea695",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 20650,
+  "discount": 0,
+  "charged": 20650
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need your saved bookmarked posts with text, author, and engagement metrics.",
+  "the job is to review posts you previously saved on X.",
+  "the input is an optional max_results limit on how many bookmarks to return."
+ ],
+ "choose_other": [
+  "Pick `x-dm-list` when you need recent direct message text, sender, and timestamps instead of saved posts.",
+  "Pick `x-followers-list` when you need profiles with bios, follower counts, and join dates for a user's followers.",
+  "Pick `x-following-list` when you need profiles with bios, follower counts, and join dates for accounts a user follows."
+ ],
+ "dropped": [],
+ "facts_hash": "6e5162a2d88b",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 18120,
+  "discount": 0,
+  "charged": 18120
+ }
+}

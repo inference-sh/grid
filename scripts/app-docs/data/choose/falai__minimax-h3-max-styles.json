@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need stylized 768P video with audio from a prompt or first-frame image",
+  "the job calls for VHS, hand-drawn, 16-bit pixel, retro 70s toon, or low-poly looks",
+  "you want a style preset rather than general photorealistic generation"
+ ],
+ "choose_other": [
+  "Pick `minimax-h3-max` when you need 480P, 768P, or 1080P output, end-frame control, or reference audio and video inputs.",
+  "Pick `minimax-h3-max-3d-to-video` when you have a Blender or 3D previs render and want photorealistic video that follows its layout and timing.",
+  "Pick `minimax-h3-max-camera-controls` when you have one image and want keyframed camera orbit, elevation, and distance while the scene stays frozen."
+ ],
+ "dropped": [],
+ "facts_hash": "45c7a11ed6e6",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 23660,
+  "discount": 0,
+  "charged": 23660
+ }
+}

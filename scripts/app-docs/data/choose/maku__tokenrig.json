@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need automatic rigging that predicts a skeleton and skin weights in one pass",
+  "the input is a GLB, glTF, FBX, or OBJ model and you want GLB or FBX output",
+  "you want to keep the original textures on the rigged model"
+ ],
+ "choose_other": [
+  "Pick `hunyuan-image-to-3d` when you need to generate a new detailed 3D asset quickly from a text description or reference image.",
+  "Pick `hunyuan-image-to-3d-2` when you need to create a new photorealistic 3D model and textures from a text prompt or 2D image.",
+  "Pick `rodin-3d-generator` when you need to generate a new 3D model from a text description or an uploaded image."
+ ],
+ "dropped": [],
+ "facts_hash": "a386ff2e6570",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 20010,
+  "discount": 0,
+  "charged": 20010
+ }
+}

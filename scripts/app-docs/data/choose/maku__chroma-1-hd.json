@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to generate high-definition images from text descriptions.",
+  "you want a base model to customize and build upon as a developer.",
+  "the job needs tunable controls such as steps, guidance scale, seed, or LoRAs."
+ ],
+ "choose_other": [
+  "Pick `birefnet` when your job is removing backgrounds from an existing image and you need a mask or a filled background.",
+  "Pick `bytedance-uso` when you want to combine a content image with a style image while preserving identity and consistency.",
+  "Pick `bagel` when you want to understand images and also edit them using simple language instructions."
+ ],
+ "dropped": [],
+ "facts_hash": "36db455e9e99",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 17730,
+  "discount": 0,
+  "charged": 17730
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 9B model from the fast tier that accepts text, image, and video input.",
+  "the job involves vision work on text, images, or video and runs on inference.sh GPU.",
+  "the input includes video or images alongside text and you want the 9B parameter size."
+ ],
+ "choose_other": [
+  "Pick `d3-mini` when you need a 4B fast-tier model that still accepts text, image, and video input.",
+  "Pick `d3-nano` when you need a 2B fast-tier model with vision support on inference.sh GPU.",
+  "Pick `d3-edge` when you need the 0.6B model from the Decision 3.0 family with text, image, and video input."
+ ],
+ "dropped": [],
+ "facts_hash": "9b845d250cb1",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 19510,
+  "discount": 0,
+  "charged": 19510
+ }
+}

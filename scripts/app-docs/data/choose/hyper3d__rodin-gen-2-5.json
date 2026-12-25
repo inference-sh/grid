@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need 3D models from a text prompt or up to five images",
+  "you want PBR textures up to 8K and raw or quad mesh output",
+  "the job needs GLB, USDZ, FBX, OBJ or STL export in one workflow"
+ ],
+ "choose_other": [
+  "Pick `rodin-3d-generator` when you want to set a seed or a preview render along with the model.",
+  "Pick `rodin-3d-generator` when you do not need the five quality tiers or the texture options."
+ ],
+ "dropped": [
+  "Pick `rodin-3d-generator` when you only need a simple text or single-image path to a 3D model."
+ ],
+ "facts_hash": "3d43ca3d785b",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 17000,
+  "discount": 0,
+  "charged": 17000
+ }
+}

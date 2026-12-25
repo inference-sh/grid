@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to list, upload, download, or manage files stored in Google Drive.",
+  "the job involves searching Drive files with a query or browsing a folder by folder_id.",
+  "the input includes page_token or include_trashed for paging or viewing trashed files."
+ ],
+ "choose_other": [
+  "Pick `google-analytics` when you need to read Google Analytics 4 properties or run traffic, acquisition, or realtime reports.",
+  "Pick `google-calendar` when you need to create, update, or delete events, manage calendars, or share calendars with other people.",
+  "Pick `google-docs` when you need to read, create, or edit Google Docs documents by document_id."
+ ],
+ "dropped": [],
+ "facts_hash": "5633e17408dd",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 17200,
+  "discount": 0,
+  "charged": 17200
+ }
+}

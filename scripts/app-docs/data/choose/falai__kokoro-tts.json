@@ -1,0 +1,20 @@
+{
+ "choose_this": [
+  "you need lightweight text-to-speech with multiple languages and voices.",
+  "the input is a prompt with language, voice, and speed settings to adjust.",
+  "you want to control speaking speed through the speed input."
+ ],
+ "choose_other": [
+  "Pick `dia-tts` when you need realistic dialogue with emotion control, nonverbals, or voice cloning from reference audio.",
+  "Pick `elevenlabs-tts` when you need high-quality multilingual voice synthesis with options like stability, style, and output format."
+ ],
+ "dropped": [],
+ "facts_hash": "3f783a6c5f86",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 17230,
+  "discount": 0,
+  "charged": 17230
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need transparent PNG output from a Seedream model.",
+  "the job involves multi-reference generation with up to 10 images.",
+  "the input is an image edit or a request at 1K to 2K resolution."
+ ],
+ "choose_other": [
+  "Pick `seedream-4-5` when you need 2K-4K images from text prompts with optional image-to-image generation.",
+  "Pick `seedream-5-lite` when you need 2K-3K images with multi-image blending and output_format control.",
+  "Pick `seedream-5-pro` when you need pixel-level regional edits, complex infographics, or native text rendering in 14 languages."
+ ],
+ "dropped": [],
+ "facts_hash": "cd6c2f4da35a",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 20080,
+  "discount": 0,
+  "charged": 20080
+ }
+}

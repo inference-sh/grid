@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 4B fast model that accepts text, image, and video input.",
+  "the job involves vision tasks and you want the d3-mini tier on inference.sh GPU.",
+  "the input includes images or video and you want a mid-sized fast Decision 3.0 model."
+ ],
+ "choose_other": [
+  "Pick `d3-flash` when you need the 9B fast tier from the same family and can use the larger parameter count.",
+  "Pick `d3-nano` when you want a 2B fast model with the same text, image, and video inputs.",
+  "Pick `d3-edge` when you need the smallest 0.6B option in the Decision 3.0 family for lightweight vision work."
+ ],
+ "dropped": [],
+ "facts_hash": "7bc2797b2008",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 19660,
+  "discount": 0,
+  "charged": 19660
+ }
+}

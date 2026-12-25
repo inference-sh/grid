@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need Claude Sonnet 5 through Claude Code with BYOK access.",
+  "the input includes text, images, or files and you want vision and file input.",
+  "the job needs tool use with low, medium, or high reasoning effort."
+ ],
+ "choose_other": [
+  "Pick `claude-code-sonnet-4-6` when you want the Sonnet 4.6 version through Claude Code instead.",
+  "Pick `claude-code-sonnet-5-5` when you want the Sonnet 5.5 version through Claude Code instead.",
+  "Pick `claude-sonnet-5` when you want Claude Sonnet 5 through the direct Anthropic API route instead of Claude Code."
+ ],
+ "dropped": [],
+ "facts_hash": "ffc53bfeb0cd",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 23650,
+  "discount": 0,
+  "charged": 23650
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need recent posts from accounts you follow, with engagement metrics included.",
+  "the job is reading your home timeline and you want to filter out replies or retweets.",
+  "the input is a cap on how many posts to return via max_results."
+ ],
+ "choose_other": [
+  "Pick `x-probe-timeline` when you need to probe user posts and timeline for article metadata.",
+  "Pick `x-user-follow` when you need to follow a user on X.com by user ID, even if already following.",
+  "Pick `x-user-get` when you need a user's bio, follower counts, verified status, or profile image URL."
+ ],
+ "dropped": [],
+ "facts_hash": "6847e0b7f51d",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 16170,
+  "discount": 0,
+  "charged": 16170
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a styled QR code for a URL, Wi-Fi, contact, event or payment",
+  "the job needs a custom shape, color, gradient, logo or frame on the code",
+  "the output must be PNG, JPG, WEBP, SVG, PDF or EPS"
+ ],
+ "choose_other": [
+  "Pick `bagel` when you need image generation or editing from simple language instead of QR codes.",
+  "Pick `birefnet` when you need to remove or replace an image background rather than create a QR code.",
+  "Pick `bytedance-uso` when you need to combine a subject with a style in a generated image."
+ ],
+ "dropped": [],
+ "facts_hash": "f9c9c34819fe",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 17950,
+  "discount": 0,
+  "charged": 17950
+ }
+}

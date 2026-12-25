@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to run grep, sed, ls, or find in a sandboxed environment.",
+  "the job requires a configurable working directory, timeout, or env values for a command.",
+  "the input is a shell command to execute with a set timeout."
+ ],
+ "choose_other": [
+  "Pick `agent-browser` when the job requires navigating pages, interacting with @e refs, or taking screenshots.",
+  "Pick `bounce-repeat-videos` when you need a video segment played forward and then backward to loop.",
+  "Pick `caption-videos` when you have an existing caption file, such as one from a speech-to-text service, to add to a video."
+ ],
+ "dropped": [],
+ "facts_hash": "f86944305fea",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 17650,
+  "discount": 0,
+  "charged": 17650
+ }
+}

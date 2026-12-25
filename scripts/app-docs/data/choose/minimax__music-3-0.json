@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need AI music up to 5 minutes with vocals and lyrics",
+  "you need an instrumental track generated from a style prompt",
+  "the job calls for music generation rather than a cover of a reference track"
+ ],
+ "choose_other": [
+  "Pick `minimax-music-cover` when you need to upload a reference track and generate a cover with a new style and optional new lyrics.",
+  "Pick `minimax-speech-2-8-hd` when you need high-quality text-to-speech with 40 languages, 9 emotions, and custom voices.",
+  "Pick `minimax-speech-2-8-turbo` when you need fast text-to-speech with lower latency than HD, plus 40 languages and 9 emotions."
+ ],
+ "dropped": [],
+ "facts_hash": "d68401fa92d8",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 21090,
+  "discount": 0,
+  "charged": 21090
+ }
+}

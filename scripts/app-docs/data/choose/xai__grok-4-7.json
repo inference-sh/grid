@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a flagship model with a 500K context window.",
+  "you need text, image, or file input with tool use and vision.",
+  "the job calls for low, medium, or high reasoning effort on the direct xai route."
+ ],
+ "choose_other": [
+  "Pick `gpt-6-1-sol` when you need a 1M context window and a 128K max output on the direct openai route.",
+  "Pick `claude-sonnet-5` when you need a mid-tier model with a 1M context window on the direct anthropic route.",
+  "Pick `claude-sonnet-5-5` when you need a mid-tier model with a 1M context window and a 128K max output on the direct anthropic route."
+ ],
+ "dropped": [],
+ "facts_hash": "388b1dc053d8",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 21450,
+  "discount": 0,
+  "charged": 21450
+ }
+}

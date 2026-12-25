@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 1M context window with text, image, and file inputs.",
+  "the job needs tool use and reasoning efforts low, medium, or high via OpenRouter.",
+  "the input includes images or files and you want the OpenRouter route."
+ ],
+ "choose_other": [
+  "Pick `glm-5-3` when you want the GLM family with 744B parameters through the direct melious API.",
+  "Pick `gpt-6-1-terra` when you need a 1050K context window and a 128K max output from OpenAI.",
+  "Pick `grok-4-3` when you want a 1M context window with text, image, and file inputs from xAI's direct API."
+ ],
+ "dropped": [],
+ "facts_hash": "3a7a0e2ebedf",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 22580,
+  "discount": 0,
+  "charged": 22580
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to extract text or summaries from a specific url",
+  "the job involves pulling links, image links, or html tags from a page",
+  "the input includes subpages or a summary_query to guide extraction"
+ ],
+ "choose_other": [
+  "Pick `exa-answer` when you want an LLM-generated answer to a question informed by search results.",
+  "Pick `exa-search` when you need to discover web pages by query, with filters for domains or published dates.",
+  "Pick `tavily-extract` when you need clean content and images from several urls processed in one batch."
+ ],
+ "dropped": [],
+ "facts_hash": "344b492a32e0",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 17370,
+  "discount": 0,
+  "charged": 17370
+ }
+}

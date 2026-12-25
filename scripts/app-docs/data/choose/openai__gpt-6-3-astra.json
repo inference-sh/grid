@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a flagship model with a 1050K context window and 128K max output.",
+  "the input includes text, images, or files and you want tool use with low, medium, or high reasoning effort.",
+  "you want the general-purpose GPT-6.3 Astra route through the direct OpenAI API."
+ ],
+ "choose_other": [
+  "Pick `gpt-6-2-astra-healthcare` when you want the healthcare-oriented GPT-6.2 Astra with the same context window, output limit, and modalities.",
+  "Pick `gpt-6-3-astra-healthcare` when you want the healthcare-oriented GPT-6.3 Astra with the same context window, output limit, and modalities.",
+  "Pick `gpt-6-astra` when you want the flagship GPT-6 Astra with a 1M context window and 128K max output."
+ ],
+ "dropped": [],
+ "facts_hash": "d48aa85df6e9",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 24470,
+  "discount": 0,
+  "charged": 24470
+ }
+}

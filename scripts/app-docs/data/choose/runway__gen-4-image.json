@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need high-quality text-to-image generation with optional reference images and @tag syntax.",
+  "the job calls for a prompt, ratio, reference images, and seed as inputs."
+ ],
+ "choose_other": [
+  "Pick `gen-4-image-turbo` when you need fast text-to-image generation with reference image support at 2 credits per image.",
+  "Pick `bria-gen-fill` when you need to replace masked regions of an existing image with content guided by a text prompt.",
+  "Pick `seedream-4-0` when you need 2K-4K images from text prompts, with optional image-to-image generation via the BytePlus ARK API."
+ ],
+ "dropped": [
+  "the job needs 720p or 1080p output priced at 5 or 8 credits."
+ ],
+ "facts_hash": "52b44f1ae944",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 20400,
+  "discount": 0,
+  "charged": 20400
+ }
+}

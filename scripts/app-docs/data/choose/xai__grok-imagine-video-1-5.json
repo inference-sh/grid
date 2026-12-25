@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text-to-video, image-to-video, and reference-to-video in one app",
+  "you need output at 480p, 720p, or 1080p lasting 1-15 seconds",
+  "you need generated audio included with the video"
+ ],
+ "choose_other": [
+  "Pick `xai-grok-imagine-video` when you need to edit an existing video as an input, since it accepts a video input.",
+  "Pick `xai-grok-extend-video` when you want to continue an existing video by generating additional frames with prompt guidance.",
+  "Pick `xai-grok-reference-video` when your main goal is steering visual style using reference images with a prompt."
+ ],
+ "dropped": [],
+ "facts_hash": "63c3d7b497e2",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 19390,
+  "discount": 0,
+  "charged": 19390
+ }
+}

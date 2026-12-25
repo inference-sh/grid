@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need ultra-low latency image generation via Vertex AI.",
+  "the job calls for a resolution option and Google Search grounding enabled.",
+  "the input includes multiple reference images, num_images, or a retry_count setting."
+ ],
+ "choose_other": [
+  "Pick `gemini-2-5-flash-image` when you need temperature, top_p, top_k, or max_output_tokens controls, which this app does not list as inputs.",
+  "Pick `gemini-3-1-flash-image` when you want the NanoBanana 2 model without the lite variant, using the same input set as this app.",
+  "Pick `gemini-3-pro-image` when you want the NanoBanana Pro model, which shares the same input set as this app."
+ ],
+ "dropped": [],
+ "facts_hash": "977d03f488e2",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 22210,
+  "discount": 0,
+  "charged": 22210
+ }
+}

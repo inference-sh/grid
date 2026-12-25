@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need image generation that accepts a resolution setting alongside aspect ratio and output format.",
+  "the job requires optional Google Search grounding plus a configurable safety tolerance and retry count.",
+  "the input includes a prompt and reference images, with control over the number of images generated."
+ ],
+ "choose_other": [
+  "Pick `gemini-2-5-flash-image` when you need to tune temperature, top_p, top_k, or max_output_tokens instead of resolution.",
+  "Pick `gemini-3-1-flash-image` when you want the same input set as this app but with NanoBanana 2 generation.",
+  "Pick `gemini-3-1-flash-lite-image` when ultra-low latency matters more than the other options, using the same inputs as this app."
+ ],
+ "dropped": [],
+ "facts_hash": "7af9583ae625",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 23010,
+  "discount": 0,
+  "charged": 23010
+ }
+}
