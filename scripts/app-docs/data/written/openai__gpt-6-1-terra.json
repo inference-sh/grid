@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates text responses and visual reasoning output from text and image input using the GPT-6.1 Terra model.",
+ "use_cases": [
+  "Describe and reason about images",
+  "Write text from a prompt",
+  "Run computer use tasks with tools"
+ ],
+ "triggers": [
+  "gpt-6-1-terra",
+  "gpt-6.1 terra",
+  "openai gpt-6.1 terra",
+  "openai visual reasoning model",
+  "gpt-6.1 image analysis",
+  "openai chat completions model",
+  "terra vision reasoning ai",
+  "openai computer use model"
+ ],
+ "example": {
+  "text": "Describe the chart in this image and list the main trend.",
+  "images": [
+   "https://example.com/sales-chart-q3.png"
+  ],
+  "reasoning_effort": "medium",
+  "max_tokens": 500
+ },
+ "example_note": "Sends an image and a question, with medium reasoning effort and a 500-token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 24660,
+  "discount": 0,
+  "charged": 24660
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "the job needs text, image and file input with tool use and reasoning efforts low to high"
+ ],
+ "choose_other": [
+  "Pick `glm-5-3-flash` when you need the same $0.11 input price with ZAI as provider, accepting $0.45 output.",
+  "Pick `gemini-2-5-flash-lite` when you need Google's Vertex AI route at $0.10 input and $0.40 output.",
+  "Pick `claude-haiku-5-5` when you need a max output of 128K and Anthropic as the provider, at $0.50 output."
+ ],
+ "dropped": [
+  "you need the lowest output price in this group at $0.28 per 1M tokens",
+  "cost matters more than the largest-context model, since context is 1M like most neighbours"
+ ],
+ "facts_hash": "e96e53c4c7a1",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 25020,
+  "discount": 0,
+  "charged": 25020
+ }
+}

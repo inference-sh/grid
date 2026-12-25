@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need cached input priced at $0.25 instead of $1.00 on the same flagship tier",
+  "the job repeats large shared prompts, since cached input is $0.25 here versus $1.00 for neighbours",
+  "you want direct Anthropic API access with 1M context, 128K output, and image and file input"
+ ],
+ "choose_other": [
+  "Pick `claude-fable-5` when you need the same specs and prices but cached input at $1.00 is acceptable.",
+  "Pick `claude-mythos-5` when you need the same 1M context, 128K output, and $10.00 input pricing from Anthropic, with cached input at $1.00.",
+  "Pick `claude-code-fable-5-1` when you want this model through BYOK Claude Code instead of the direct API route, since its listed pricing is not given."
+ ],
+ "dropped": [],
+ "facts_hash": "ae8edc2ffb86",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 28270,
+  "discount": 0,
+  "charged": 28270
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "raw": {
+  "provider": "Google",
+  "family": "Gemini",
+  "model": "Gemini 2.5 Flash",
+  "version": "2.5",
+  "tier": "fast",
+  "tier_quote": "fast, cost-efficient thinking model",
+  "context_window": "1M",
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [
+   "multimodal"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.3,
+ "cost": {
+  "total": 13540,
+  "discount": 0,
+  "charged": 13540
+ }
+}

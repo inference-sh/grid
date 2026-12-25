@@ -1,0 +1,41 @@
+{
+ "purpose": "Evaluates text, images and videos and returns a probability for each typed question.",
+ "use_cases": [
+  "content moderation of user posts",
+  "routing support tickets to the right team",
+  "scoring product images for quality"
+ ],
+ "triggers": [
+  "decision 3.0 d3-edge",
+  "vllm semantic router decision model",
+  "d3-edge 0.6b classification",
+  "vllm-sr d3-edge api",
+  "small fast model for moderation",
+  "classify text and images with ...",
+  "video classification open-weights model",
+  "d3-mini routing model"
+ ],
+ "example": {
+  "state": "The app crashes every time I open the camera settings page.",
+  "choices": [
+   {
+    "id": "category",
+    "question": "Which team should handle this message?",
+    "options": [
+     "billing",
+     "technical support",
+     "sales"
+    ]
+   }
+  ]
+ },
+ "example_note": "Sends one support message and asks which team should handle it, using a choice question.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 22820,
+  "discount": 0,
+  "charged": 22820
+ }
+}

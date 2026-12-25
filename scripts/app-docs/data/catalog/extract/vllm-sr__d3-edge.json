@@ -1,0 +1,26 @@
+{
+ "raw": {
+  "provider": "vLLM Semantic Router",
+  "family": "Decision 3.0",
+  "model": "Decision 3.0 d3-edge 0.6B",
+  "version": "3.0",
+  "tier": "fast",
+  "tier_quote": "The smallest and fastest Decision 3.0 model",
+  "context_window": null,
+  "max_output": null,
+  "parameters": "0.6B",
+  "input_modalities": [
+   "text",
+   "image",
+   "video"
+  ],
+  "byok": null
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.4,
+ "cost": {
+  "total": 13530,
+  "discount": 0,
+  "charged": 13530
+ }
+}

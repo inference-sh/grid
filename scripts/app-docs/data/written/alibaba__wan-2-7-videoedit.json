@@ -1,0 +1,36 @@
+{
+ "purpose": "Edits an input video using a text instruction and optional reference images via the DashScope API.",
+ "use_cases": [
+  "Style transfer for existing video",
+  "Replacing clothing in video footage",
+  "Converting video scenes to new art styles",
+  "Editing short clips with text instructions"
+ ],
+ "triggers": [
+  "wan 2.7 video edit",
+  "alibaba wan video edit",
+  "dashscope video editing",
+  "instruction-based video editing",
+  "video to video style transfer",
+  "wan video style transfer",
+  "edit video with text prompt",
+  "replace clothes in video ai",
+  "claymation video converter",
+  "ai video editing 1080p"
+ ],
+ "example": {
+  "prompt": "Convert the scene to claymation style",
+  "video": "https://example.com/street-walk-clip.mp4",
+  "resolution": "1080P",
+  "ratio": "16:9"
+ },
+ "example_note": "Applies a claymation style to a video clip and outputs 1080P at 16:9.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 25490,
+  "discount": 0,
+  "charged": 25490
+ }
+}

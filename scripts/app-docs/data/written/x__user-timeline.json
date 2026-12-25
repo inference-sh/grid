@@ -1,0 +1,32 @@
+{
+ "purpose": "Returns recent posts from accounts you follow, with engagement metrics, as your X home timeline.",
+ "use_cases": [
+  "Read recent posts from followed accounts",
+  "Check post engagement metrics",
+  "Filter timeline replies or retweets"
+ ],
+ "triggers": [
+  "x home timeline api",
+  "get x timeline posts",
+  "x user timeline skill",
+  "fetch twitter home timeline",
+  "x followed accounts recent posts",
+  "x engagement metrics api",
+  "twitter timeline agent tool",
+  "x timeline without replies"
+ ],
+ "example": {
+  "max_results": 25,
+  "exclude_replies": true,
+  "exclude_retweets": true
+ },
+ "example_note": "Requests 25 timeline posts and excludes replies and retweets from the results.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 17340,
+  "discount": 0,
+  "charged": 17340
+ }
+}

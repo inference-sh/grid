@@ -1,0 +1,34 @@
+{
+ "purpose": "Adds styled, burned-in subtitles to a video using automatic transcription or a custom SRT file.",
+ "use_cases": [
+  "Add subtitles to a video",
+  "Burn captions into a video file",
+  "Apply a subtitle style preset",
+  "Translate video subtitles from an SRT file"
+ ],
+ "triggers": [
+  "veed subtitles",
+  "veed add subtitles to video",
+  "veed burned-in captions",
+  "add subtitles to video with veed",
+  "veed video captions api",
+  "veed auto transcription subtitles",
+  "veed srt subtitles",
+  "veed subtitle style presets"
+ ],
+ "example": {
+  "video": "https://example.com/interview-clip.mp4",
+  "preset": "glass",
+  "language": "en-US",
+  "position": "bottom"
+ },
+ "example_note": "This example adds English subtitles with the glass preset at the bottom of the video.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 28120,
+  "discount": 0,
+  "charged": 28120
+ }
+}

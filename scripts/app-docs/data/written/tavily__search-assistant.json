@@ -1,0 +1,34 @@
+{
+ "purpose": "Searches the web with Tavily and returns ranked results, with optional AI answer summary and images.",
+ "use_cases": [
+  "Research a topic across the web",
+  "Find recent news on a subject",
+  "Get sources for a factual question",
+  "Search only trusted domains"
+ ],
+ "triggers": [
+  "tavily search",
+  "tavily web search api",
+  "search the web with tavily",
+  "tavily search assistant",
+  "web search tavily",
+  "tavily news search",
+  "find sources with tavily",
+  "tavily ai answer search",
+  "tavily research search",
+  "search internet tavily api"
+ ],
+ "example": {
+  "query": "latest developments in solid-state batteries",
+  "search_depth": "advanced",
+  "topic": "news",
+  "max_results": 5,
+  "include_answer": true
+ },
+ "example_note": "Runs a thorough news search for five results and includes an AI-generated answer summary.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "task_id": "6tzfg2ev7yyjq4gbpebvrvp8z0",
+ "cost": null
+}

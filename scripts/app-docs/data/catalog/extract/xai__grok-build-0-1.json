@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "provider": "xAI",
+  "family": "Grok",
+  "model": "Grok Build 0.1",
+  "version": "0.1",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": "256k",
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [
+   "text",
+   "image"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.3,
+ "cost": {
+  "total": 11140,
+  "discount": 0,
+  "charged": 11140
+ }
+}

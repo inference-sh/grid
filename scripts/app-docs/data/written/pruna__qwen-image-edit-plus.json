@@ -1,0 +1,37 @@
+{
+ "purpose": "Edits images using text instructions, supports 1-2 input images and pose transfer.",
+ "use_cases": [
+  "Text-guided image editing",
+  "Combining two images into one",
+  "Transferring a pose to an image",
+  "Changing output aspect ratio of an image"
+ ],
+ "triggers": [
+  "pruna qwen-image edit plus",
+  "qwen image edit plus",
+  "pruna image editing",
+  "edit image with text prompt",
+  "pose transfer image model",
+  "multi-image edit with text",
+  "image-to-image text edit",
+  "pruna qwen image edit"
+ ],
+ "example": {
+  "prompt": "Transfer the pose of the person in the second image onto the person in the first image.",
+  "images": [
+   "https://example.com/source-person.jpg",
+   "https://example.com/pose-reference.jpg"
+  ],
+  "aspect_ratio": "match_input_image",
+  "output_format": "png"
+ },
+ "example_note": "Uses two images and a text prompt to transfer a pose, keeping the input aspect ratio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 25770,
+  "discount": 0,
+  "charged": 25770
+ }
+}

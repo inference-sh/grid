@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses from Gemini 2.5 Flash, a fast reasoning model that accepts text, images, and files.",
+ "use_cases": [
+  "Answer questions about uploaded images",
+  "Write and review code",
+  "Reason through multi-step problems",
+  "Summarize long documents"
+ ],
+ "triggers": [
+  "gemini 2.5 flash",
+  "gemini 2.5 flash api",
+  "google gemini 2.5 flash vertex ai",
+  "gemini flash reasoning model",
+  "gemini flash coding assistant",
+  "gemini flash image analysis",
+  "vertex ai gemini flash",
+  "gemini 2.5 flash long context"
+ ],
+ "example": {
+  "text": "Describe the main objects in this photo and suggest a title for it.",
+  "images": [
+   "https://example.com/park-bench-photo.jpg"
+  ],
+  "temperature": 0.7,
+  "max_tokens": 300
+ },
+ "example_note": "Sends one image with a text prompt and sets temperature and a maximum output length.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 28790,
+  "discount": 0,
+  "charged": 28790
+ }
+}

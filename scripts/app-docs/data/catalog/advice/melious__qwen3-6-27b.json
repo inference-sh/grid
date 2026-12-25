@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 262K context window with image and file input at $0.23 input and $1.36 output.",
+  "cost matters more than a 1M context window, since this model is priced at $0.23 input and $1.36 output.",
+  "the job needs text, image, or file input with tool use and reasoning efforts low, medium, or high."
+ ],
+ "choose_other": [
+  "Choose `deepseek-v4-1-flash` when you need a 1M context window, since it lists 1M and $0.011 cached pricing.",
+  "Choose `minimax-m-2-7` when you need a 200K context window with image and file input at $0.30 input and $1.20 output.",
+  "Choose `minimax-m-2-7-highspeed` when you want the fast tier of MiniMax M2.7 with the same 200K context and $0.30 input pricing."
+ ],
+ "dropped": [],
+ "facts_hash": "8333b9289e14",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 25570,
+  "discount": 0,
+  "charged": 25570
+ }
+}

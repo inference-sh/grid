@@ -1,0 +1,31 @@
+{
+ "purpose": "Reads, creates, and edits Google Docs documents, including retrieving text, inserting content, and replacing words.",
+ "use_cases": [
+  "retrieve Google Doc text",
+  "create new Google Doc",
+  "append text to document",
+  "find and replace document text"
+ ],
+ "triggers": [
+  "google docs api",
+  "read google doc",
+  "edit google docs",
+  "google docs automation",
+  "create google doc",
+  "append text google docs",
+  "replace text google doc",
+  "google docs batchupdate"
+ ],
+ "example": {
+  "document_id": "1aBcD3fGhIjKlMnOpQrStUvWxYz0123456789"
+ },
+ "example_note": "Retrieves the document with the given ID and returns its ID, title, and plain text body.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 18020,
+  "discount": 0,
+  "charged": 18020
+ }
+}

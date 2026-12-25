@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates a 3D model from a text prompt or from one to four object views, with optional PBR textures.",
+ "use_cases": [
+  "text to 3D model generation",
+  "image to 3D model conversion",
+  "multiview object reconstruction",
+  "low-poly 3D asset creation"
+ ],
+ "triggers": [
+  "tripo 3.1",
+  "tripo3.1 3d model",
+  "text to 3d",
+  "image to 3d",
+  "tripo ai 3d generation",
+  "generate 3d model from image",
+  "multiview 3d model",
+  "pbr 3d model generator",
+  "quad mesh 3d model",
+  "low poly 3d model from text"
+ ],
+ "example": {
+  "image": "https://example.com/red-mug-front.png",
+  "texture": true,
+  "pbr": true,
+  "texture_quality": "standard"
+ },
+ "example_note": "Converts a front image of a mug into a textured 3D model with PBR material maps.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "task_id": "35xtwaprtb7dbthka9g5wybhw3",
+ "cost": {
+  "total": 27120,
+  "discount": 0,
+  "charged": 27120
+ }
+}

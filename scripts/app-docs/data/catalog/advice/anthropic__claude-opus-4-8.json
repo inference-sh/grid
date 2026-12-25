@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need the direct Anthropic API route with 1M context and 128K max output",
+  "the job needs image or file input together with reasoning effort set to low, medium, or high",
+  "cost matters and you want $5.00 input, $25.00 output, and $0.50 cached per 1M tokens"
+ ],
+ "choose_other": [
+  "Pick `claude-code-opus-4-8` when you want to use your own key through Claude Code via BYOK instead of the direct API route.",
+  "Pick `claude-opus-4-6` when you want the same listed price and context figures from an earlier Opus 4.6 release.",
+  "Pick `claude-opus-5` when you want the same listed price and context figures from the Opus 5 release."
+ ],
+ "dropped": [],
+ "facts_hash": "692fc1cd1449",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 26840,
+  "discount": 0,
+  "charged": 26840
+ }
+}

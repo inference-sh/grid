@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates high-quality images from text descriptions, with output up to 2048x2048 pixels.",
+ "use_cases": [
+  "text-to-image illustration creation",
+  "detailed visual concept generation",
+  "high-resolution image from written description",
+  "image generation with negative prompt control"
+ ],
+ "triggers": [
+  "cogview4 6b",
+  "cogview4 text to image",
+  "maku cogview4",
+  "cogview4 image generator",
+  "generate image from text cogview4",
+  "high resolution text to image model",
+  "2048x2048 image generator",
+  "cogview4 6b image from prompt",
+  "text to image maku"
+ ],
+ "example": {
+  "prompt": "A red fox sitting in a snowy pine forest at sunrise, soft golden light, detailed fur, photorealistic",
+  "width": 1024,
+  "height": 1024,
+  "num_inference_steps": 50,
+  "guidance_scale": 7.5
+ },
+ "example_note": "Creates a 1024x1024 image of a fox with 50 denoising steps and moderate prompt adherence.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 23490,
+  "discount": 0,
+  "charged": 23490
+ }
+}

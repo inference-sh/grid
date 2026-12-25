@@ -1,0 +1,32 @@
+{
+ "purpose": "Generates studio-quality music audio from a text prompt that describes genre, mood, instruments, and tempo.",
+ "use_cases": [
+  "background music for videos",
+  "instrumental track from a text description",
+  "mood-based music for a project",
+  "short music clip of a set length"
+ ],
+ "triggers": [
+  "elevenlabs music",
+  "elevenlabs music generation",
+  "text to music generator",
+  "generate music from text",
+  "elevenlabs ai music",
+  "ai music generator from prompt",
+  "create music from description",
+  "elevenlabs song generator"
+ ],
+ "example": {
+  "prompt": "Calm lo-fi hip hop beat with soft piano, vinyl crackle, and a slow tempo of about 80 BPM.",
+  "duration_seconds": 60
+ },
+ "example_note": "Requests a 60-second calm lo-fi track with piano and a slow tempo.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 3.0,
+ "cost": {
+  "total": 18910,
+  "discount": 0,
+  "charged": 18910
+ }
+}

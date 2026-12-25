@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "provider": "ZAI",
+  "family": "GLM",
+  "model": "GLM 5.3 Flash",
+  "version": "5.3",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": "1M",
+  "max_output": null,
+  "parameters": "320B",
+  "input_modalities": [
+   "text",
+   "image"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.2,
+ "cost": {
+  "total": 11130,
+  "discount": 0,
+  "charged": 11130
+ }
+}

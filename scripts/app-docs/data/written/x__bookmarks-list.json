@@ -1,0 +1,31 @@
+{
+ "purpose": "Lists your bookmarked posts, returning each saved post with its text, author, and engagement metrics.",
+ "use_cases": [
+  "Review saved posts from X",
+  "Retrieve recent bookmarked posts with authors",
+  "Check engagement metrics of saved posts",
+  "Export a list of bookmarked posts"
+ ],
+ "triggers": [
+  "x bookmarks list",
+  "list my x bookmarks",
+  "twitter bookmarks api",
+  "x api bookmarked posts",
+  "get saved tweets from x",
+  "x bookmarks with engagement metrics",
+  "x social media bookmarks tool",
+  "retrieve twitter bookmarks"
+ ],
+ "example": {
+  "max_results": 20
+ },
+ "example_note": "This example requests up to 20 bookmarked posts from the list.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 17160,
+  "discount": 0,
+  "charged": 17160
+ }
+}

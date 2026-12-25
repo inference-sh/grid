@@ -1,0 +1,37 @@
+{
+ "purpose": "Submits public URLs for indexing in Google and Bing, and checks job status by id.",
+ "use_cases": [
+  "Submit new pages for indexing",
+  "Index time-sensitive pages quickly",
+  "Check status of an indexing job"
+ ],
+ "triggers": [
+  "index my site",
+  "submit urls to google",
+  "google indexing api",
+  "bing url submission",
+  "request google indexing",
+  "submit pages to google search console",
+  "check indexing job status",
+  "fast google indexing",
+  "indexmysite api"
+ ],
+ "example": {
+  "urls": [
+   "https://example.com/blog/new-product-launch",
+   "https://example.com/news/spring-sale"
+  ],
+  "name": "Spring launch pages",
+  "fast": true,
+  "bing": false
+ },
+ "example_note": "Submits two launch pages for fast Google indexing, without Bing, under a labelled job name.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 22970,
+  "discount": 0,
+  "charged": 22970
+ }
+}

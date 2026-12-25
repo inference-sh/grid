@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses from text, images, and files using Gemini 2.5 Flash-Lite via Vertex AI.",
+ "use_cases": [
+  "Answer questions about text",
+  "Analyze uploaded images",
+  "Summarize uploaded documents",
+  "Run chat completions with OpenAI format"
+ ],
+ "triggers": [
+  "gemini 2.5 flash-lite",
+  "gemini flash-lite api",
+  "vertex ai gemini model",
+  "gemini 2.5 chat completion",
+  "gemini image analysis",
+  "gemini 1m context model",
+  "openai compatible gemini endpoint",
+  "low latency gemini model"
+ ],
+ "example": {
+  "text": "Describe the main objects in this photo.",
+  "images": [
+   "https://example.com/kitchen-photo.jpg"
+  ],
+  "temperature": 0.7,
+  "max_tokens": 300
+ },
+ "example_note": "Sends a text prompt with one image and sets sampling temperature and output length.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 28150,
+  "discount": 0,
+  "charged": 28150
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates detailed reasoning and solutions for complex math, coding, and general problem-solving tasks using the Phi-4 14B model.",
+ "use_cases": [
+  "Solving advanced math problems",
+  "Writing and debugging code",
+  "Step-by-step general problem solving"
+ ],
+ "triggers": [
+  "phi-4 14b",
+  "microsoft phi-4",
+  "phi 4 14b model",
+  "phi-4 math solver",
+  "phi-4 coding assistant",
+  "run phi-4 chat model",
+  "phi-4 reasoning model",
+  "maku phi-4 14b"
+ ],
+ "example": {
+  "system_prompt": "You are a careful math tutor. Show each step.",
+  "text": "Solve for x: 3x + 7 = 22. Explain each step.",
+  "temperature": 0.2,
+  "reasoning_effort": "medium"
+ },
+ "example_note": "Sends a math question with a system prompt, low temperature, and medium reasoning effort.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 24330,
+  "discount": 0,
+  "charged": 24330
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need OpenRouter routing with text, image, and file inputs at $0.25 input.",
+  "cost matters more than cached-input pricing, since this model lists no cached price.",
+  "you want low, medium, or high reasoning effort with tool use and vision."
+ ],
+ "choose_other": [
+  "Pick `hy3-preview` when you need cached input pricing at $0.06 alongside $0.18 input and $0.60 output.",
+  "Pick `gemini-2-5-flash-lite` when you need a 1M context window and direct API access through Vertex AI.",
+  "Pick `glm-5-3-flash` when you need a 1M context window, 320B parameters, and cached input at $0.023."
+ ],
+ "dropped": [],
+ "facts_hash": "7953c8dbf86b",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 23590,
+  "discount": 0,
+  "charged": 23590
+ }
+}

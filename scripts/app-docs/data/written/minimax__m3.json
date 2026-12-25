@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates text responses from images, videos, and documents using the MiniMax-M3 multimodal model.",
+ "use_cases": [
+  "Analyze images and answer questions",
+  "Write and debug code",
+  "Solve multi-step reasoning problems",
+  "Run long-horizon agentic tasks"
+ ],
+ "triggers": [
+  "minimax m3",
+  "minimax-m3 api",
+  "minimax multimodal model",
+  "minimax chat model",
+  "minimax vision model",
+  "minimax coding model",
+  "minimax 1m context model",
+  "use minimax m3 for image analysis"
+ ],
+ "example": {
+  "text": "Describe the chart in this image and list the key trends.",
+  "images": [
+   "https://example.com/sales-chart-q3.png"
+  ]
+ },
+ "example_note": "Sends one image and a text question to the run function for analysis.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 23210,
+  "discount": 0,
+  "charged": 23210
+ }
+}

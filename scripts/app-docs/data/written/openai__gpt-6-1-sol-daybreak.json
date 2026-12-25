@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates chat responses from text, images, and files using the GPT-6.1 Sol model through an OpenAI-compatible interface.",
+ "use_cases": [
+  "security analysis of code or documents",
+  "reasoning over long text and files",
+  "answering questions about uploaded images"
+ ],
+ "triggers": [
+  "gpt-6.1 sol",
+  "gpt-6-1-sol-daybreak",
+  "openai gpt-6.1 chat",
+  "daybreak cyber model",
+  "openai daybreak api",
+  "gpt-6.1 security reasoning",
+  "openai chat completions gpt-6.1",
+  "gpt-6.1 vision and files"
+ ],
+ "example": {
+  "text": "Review this login handler for security weaknesses and list each issue with a severity.",
+  "files": [
+   "https://example.com/login-handler.py"
+  ],
+  "role": "user",
+  "reasoning_effort": "medium"
+ },
+ "example_note": "Sends a user request with one code file for a security review at medium reasoning effort.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 25090,
+  "discount": 0,
+  "charged": 25090
+ }
+}

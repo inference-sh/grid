@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates a denoised video from an input video file using Nyx family models.",
+ "use_cases": [
+  "remove noise from low-light video",
+  "reduce compression artifacts in video",
+  "denoise interlaced video footage",
+  "recover fine detail in noisy video"
+ ],
+ "triggers": [
+  "topaz denoise",
+  "topaz video denoise",
+  "nyx video denoise",
+  "nyx-xl denoise video",
+  "nyx-high-fidelity denoise",
+  "remove video noise",
+  "video noise reduction",
+  "denoise compressed video",
+  "video artifact removal",
+  "reduce grain in video"
+ ],
+ "example": {
+  "video": "https://example.com/night-street-clip.mp4",
+  "model": "nyx-high-fidelity",
+  "noise": 0.4,
+  "details": 0.2
+ },
+ "example_note": "This example denoises a night clip with high-fidelity model, preserving detail while reducing noise.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 22660,
+  "discount": 0,
+  "charged": 22660
+ }
+}

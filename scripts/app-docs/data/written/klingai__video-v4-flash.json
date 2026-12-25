@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates short videos from text prompts or a first-frame image, with native audio and automatic shot-splitting.",
+ "use_cases": [
+  "text-to-video clip generation",
+  "image-to-video animation from a start frame",
+  "short 720p video with native audio",
+  "multi-shot video from a text prompt"
+ ],
+ "triggers": [
+  "kling video v4 flash",
+  "klingai video v4 flash",
+  "kling 4.0 flash video generation",
+  "kling text to video fast",
+  "kling image to video first frame",
+  "klingai native audio video",
+  "fast cheap text to video model",
+  "kling flash text to video api"
+ ],
+ "example": {
+  "prompt": "A red fox runs through snow at dawn, camera tracking from the side, soft wind sound.",
+  "aspect_ratio": "16:9",
+  "duration": 5
+ },
+ "example_note": "Creates a 5-second 16:9 video from a text prompt, with the aspect ratio set for text-to-video.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 24800,
+  "discount": 0,
+  "charged": 24800
+ }
+}

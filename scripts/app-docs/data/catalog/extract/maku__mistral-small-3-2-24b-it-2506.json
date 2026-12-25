@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "provider": null,
+  "family": null,
+  "model": "Mistral Small 3.2 24B Instruct",
+  "version": "3.2",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": null,
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [
+   "text",
+   "image"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 11180,
+  "discount": 0,
+  "charged": 11180
+ }
+}

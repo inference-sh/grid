@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates videos from text prompts, with optional first-frame image control, using the Seedance 1.5 Pro model.",
+ "use_cases": [
+  "text-to-video clip generation",
+  "image-to-video animation from a first frame",
+  "short video with synchronized audio"
+ ],
+ "triggers": [
+  "seedance 1.5 pro",
+  "bytedance seedance video",
+  "byteplus ark video generation",
+  "text to video model",
+  "image to video generator",
+  "generate video from prompt",
+  "seedance video with audio",
+  "bytedance video model"
+ ],
+ "example": {
+  "prompt": "A red fox walks across a snowy field at dawn. The camera slowly pans right and follows the fox.",
+  "resolution": "720p",
+  "duration": 6,
+  "camera_fixed": false
+ },
+ "example_note": "Creates a 6-second 720p text-only video with a slow camera pan following a fox.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 23190,
+  "discount": 0,
+  "charged": 23190
+ }
+}

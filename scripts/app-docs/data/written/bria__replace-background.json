@@ -1,0 +1,32 @@
+{
+ "purpose": "Replaces the background of an image with AI-generated content from a text prompt or a reference image.",
+ "use_cases": [
+  "Replace product photo background",
+  "Change portrait background with prompt",
+  "Apply reference image background style"
+ ],
+ "triggers": [
+  "bria replace background",
+  "bria background replacement api",
+  "replace image background with ai",
+  "ai background replacement from text ...",
+  "change photo background using reference ...",
+  "bria image-to-image background edit",
+  "generate new background for image",
+  "bria image editing replace background"
+ ],
+ "example": {
+  "image": "https://example.com/product-shoe-photo.jpg",
+  "prompt": "A clean white studio backdrop with soft diffused lighting and a subtle gray gradient floor. The background is smooth and uncluttered, with no visible objects, text, or patterns. Light falls evenly from the upper left, creating gentle shadows beneath the subject. The overall tone is neutral and minimal, suitable for an online product catalog. Colors stay muted, with warm white at the top fading to light gray near the bottom edge of the frame.",
+  "mode": "fast"
+ },
+ "example_note": "Replaces the shoe photo background with a clean white studio backdrop using the fast mode.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 3.1,
+ "cost": {
+  "total": 28800,
+  "discount": 0,
+  "charged": 28800
+ }
+}

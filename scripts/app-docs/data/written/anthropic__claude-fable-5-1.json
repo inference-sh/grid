@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates text responses and reasoning from prompts, images, and files using the Claude Fable 5.1 model.",
+ "use_cases": [
+  "Multi-step reasoning and analysis",
+  "Long-horizon agent tasks",
+  "Code writing and review",
+  "Image and document understanding"
+ ],
+ "triggers": [
+  "claude fable 5.1",
+  "anthropic claude fable",
+  "claude fable 5.1 api",
+  "anthropic most capable model",
+  "claude 1m context model",
+  "claude long context reasoning",
+  "anthropic vision reasoning model",
+  "claude agent tool use"
+ ],
+ "example": {
+  "text": "Review this Python function for bugs and explain each fix.",
+  "stream": false,
+  "reasoning_effort": "high"
+ },
+ "example_note": "Sends a code review request with high reasoning effort and returns the complete response.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 23740,
+  "discount": 0,
+  "charged": 23740
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "purpose": "Deletes a post from X.com using its post ID, only if the authenticated account authored it.",
+ "use_cases": [
+  "delete an old post from X",
+  "remove a mistaken tweet by ID",
+  "clean up posts from own account"
+ ],
+ "triggers": [
+  "delete tweet on x",
+  "x.com delete post api",
+  "remove tweet by id",
+  "delete my post on twitter x",
+  "x post delete tool",
+  "delete own tweet x api",
+  "x social media post removal",
+  "unpublish tweet from x.com"
+ ],
+ "example": {
+  "tweet_id": "1789012345678901234"
+ },
+ "example_note": "Deletes the post with this ID, which must belong to the authenticated account.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 15720,
+  "discount": 0,
+  "charged": 15720
+ }
+}

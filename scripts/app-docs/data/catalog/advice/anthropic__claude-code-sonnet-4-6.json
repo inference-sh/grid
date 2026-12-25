@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need Claude Sonnet 4.6 through the BYOK Claude Code route rather than the direct API",
+  "the job needs text, image, or file input with low, medium, or high reasoning effort",
+  "you want tool use and vision from a mid-tier Claude model with no price figures listed for this route"
+ ],
+ "choose_other": [
+  "Choose `claude-sonnet-4-6` when you want the direct API route with a 1M context window, 64K max output, and listed prices of $3.00 input and $15.00 output.",
+  "Choose `claude-code-sonnet-5` when you want the Sonnet 5 model on the same BYOK Claude Code route, with the same inputs and reasoning efforts.",
+  "Choose `claude-code-fable-5` when you want the Fable 5 model on the BYOK Claude Code route, which has no tier listed in the data."
+ ],
+ "dropped": [],
+ "facts_hash": "901e293ea486",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 27780,
+  "discount": 0,
+  "charged": 27780
+ }
+}

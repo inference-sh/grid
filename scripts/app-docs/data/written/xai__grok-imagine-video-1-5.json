@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates short videos with audio from text prompts, images or reference images using xAI's Grok Imagine Video 1.5.",
+ "use_cases": [
+  "text-to-video clip creation",
+  "animate a still image into video",
+  "video from character or object reference images",
+  "short video with generated audio track"
+ ],
+ "triggers": [
+  "grok imagine video 1.5",
+  "xai video generator",
+  "grok text to video",
+  "grok image to video",
+  "reference to video ai",
+  "generate video with audio from image",
+  "xai grok video model",
+  "ai video from reference images",
+  "grok imagine video"
+ ],
+ "example": {
+  "prompt": "A red fox runs across a snowy field at sunrise. The camera follows from the side at low height.",
+  "duration": 5,
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "generate_audio": true
+ },
+ "example_note": "Creates a five-second 720p text-to-video clip with a 16:9 ratio and generated audio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 24630,
+  "discount": 0,
+  "charged": 24630
+ }
+}

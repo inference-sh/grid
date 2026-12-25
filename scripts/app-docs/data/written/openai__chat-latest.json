@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates text responses from a chat model, with optional image, file, and tool input.",
+ "use_cases": [
+  "Answer questions about an image",
+  "Summarize an uploaded document",
+  "Draft and revise written text"
+ ],
+ "triggers": [
+  "chatgpt api",
+  "chat-latest model",
+  "openai chat completions",
+  "openai responses api",
+  "chatgpt vision api",
+  "openai file input api",
+  "chatgpt tool use api",
+  "openai instant model"
+ ],
+ "example": {
+  "text": "Describe the main objects in this image.",
+  "images": [
+   "https://example.com/kitchen-photo.jpg"
+  ]
+ },
+ "example_note": "Sends one image with a text question and asks the model to describe it.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 23560,
+  "discount": 0,
+  "charged": 23560
+ }
+}

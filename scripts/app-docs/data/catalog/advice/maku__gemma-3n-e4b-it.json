@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need audio as an input modality, which none of the neighbours list",
+  "the job is a fast tier model that also accepts text, image, file and audio inputs",
+  "you want tool use, vision, file input and low, medium or high reasoning on inference.sh GPU",
+  "you prefer GPU time billed per millisecond over other billing terms"
+ ],
+ "choose_other": [
+  "Choose `devstral-small-2505` when you need a Mistral AI model in the fast tier without audio input.",
+  "Choose `gemma-3-12b-it` when you need a Google Gemma 3 12B model with text, image and file input.",
+  "Choose `gemma-3-27b-it` when you need the larger Gemma 3 27B Instruct model with text, image and file input."
+ ],
+ "dropped": [],
+ "facts_hash": "e715eeb88a3c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 22790,
+  "discount": 0,
+  "charged": 22790
+ }
+}

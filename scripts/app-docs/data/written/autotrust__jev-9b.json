@@ -1,0 +1,44 @@
+{
+ "purpose": "Answers typed questions about text and images with calibrated probabilities for each answer.",
+ "use_cases": [
+  "content moderation of user messages",
+  "routing support tickets to queues",
+  "classifying product photos by category",
+  "scoring text on ordered levels"
+ ],
+ "triggers": [
+  "jev-9b",
+  "autotrust jev-9b",
+  "autotrust open-weights decision model",
+  "small vision classification model",
+  "text and image yes no classifier",
+  "calibrated probability classification ...",
+  "content moderation model with vision",
+  "ticket routing decision model",
+  "autotrust jev model"
+ ],
+ "example": {
+  "state": "Ticket: My card was charged twice for the same order. Please refund the extra payment.",
+  "choices": [
+   {
+    "id": "queue",
+    "question": "Which queue should handle this ticket?",
+    "options": [
+     "billing",
+     "shipping",
+     "technical",
+     "other"
+    ]
+   }
+  ]
+ },
+ "example_note": "Sends one text ticket and one choice question to route it to a support queue.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 22870,
+  "discount": 0,
+  "charged": 22870
+ }
+}

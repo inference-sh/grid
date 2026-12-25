@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates images from text descriptions with accurate prompt following and text rendering.",
+ "use_cases": [
+  "Product mockup from text description",
+  "Poster with rendered headline text",
+  "Concept art for a story scene",
+  "Social media graphic in a fixed ratio"
+ ],
+ "triggers": [
+  "reve create image generator",
+  "reve text to image",
+  "reve ai image from prompt",
+  "generate image from text reve",
+  "reve create text rendering image",
+  "reve create model image",
+  "text to image with accurate text",
+  "reve image generation api",
+  "best prompt adherence text to image",
+  "reve create transparent background image"
+ ],
+ "example": {
+  "prompt": "A vintage travel poster for Lisbon with the headline 'Visit Lisbon' in bold orange letters, sunset over the Tagus river.",
+  "aspect_ratio": "2:3"
+ },
+ "example_note": "This input sets a text prompt with a rendered headline and a 2:3 portrait aspect ratio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 22090,
+  "discount": 0,
+  "charged": 22090
+ }
+}

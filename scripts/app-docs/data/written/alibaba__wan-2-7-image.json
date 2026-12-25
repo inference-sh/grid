@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates images from text prompts and edits or combines reference images using Alibaba's Wan 2.7 Image model.",
+ "use_cases": [
+  "text-to-image generation from a written description",
+  "editing an existing image with a text prompt",
+  "generating a consistent multi-image set of one character"
+ ],
+ "triggers": [
+  "wan 2.7 image",
+  "alibaba wan image generator",
+  "wan 2.7 text to image",
+  "alibaba text to image model",
+  "wan image editing",
+  "generate image from text alibaba",
+  "multi reference image generation",
+  "2k image generator wan",
+  "alibaba image set generator",
+  "wan image to image"
+ ],
+ "example": {
+  "prompt": "A red bicycle leaning against a white wall in a sunny street, photorealistic",
+  "size": "2K",
+  "num_images": 2,
+  "watermark": false
+ },
+ "example_note": "This input generates two 2K images of a red bicycle from a text prompt, without a watermark.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 23390,
+  "discount": 0,
+  "charged": 23390
+ }
+}

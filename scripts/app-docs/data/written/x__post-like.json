@@ -1,0 +1,30 @@
+{
+ "purpose": "Likes a post on X.com by its post ID. Succeeds silently if the post is already liked.",
+ "use_cases": [
+  "Like a specific X post",
+  "Like posts in bulk by ID",
+  "Confirm a post is liked"
+ ],
+ "triggers": [
+  "x post like",
+  "like tweet on x",
+  "x.com like post",
+  "like twitter post by id",
+  "twitter like api",
+  "x api like tweet",
+  "automate x likes",
+  "x post like agent"
+ ],
+ "example": {
+  "tweet_id": "1789012345678901234"
+ },
+ "example_note": "Likes the X post with the given tweet ID. The example uses a sample numeric ID.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 14950,
+  "discount": 0,
+  "charged": 14950
+ }
+}

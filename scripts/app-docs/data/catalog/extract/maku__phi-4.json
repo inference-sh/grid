@@ -1,0 +1,26 @@
+{
+ "raw": {
+  "provider": null,
+  "family": null,
+  "model": "Phi-4",
+  "version": "4",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": null,
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [
+   "text",
+   "image",
+   "audio"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.3,
+ "cost": {
+  "total": 12130,
+  "discount": 0,
+  "charged": 12130
+ }
+}

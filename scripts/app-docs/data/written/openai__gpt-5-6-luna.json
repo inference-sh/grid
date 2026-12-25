@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates chat responses, reasoning, and tool calls using the GPT-5.6 Luna model through the OpenAI-compatible API.",
+ "use_cases": [
+  "answer questions about attached images",
+  "analyze uploaded files with reasoning",
+  "generate text responses with tool use",
+  "run direct API chat completions"
+ ],
+ "triggers": [
+  "gpt-5.6 luna",
+  "openai gpt-5.6 luna api",
+  "gpt 5.6 luna chat",
+  "openai gpt-5.6 vision model",
+  "gpt-5.6 luna file input",
+  "openai chat completions gpt-5.6",
+  "gpt-5.6 luna tool use",
+  "fast low-cost gpt-5.6 model"
+ ],
+ "example": {
+  "text": "Describe the chart in this image and list the main trend.",
+  "images": [
+   "https://example.com/sales-chart-q3.png"
+  ],
+  "reasoning_effort": "low",
+  "temperature": 0.2
+ },
+ "example_note": "Sends a chart image with a question, using low reasoning effort and a low temperature for a precise answer.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 27210,
+  "discount": 0,
+  "charged": 27210
+ }
+}

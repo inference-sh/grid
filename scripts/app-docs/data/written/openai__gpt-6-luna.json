@@ -1,0 +1,39 @@
+{
+ "purpose": "Generates text responses from a high-volume chat model, with optional image, file, and tool inputs.",
+ "use_cases": [
+  "focused high-volume text generation",
+  "image understanding and description",
+  "document analysis from uploaded files",
+  "tool-driven task automation"
+ ],
+ "triggers": [
+  "gpt-6 luna",
+  "openai gpt-6 luna",
+  "gpt-6 luna api",
+  "openai efficient chat model",
+  "high volume openai model",
+  "gpt-6 luna vision",
+  "openai responses api model",
+  "gpt-6 luna reasoning",
+  "openai chat completions compatible model",
+  "gpt-6 luna file input"
+ ],
+ "example": {
+  "text": "Summarize the main points of the attached report in five short bullet points.",
+  "files": [
+   "https://example.com/quarterly-report.pdf"
+  ],
+  "role": "user",
+  "reasoning_effort": "low",
+  "max_tokens": 500
+ },
+ "example_note": "Sends a user text request with a PDF file and asks for a five-point summary.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 26160,
+  "discount": 0,
+  "charged": 26160
+ }
+}

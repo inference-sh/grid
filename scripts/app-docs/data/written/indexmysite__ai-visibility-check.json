@@ -1,0 +1,32 @@
+{
+ "purpose": "Checks whether AI answers cite a site for a question, and shows remaining free checks and credit balance.",
+ "use_cases": [
+  "check AI answer citations for a site",
+  "see remaining free AI visibility checks",
+  "review credit balance for AI visibility checks"
+ ],
+ "triggers": [
+  "chatgpt citation checker",
+  "google ai mode site visibility",
+  "ai overviews citation check",
+  "does chatgpt cite my website",
+  "ai visibility check for domain",
+  "check if ai overviews mention my site",
+  "perplexity or chatgpt brand mention test",
+  "index my site ai visibility"
+ ],
+ "example": {
+  "site": "example.com",
+  "question": "What are the best tools for checking website SEO?",
+  "brand": "Example"
+ },
+ "example_note": "This input checks whether AI answers cite example.com for a question about SEO tools.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 21250,
+  "discount": 0,
+  "charged": 21250
+ }
+}

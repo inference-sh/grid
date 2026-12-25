@@ -1,0 +1,40 @@
+{
+ "purpose": "Generates multi-voice dialogue audio from a list of text segments, each assigned to a voice.",
+ "use_cases": [
+  "multi-speaker dialogue audio",
+  "scripted conversation between voices",
+  "immersive audio drama scenes",
+  "voiced dialogue for storytelling"
+ ],
+ "triggers": [
+  "elevenlabs text to dialogue",
+  "elevenlabs multi-voice dialogue",
+  "text to dialogue api",
+  "elevenlabs dialogue generator",
+  "multi speaker text to speech",
+  "generate conversation audio elevenlabs",
+  "elevenlabs audio drama voices",
+  "elevenlabs dialogue tts"
+ ],
+ "example": {
+  "segments": [
+   {
+    "text": "Where did you put the map?",
+    "voice_id": "voice_alex_001"
+   },
+   {
+    "text": "It is in the top drawer of the desk.",
+    "voice_id": "voice_maria_002"
+   }
+  ]
+ },
+ "example_note": "This input sends two dialogue segments, each with a text line and a different voice_id.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 21280,
+  "discount": 0,
+  "charged": 21280
+ }
+}

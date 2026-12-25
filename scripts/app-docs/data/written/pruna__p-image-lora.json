@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates images from text prompts, with optional LoRA style presets or custom LoRA weights.",
+ "use_cases": [
+  "generate an image from a text description",
+  "create an image in a pixel-art style",
+  "render an image with a custom LoRA style"
+ ],
+ "triggers": [
+  "pruna p-image-lora",
+  "pruna text to image",
+  "p-image-lora generator",
+  "text to image lora",
+  "pruna lora image generation",
+  "generate image from text pruna",
+  "lora style image generator",
+  "pruna fast text-to-image",
+  "pixel art text to image lora",
+  "custom lora image generation"
+ ],
+ "example": {
+  "prompt": "A red bicycle leaning against a blue wall in a sunny street",
+  "lora_preset": "photos-realism",
+  "lora_scale": 0.5,
+  "aspect_ratio": "3:2"
+ },
+ "example_note": "Generates a realistic street image using a preset LoRA at medium strength and a 3:2 ratio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 25150,
+  "discount": 0,
+  "charged": 25150
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need image input alongside text on an inference.sh GPU route",
+  "the job involves vision and you want the lower $0.25 input price shown here",
+  "cost matters and you can accept a price_output field that is cut off as \"$0.\""
+ ],
+ "choose_other": [
+  "Pick `decider-v1-1-27b` when you need vision support at a listed input price of $0.30 and want the Perplexity provider.",
+  "Pick `jev-27b-v1-1` when you need vision support at the lower listed input price of $0.12 from the same AutoTrust provider."
+ ],
+ "dropped": [
+  "Pick `decision-2-0-vega-27b` when you need the lowest listed input price of $0.20 but only text input is required."
+ ],
+ "facts_hash": "b976289a6536",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 20900,
+  "discount": 0,
+  "charged": 20900
+ }
+}

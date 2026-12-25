@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates chat responses, reasoning, and tool calls using the GPT-5.6 Terra model through the OpenAI API.",
+ "use_cases": [
+  "Answer questions about attached images",
+  "Analyze uploaded files and return a summary",
+  "Run tool calls with a language model",
+  "Reason through multi-step technical tasks"
+ ],
+ "triggers": [
+  "gpt-5.6 terra",
+  "openai gpt-5.6 terra api",
+  "gpt-5.6 terra chat",
+  "gpt-5.6 terra vision",
+  "gpt-5.6 terra file input",
+  "openai chat completions gpt-5.6",
+  "gpt-5.6 terra reasoning",
+  "use gpt-5.6 terra with tools"
+ ],
+ "example": {
+  "text": "Describe the chart in this image and list the main trend.",
+  "images": [
+   "https://example.com/sales-chart-q3.png"
+  ],
+  "role": "user",
+  "reasoning_effort": "medium",
+  "max_tokens": 800
+ },
+ "example_note": "Sends one chart image with a question and sets medium reasoning effort and an 800-token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 27620,
+  "discount": 0,
+  "charged": 27620
+ }
+}

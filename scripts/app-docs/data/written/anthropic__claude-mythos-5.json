@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses and tool calls from a Claude Mythos 5 model with vision and reasoning.",
+ "use_cases": [
+  "Answer questions about uploaded images",
+  "Analyze documents and long files",
+  "Call external tools through function calls",
+  "Solve multi-step reasoning tasks"
+ ],
+ "triggers": [
+  "claude mythos 5",
+  "anthropic claude mythos 5 api",
+  "claude mythos 5 vision",
+  "claude mythos 5 reasoning",
+  "claude mythos 5 tool use",
+  "anthropic claude mythos 5 chat",
+  "claude mythos 5 long context api",
+  "claude mythos 5 openai compatible"
+ ],
+ "example": {
+  "text": "Describe the chart in this image and list the main trend.",
+  "images": [
+   "https://example.com/sales-chart-2024.png"
+  ],
+  "stream": false,
+  "reasoning_effort": "medium"
+ },
+ "example_note": "Sends one chart image with a text question and returns a complete, non-streamed response.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 25390,
+  "discount": 0,
+  "charged": 25390
+ }
+}

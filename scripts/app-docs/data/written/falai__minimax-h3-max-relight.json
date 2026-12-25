@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates a relighted version of an input video using a lighting sphere reference image with MiniMax H3 Max.",
+ "use_cases": [
+  "relight an existing video",
+  "match video lighting to a reference",
+  "change light direction and color in footage",
+  "relight a clip while keeping motion and audio"
+ ],
+ "triggers": [
+  "minimax h3 max relight",
+  "minimax video relighting",
+  "fal minimax relight video",
+  "relight video from reference image",
+  "change video lighting with sphere ...",
+  "video to video relighting fal",
+  "minimax h3 max video lighting",
+  "relight mp4 with lighting sphere"
+ ],
+ "example": {
+  "video": "https://example.com/street-interview-clip.mp4",
+  "reference_image": "https://example.com/warm-side-light-sphere.png",
+  "resolution": "1080P",
+  "aspect_ratio": "16:9"
+ },
+ "example_note": "Relights a street interview clip to 1080P 16:9 using a warm side-light sphere reference image.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 23230,
+  "discount": 0,
+  "charged": 23230
+ }
+}

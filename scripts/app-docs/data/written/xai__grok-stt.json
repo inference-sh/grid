@@ -1,0 +1,32 @@
+{
+ "purpose": "Transcribes speech from a recording or a live microphone stream into text, with word timings and speakers.",
+ "use_cases": [
+  "transcribe a recorded meeting",
+  "create subtitles from a video file",
+  "transcribe live microphone speech"
+ ],
+ "triggers": [
+  "grok speech to text",
+  "xai speech to text",
+  "grok stt",
+  "xai transcription api",
+  "transcribe audio with grok",
+  "speech to text with word timings",
+  "realtime speech to text xai",
+  "speaker diarization grok"
+ ],
+ "example": {
+  "audio": "https://example.com/team-standup-recording.mp3",
+  "language": "en",
+  "diarize": true
+ },
+ "example_note": "Transcribes an English recording and tells speakers apart, so each word carries a speaker number.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 21380,
+  "discount": 0,
+  "charged": 21380
+ }
+}

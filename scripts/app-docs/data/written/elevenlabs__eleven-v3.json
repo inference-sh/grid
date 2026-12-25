@@ -1,0 +1,32 @@
+{
+ "purpose": "Generates expressive speech audio from text in 70+ languages, and generates multi-voice dialogue audio.",
+ "use_cases": [
+  "text to speech narration",
+  "expressive voiceover with emotion tags",
+  "multi-voice conversation audio"
+ ],
+ "triggers": [
+  "eleven v3 text to speech",
+  "elevenlabs eleven v3",
+  "elevenlabs tts expressive",
+  "text to speech with emotion tags",
+  "elevenlabs audio tags",
+  "multilingual text to speech 70 languages",
+  "elevenlabs dialogue generation",
+  "generate speech from text elevenlabs"
+ ],
+ "example": {
+  "text": "[excited] Welcome to the show! [whispers] Please keep your voices low.",
+  "voice": "aria",
+  "output_format": "mp3_44100_128"
+ },
+ "example_note": "Generates excited then whispered speech using the aria premade voice in standard MP3 quality.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 25260,
+  "discount": 0,
+  "charged": 25260
+ }
+}

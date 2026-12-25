@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates images from text prompts using the Krea 2 Medium Turbo model, with output in about 3 seconds.",
+ "use_cases": [
+  "Text-to-image generation",
+  "Fast image concept drafts",
+  "Image-to-image editing with a reference image",
+  "Images in 16:9 or 9:16 format"
+ ],
+ "triggers": [
+  "krea 2 medium turbo",
+  "krea 2 turbo image generation",
+  "krea fast text to image",
+  "krea k2 image model",
+  "fast text to image generator",
+  "generate image from prompt quickly",
+  "krea image to image turbo",
+  "1.5k text to image model"
+ ],
+ "example": {
+  "prompt": "A red bicycle leaning against a stone wall in morning light",
+  "aspect_ratio": "3:2",
+  "seed": 42
+ },
+ "example_note": "This input sets a text prompt, a 3:2 aspect ratio, and a fixed seed for reproducible output.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 25290,
+  "discount": 0,
+  "charged": 25290
+ }
+}

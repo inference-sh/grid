@@ -1,0 +1,38 @@
+{
+ "purpose": "Generates text responses from text, image and file inputs using the MiniMax M3 multimodal model via the Melious API.",
+ "use_cases": [
+  "Long-horizon agentic task execution",
+  "Coding assistance and code generation",
+  "Image understanding and visual question answering",
+  "Multi-step reasoning on long documents"
+ ],
+ "triggers": [
+  "minimax m3",
+  "minimax m3 api",
+  "melious minimax m3",
+  "minimax multimodal model",
+  "minimax moe 428b",
+  "minimax m3 coding",
+  "minimax m3 image input",
+  "melious chat model",
+  "minimax m3 agent",
+  "minimax m3 long context"
+ ],
+ "example": {
+  "text": "Describe the chart in this image and list the main trend.",
+  "images": [
+   "https://example.com/sales-chart-2024.png"
+  ],
+  "temperature": 0.2,
+  "max_tokens": 512
+ },
+ "example_note": "Sends one image with a short question and sets low temperature for a precise, factual answer.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 24980,
+  "discount": 0,
+  "charged": 24980
+ }
+}

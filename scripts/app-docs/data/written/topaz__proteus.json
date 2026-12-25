@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates an upscaled and enhanced version of an input video file using selectable enhancement models.",
+ "use_cases": [
+  "Upscale low-resolution video footage",
+  "Deinterlace old interlaced video",
+  "Recover focus in blurry video",
+  "Enhance CGI video detail"
+ ],
+ "triggers": [
+  "topaz proteus video upscale",
+  "proteus video upscaling",
+  "upscale video with proteus",
+  "topaz proteus deinterlace",
+  "enhance video detail proteus",
+  "proteus face recovery video",
+  "topaz proteus cgi enhancement",
+  "improve blurry video topaz"
+ ],
+ "example": {
+  "video": "https://example.com/family-holiday-1998.mp4",
+  "model": "proteus",
+  "scale": 2,
+  "video_type": "interlaced"
+ },
+ "example_note": "Upscales an interlaced family video by a factor of two using the general proteus model.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 25450,
+  "discount": 0,
+  "charged": 25450
+ }
+}

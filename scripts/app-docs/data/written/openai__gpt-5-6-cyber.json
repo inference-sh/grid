@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates security analysis and reasoning responses through the GPT-5.6 Cyber model for authorized security work.",
+ "use_cases": [
+  "Security analysis of code or systems",
+  "Reasoning about authorized security tasks",
+  "Review of security documents and images"
+ ],
+ "triggers": [
+  "gpt-5.6 cyber",
+  "gpt 5.6 cyber model",
+  "openai cyber security model",
+  "daybreak red model",
+  "authorized security analysis ai",
+  "openai security reasoning model",
+  "ai model for security work"
+ ],
+ "example": {
+  "text": "Review this login handler for security weaknesses and list each issue with a severity.",
+  "files": [
+   "https://example.com/login-handler.py"
+  ],
+  "role": "user",
+  "reasoning_effort": "high",
+  "context_size": 400000
+ },
+ "example_note": "Sends a code file for a security review with high reasoning effort and the full 400k context size.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.7,
+ "cost": {
+  "total": 26300,
+  "discount": 0,
+  "charged": 26300
+ }
+}

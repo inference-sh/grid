@@ -1,0 +1,39 @@
+{
+ "purpose": "Generates and edits images from text prompts and optional reference images using OpenAI's GPT Image 2 model.",
+ "use_cases": [
+  "Text-to-image generation",
+  "Editing a reference image",
+  "Mask-based inpainting of image areas",
+  "Creating images with transparent backgrounds"
+ ],
+ "triggers": [
+  "gpt image 2",
+  "openai gpt-image-2",
+  "generate image from text",
+  "edit image with prompt",
+  "image inpainting openai",
+  "transparent background image generator",
+  "openai image editing",
+  "text to image openai",
+  "mask image edit",
+  "create png with transparent background"
+ ],
+ "example": {
+  "prompt": "A red ceramic mug on a wooden table, soft morning light.",
+  "width": 1024,
+  "height": 1024,
+  "quality": "high",
+  "output_format": "png",
+  "background": "opaque"
+ },
+ "example_note": "Generates one high-quality square PNG image of a mug with an opaque background.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "task_id": "5dkq10arhg5wn70bp1zhx5b05k",
+ "cost": {
+  "total": 23510,
+  "discount": 0,
+  "charged": 23510
+ }
+}

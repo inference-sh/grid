@@ -1,0 +1,24 @@
+{
+ "raw": {
+  "provider": null,
+  "family": "DeepSeek",
+  "model": "DeepSeek V4 Pro 0813",
+  "version": "0813",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": "1M",
+  "max_output": null,
+  "parameters": "1.6T",
+  "input_modalities": [
+   "text"
+  ],
+  "byok": null
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.3,
+ "cost": {
+  "total": 11660,
+  "discount": 0,
+  "charged": 11660
+ }
+}

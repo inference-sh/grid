@@ -1,0 +1,43 @@
+{
+ "purpose": "Generates edited images from text prompts while preserving the identity of known subjects.",
+ "use_cases": [
+  "Edit a photo with a text instruction",
+  "Keep a person's face consistent across edits",
+  "Change the background of a portrait",
+  "Produce several edited variants of one image"
+ ],
+ "triggers": [
+  "phota edit",
+  "phota image editing",
+  "edit image with text prompt",
+  "text prompt photo editing",
+  "preserve identity image edit",
+  "consistent face image edit",
+  "edit photo keep subject identity",
+  "phota edit model",
+  "image editing with profile id",
+  "change photo with prompt"
+ ],
+ "example": {
+  "prompt": "Change the background to a beach at sunset. Keep [[profile_id]] unchanged.",
+  "images": [
+   "https://example.com/family-portrait.jpg"
+  ],
+  "profile_ids": [
+   "profile_123"
+  ],
+  "num_output_images": 2,
+  "aspect_ratio": "4:3",
+  "resolution": "1K",
+  "output_format": "png"
+ },
+ "example_note": "Edits one portrait with a new background and returns two PNG variants for a known profile.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 24330,
+  "discount": 0,
+  "charged": 24330
+ }
+}

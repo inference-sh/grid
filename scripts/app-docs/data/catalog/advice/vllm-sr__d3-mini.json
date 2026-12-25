@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast 4B model that accepts text, image, and video inputs",
+  "the job needs vision on a small GPU route billed per second of GPU time",
+  "you want the 4B size between the 2B and 9B neighbours"
+ ],
+ "choose_other": [
+  "Pick `d3-flash` when you need the larger 9B parameter model with the same text, image, and video inputs.",
+  "Pick `d3-nano` when you need the smaller 2B model with the same inputs and GPU billing.",
+  "Pick `d3-edge` when you need the 0.6B model, the smallest parameter count listed among the neighbours."
+ ],
+ "dropped": [],
+ "facts_hash": "0ab3ccc27a06",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 20230,
+  "discount": 0,
+  "charged": 20230
+ }
+}

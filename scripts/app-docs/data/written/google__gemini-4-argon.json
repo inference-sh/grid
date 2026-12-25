@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates text responses from Gemini 4 Argon for multi-step work in coding, finance, law, security, and science.",
+ "use_cases": [
+  "Multi-step coding analysis",
+  "Financial document reasoning",
+  "Legal text review",
+  "Scientific problem solving"
+ ],
+ "triggers": [
+  "gemini 4 argon",
+  "gemini 4 argon vertex ai",
+  "google gemini 4 model",
+  "gemini flagship model api",
+  "gemini deep reasoning model",
+  "gemini 1m token context",
+  "gemini thinking levels",
+  "vertex ai gemini chat"
+ ],
+ "example": {
+  "text": "Review this Python function for security issues and explain each risk step by step.",
+  "reasoning_effort": "high",
+  "temperature": 0.2
+ },
+ "example_note": "Sends a coding security review request with high reasoning effort and low temperature.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 26530,
+  "discount": 0,
+  "charged": 26530
+ }
+}

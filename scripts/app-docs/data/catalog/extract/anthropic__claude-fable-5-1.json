@@ -1,0 +1,24 @@
+{
+ "raw": {
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Fable 5.1",
+  "version": "5.1",
+  "tier": "flagship",
+  "tier_quote": "Anthropic's most capable model",
+  "context_window": "1M",
+  "max_output": "128k",
+  "parameters": null,
+  "input_modalities": [
+   "image"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 12110,
+  "discount": 0,
+  "charged": 12110
+ }
+}

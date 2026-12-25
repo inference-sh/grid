@@ -1,0 +1,34 @@
+{
+ "purpose": "Clones a voice from a short recording and speaks given text in that cloned voice.",
+ "use_cases": [
+  "clone a voice from a recording",
+  "generate speech in a cloned voice",
+  "create a reusable cloned voice ID",
+  "produce voiceover for avatar videos"
+ ],
+ "triggers": [
+  "heygen instant voice clone",
+  "heygen voice clone",
+  "clone my voice",
+  "voice cloning from audio sample",
+  "heygen text to speech custom voice",
+  "instant voice clone from short recording",
+  "heygen avatar voice",
+  "text to speech in my own voice"
+ ],
+ "example": {
+  "audio": "https://example.com/reference-voice-45s.mp3",
+  "text": "Welcome to our product tour. Let's get started.",
+  "voice_name": "Product Tour Narrator",
+  "remove_background_noise": true
+ },
+ "example_note": "Clones the voice from the reference file and speaks the given text in it.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 24610,
+  "discount": 0,
+  "charged": 24610
+ }
+}

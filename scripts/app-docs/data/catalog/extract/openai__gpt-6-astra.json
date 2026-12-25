@@ -1,0 +1,26 @@
+{
+ "raw": {
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-6 Astra",
+  "version": "6",
+  "tier": "flagship",
+  "tier_quote": "OpenAI's frontier model",
+  "context_window": "1M",
+  "max_output": "128k",
+  "parameters": null,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 13560,
+  "discount": 0,
+  "charged": 13560
+ }
+}

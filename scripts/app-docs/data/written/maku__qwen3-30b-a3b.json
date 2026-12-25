@@ -1,0 +1,29 @@
+{
+ "purpose": "Generates text responses for chat, reasoning, and multilingual tasks using the Qwen3 30B A3B model.",
+ "use_cases": [
+  "Multilingual chat and translation",
+  "Step-by-step reasoning on complex problems",
+  "Answering questions about attached images or files"
+ ],
+ "triggers": [
+  "qwen3 30b a3b",
+  "qwen3 30b chat",
+  "qwen3 open-weights model",
+  "qwen3 reasoning model",
+  "multilingual llm chat",
+  "maku qwen3 api",
+  "qwen3 openai compatible api",
+  "fast open-weights llm"
+ ],
+ "example": {
+  "text": "Translate this sentence into German and explain the word order: The meeting starts at nine.",
+  "reasoning_effort": "medium",
+  "temperature": 0.3,
+  "max_tokens": 300
+ },
+ "example_note": "Sends a translation request with medium reasoning effort, low temperature, and a 300-token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": null
+}

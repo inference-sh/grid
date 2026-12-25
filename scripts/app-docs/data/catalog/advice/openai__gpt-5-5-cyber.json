@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a BYOK route through the OpenAI Daybreak API key",
+  "the job needs text, image, or file input with reasoning effort set to low, medium, or high",
+  "you want a 400K context window without a listed per-token price"
+ ],
+ "choose_other": [
+  "Pick `openai-chat-latest` when you want direct API access with listed prices of $5.00 input and $30.00 output.",
+  "Pick `grok-4-7` when you need a 500K context window and listed prices of $2.00 input and $6.00 output.",
+  "Pick `gpt-5-6-cyber` when you want the same 400K context and BYOK Daybreak route as this model, but a newer version."
+ ],
+ "dropped": [],
+ "facts_hash": "8a0593264689",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 22690,
+  "discount": 0,
+  "charged": 22690
+ }
+}

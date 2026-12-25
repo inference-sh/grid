@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates videos from text prompts or input images, up to 1080p and 20 seconds, using the LTX-2 model.",
+ "use_cases": [
+  "text-to-video clip generation",
+  "image-to-video animation",
+  "video with audio conditioning",
+  "video with a set last frame"
+ ],
+ "triggers": [
+  "p-video-2",
+  "pruna p-video-2",
+  "text to video generator",
+  "image to video generator",
+  "ltx-2 video generation",
+  "generate video from text prompt",
+  "animate image into video",
+  "1080p ai video from prompt"
+ ],
+ "example": {
+  "prompt": "A red fox walks through snow at dawn, soft light, slow camera pan.",
+  "duration": 5,
+  "resolution": "1080p",
+  "fps": 24,
+  "aspect_ratio": "16:9"
+ },
+ "example_note": "Generates a 5-second 1080p, 24 fps, 16:9 video from a text prompt.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 26620,
+  "discount": 0,
+  "charged": 26620
+ }
+}

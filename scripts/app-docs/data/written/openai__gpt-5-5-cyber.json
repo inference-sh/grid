@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates security analysis and text responses using the GPT-5.5 Cyber model through a Daybreak Red OpenAI project key.",
+ "use_cases": [
+  "Authorized security analysis",
+  "Reviewing code for vulnerabilities",
+  "Analyzing security images and files",
+  "Answering questions with tool use"
+ ],
+ "triggers": [
+  "gpt-5.5 cyber",
+  "openai gpt-5.5 cyber",
+  "daybreak red model",
+  "openai security model",
+  "authorized security analysis ai",
+  "ai vulnerability review",
+  "openai cyber chat",
+  "gpt cyber security reasoning"
+ ],
+ "example": {
+  "text": "Review this log excerpt for signs of unauthorized login attempts and list the indicators.",
+  "files": [
+   "https://example.com/auth-log-excerpt.txt"
+  ],
+  "role": "user",
+  "context_size": 400000
+ },
+ "example_note": "Sends a user text request with one log file for authorized security review.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 24600,
+  "discount": 0,
+  "charged": 24600
+ }
+}

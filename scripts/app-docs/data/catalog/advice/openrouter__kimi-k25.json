@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need Kimi K2.5 at $0.40 input and $1.90 output per 1M tokens",
+  "the job needs text, image, or file input with low, medium, or high reasoning on OpenRouter",
+  "cost matters more than a 1M context window, since this model's context is not listed"
+ ],
+ "choose_other": [
+  "Choose `melious-minimax-m3` when you need a 1M context window and cached input at $0.11 per 1M tokens.",
+  "Choose `kimi-k2` when you need the 1T parameter count or a 262K context window, at $0.60 input per 1M tokens.",
+  "Choose `glm-46` when you want the GLM family with input at $0.43 and output at $1.74 per 1M tokens."
+ ],
+ "dropped": [],
+ "facts_hash": "7dbcbdcbae9a",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 23540,
+  "discount": 0,
+  "charged": 23540
+ }
+}

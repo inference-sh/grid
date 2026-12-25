@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a cheaper per-token output price than gemini-2-5-flash-lite at $0.40 and want $0.28",
+  "the job needs text, image, or file input with tool use and low, medium, or high reasoning on OpenRouter",
+  "cost of input at $0.08 per 1M tokens matters more than a 1M context window"
+ ],
+ "choose_other": [
+  "Pick `deepseek-v4-flash-0731` when you need a 1M context window and cached input priced at $0.023.",
+  "Pick `gemini-2-5-flash-lite` when you want Google as provider and a 1M context window via direct Vertex AI.",
+  "Pick `gpt-oss-safeguard-20b` when you need cached input at $0.037 and input priced at $0.075 through OpenRouter."
+ ],
+ "dropped": [],
+ "facts_hash": "94130a9a5ce7",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 25040,
+  "discount": 0,
+  "charged": 25040
+ }
+}

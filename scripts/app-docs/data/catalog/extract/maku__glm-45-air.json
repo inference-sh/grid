@@ -1,0 +1,22 @@
+{
+ "raw": {
+  "provider": null,
+  "family": "GLM",
+  "model": "GLM-4.5 Air",
+  "version": "4.5",
+  "tier": "fast",
+  "tier_quote": "highly efficient",
+  "context_window": null,
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.4,
+ "cost": {
+  "total": 12500,
+  "discount": 0,
+  "charged": 12500
+ }
+}

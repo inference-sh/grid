@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates a new scene and inserts it into an existing video using MiniMax H3 Max via fal.",
+ "use_cases": [
+  "Insert a generated scene into a video",
+  "Replace a section of a source video",
+  "Add a scene guided by reference images",
+  "Extend a video with a new generated segment"
+ ],
+ "triggers": [
+  "minimax h3 max insert video",
+  "minimax h3 max",
+  "fal minimax video insert",
+  "insert scene into video",
+  "video insert generated scene",
+  "minimax video to video editing",
+  "fal video editing insert scene",
+  "insert ai scene into existing video",
+  "minimax h3 video-to-video"
+ ],
+ "example": {
+  "video": "https://example.com/beach-walk-source.mp4",
+  "start_time": 8,
+  "resume_time": 14,
+  "duration": 6,
+  "prompt": "A small dog runs across the sand toward the camera.",
+  "resolution": "768p"
+ },
+ "example_note": "Inserts a six-second generated dog scene from second 8 and resumes the original at second 14.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 28420,
+  "discount": 0,
+  "charged": 28420
+ }
+}

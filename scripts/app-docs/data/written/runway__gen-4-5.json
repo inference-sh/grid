@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates a short video from a text prompt or an input image using Runway Gen-4.5.",
+ "use_cases": [
+  "text-to-video clip creation",
+  "image-to-video animation",
+  "short video for social media",
+  "cinematic scene generation from a still image"
+ ],
+ "triggers": [
+  "runway gen-4.5",
+  "runway gen 4.5 video",
+  "runway text to video",
+  "runway image to video",
+  "generate video from text",
+  "animate image into video",
+  "runway ai video generator",
+  "gen-4.5 video model",
+  "short ai video clip"
+ ],
+ "example": {
+  "prompt": "A red fox walks through fresh snow at sunrise, slow camera pan from left to right.",
+  "ratio": "1280:720",
+  "duration": 5,
+  "seed": 42
+ },
+ "example_note": "Creates a 5-second landscape text-to-video clip with a fixed seed for reproducible results.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 20990,
+  "discount": 0,
+  "charged": 20990
+ }
+}

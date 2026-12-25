@@ -1,0 +1,32 @@
+{
+ "purpose": "Generates sound effects, ambient audio, or music and adds them to a video.",
+ "use_cases": [
+  "add sound effects to a video",
+  "add background music to a video",
+  "add ambient audio to a clip"
+ ],
+ "triggers": [
+  "kling video to audio",
+  "kling ai add sound to video",
+  "kling video-to-audio",
+  "add sound effects to video",
+  "generate background music for video",
+  "add ambient audio to video",
+  "kling ai sound effects generator",
+  "video to audio kling"
+ ],
+ "example": {
+  "video": "https://example.com/ocean-beach-clip.mp4",
+  "sound_effect_prompt": "Ocean waves, seagulls, gentle wind",
+  "bgm_prompt": "Calm acoustic background music"
+ },
+ "example_note": "Adds ocean sound effects and calm acoustic background music to a beach video clip.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 20060,
+  "discount": 0,
+  "charged": 20060
+ }
+}

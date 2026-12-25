@@ -1,0 +1,30 @@
+{
+ "purpose": "Lists recent direct message events, returning message text, sender, and timestamps.",
+ "use_cases": [
+  "Review recent direct messages",
+  "Check who sent recent messages",
+  "Retrieve message timestamps for a time review"
+ ],
+ "triggers": [
+  "x dm list",
+  "x direct messages api",
+  "list twitter dms",
+  "x dm events",
+  "read recent x direct messages",
+  "x messages api",
+  "twitter dm list tool",
+  "x social messaging app"
+ ],
+ "example": {
+  "max_results": 25
+ },
+ "example_note": "Requests the 25 most recent direct message events from X.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 13950,
+  "discount": 0,
+  "charged": 13950
+ }
+}

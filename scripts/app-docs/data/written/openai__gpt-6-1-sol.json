@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates text responses from images, files, and context using the GPT-6.1 Sol model via the Responses API.",
+ "use_cases": [
+  "Answer questions about an image",
+  "Analyze an uploaded file",
+  "Solve a reasoning task step by step",
+  "Call tools to complete a request"
+ ],
+ "triggers": [
+  "gpt-6.1 sol",
+  "gpt-6-1-sol",
+  "openai gpt-6.1 sol api",
+  "gpt-6.1 sol vision",
+  "gpt-6.1 sol file input",
+  "openai gpt-6.1 reasoning model",
+  "gpt-6.1 sol tool use",
+  "openai responses api gpt-6.1"
+ ],
+ "example": {
+  "text": "Describe the chart in this image and list the highest value.",
+  "images": [
+   "https://example.com/sales-chart-q3.png"
+  ],
+  "role": "user",
+  "reasoning_effort": "low",
+  "max_tokens": 512
+ },
+ "example_note": "Sends a chart image with a question and sets low reasoning effort and a 512 token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 26780,
+  "discount": 0,
+  "charged": 26780
+ }
+}

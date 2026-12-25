@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates custom voice previews from a text description using Inworld AI, and publishes a chosen voice for reuse.",
+ "use_cases": [
+  "Design a custom narrator voice",
+  "Create a voice for a game character",
+  "Generate voice previews from a text description",
+  "Publish a voice for Inworld TTS models"
+ ],
+ "triggers": [
+  "inworld voice design",
+  "inworld ai custom voice",
+  "design a voice from text",
+  "text description voice generator",
+  "create custom tts voice inworld",
+  "inworld tts voice preview",
+  "publish inworld voice",
+  "voice design from prompt"
+ ],
+ "example": {
+  "design_prompt": "A warm, friendly middle-aged female voice with a light British accent and a calm, reassuring tone.",
+  "preview_text": "Welcome back. Let's start with today's first topic.",
+  "language": "EN_US",
+  "number_of_samples": 2
+ },
+ "example_note": "This input generates two English voice previews from a warm, friendly voice description with a short sample sentence.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 25060,
+  "discount": 0,
+  "charged": 25060
+ }
+}

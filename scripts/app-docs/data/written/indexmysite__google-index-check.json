@@ -1,0 +1,34 @@
+{
+ "purpose": "Checks whether exact URLs appear in Google search results and reports free checks left and credit balance.",
+ "use_cases": [
+  "check if pages are indexed by Google",
+  "verify URL appears in Google search",
+  "monitor indexing status of website pages",
+  "see remaining free index checks"
+ ],
+ "triggers": [
+  "google index check",
+  "check if url is indexed on google",
+  "is my page indexed by google",
+  "google indexation checker",
+  "index my site google check",
+  "check google index status of urls",
+  "bulk google index checker",
+  "verify pages show up in google search"
+ ],
+ "example": {
+  "urls": [
+   "https://example.com/products/blue-widget",
+   "https://example.com/blog/spring-guide"
+  ]
+ },
+ "example_note": "Checks two exact example.com URLs for presence in Google search results.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 18520,
+  "discount": 0,
+  "charged": 18520
+ }
+}

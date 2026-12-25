@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates ultra-high-fidelity 4K images with lifelike realism and refined aesthetics from a text prompt.",
+ "use_cases": [
+  "photorealistic 4K image creation",
+  "text-to-image concept visuals",
+  "realistic scene illustration from description",
+  "reproducible image generation with fixed seed"
+ ],
+ "triggers": [
+  "imagine art 1.5 pro preview",
+  "falai imagine art model",
+  "falai text to image",
+  "4k text to image generator",
+  "photorealistic ai image from prompt",
+  "imagine art pro image generation",
+  "high fidelity ai image model",
+  "text to image falai api",
+  "reproducible ai image seed"
+ ],
+ "example": {
+  "prompt": "A ceramic coffee cup on a wooden table near a window, soft morning light, shallow depth of field, realistic texture",
+  "aspect_ratio": "3:2",
+  "seed": 42
+ },
+ "example_note": "This input sets a descriptive prompt, a 3:2 aspect ratio, and a fixed seed for reproducible output.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 22900,
+  "discount": 0,
+  "charged": 22900
+ }
+}

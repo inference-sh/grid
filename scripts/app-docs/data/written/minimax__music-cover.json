@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates an AI song cover from a reference track, with a new style and optional new lyrics.",
+ "use_cases": [
+  "song cover generation",
+  "style transfer for a music track",
+  "new lyrics for an existing song",
+  "cover audio in mp3 or wav"
+ ],
+ "triggers": [
+  "minimax music cover",
+  "minimax cover generator",
+  "ai song cover",
+  "music style transfer ai",
+  "change song style with ai",
+  "ai cover with new lyrics",
+  "minimax music generation",
+  "cover a song in another style",
+  "ai voice cover from reference track"
+ ],
+ "example": {
+  "reference_audio": "https://example.com/reference-pop-song.mp3",
+  "prompt": "Slow acoustic folk style, warm and calm mood",
+  "format": "mp3"
+ },
+ "example_note": "Uses a reference track to create a calm acoustic folk cover in mp3 format.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 20120,
+  "discount": 0,
+  "charged": 20120
+ }
+}

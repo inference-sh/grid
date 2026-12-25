@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates video from text or images, up to 20 seconds, with optional synchronized audio.",
+ "use_cases": [
+  "text-to-video clip generation",
+  "animate a still image",
+  "extend an existing video",
+  "storyboard video from keyframes"
+ ],
+ "triggers": [
+  "flux 3 video",
+  "black forest labs video generator",
+  "flux text-to-video",
+  "flux image-to-video",
+  "flux video extension",
+  "generate video with audio",
+  "bfl video model",
+  "animate image into video",
+  "flux keyframe video",
+  "video continuation flux"
+ ],
+ "example": {
+  "prompt": "A red fox walks through snow at dawn, camera slowly tracking to the right.",
+  "resolution": "fhd",
+  "duration": 10,
+  "aspect_ratio": "16:9",
+  "generate_audio": true
+ },
+ "example_note": "Creates a 10-second Full HD 16:9 video from a text prompt, with synchronized audio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 24760,
+  "discount": 0,
+  "charged": 24760
+ }
+}

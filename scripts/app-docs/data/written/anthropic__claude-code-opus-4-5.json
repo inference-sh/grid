@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates text responses from Claude Opus 4.5 through Claude Code, using the user's own Claude plan.",
+ "use_cases": [
+  "Answer coding questions",
+  "Explain complex technical topics",
+  "Review reasoning on hard problems",
+  "Check plan usage limits"
+ ],
+ "triggers": [
+  "claude opus 4.5",
+  "claude code opus",
+  "claude opus 4.5 api",
+  "claude code subscription",
+  "claude pro max model access",
+  "claude setup-token",
+  "openai compatible claude",
+  "claude opus coding assistant"
+ ],
+ "example": {
+  "text": "Explain the difference between a mutex and a semaphore in simple terms.",
+  "reasoning_effort": "medium",
+  "max_tokens": 800
+ },
+ "example_note": "Sends a text question with medium reasoning effort and a token limit of 800.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 3.3,
+ "cost": {
+  "total": 25900,
+  "discount": 0,
+  "charged": 25900
+ }
+}

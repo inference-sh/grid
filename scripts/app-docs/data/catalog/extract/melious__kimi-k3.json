@@ -1,0 +1,24 @@
+{
+ "raw": {
+  "provider": "Moonshot",
+  "family": "Kimi",
+  "model": "Kimi K3",
+  "version": "K3",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": "1M",
+  "max_output": null,
+  "parameters": "2.8T",
+  "input_modalities": [
+   "image"
+  ],
+  "byok": null
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 12580,
+  "discount": 0,
+  "charged": 12580
+ }
+}

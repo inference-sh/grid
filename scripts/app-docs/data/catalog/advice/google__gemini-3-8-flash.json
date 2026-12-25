@@ -1,0 +1,20 @@
+{
+ "choose_this": [
+  "you need a fast Gemini model with a 1M context window and file input at $1.50 input and $7.50 output",
+  "the job needs image or file input with tool use and reasoning efforts low, medium, or high, via direct API (Vertex AI)"
+ ],
+ "choose_other": [
+  "Choose `gemini-2-5-pro` when you need the flagship tier at $1.25 input and $10.00 output with the same 1M context window.",
+  "Choose `gemini-3-7-flash` when you want a neighbouring fast Gemini model with the same listed prices, context window and inputs.",
+  "Choose `gemini-4-hydrogen` when you want a neighbouring fast Gemini model with the same listed prices, context window and inputs."
+ ],
+ "dropped": [],
+ "facts_hash": "d8c4b7fff28c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 24500,
+  "discount": 0,
+  "charged": 24500
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "raw": {
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Haiku 4.5",
+  "version": "4.5",
+  "tier": "fast",
+  "tier_quote": "Fastest and most affordable Claude",
+  "context_window": "200k",
+  "max_output": "64k",
+  "parameters": null,
+  "input_modalities": [
+   "image"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 12060,
+  "discount": 0,
+  "charged": 12060
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates text responses and reasoning from the MiniMax-M2.5 model for productivity, coding, and office tasks.",
+ "use_cases": [
+  "Writing and debugging source code",
+  "Generating Word, Excel, or PowerPoint files",
+  "Drafting and reviewing office documents",
+  "Multi-step reasoning on complex tasks"
+ ],
+ "triggers": [
+  "minimax m2.5",
+  "minimax-m-25 api",
+  "minimax chat model",
+  "openrouter minimax m2.5",
+  "minimax coding model",
+  "minimax office automation",
+  "minimax reasoning llm",
+  "openrouter minimax chat completions"
+ ],
+ "example": {
+  "text": "Write a Python function that reads a CSV file and returns the average of the column named price.",
+  "reasoning_effort": "medium",
+  "temperature": 0.2,
+  "max_tokens": 1024
+ },
+ "example_note": "Sends a coding request with medium reasoning effort and low temperature for consistent output.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 25630,
+  "discount": 0,
+  "charged": 25630
+ }
+}

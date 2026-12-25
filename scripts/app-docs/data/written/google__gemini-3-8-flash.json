@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates text responses and reasoning for chat, vision, and coding tasks using Gemini 3.8 Flash on Vertex AI.",
+ "use_cases": [
+  "Long-horizon software engineering tasks",
+  "Autonomous agent workflows",
+  "Complex enterprise workflow automation",
+  "Image and file analysis"
+ ],
+ "triggers": [
+  "gemini 3.8 flash",
+  "gemini flash model",
+  "google gemini 3.8 flash vertex ai",
+  "vertex ai flash chat model",
+  "gemini coding assistant",
+  "gemini vision reasoning model",
+  "long context gemini model",
+  "gemini agent model",
+  "google flash llm api"
+ ],
+ "example": {
+  "text": "Review this Python function for bugs and suggest a fix.",
+  "files": [
+   "https://example.com/data_parser.py"
+  ],
+  "reasoning_effort": "medium",
+  "max_tokens": 1024
+ },
+ "example_note": "Sends a code file with a review request, using medium reasoning effort and a 1024-token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.7,
+ "cost": {
+  "total": 29720,
+  "discount": 0,
+  "charged": 29720
+ }
+}

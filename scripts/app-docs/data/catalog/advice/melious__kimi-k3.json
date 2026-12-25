@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 2.8T parameter model with a 1M context window and file input",
+  "cost is less important than a 1M context window and tool use at $3.18 input",
+  "the job needs low, medium, or high reasoning effort with image and file inputs"
+ ],
+ "choose_other": [
+  "Pick `gemini-4-neon` when you want a $3.00 input and $15.00 output price via direct Vertex AI routing.",
+  "Pick `claude-sonnet-4-6` when you need a mid-tier Claude model with 64K max output and $0.30 cached pricing.",
+  "Pick `claude-opus-5-5` when you need 128K max output and a flagship Claude tier with $0.20 cached pricing."
+ ],
+ "dropped": [],
+ "facts_hash": "3332039e0380",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 24430,
+  "discount": 0,
+  "charged": 24430
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates or edits images from text prompts and optional input images using Gemini Nano Banana 3.",
+ "use_cases": [
+  "text-to-image generation",
+  "mask-based image editing",
+  "transparent PNG creation",
+  "high-resolution image output"
+ ],
+ "triggers": [
+  "gemini nano banana 3",
+  "google gemini image generation",
+  "nano banana 3 vertex ai",
+  "gemini image editing model",
+  "text to image google vertex",
+  "mask based image editing ai",
+  "transparent png generator gemini",
+  "8k ai image generation"
+ ],
+ "example": {
+  "prompt": "A red ceramic mug on a wooden desk, soft morning light.",
+  "background": "transparent",
+  "output_format": "png",
+  "resolution": "2K"
+ },
+ "example_note": "Creates one 2K transparent PNG image of a red mug from a text prompt.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 27080,
+  "discount": 0,
+  "charged": 27080
+ }
+}

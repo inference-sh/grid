@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates structured prompt JSON from a text prompt or reference images using Bria.",
+ "use_cases": [
+  "convert text prompt to structured JSON",
+  "analyze reference images into structured prompt",
+  "prepare structured prompts for image generation"
+ ],
+ "triggers": [
+  "bria structured prompt",
+  "bria prompt json generator",
+  "structured prompt from text bria",
+  "convert prompt to json bria",
+  "bria image to structured prompt",
+  "bria prompt enhancement",
+  "generate structured prompt json",
+  "bria reference image prompt analysis"
+ ],
+ "example": {
+  "prompt": "A red ceramic mug on a wooden table, soft morning light",
+  "images": [
+   "https://example.com/mug-reference.jpg"
+  ]
+ },
+ "example_note": "This input sends a text prompt and one reference image to get structured prompt JSON.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 18130,
+  "discount": 0,
+  "charged": 18130
+ }
+}

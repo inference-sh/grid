@@ -1,0 +1,31 @@
+{
+ "purpose": "Retrieves a ChemRxiv paper's metadata by DOI using the Crossref API.",
+ "use_cases": [
+  "Look up a ChemRxiv paper by DOI",
+  "Get paper title and authors",
+  "Get paper abstract and dates",
+  "Get paper reference list"
+ ],
+ "triggers": [
+  "chemrxiv paper by doi",
+  "chemrxiv doi lookup",
+  "get chemrxiv metadata",
+  "crossref chemrxiv paper",
+  "chemrxiv paper abstract",
+  "chemrxiv paper references",
+  "chemrxiv authors by doi",
+  "crossref api chemrxiv"
+ ],
+ "example": {
+  "doi": "10.26434/chemrxiv-2023-fw8n4"
+ },
+ "example_note": "This example input sets the required DOI to retrieve one ChemRxiv paper's metadata.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 21100,
+  "discount": 0,
+  "charged": 21100
+ }
+}

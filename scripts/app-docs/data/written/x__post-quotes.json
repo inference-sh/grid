@@ -1,0 +1,31 @@
+{
+ "purpose": "Lists quote tweets that quoted a specific post, returning text, author, and engagement metrics.",
+ "use_cases": [
+  "Find quote tweets of a post",
+  "Review what users said about a post",
+  "Measure engagement on quoted posts"
+ ],
+ "triggers": [
+  "x post quotes",
+  "list quote tweets",
+  "get quote tweets for a post",
+  "x api quote tweets",
+  "twitter quote tweets lookup",
+  "find quotes of a tweet",
+  "x quote tweet engagement",
+  "twitter post quotes api"
+ ],
+ "example": {
+  "tweet_id": "1234567890123456789",
+  "max_results": 25
+ },
+ "example_note": "Requests up to 25 quote tweets for the post with the given ID.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 16850,
+  "discount": 0,
+  "charged": 16850
+ }
+}

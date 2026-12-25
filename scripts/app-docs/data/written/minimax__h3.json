@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates short videos with native audio from text prompts, images, or reference files.",
+ "use_cases": [
+  "text-to-video clip creation",
+  "image-to-video animation from first frame",
+  "reference-guided video generation",
+  "video with synchronized audio"
+ ],
+ "triggers": [
+  "minimax h3 video generator",
+  "minimax h3 text to video",
+  "minimax h3 image to video",
+  "minimax h3 reference to video",
+  "minimax video with native audio",
+  "minimax 2k video generation",
+  "minimax h3 end image video",
+  "ai video generator with audio minimax"
+ ],
+ "example": {
+  "prompt": "Style contract: cinematic, soft natural light. [0s-2s] A red kite rises over a grass field. [2s-5s] The kite turns slowly toward the camera. Camera: slow push-in. Audio cues: light wind, distant birds. Text: none. Negative list: no text overlays, no logos, no people.",
+  "resolution": "2K",
+  "duration": 5,
+  "ratio": "16:9"
+ },
+ "example_note": "Creates a five-second 16:9 text-to-video clip at 2K with a six-block prompt.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 27940,
+  "discount": 0,
+  "charged": 27940
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "raw": {
+  "provider": "vLLM Semantic Router",
+  "family": "Decision",
+  "model": "Decision 2.0 Lux 9B",
+  "version": "2.0",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": "16,384-token input",
+  "max_output": null,
+  "parameters": "7.94B",
+  "input_modalities": [],
+  "byok": null
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.4,
+ "cost": {
+  "total": 13780,
+  "discount": 0,
+  "charged": 13780
+ }
+}

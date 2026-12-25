@@ -1,0 +1,30 @@
+{
+ "purpose": "Bookmarks a post on X.com using its post ID.",
+ "use_cases": [
+  "Save a post for later reading",
+  "Bookmark a post from a list of IDs",
+  "Store a post for a research collection"
+ ],
+ "triggers": [
+  "x bookmark add",
+  "bookmark a tweet on x",
+  "save post to x bookmarks",
+  "x.com bookmark api",
+  "add tweet to x bookmarks",
+  "twitter bookmark tweet programmatically",
+  "x api bookmark post",
+  "bookmark x post by id"
+ ],
+ "example": {
+  "tweet_id": "1788342901234567890"
+ },
+ "example_note": "This input bookmarks one X post using its numeric post ID.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 15460,
+  "discount": 0,
+  "charged": 15460
+ }
+}

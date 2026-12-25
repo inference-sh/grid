@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "provider": null,
+  "family": "DeepSeek",
+  "model": "DeepSeek V4.1 Flash 1017",
+  "version": "V4.1",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": "1M",
+  "max_output": null,
+  "parameters": "552B",
+  "input_modalities": [
+   "text",
+   "image"
+  ],
+  "byok": null
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 13360,
+  "discount": 0,
+  "charged": 13360
+ }
+}

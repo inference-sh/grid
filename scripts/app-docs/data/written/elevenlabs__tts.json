@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates speech audio from text using ElevenLabs premade or custom voices.",
+ "use_cases": [
+  "text to speech conversion",
+  "multilingual voiceover generation",
+  "expressive narration with audio tags",
+  "audio file creation from written text"
+ ],
+ "triggers": [
+  "text to speech",
+  "convert text to speech",
+  "elevenlabs text to speech",
+  "elevenlabs tts",
+  "eleven_v4 voice generation",
+  "multilingual voice synthesis",
+  "generate voiceover from text",
+  "text to mp3 audio"
+ ],
+ "example": {
+  "text": "Welcome to the product tour. [excited] Let us begin.",
+  "voice": "aria",
+  "model": "eleven_v4",
+  "audio_tags": true,
+  "output_format": "mp3_44100_128"
+ },
+ "example_note": "Converts a short English text to speech using the aria voice and the v4 model.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "task_id": "4zpw55x40c1d69rbjw3rakyxgm",
+ "cost": {
+  "total": 28410,
+  "discount": 0,
+  "charged": 28410
+ }
+}

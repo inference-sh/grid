@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates complete videos from natural language prompts, handling avatar selection, scripting, and production automatically.",
+ "use_cases": [
+  "talking avatar presentation video",
+  "text-to-video marketing clip",
+  "portrait video for social media",
+  "narrated explainer video from a prompt"
+ ],
+ "triggers": [
+  "heygen video agent",
+  "heygen text to video",
+  "heygen talking avatar generator",
+  "generate video from prompt heygen",
+  "ai video agent heygen",
+  "text to video heygen",
+  "heygen ai avatar video",
+  "create talking avatar video from text",
+  "heygen portrait video generator",
+  "heygen automatic video production"
+ ],
+ "example": {
+  "prompt": "A 30-second product introduction for a new reusable water bottle, friendly tone, with a short call to action at the end."
+ },
+ "example_note": "Sends a short prompt only; the agent picks the avatar, script, and orientation automatically.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 20780,
+  "discount": 0,
+  "charged": 20780
+ }
+}

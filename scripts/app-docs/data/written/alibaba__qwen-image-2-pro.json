@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates or edits images from text prompts and optional reference images using the Qwen-Image-2.0 Pro model.",
+ "use_cases": [
+  "Text-to-image generation",
+  "Image editing with reference images",
+  "Professional image generation with text rendering",
+  "Photorealistic scene creation"
+ ],
+ "triggers": [
+  "qwen-image-2-pro",
+  "alibaba qwen image generator",
+  "qwen image 2.0 pro",
+  "alibaba text to image model",
+  "generate image from text with qwen",
+  "qwen image editing",
+  "alibaba photorealistic image generator",
+  "qwen image text rendering",
+  "alibaba image editing app"
+ ],
+ "example": {
+  "prompt": "A photorealistic street market at dusk, a sign reading 'FRESH BREAD' in bold letters above a bakery stall",
+  "num_images": 2,
+  "width": 1024,
+  "height": 1024,
+  "seed": 42
+ },
+ "example_note": "This example generates two square photorealistic market images with the sign text and a fixed seed for reproducibility.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 28670,
+  "discount": 0,
+  "charged": 28670
+ }
+}

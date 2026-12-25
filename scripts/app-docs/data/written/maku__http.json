@@ -1,0 +1,38 @@
+{
+ "purpose": "Makes an HTTP request to a public URL and returns the status, headers and body.",
+ "use_cases": [
+  "Call a public JSON API",
+  "Submit a form to a web endpoint",
+  "Check the status of a web page",
+  "Upload a file to a public URL"
+ ],
+ "triggers": [
+  "http request",
+  "call rest api",
+  "send post request",
+  "make get request to url",
+  "http client tool",
+  "fetch url headers and body",
+  "upload file multipart http",
+  "check url status code",
+  "api request json body",
+  "send request with headers"
+ ],
+ "example": {
+  "method": "GET",
+  "url": "https://example.com/api/status",
+  "query": {
+   "verbose": "true"
+  }
+ },
+ "example_note": "Sends a GET request with one query parameter and returns the status and body.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "task_id": "1kxp1mhtchtfp63pvky0ab638h",
+ "cost": {
+  "total": 24560,
+  "discount": 0,
+  "charged": 24560
+ }
+}

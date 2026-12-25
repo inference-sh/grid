@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses from images, files, and chat context using the MiniMax-M2.7 large language model.",
+ "use_cases": [
+  "Describe an uploaded image",
+  "Summarize a document file",
+  "Answer questions with reasoning",
+  "Analyze multi-turn chat context"
+ ],
+ "triggers": [
+  "minimax m2.7",
+  "minimax-m2.7 api",
+  "minimax llm chat",
+  "minimax image understanding",
+  "minimax file processing",
+  "minimax reasoning model",
+  "minimax vision model",
+  "use minimax api"
+ ],
+ "example": {
+  "text": "Describe the chart in this image and list the main trend.",
+  "images": [
+   "https://example.com/sales-chart-2024.png"
+  ],
+  "reasoning_effort": "low",
+  "max_tokens": 500
+ },
+ "example_note": "Sends a chart image with a question, using low reasoning effort and a 500-token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 24270,
+  "discount": 0,
+  "charged": 24270
+ }
+}

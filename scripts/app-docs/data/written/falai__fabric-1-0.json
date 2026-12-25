@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates a video in which a still image appears to speak, using lip-sync animation synchronized to an audio file.",
+ "use_cases": [
+  "Make a photo talk from audio",
+  "Create lip-synced talking avatar videos",
+  "Animate a portrait to match a voice recording",
+  "Produce short talking-head clips at 480p or 720p"
+ ],
+ "triggers": [
+  "fabric 1.0",
+  "falai fabric",
+  "fabric lip sync",
+  "talking avatar video",
+  "make image talk with audio",
+  "lip-sync photo to audio",
+  "talking head generator",
+  "animate portrait with voice",
+  "fal ai lip sync video",
+  "image to talking video"
+ ],
+ "example": {
+  "image": "https://example.com/portrait-presenter.jpg",
+  "audio": "https://example.com/welcome-narration.mp3",
+  "resolution": "720p"
+ },
+ "example_note": "This input makes a portrait speak the narration audio at 720p resolution.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 20760,
+  "discount": 0,
+  "charged": 20760
+ }
+}

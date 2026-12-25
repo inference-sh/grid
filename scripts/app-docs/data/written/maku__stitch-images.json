@@ -1,0 +1,32 @@
+{
+ "purpose": "Combines two images horizontally, vertically, or automatically into a single stitched image file.",
+ "use_cases": [
+  "Side-by-side photo comparison",
+  "Stacking two images top to bottom",
+  "Creating a simple two-photo collage"
+ ],
+ "triggers": [
+  "stitch two images together",
+  "combine photos side by side",
+  "merge images vertically",
+  "make a collage from two photos",
+  "join images top to bottom",
+  "inference shell image stitch",
+  "maku stitch images tool",
+  "photo stitching online"
+ ],
+ "example": {
+  "image1": "https://example.com/beach-morning.jpg",
+  "image2": "https://example.com/beach-evening.jpg",
+  "orientation": "horizontal"
+ },
+ "example_note": "Places beach-morning.jpg and beach-evening.jpg side by side in one horizontal image.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 22020,
+  "discount": 0,
+  "charged": 22020
+ }
+}

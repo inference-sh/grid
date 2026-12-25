@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates music up to 5 minutes from a style prompt, with optional vocals from lyrics.",
+ "use_cases": [
+  "song with vocals from lyrics",
+  "instrumental background track",
+  "music from a style description"
+ ],
+ "triggers": [
+  "minimax music 3.0",
+  "minimax music generation",
+  "ai music generator minimax",
+  "generate song with lyrics",
+  "ai instrumental music generator",
+  "minimax api music",
+  "text to music minimax",
+  "create music from prompt"
+ ],
+ "example": {
+  "prompt": "upbeat acoustic folk, warm mood, guitar and light percussion",
+  "lyrics": "[Verse]\nWalking down the river road\n[Chorus]\nSing along and let it go",
+  "format": "mp3"
+ },
+ "example_note": "This example sets a folk style, provides lyrics with section tags, and requests MP3 output.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "task_id": "5586dpgw3yf9wm6ewtrnb1p8nn",
+ "cost": {
+  "total": 22680,
+  "discount": 0,
+  "charged": 22680
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates short videos with audio from a text prompt or from first and last frame images.",
+ "use_cases": [
+  "text-to-video clip generation",
+  "image-to-video animation from first frame",
+  "video between first and last frame",
+  "short video with generated audio"
+ ],
+ "triggers": [
+  "p-video-2-pro",
+  "pruna p-video",
+  "minimax h3 text to video",
+  "minimax h3 image to video",
+  "text to video with audio",
+  "first and last frame video generator",
+  "generate video from image",
+  "ai video generator 4k",
+  "pruna video model"
+ ],
+ "example": {
+  "prompt": "A red fox walks through fresh snow at sunrise, soft wind sound, slow camera pan.",
+  "duration": 8,
+  "resolution": "768p",
+  "mode": "speed",
+  "aspect_ratio": "16:9"
+ },
+ "example_note": "Creates an 8-second 16:9 text-to-video clip at 768p using the default speed mode.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 23890,
+  "discount": 0,
+  "charged": 23890
+ }
+}

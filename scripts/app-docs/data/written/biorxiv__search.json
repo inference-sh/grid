@@ -1,0 +1,34 @@
+{
+ "purpose": "Searches bioRxiv and medRxiv preprints by date range, with optional subject category filtering.",
+ "use_cases": [
+  "Find recent neuroscience preprints",
+  "List medRxiv preprints from a date range",
+  "Page through preprint search results",
+  "Filter preprints by subject category"
+ ],
+ "triggers": [
+  "search biorxiv preprints",
+  "find medrxiv preprints by date",
+  "biorxiv search api",
+  "medrxiv preprint search",
+  "find neuroscience preprints biorxiv",
+  "filter biorxiv by category",
+  "biorxiv date range search",
+  "biorxiv search app"
+ ],
+ "example": {
+  "start_date": "2024-01-01",
+  "end_date": "2024-01-31",
+  "server": "biorxiv",
+  "category": "neuroscience"
+ },
+ "example_note": "Searches bioRxiv for neuroscience preprints posted during January 2024.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 20040,
+  "discount": 0,
+  "charged": 20040
+ }
+}

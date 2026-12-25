@@ -1,0 +1,40 @@
+{
+ "purpose": "Generates images from a text prompt or from up to 10 reference images, at 2K, 4K or 8K resolution.",
+ "use_cases": [
+  "text-to-image illustration from a written description",
+  "image-to-image edits guided by reference images",
+  "related image series such as storyboards or character sheets",
+  "product image sets with a consistent look"
+ ],
+ "triggers": [
+  "kling image v4",
+  "kling image 4.0",
+  "klingai image generator",
+  "kling ai text to image",
+  "kling image to image",
+  "klingai reference image generator",
+  "generate 4k images kling",
+  "kling storyboard image series",
+  "kling character sheet generator",
+  "kling ai product image set"
+ ],
+ "example": {
+  "prompt": "A red ceramic teapot on a wooden table, soft morning light, @image_1 as the style reference",
+  "images": [
+   "https://example.com/teapot-style-reference.jpg"
+  ],
+  "result_type": "single",
+  "n": 2,
+  "resolution": "4k",
+  "aspect_ratio": "1:1"
+ },
+ "example_note": "Creates two independent 4K square images from a prompt and one style reference image.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 26820,
+  "discount": 0,
+  "charged": 26820
+ }
+}

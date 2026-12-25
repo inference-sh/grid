@@ -1,0 +1,31 @@
+{
+ "purpose": "Generates an expressive talking-head video from a portrait image and an audio track using Mirage Video 1.",
+ "use_cases": [
+  "talking-head video creation",
+  "lip-synced avatar video",
+  "portrait animation from speech audio"
+ ],
+ "triggers": [
+  "mirage video 1",
+  "mirage video talking head",
+  "lip sync video from image",
+  "talking avatar from photo and audio",
+  "animate portrait with audio",
+  "mirage lip sync generator",
+  "make portrait speak with voice",
+  "expressive talking head video"
+ ],
+ "example": {
+  "image": "https://example.com/front-facing-portrait-open-mouth.jpg",
+  "audio": "https://example.com/narration-speech-clip.mp3"
+ },
+ "example_note": "Animates a front-facing portrait with a speech clip to produce a lip-synced talking-head video.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 19780,
+  "discount": 0,
+  "charged": 19780
+ }
+}

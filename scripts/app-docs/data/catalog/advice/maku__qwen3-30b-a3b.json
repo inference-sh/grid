@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text, image, or file input with tool use and reasoning effort set to low, medium, or high",
+  "the job runs on inference.sh GPU and you want billing by GPU time per millisecond",
+  "you want a fast-tier Qwen model with the same input modalities and reasoning options as its neighbours"
+ ],
+ "choose_other": [
+  "Pick `gemma-3n-e4b-it` when your input includes audio, since its input_modalities list includes audio and this model's list does not.",
+  "Pick `devstral-small-2505` when you want a Mistral AI provider instead of the Qwen family.",
+  "Pick `glm-45-air` when you want a GLM family model on the same inference.sh GPU route with the same modalities."
+ ],
+ "dropped": [],
+ "facts_hash": "df83be9da93f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 22690,
+  "discount": 0,
+  "charged": 22690
+ }
+}

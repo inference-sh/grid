@@ -1,0 +1,32 @@
+{
+ "purpose": "Generates an image from a text prompt and a required reference image, using Runway Gen-4 Image Turbo.",
+ "use_cases": [
+  "Transform a reference photo with a text prompt",
+  "Generate a new image in a chosen aspect ratio",
+  "Create variations of a tagged reference image"
+ ],
+ "triggers": [
+  "runway gen-4 image turbo",
+  "runway image generation",
+  "runway text to image",
+  "runway image to image",
+  "gen-4 image turbo api",
+  "runway reference image generator",
+  "fast ai image generation runway",
+  "runway image transform with prompt"
+ ],
+ "example": {
+  "prompt": "Turn this photo into a watercolor painting of a harbor at dusk",
+  "image": "https://example.com/harbor-photo.jpg",
+  "ratio": "1920:1080"
+ },
+ "example_note": "The example transforms a harbor photo into a watercolor image with a 1920:1080 aspect ratio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 24600,
+  "discount": 0,
+  "charged": 24600
+ }
+}

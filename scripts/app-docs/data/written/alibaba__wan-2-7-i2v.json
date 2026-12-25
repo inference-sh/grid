@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates MP4 videos from images, with optional text, audio, and video input.",
+ "use_cases": [
+  "animate a still image into video",
+  "generate video between first and last frames",
+  "continue an existing video clip",
+  "create lip-synced video from audio"
+ ],
+ "triggers": [
+  "wan 2.7 image to video",
+  "wan2.7 i2v",
+  "alibaba wan image to video",
+  "animate image with text prompt",
+  "image to video generator",
+  "first and last frame video",
+  "video continuation from clip",
+  "lip sync video from audio",
+  "alibaba wan 2.7 video",
+  "generate 1080p video from photo"
+ ],
+ "example": {
+  "prompt": "A calm lake at sunrise, gentle ripples, soft mist rising from the water",
+  "first_frame": "https://example.com/lake-sunrise-frame.png",
+  "resolution": "1080P",
+  "duration": 5
+ },
+ "example_note": "Animates a lake image into a 5-second 1080P video using a text prompt.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 24920,
+  "discount": 0,
+  "charged": 24920
+ }
+}

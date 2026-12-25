@@ -1,0 +1,32 @@
+{
+ "purpose": "Generates a photorealistic video from a Blender or 3D previs render, keeping the input layout, camera and timing.",
+ "use_cases": [
+  "convert 3D previs render to realistic video",
+  "turn Blender animatic into live-action look",
+  "restyle previs shots with reference images"
+ ],
+ "triggers": [
+  "minimax h3 max",
+  "3d to video",
+  "previs to realistic video",
+  "blender render to photorealistic video",
+  "fal minimax 3d video",
+  "convert 3d render to video",
+  "realistic video from previs",
+  "h3 max video-to-video"
+ ],
+ "example": {
+  "video": "https://example.com/blender-previs-chase-scene.mp4",
+  "prompt": "The moving block is a running person.",
+  "resolution": "768P"
+ },
+ "example_note": "This example sends a Blender previs video, clarifies that a moving block is a person, and sets 768P output.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 21180,
+  "discount": 0,
+  "charged": 21180
+ }
+}

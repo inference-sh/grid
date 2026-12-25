@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need audio input alongside text, image, file, and video, which no neighbour lists.",
+  "you want cached input at $0.20 with a 1M context window and direct Meta API routing.",
+  "the job needs video or audio input and you are working through the direct API (meta-ai)."
+ ],
+ "choose_other": [
+  "Pick `claude-opus-5-5` when you need a 128K max output, since its listed max_output is 128K and this model has none listed.",
+  "Pick `gemini-4-argon` when you want the same $4.00 input and $20.00 output pricing routed through Vertex AI.",
+  "Pick `gemini-4-carbon` when you need text, image, or file input with Vertex AI routing and no audio or video input."
+ ],
+ "dropped": [],
+ "facts_hash": "ad4b56f758d1",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 25950,
+  "discount": 0,
+  "charged": 25950
+ }
+}

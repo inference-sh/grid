@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a mid-tier Claude model with a 1M context window and 64K max output.",
+  "cost matters and you want $3.00 input and $15.00 output per 1M tokens with $0.30 cached input.",
+  "you want a direct Anthropic API route with text, image, and file input plus tool use."
+ ],
+ "choose_other": [
+  "Pick `claude-opus-5-5` when you need the flagship tier with 128K max output, accepting $4.00 input and $20.00 output per 1M tokens.",
+  "Pick `kimi-k3` when you want Moonshot's 2.8T parameter model via the melious route, priced at $3.18 input and $15.91 output.",
+  "Pick `claude-code-sonnet-4-6` when you want the same Sonnet tier through Claude Code with a BYOK route instead of direct API billing."
+ ],
+ "dropped": [],
+ "facts_hash": "83d6aed6c697",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 28550,
+  "discount": 0,
+  "charged": 28550
+ }
+}

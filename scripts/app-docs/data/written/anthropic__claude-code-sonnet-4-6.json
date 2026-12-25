@@ -1,0 +1,32 @@
+{
+ "purpose": "Generates text responses from Claude Sonnet 4.6 through your own Claude Code plan, with optional reasoning and tool calls.",
+ "use_cases": [
+  "Answer coding questions",
+  "Explain code reasoning step by step",
+  "Draft and review technical text"
+ ],
+ "triggers": [
+  "claude sonnet 4.6",
+  "claude code",
+  "anthropic claude sonnet",
+  "claude pro plan api",
+  "claude max plan inference",
+  "claude setup-token",
+  "claude code subscription model",
+  "sonnet 4.6 coding assistant"
+ ],
+ "example": {
+  "text": "Explain what this Python function does and suggest one improvement.",
+  "reasoning_effort": "medium",
+  "max_tokens": 800
+ },
+ "example_note": "Sends a coding question with medium reasoning effort and a token limit of 800.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 23260,
+  "discount": 0,
+  "charged": 23260
+ }
+}

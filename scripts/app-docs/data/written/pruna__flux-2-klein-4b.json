@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates an image from a text prompt, or from input images, using the Pruna FLUX.2 Klein 4B model.",
+ "use_cases": [
+  "text-to-image generation",
+  "image-to-image editing from reference images",
+  "fast image generation with lower resolution",
+  "image creation in a chosen aspect ratio"
+ ],
+ "triggers": [
+  "pruna flux.2 klein 4b",
+  "pruna flux klein",
+  "flux.2 klein 4b image generation",
+  "pruna text to image",
+  "pruna image to image",
+  "lightweight 4b image model",
+  "fast flux image generator",
+  "generate image from text pruna"
+ ],
+ "example": {
+  "prompt": "A red bicycle leaning against a white brick wall, morning sunlight",
+  "aspect_ratio": "3:2",
+  "output_megapixels": "1",
+  "output_format": "png"
+ },
+ "example_note": "Generates a 3:2 PNG image at 1 megapixel from a text prompt only.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 25670,
+  "discount": 0,
+  "charged": 25670
+ }
+}

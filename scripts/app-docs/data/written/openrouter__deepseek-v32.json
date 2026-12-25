@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates text responses from the DeepSeek V3.2 chat model, with optional reasoning output.",
+ "use_cases": [
+  "Answer questions in a chat",
+  "Reason through a multi-step problem",
+  "Summarize a supplied document",
+  "Draft text from written instructions"
+ ],
+ "triggers": [
+  "deepseek v3.2",
+  "deepseek v3.2 chat",
+  "deepseek chat model",
+  "deepseek reasoning model",
+  "openrouter deepseek v3.2",
+  "deepseek ai chat online",
+  "deepseek v3.2 api",
+  "use deepseek v3.2 for text"
+ ],
+ "example": {
+  "text": "Explain the difference between TCP and UDP in three short sentences.",
+  "reasoning_effort": "low",
+  "temperature": 0.3,
+  "max_tokens": 300
+ },
+ "example_note": "Sends a short question with low reasoning effort, a low temperature, and a 300-token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 24680,
+  "discount": 0,
+  "charged": 24680
+ }
+}

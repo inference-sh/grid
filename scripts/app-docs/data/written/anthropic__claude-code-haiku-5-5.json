@@ -1,0 +1,31 @@
+{
+ "purpose": "Runs Claude Haiku 5.5 through Claude Code, using your own Claude plan, for chat, reasoning, and coding tasks.",
+ "use_cases": [
+  "Write and explain code",
+  "Reason through a multi-step problem",
+  "Answer questions in a chat"
+ ],
+ "triggers": [
+  "claude haiku 5.5",
+  "claude code haiku",
+  "claude haiku 5.5 api",
+  "claude code setup-token",
+  "use claude pro plan api",
+  "claude max plan inference",
+  "anthropic claude haiku coding",
+  "claude code openai compatible"
+ ],
+ "example": {
+  "text": "Write a Python function that checks whether a string is a palindrome. Explain the steps briefly.",
+  "reasoning_effort": "low"
+ },
+ "example_note": "Sends a short coding request with low reasoning effort to the model.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 23380,
+  "discount": 0,
+  "charged": 23380
+ }
+}

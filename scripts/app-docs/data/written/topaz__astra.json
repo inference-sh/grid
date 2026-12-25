@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates a creatively upscaled version of an input video using AI guidance, prompt, and creativity controls.",
+ "use_cases": [
+  "upscale low-resolution video footage",
+  "add creative detail to a video with a text prompt",
+  "increase video resolution by a chosen scale factor",
+  "enhance sharpness and realism of an existing clip"
+ ],
+ "triggers": [
+  "topaz astra video upscale",
+  "topaz astra ai video upscaling",
+  "creative video upscaling with prompt",
+  "ai video upscaler with creativity ...",
+  "topaz video upscale prompt guided",
+  "upscale video 4x with topaz",
+  "topaz astra realism sharpness video",
+  "ai upscale video frames topaz"
+ ],
+ "example": {
+  "video": "https://example.com/street-clip-480p.mp4",
+  "prompt": "sharp city street at night, clear neon signs",
+  "creativity": 0.4,
+  "scale": 2.0
+ },
+ "example_note": "This input upscales a 480p street clip by 2x with moderate creativity and a text prompt.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 22600,
+  "discount": 0,
+  "charged": 22600
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates high-quality images in various styles from a text prompt, very quickly.",
+ "use_cases": [
+  "Quick concept art from a text description",
+  "Stylized illustrations for social media posts",
+  "Rapid visual drafts for design ideas",
+  "Image creation from a written prompt"
+ ],
+ "triggers": [
+  "hidream-i1 fast",
+  "hidream i1 fast image generator",
+  "maku hidream-i1 fast",
+  "fast text to image generator",
+  "quick ai image generation",
+  "rapid text-to-image model",
+  "generate image from prompt fast",
+  "hidream text to image"
+ ],
+ "example": {
+  "prompt": "a red bicycle leaning against a blue wooden fence, soft morning light, watercolor style",
+  "width": 512,
+  "height": 512,
+  "num_inference_steps": 16,
+  "guidance_scale": 1.0,
+  "scheduler_type": "flash_flow"
+ },
+ "example_note": "This example sets the prompt, image size, and the optimal steps, guidance, and scheduler for the fast model.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 23900,
+  "discount": 0,
+  "charged": 23900
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates video files from HeyGen Hyperframes HTML compositions with clips, GSAP timelines, and track layering.",
+ "use_cases": [
+  "render HTML video composition",
+  "export animated GSAP timeline video",
+  "produce transparent video with alpha",
+  "create retina-quality video output"
+ ],
+ "triggers": [
+  "heygen hyperframes render",
+  "render hyperframes html to video",
+  "hyperframes gsap timeline video",
+  "heygen hyperframes composition export",
+  "hyperframes clip track layering render",
+  "render html animation to mp4",
+  "hyperframes transparent video alpha",
+  "heygen hyperframes audio mux"
+ ],
+ "example": {
+  "html": "<div class='clip' data-start='0' data-duration='3' data-track-index='0'><h1>Hello</h1></div><script>window.__timelines = window.__timelines || []; const tl = gsap.timeline(); tl.from('h1', {opacity: 0, duration: 1}); window.__timelines.push(tl);</script>",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "codec": "h264"
+ },
+ "example_note": "Renders a three-second HTML clip at 1920 by 1080 pixels, 30 frames per second, as H.264.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 3.1,
+ "cost": {
+  "total": 27540,
+  "discount": 0,
+  "charged": 27540
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates realistic speech audio from text, with multi-speaker dialogue, nonverbal sounds, and optional voice cloning.",
+ "use_cases": [
+  "multi-speaker dialogue audio generation",
+  "expressive narration with nonverbal sounds",
+  "voice cloning from a reference recording"
+ ],
+ "triggers": [
+  "dia tts",
+  "dia text to speech",
+  "falai dia tts",
+  "text to speech dialogue",
+  "multi speaker tts",
+  "voice cloning tts",
+  "realistic speech generator",
+  "tts with laughs and sighs",
+  "falai text-to-speech"
+ ],
+ "example": {
+  "text": "[S1] Welcome to the show. (laughs) [S2] Thanks for having me. Let's begin.",
+  "ref_audio": "https://example.com/speaker-sample.wav",
+  "ref_text": "Hello, this is a sample of my voice for cloning."
+ },
+ "example_note": "Creates two-speaker dialogue with a laugh, cloning the voice from the reference audio and its transcript.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 22410,
+  "discount": 0,
+  "charged": 22410
+ }
+}

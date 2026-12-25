@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-5.6 Terra",
+  "version": "5.6",
+  "tier": "mid",
+  "tier_quote": "OpenAI's balanced GPT-5.6 model",
+  "context_window": "1M",
+  "max_output": "128k",
+  "parameters": null,
+  "input_modalities": [
+   "image",
+   "file"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.4,
+ "cost": {
+  "total": 12610,
+  "discount": 0,
+  "charged": 12610
+ }
+}

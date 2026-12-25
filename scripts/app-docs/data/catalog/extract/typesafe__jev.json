@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "provider": "TypeSafe",
+  "family": null,
+  "model": "Jev",
+  "version": null,
+  "tier": null,
+  "tier_quote": null,
+  "context_window": null,
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [
+   "text",
+   "image"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.2,
+ "cost": {
+  "total": 10440,
+  "discount": 0,
+  "charged": 10440
+ }
+}

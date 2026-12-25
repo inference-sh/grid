@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates expressive speech from a scene-style prompt, with optional voice cloning from a reference clip.",
+ "use_cases": [
+  "Expressive dialogue audio for short drama scenes",
+  "Voice cloning from a short reference recording",
+  "Speech with laughs, sighs and pauses",
+  "Reproducible speech output using a fixed seed"
+ ],
+ "triggers": [
+  "dramabox text to speech",
+  "dramabox tts",
+  "maku dramabox audio",
+  "expressive text to speech with emotion",
+  "text to speech with laughs and sighs",
+  "voice cloning text to speech",
+  "scene prompt to speech generator",
+  "emotional speech generation with stage ...",
+  "maku text-to-speech voice clone"
+ ],
+ "example": {
+  "prompt": "A young woman, \"I didn't think you would come.\" softly, with a short sigh, \"But I am glad you did.\"",
+  "voice_reference": "https://example.com/young-woman-reference.wav",
+  "cfg_scale": 5,
+  "seed": 42
+ },
+ "example_note": "Clones a young woman's voice and speaks two lines with a sigh between them.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 26460,
+  "discount": 0,
+  "charged": 26460
+ }
+}

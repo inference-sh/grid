@@ -1,0 +1,32 @@
+{
+ "purpose": "Publishes long-form markdown articles to X.com, with optional cover image and draft-only mode.",
+ "use_cases": [
+  "publish a long-form article on X",
+  "save an X article as a draft",
+  "post a markdown article with images and tables"
+ ],
+ "triggers": [
+  "x article publisher",
+  "publish article to x.com",
+  "post long-form markdown to x",
+  "x.com article api",
+  "publish x article from markdown",
+  "x article draft api",
+  "social-media x article publisher",
+  "markdown to x article converter"
+ ],
+ "example": {
+  "title": "Notes on Reliable Deployments",
+  "content": "# Notes on Reliable Deployments\n\nThis article describes three checks we run before each release.\n\n| Check | Owner |\n|---|---|\n| Smoke test | QA |\n| Rollback plan | Ops |\n\n**Important:** keep each change small.",
+  "publish": false
+ },
+ "example_note": "Creates a draft article with a heading, a GFM table, and bold text, without publishing.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 23770,
+  "discount": 0,
+  "charged": 23770
+ }
+}

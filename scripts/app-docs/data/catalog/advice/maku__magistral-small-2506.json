@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text, image, and file input with reasoning effort set to low, medium, or high.",
+  "the job needs tool use and vision on an inference.sh GPU route billed per millisecond of GPU time.",
+  "you want the magistral-small-2506 fast tier with the same input modalities as its neighbours."
+ ],
+ "choose_other": [
+  "Choose `devstral-small-2505` when you want the same fast tier, inputs, and inference.sh GPU route with a different model family.",
+  "Choose `mistral-small-3-2-24b-it-2506` when you want Mistral Small 3.2 24B Instruct with the same text, image, and file inputs.",
+  "Choose `gemma-3n-e4b-it` when the job also needs audio input, since it accepts audio alongside text, image, and file."
+ ],
+ "dropped": [],
+ "facts_hash": "e80055c55d8e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 25360,
+  "discount": 0,
+  "charged": 25360
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "purpose": "Transcribes speech from audio files into text, with optional word-level timestamps and confidence scores.",
+ "use_cases": [
+  "transcribe a recorded meeting",
+  "create subtitles with word timing",
+  "convert a voice memo to text"
+ ],
+ "triggers": [
+  "speech to text",
+  "audio transcription",
+  "inworld speech to text",
+  "inworld stt",
+  "transcribe audio file",
+  "word timestamps transcription",
+  "multi-provider speech recognition",
+  "convert audio to text"
+ ],
+ "example": {
+  "audio": "https://example.com/team-standup-recording.mp3",
+  "language": "en-US",
+  "include_word_timestamps": true
+ },
+ "example_note": "Transcribes an English MP3 recording and includes per-word timing information in the output.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 18400,
+  "discount": 0,
+  "charged": 18400
+ }
+}

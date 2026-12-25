@@ -1,0 +1,31 @@
+{
+ "purpose": "Retrieves metadata and optionally downloads the PDF of a specific arXiv paper by its ID.",
+ "use_cases": [
+  "Get metadata for an arXiv paper",
+  "Download an arXiv paper PDF",
+  "Find paper authors and abstract",
+  "Retrieve arXiv paper links"
+ ],
+ "triggers": [
+  "arxiv paper by id",
+  "get arxiv paper metadata",
+  "arxiv abstract lookup",
+  "download arxiv pdf",
+  "arxiv authors and summary",
+  "fetch arxiv paper by arxiv id",
+  "arxiv research paper retrieval"
+ ],
+ "example": {
+  "arxiv_id": "2301.07041",
+  "fetch_pdf": true
+ },
+ "example_note": "Gets metadata for arXiv paper 2301.07041 and downloads its PDF file.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 21370,
+  "discount": 0,
+  "charged": 21370
+ }
+}

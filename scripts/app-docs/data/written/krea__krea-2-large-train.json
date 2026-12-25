@@ -1,0 +1,41 @@
+{
+ "purpose": "Trains a custom LoRA style for Krea 2 Large from a set of training images.",
+ "use_cases": [
+  "train custom style for image generation",
+  "train object LoRA for Krea 2 Large",
+  "train character LoRA from reference images",
+  "create reusable style ID for prompts"
+ ],
+ "triggers": [
+  "krea 2 large lora training",
+  "train lora krea 2 large",
+  "krea lora trainer",
+  "custom style krea 2 large",
+  "krea 2 character lora",
+  "train krea style from images",
+  "krea 2 large object lora",
+  "krea model fine tune style"
+ ],
+ "example": {
+  "name": "watercolor-botanical",
+  "images": [
+   "https://example.com/watercolor-botanical-01.png",
+   "https://example.com/watercolor-botanical-02.png",
+   "https://example.com/watercolor-botanical-03.png",
+   "https://example.com/watercolor-botanical-04.png",
+   "https://example.com/watercolor-botanical-05.png"
+  ],
+  "type": "Style",
+  "trigger_word": "wcbotan",
+  "max_train_steps": 1000
+ },
+ "example_note": "Trains a Style LoRA from five botanical images, activated by the trigger word wcbotan.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 25040,
+  "discount": 0,
+  "charged": 25040
+ }
+}

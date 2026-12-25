@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates additional video frames that continue an existing video, guided by a text prompt.",
+ "use_cases": [
+  "extend short video clip",
+  "continue existing footage with new action",
+  "add seconds to product video",
+  "create longer version of clip"
+ ],
+ "triggers": [
+  "grok video extender",
+  "xai grok extend video",
+  "grok imagine video extension",
+  "extend video with grok",
+  "continue video clip ai",
+  "xai video extension model",
+  "make existing video longer ai",
+  "grok imagine extend clip"
+ ],
+ "example": {
+  "prompt": "The camera slowly pulls back as the car drives away down the coastal road at sunset.",
+  "video": "https://example.com/coastal-road-car-clip.mp4",
+  "duration": 8
+ },
+ "example_note": "Extends the input clip by eight seconds, guided by a prompt describing the car leaving.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 19680,
+  "discount": 0,
+  "charged": 19680
+ }
+}

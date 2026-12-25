@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates physically realistic MP4 videos with smooth motion from text prompts using the DashScope API.",
+ "use_cases": [
+  "text-to-video clip creation",
+  "short realistic motion scene",
+  "video from written description",
+  "720P or 1080P video generation"
+ ],
+ "triggers": [
+  "happyhorse 1.0 text to video",
+  "happyhorse text-to-video",
+  "alibaba happyhorse video",
+  "dashscope text to video",
+  "generate video from text prompt",
+  "text to video mp4 generator",
+  "realistic video from prompt",
+  "alibaba text-to-video model",
+  "happyhorse video generation"
+ ],
+ "example": {
+  "prompt": "A red fox runs across a snowy meadow at sunrise, with smooth motion and soft morning light.",
+  "resolution": "1080P",
+  "ratio": "16:9",
+  "duration": 5
+ },
+ "example_note": "This example generates a 5-second, 16:9, 1080P video from a text description of a fox.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 22900,
+  "discount": 0,
+  "charged": 22900
+ }
+}

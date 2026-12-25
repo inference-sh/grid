@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates a recast video by replacing people in a source video with people from reference photos, keeping motion, camera, cuts and audio.",
+ "use_cases": [
+  "replace people in a video",
+  "swap a character with a reference photo",
+  "recast actors in an existing clip"
+ ],
+ "triggers": [
+  "minimax h3 max recast",
+  "minimax face swap video",
+  "video character swap",
+  "replace person in video with photo",
+  "fal minimax video to video",
+  "recast video with reference images",
+  "swap actors in video",
+  "h3 max face swap"
+ ],
+ "example": {
+  "video": "https://example.com/street-scene-dialogue.mp4",
+  "reference_images": [
+   "https://example.com/new-actor-one.jpg",
+   "https://example.com/new-actor-two.jpg"
+  ],
+  "resolution": "1080P",
+  "enhance_realism": true
+ },
+ "example_note": "Replaces two people in a dialogue clip with two reference photos at 1080P, with realism enhancement enabled.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 22530,
+  "discount": 0,
+  "charged": 22530
+ }
+}

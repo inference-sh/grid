@@ -1,0 +1,34 @@
+{
+ "purpose": "Removes the background from a video and optionally replaces it with a solid color.",
+ "use_cases": [
+  "remove video background",
+  "replace video background with solid color",
+  "create transparent background video",
+  "prepare video for compositing"
+ ],
+ "triggers": [
+  "bria video background removal",
+  "bria remove video background",
+  "video background remover",
+  "remove background from video",
+  "bria video rmbg",
+  "transparent background video",
+  "replace video background color",
+  "video background removal online"
+ ],
+ "example": {
+  "video_url": "https://example.com/presenter-interview.mp4",
+  "background_color": "Green",
+  "output_container_and_codec": "mp4_h264",
+  "preserve_audio": true
+ },
+ "example_note": "Removes the background from an MP4 interview, replaces it with green, and keeps the audio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 19400,
+  "discount": 0,
+  "charged": 19400
+ }
+}

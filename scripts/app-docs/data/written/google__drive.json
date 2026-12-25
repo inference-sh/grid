@@ -1,0 +1,33 @@
+{
+ "purpose": "Lists, uploads, downloads, and manages files stored in Google Drive.",
+ "use_cases": [
+  "List files in a Drive folder",
+  "Search Drive files by query",
+  "Rename or move a Drive file",
+  "Upload a file to Google Drive"
+ ],
+ "triggers": [
+  "google drive list files",
+  "google drive search files",
+  "google drive upload file",
+  "google drive download file",
+  "google drive create folder",
+  "google drive move or rename file",
+  "google drive api",
+  "google drive file manager"
+ ],
+ "example": {
+  "query": "name contains 'invoice' and mimeType = 'application/pdf'",
+  "max_results": 50,
+  "folder_id": "1AbCdEfGhIjKlMnOpQrStUv"
+ },
+ "example_note": "Lists up to 50 PDF files whose names contain 'invoice' inside one folder.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 20120,
+  "discount": 0,
+  "charged": 20120
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need GLM 5.2 with a $4.55 output price rather than the higher-output-cost alternatives",
+  "the job needs a 1M context window with text, image and file inputs on the direct ZAI route",
+  "cost is secondary to the $0.28 cached input price and the \"high\" reasoning effort option"
+ ],
+ "choose_other": [
+  "Pick `glm-5-3` when you want the same 1M context and inputs at a lower $3.41 output price and $0.23 cached price.",
+  "Pick `gpt-6-1-terra` when you need a 1050K context window with a 128K max output on the direct OpenAI route.",
+  "Pick `openrouter-glm-5-2` when you want the GLM 5.2 flagship through OpenRouter at $1.00 input and $4.00 output prices."
+ ],
+ "dropped": [],
+ "facts_hash": "2a0e7d8b88d9",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 28120,
+  "discount": 0,
+  "charged": 28120
+ }
+}

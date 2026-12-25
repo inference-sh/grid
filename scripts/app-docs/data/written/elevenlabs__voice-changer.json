@@ -1,0 +1,33 @@
+{
+ "purpose": "Transforms the voice in an audio file into a different target voice while keeping the speech content.",
+ "use_cases": [
+  "Change speaker voice in recording",
+  "Convert narration to another voice",
+  "Replace voice in speech audio file"
+ ],
+ "triggers": [
+  "elevenlabs voice changer",
+  "elevenlabs speech to speech",
+  "change voice in audio file",
+  "voice conversion elevenlabs",
+  "transform voice audio elevenlabs",
+  "elevenlabs sts model",
+  "replace speaker voice in audio",
+  "eleven_multilingual_sts_v2 voice changer"
+ ],
+ "example": {
+  "audio": "https://example.com/interview-speech.mp3",
+  "voice": "adam",
+  "model": "eleven_english_sts_v2",
+  "output_format": "mp3_44100_128"
+ },
+ "example_note": "Transforms an English speech file into the premade adam voice, output as 128 kbps MP3.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 25540,
+  "discount": 0,
+  "charged": 25540
+ }
+}

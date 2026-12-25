@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 1M context window with text, image, and file input at $2.00 input and $10.00 output per 1M tokens",
+  "the job needs cached input at $0.20 per 1M tokens, as this model's cached price is higher than gpt-6-1-sol's $0.10",
+  "cost matters and output tokens should stay at $10.00 rather than the $12.00 charged by gpt-5-6-terra"
+ ],
+ "choose_other": [
+  "Choose `gpt-6-1-sol` when you want the same $2.00 input and $10.00 output pricing with a lower $0.10 cached input rate.",
+  "Choose `gpt-5-6-terra` when you need a 1M context window and cached input at $0.20, and can accept $12.00 output pricing.",
+  "Choose `gpt-6-sol-daybreak` when you want this model's 1M context and reasoning options through the BYOK route with OpenAI Daybreak."
+ ],
+ "dropped": [],
+ "facts_hash": "f5e297176db9",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 3.0,
+ "cost": {
+  "total": 30410,
+  "discount": 0,
+  "charged": 30410
+ }
+}

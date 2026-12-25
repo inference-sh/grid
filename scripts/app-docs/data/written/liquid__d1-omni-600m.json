@@ -1,0 +1,42 @@
+{
+ "purpose": "Returns probability answers to typed questions about text, images, or one speech clip.",
+ "use_cases": [
+  "Classify a text or image into chosen categories",
+  "Score content on ordered levels",
+  "Check yes/no questions about an image or audio clip"
+ ],
+ "triggers": [
+  "d1-omni-600m",
+  "liquid ai decision model",
+  "liquid d1 omni classification",
+  "open weights moderation model",
+  "image question answering probabilities",
+  "audio clip yes no classifier",
+  "text routing model liquid ai",
+  "liquid ai 587m decision model"
+ ],
+ "example": {
+  "images": [
+   "https://example.com/street-scene-photo.jpg"
+  ],
+  "choices": [
+   {
+    "id": "scene_type",
+    "question": "What is the main setting in the image?",
+    "options": [
+     "indoor",
+     "outdoor"
+    ]
+   }
+  ]
+ },
+ "example_note": "Sends one image and one choice question that asks for the main setting.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 26210,
+  "discount": 0,
+  "charged": 26210
+ }
+}

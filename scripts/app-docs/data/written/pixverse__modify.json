@@ -1,0 +1,36 @@
+{
+ "purpose": "Modifies video content by applying text-prompted edits, such as swapping subjects, adding elements, or restyling regions.",
+ "use_cases": [
+  "Swap a subject in a video",
+  "Add an element to a video",
+  "Restyle a region of a video",
+  "Edit video content with reference images"
+ ],
+ "triggers": [
+  "pixverse modify",
+  "pixverse video editing",
+  "pixverse video-to-video",
+  "edit video with text prompt",
+  "swap subject in video",
+  "add element to video ai",
+  "restyle video region with reference ...",
+  "pixverse reference image video edit"
+ ],
+ "example": {
+  "video": "https://example.com/street-scene.mp4",
+  "prompt": "Replace the car with @img0 and keep the lighting consistent.",
+  "reference_images": [
+   "https://example.com/red-bicycle.png"
+  ],
+  "quality": "540p"
+ },
+ "example_note": "Swaps a car in the source video for a bicycle from one reference image.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 23810,
+  "discount": 0,
+  "charged": 23810
+ }
+}

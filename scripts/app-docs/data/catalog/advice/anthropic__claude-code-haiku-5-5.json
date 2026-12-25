@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need Claude Haiku 5.5 through your own Claude Code subscription rather than a direct API key.",
+  "the job needs Claude Haiku 5.5's fast tier with text, image, and file input plus low, medium, or high reasoning.",
+  "you want the BYOK: Claude Code route and do not need the listed 1M context window or per-token prices."
+ ],
+ "choose_other": [
+  "Choose `claude-haiku-5-5` when you want direct API access, a 1M context window, 128K max output, or listed per-token prices.",
+  "Choose `claude-code-haiku-4-5` when you specifically need the earlier Haiku 4.5 model under the same BYOK: Claude Code route.",
+  "Choose `claude-code-fable-5-1` or `claude-code-fable-5` when you need a model from the Fable line instead of the fast tier."
+ ],
+ "dropped": [],
+ "facts_hash": "77590c99097c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 27620,
+  "discount": 0,
+  "charged": 27620
+ }
+}

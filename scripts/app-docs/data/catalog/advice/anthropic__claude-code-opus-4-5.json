@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need Claude Opus 4.5 specifically, with text, image and file inputs and low, medium or high reasoning.",
+  "the job needs tool use and vision on the Claude Code BYOK route, and no newer Opus version is required.",
+  "you want the earlier Opus 4.5 release, since its listed features match the neighbouring Opus skills."
+ ],
+ "choose_other": [
+  "Pick `claude-code-opus-4-6` when you want the Opus 4.6 release, which lists the same modalities, reasoning levels and route.",
+  "Pick `claude-code-opus-4-7` when you want the Opus 4.7 release, which lists the same modalities, reasoning levels and route.",
+  "Pick `claude-code-opus-4-8` when you want the Opus 4.8 release, which lists the same modalities, reasoning levels and route."
+ ],
+ "dropped": [],
+ "facts_hash": "fbec1ee3e595",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.9,
+ "cost": {
+  "total": 25199,
+  "discount": 0,
+  "charged": 25199
+ }
+}

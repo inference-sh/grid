@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses and reasoning from text, image, and file inputs using Gemini 3.5 Flash-Lite via Vertex AI.",
+ "use_cases": [
+  "Answer questions about text input",
+  "Describe or analyze images",
+  "Run high-throughput agentic workflows",
+  "Call tools with structured parameters"
+ ],
+ "triggers": [
+  "gemini 3.5 flash-lite",
+  "gemini flash-lite api",
+  "vertex ai gemini model",
+  "fast gemini model for agents",
+  "gemini vision and reasoning",
+  "high throughput llm api",
+  "openai compatible gemini endpoint",
+  "cost effective gemini chat model"
+ ],
+ "example": {
+  "text": "Summarize the main points of this report.",
+  "files": [
+   "https://example.com/quarterly-report.pdf"
+  ],
+  "temperature": 0.2,
+  "max_tokens": 500
+ },
+ "example_note": "Sends a text request with a PDF file and asks for a short summary with low randomness.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 28910,
+  "discount": 0,
+  "charged": 28910
+ }
+}

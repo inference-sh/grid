@@ -1,0 +1,24 @@
+{
+ "raw": {
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-5.5 Cyber",
+  "version": "5.5",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": "400k",
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [
+   "image"
+  ],
+  "byok": true
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.2,
+ "cost": {
+  "total": 11430,
+  "discount": 0,
+  "charged": 11430
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "purpose": "Enhances photo quality by adjusting lighting, composition, color, and sharpness automatically.",
+ "use_cases": [
+  "Improve lighting in a photo",
+  "Correct colors in a photo",
+  "Sharpen a blurry photo",
+  "Enhance photo composition"
+ ],
+ "triggers": [
+  "phota enhance",
+  "phota photo enhancer",
+  "phota image enhancement",
+  "enhance photo quality with phota",
+  "auto enhance photo lighting",
+  "auto color correction for photos",
+  "sharpen photo with phota",
+  "improve photo composition automatically"
+ ],
+ "example": {
+  "image": "https://example.com/beach-portrait.jpg",
+  "num_output_images": 2,
+  "output_format": "png"
+ },
+ "example_note": "Sends one photo and requests two enhanced PNG output images.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 21210,
+  "discount": 0,
+  "charged": 21210
+ }
+}

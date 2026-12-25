@@ -1,0 +1,36 @@
+{
+ "purpose": "Upscales and enhances video files using Proteus-family models, with optional deinterlacing and face recovery.",
+ "use_cases": [
+  "upscale low resolution video",
+  "deinterlace old interlaced footage",
+  "recover faces in video",
+  "enhance cgi or animation video"
+ ],
+ "triggers": [
+  "topaz video upscale",
+  "topaz video enhance",
+  "proteus video upscaling",
+  "upscale video with proteus",
+  "topaz video deinterlace",
+  "topaz face recovery video",
+  "iris face recovery model",
+  "upscale cgi video topaz",
+  "video upscaling ai"
+ ],
+ "example": {
+  "video": "https://example.com/old-family-vacation.mp4",
+  "model": "prob-4",
+  "scale": 2,
+  "video_type": "Interlaced",
+  "output_container": "mp4"
+ },
+ "example_note": "Upscales an interlaced family video by a factor of 2 using the proteus model.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 28350,
+  "discount": 0,
+  "charged": 28350
+ }
+}

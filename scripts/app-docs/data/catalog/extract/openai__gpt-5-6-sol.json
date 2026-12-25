@@ -1,0 +1,26 @@
+{
+ "raw": {
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-5.6 Sol",
+  "version": "5.6",
+  "tier": "flagship",
+  "tier_quote": "OpenAI's flagship GPT-5.6 model",
+  "context_window": "1M",
+  "max_output": "128k",
+  "parameters": null,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 14210,
+  "discount": 0,
+  "charged": 14210
+ }
+}

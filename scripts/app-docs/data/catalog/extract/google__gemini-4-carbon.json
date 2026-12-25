@@ -1,0 +1,29 @@
+{
+ "raw": {
+  "provider": "Google",
+  "family": "Gemini",
+  "model": "Gemini 4 Carbon",
+  "version": "4",
+  "tier": "flagship",
+  "tier_quote": "Google's strongest reasoning model",
+  "context_window": "1M",
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [
+   "text",
+   "image",
+   "video",
+   "audio",
+   "pdf",
+   "file"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.3,
+ "cost": {
+  "total": 12700,
+  "discount": 0,
+  "charged": 12700
+ }
+}

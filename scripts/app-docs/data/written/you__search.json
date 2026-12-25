@@ -1,0 +1,34 @@
+{
+ "purpose": "Searches the web and returns ranked results with contextual snippets for grounding answers.",
+ "use_cases": [
+  "web search for current facts",
+  "find recent news on a topic",
+  "retrieve sources for a research question"
+ ],
+ "triggers": [
+  "you.com web search api",
+  "youcom search api",
+  "you.com api search results",
+  "web search with you.com api",
+  "you.com search for recent news",
+  "ground llm answers with you.com search",
+  "you.com live web search api",
+  "youcom api domain filter search"
+ ],
+ "example": {
+  "query": "latest renewable energy policy updates",
+  "count": 5,
+  "country": "US",
+  "search_lang": "en",
+  "recent_past_week": true
+ },
+ "example_note": "Searches English results from the United States, limited to the past week, returning five results.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 18970,
+  "discount": 0,
+  "charged": 18970
+ }
+}

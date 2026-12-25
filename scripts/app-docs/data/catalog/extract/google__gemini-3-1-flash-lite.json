@@ -1,0 +1,22 @@
+{
+ "raw": {
+  "provider": "Google",
+  "family": "Gemini",
+  "model": "Gemini 3.1 Flash-Lite",
+  "version": "3.1",
+  "tier": "fast",
+  "tier_quote": "Low-cost, high-throughput",
+  "context_window": "1M",
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [],
+  "byok": null
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 12000,
+  "discount": 0,
+  "charged": 12000
+ }
+}

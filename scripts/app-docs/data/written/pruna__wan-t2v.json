@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates a short video clip from a text description at 480p or 720p resolution.",
+ "use_cases": [
+  "text-to-video clip generation",
+  "short video from written scene description",
+  "video prototype from text prompt",
+  "reproducible video generation with fixed seed"
+ ],
+ "triggers": [
+  "pruna wan text to video",
+  "wan t2v video generator",
+  "pruna wan t2v",
+  "generate video from text prompt",
+  "text to video 720p",
+  "text to video 480p",
+  "pruna ai video generation",
+  "wan text-to-video model"
+ ],
+ "example": {
+  "prompt": "A red fox runs across a snowy field at sunrise, slow motion, wide angle.",
+  "resolution": "720p",
+  "aspect_ratio": "16:9",
+  "seed": 42
+ },
+ "example_note": "Creates a 720p widescreen fox clip from a text prompt, with a fixed seed for reproducibility.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 20720,
+  "discount": 0,
+  "charged": 20720
+ }
+}

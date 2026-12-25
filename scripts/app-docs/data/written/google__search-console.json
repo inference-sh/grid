@@ -1,0 +1,30 @@
+{
+ "purpose": "Reads Search Console performance, URL index status, and sitemaps for your verified sites.",
+ "use_cases": [
+  "Check search performance for a site",
+  "Review URL index status",
+  "List submitted sitemaps for a property"
+ ],
+ "triggers": [
+  "google search console",
+  "search console data",
+  "google search console api",
+  "check site index status",
+  "search console sitemaps",
+  "google search performance report",
+  "search console url inspection",
+  "seo clicks and impressions"
+ ],
+ "example": {
+  "site_url": "https://example.com/"
+ },
+ "example_note": "Lists the sitemaps submitted for the example.com property, using its exact property URL.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 16190,
+  "discount": 0,
+  "charged": 16190
+ }
+}

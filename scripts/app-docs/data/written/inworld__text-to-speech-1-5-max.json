@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates speech audio from text using the Inworld TTS 1.5 Max text-to-speech model with low latency across 15 languages.",
+ "use_cases": [
+  "Convert written text to spoken audio",
+  "Produce realtime voice output for applications",
+  "Create multilingual speech in 15 languages",
+  "Generate narration with selectable built-in voices"
+ ],
+ "triggers": [
+  "inworld tts 1.5 max",
+  "inworld text to speech",
+  "text to speech low latency",
+  "realtime text to speech api",
+  "convert text to speech multilingual",
+  "inworld tts voices",
+  "text to speech 15 languages",
+  "generate speech from text inworld"
+ ],
+ "example": {
+  "text": "Your order has shipped and will arrive on Thursday.",
+  "voice_id": "Sarah",
+  "language": "en-US",
+  "audio_encoding": "MP3"
+ },
+ "example_note": "This input converts one English sentence to MP3 speech using the built-in Sarah voice.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 24890,
+  "discount": 0,
+  "charged": 24890
+ }
+}

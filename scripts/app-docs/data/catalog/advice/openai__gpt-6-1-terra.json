@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a direct OpenAI route with a 1050K context window and a 128K max output",
+  "the job needs image or file input at $1.00 input and $5.00 output per 1M tokens",
+  "cost matters more than output price, since cached input is listed at $0.05"
+ ],
+ "choose_other": [
+  "Pick `glm-5-2` when you want a direct melious route with 744B parameters and cheaper cached input at $0.28.",
+  "Pick `openrouter-glm-5-2` when you want the GLM 5.2 flagship tier through OpenRouter at $4.00 output per 1M tokens.",
+  "Pick `glm-5-3` when you want the lower output price of $3.41 per 1M tokens and a 1M context window."
+ ],
+ "dropped": [],
+ "facts_hash": "b862b0a3b9ff",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 6.4,
+ "cost": {
+  "total": 24690,
+  "discount": 0,
+  "charged": 24690
+ }
+}

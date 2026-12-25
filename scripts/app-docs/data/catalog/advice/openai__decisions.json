@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need image input with a direct OpenAI API route at $0.10 input pricing",
+  "the job needs text and image inputs without a 16,384-token context limit",
+  "cost matters and you want the direct API (openai) route instead of inference.sh GPU"
+ ],
+ "choose_other": [
+  "Pick `gpt-6-luna` when you need file input, reasoning effort settings, or a 1M context window.",
+  "Pick `gpt-6-luna-daybreak` when you want the same 1M context and file input through the BYOK: OpenAI Daybreak route."
+ ],
+ "dropped": [
+  "Pick `decision-2-0-lux-9b` when you only need text input and its listed price of $0.05 suits the budget."
+ ],
+ "facts_hash": "a5e0736e8244",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 25330,
+  "discount": 0,
+  "charged": 25330
+ }
+}

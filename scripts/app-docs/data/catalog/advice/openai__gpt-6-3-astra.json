@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a context window of 1050K rather than the 1M of gpt-6-astra",
+  "cost matters more than the higher gpt-6-astra price of $10.00 input and $50.00 output",
+  "you want cached input at $0.40 with input at $8.00 per 1M tokens"
+ ],
+ "choose_other": [
+  "Pick `gpt-6-astra` when you need the 1M context window and can pay its $10.00 input and $50.00 output price.",
+  "Pick `gpt-6-2-astra-healthcare` when you want the same specs and pricing as this model but the healthcare-focused variant.",
+  "Pick `gpt-6-3-astra-healthcare` when you want the healthcare-focused variant of this model with identical listed specs and prices."
+ ],
+ "dropped": [],
+ "facts_hash": "3a9d54c36e0f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 25710,
+  "discount": 0,
+  "charged": 25710
+ }
+}

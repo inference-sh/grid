@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text, image, and file input with low, medium, or high reasoning effort",
+  "the job needs tool use and file input from the MiniMax family",
+  "you want vision and tool use alongside the same three reasoning effort levels"
+ ],
+ "choose_other": [
+  "Pick `deepseek-v4-pro-0813` when you need a flagship model with a 1M context window and 1.6T parameters.",
+  "Pick `qwen3-8b` when you want a Qwen family model with the same text, image, and file inputs.",
+  "Pick `intellect-3` when you want a model with matching inputs, reasoning efforts, tool use, and vision."
+ ],
+ "dropped": [],
+ "facts_hash": "8dad0ee9e35a",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 19850,
+  "discount": 0,
+  "charged": 19850
+ }
+}

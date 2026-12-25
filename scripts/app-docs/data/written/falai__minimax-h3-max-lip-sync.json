@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates a lip-synced video that animates a portrait image to speak a supplied audio track.",
+ "use_cases": [
+  "talking head video from a photo",
+  "lip-sync a portrait to narration",
+  "animate a character to speak audio"
+ ],
+ "triggers": [
+  "minimax h3 max lip sync",
+  "minimax lip sync",
+  "fal lip sync",
+  "portrait to talking video",
+  "photo lip sync audio",
+  "talking head from image",
+  "h3 max fal video",
+  "lip sync image to speech"
+ ],
+ "example": {
+  "image": "https://example.com/portrait-presenter.jpg",
+  "audio": "https://example.com/narration-intro.mp3",
+  "resolution": "1080P",
+  "enable_transcription": true
+ },
+ "example_note": "Animates a presenter portrait to speak an intro narration at 1080P with transcription guidance enabled.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 20940,
+  "discount": 0,
+  "charged": 20940
+ }
+}

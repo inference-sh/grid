@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses from Claude Sonnet 5, a chat model that accepts text and images and supports reasoning and tool use.",
+ "use_cases": [
+  "Answer questions about uploaded images",
+  "Analyze long documents and reports",
+  "Solve multi-step reasoning problems",
+  "Generate text with external tool calls"
+ ],
+ "triggers": [
+  "claude sonnet 5",
+  "anthropic claude sonnet 5 api",
+  "claude sonnet 5 vision",
+  "claude sonnet 5 reasoning",
+  "anthropic chat model api",
+  "claude 1m context api",
+  "claude sonnet 5 tool use",
+  "anthropic direct api chat"
+ ],
+ "example": {
+  "text": "Describe the main chart in this image and list the three highest values.",
+  "images": [
+   "https://example.com/sales-chart-q3.png"
+  ],
+  "stream": false,
+  "reasoning_effort": "medium"
+ },
+ "example_note": "Sends one chart image and a text question, and requests a complete non-streamed answer with medium reasoning.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 26430,
+  "discount": 0,
+  "charged": 26430
+ }
+}

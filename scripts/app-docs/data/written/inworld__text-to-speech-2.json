@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates speech audio from text using multilingual voices, with steering tags for emotion, volume, and speed.",
+ "use_cases": [
+  "Narration for videos and presentations",
+  "Multilingual voice output for apps",
+  "Expressive spoken dialogue for characters",
+  "Audio versions of written text"
+ ],
+ "triggers": [
+  "text to speech",
+  "tts api",
+  "inworld tts",
+  "inworld tts-2",
+  "convert text to speech",
+  "multilingual text to speech",
+  "generate voice audio from text",
+  "natural sounding tts"
+ ],
+ "example": {
+  "text": "Welcome to the demo. [sigh] Let us begin.",
+  "voice_id": "Sarah",
+  "language": "en-US",
+  "delivery_mode": "BALANCED",
+  "audio_encoding": "MP3"
+ },
+ "example_note": "Converts English text to MP3 audio using the built-in Sarah voice with a balanced delivery style.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 27570,
+  "discount": 0,
+  "charged": 27570
+ }
+}

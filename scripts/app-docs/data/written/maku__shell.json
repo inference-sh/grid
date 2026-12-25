@@ -1,0 +1,33 @@
+{
+ "purpose": "Executes shell commands in a sandboxed environment and returns output and exit code.",
+ "use_cases": [
+  "search text in files",
+  "list directory contents",
+  "find files by name",
+  "edit text with sed"
+ ],
+ "triggers": [
+  "run shell command sandbox",
+  "execute bash command",
+  "run grep in sandbox",
+  "shell command tool for ai agent",
+  "run sed or find command",
+  "sandboxed cli execution",
+  "maku shell command runner",
+  "inference shell execute command"
+ ],
+ "example": {
+  "command": "grep -rn \"TODO\" .",
+  "cwd": "/workspace/project",
+  "timeout": 30
+ },
+ "example_note": "Searches the project directory for TODO lines, with a 30 second timeout.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 19640,
+  "discount": 0,
+  "charged": 19640
+ }
+}

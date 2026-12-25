@@ -1,0 +1,38 @@
+{
+ "purpose": "Generates and edits images from text prompts or up to five source images using xAI's Grok Imagine Image 2.0.",
+ "use_cases": [
+  "text-to-image generation from a written prompt",
+  "editing a source photo with a text instruction",
+  "combining several source images into one output",
+  "producing multiple image variations from one prompt"
+ ],
+ "triggers": [
+  "grok imagine image 2.0",
+  "xai image generation",
+  "grok image generator",
+  "xai text to image",
+  "grok image editing",
+  "generate image with grok",
+  "xai image to image",
+  "grok imagine edit photo"
+ ],
+ "example": {
+  "prompt": "Change the background of <IMAGE_0> to a sunny beach at sunset",
+  "images": [
+   "https://example.com/portrait-studio.jpg"
+  ],
+  "quality": "medium",
+  "resolution": "2k",
+  "aspect_ratio": "3:4",
+  "n": 2
+ },
+ "example_note": "Edits one source photo to a new beach background, producing two 2K images in portrait ratio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 25530,
+  "discount": 0,
+  "charged": 25530
+ }
+}

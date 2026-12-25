@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates short videos from text prompts or start frame images, with optional native audio.",
+ "use_cases": [
+  "text to video clip",
+  "animate a still image",
+  "short video with synchronized audio",
+  "multi-shot video from a prompt"
+ ],
+ "triggers": [
+  "kling video v3",
+  "kling v3 video generation",
+  "kling ai text to video",
+  "kling image to video",
+  "kling 4k video generator",
+  "kling video with native audio",
+  "kling multi-shot video",
+  "klingai video model",
+  "generate video with kling",
+  "kling v3.0 video"
+ ],
+ "example": {
+  "prompt": "A red fox walks through fresh snow at sunrise, slow camera pan from left to right.",
+  "sound": true,
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "duration": 5
+ },
+ "example_note": "Creates a five-second 16:9 video of a fox in snow, with synchronized audio at 1080p.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 22380,
+  "discount": 0,
+  "charged": 22380
+ }
+}

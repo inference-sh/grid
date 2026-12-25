@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to process both text and image inputs on an inference.sh GPU route",
+  "the job needs image input and a $0.12 input price per 1M tokens",
+  "cost matters but vision support is required from a 27B model"
+ ],
+ "choose_other": [
+  "Pick `openai-decisions` when you want a direct API route to OpenAI with text and image input at $0.10 per 1M input tokens."
+ ],
+ "dropped": [
+  "Pick `decision-2-0-nox-4b` when your job is text-only and you want a 4.21B model with a 16,384 context window.",
+  "Pick `decision-2-0-vega-27b` when you need a text-only 27B-class model with a 32K context window at $0.20 input per 1M tokens."
+ ],
+ "facts_hash": "3011c5a60a32",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 21230,
+  "discount": 0,
+  "charged": 21230
+ }
+}

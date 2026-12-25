@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "provider": "MiniMax",
+  "family": null,
+  "model": "MiniMax M2.7",
+  "version": "2.7",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": "200K",
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [
+   "image",
+   "file"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.3,
+ "cost": {
+  "total": 12440,
+  "discount": 0,
+  "charged": 12440
+ }
+}

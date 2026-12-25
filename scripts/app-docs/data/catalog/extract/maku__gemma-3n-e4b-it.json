@@ -1,0 +1,26 @@
+{
+ "raw": {
+  "provider": null,
+  "family": "Gemma",
+  "model": "Gemma 3n E4B Instruct",
+  "version": "3n",
+  "tier": "fast",
+  "tier_quote": "designed to run efficiently on small or limited devices",
+  "context_window": null,
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [
+   "text",
+   "image",
+   "audio"
+  ],
+  "byok": null
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.2,
+ "cost": {
+  "total": 12040,
+  "discount": 0,
+  "charged": 12040
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "purpose": "Runs Claude Fable 5.1 through Claude Code and reports plan usage across its 5-hour and weekly windows.",
+ "use_cases": [
+  "Coding and software development help",
+  "Multi-step reasoning on hard problems",
+  "Checking how much Claude plan usage remains"
+ ],
+ "triggers": [
+  "claude fable 5.1",
+  "claude code",
+  "claude fable 5.1 api",
+  "claude code setup-token",
+  "claude pro max plan usage",
+  "claude max subscription api",
+  "claude reasoning model",
+  "claude coding assistant",
+  "openai compatible claude endpoint"
+ ],
+ "example": {
+  "text": "Review this Python function for bugs and suggest a fix.",
+  "files": [
+   "https://example.com/parse_orders.py"
+  ],
+  "reasoning_effort": "high"
+ },
+ "example_note": "Sends a code file with a review request and asks for high reasoning effort.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 24200,
+  "discount": 0,
+  "charged": 24200
+ }
+}

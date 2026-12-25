@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates text responses and reasoning for chat, coding, and agentic tasks using the GLM 5.2 model.",
+ "use_cases": [
+  "Write or review source code",
+  "Solve multi-step reasoning problems",
+  "Run agentic tasks with tool calls",
+  "Answer questions over long documents"
+ ],
+ "triggers": [
+  "glm 5.2",
+  "glm-5-2 model",
+  "zai glm 5.2 api",
+  "glm 5.2 coding model",
+  "open weights glm chat",
+  "melious glm 5.2",
+  "glm 5.2 reasoning",
+  "zai 744b moe model"
+ ],
+ "example": {
+  "text": "Review this Python function and list any bugs.",
+  "context_size": 1000000,
+  "reasoning_effort": "medium",
+  "temperature": 0.2
+ },
+ "example_note": "Sends a coding review request with medium reasoning effort and low sampling temperature.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 26860,
+  "discount": 0,
+  "charged": 26860
+ }
+}

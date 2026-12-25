@@ -1,0 +1,32 @@
+{
+ "purpose": "Saves a specific frame from the end of a video as a static PNG image file.",
+ "use_cases": [
+  "extract last frame from video",
+  "save final frame as PNG",
+  "capture nth frame from video end",
+  "get video frame count and info"
+ ],
+ "triggers": [
+  "extract last frame from video",
+  "save final frame of mp4",
+  "get last frame as png",
+  "inference shell extract last frame",
+  "maku video frame extractor",
+  "extract nth frame from end of video",
+  "video last frame to image",
+  "maku extract-last-frame"
+ ],
+ "example": {
+  "video_file": "https://example.com/product-demo-clip.mp4",
+  "nth_last_frame": 1
+ },
+ "example_note": "Extracts the final frame of a product demo MP4 video file.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 17860,
+  "discount": 0,
+  "charged": 17860
+ }
+}

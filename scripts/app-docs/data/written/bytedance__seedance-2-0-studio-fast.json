@@ -1,0 +1,38 @@
+{
+ "purpose": "Generates short videos from text prompts, first-frame images, or multimodal reference images, videos, and audio, with optional synchronized audio.",
+ "use_cases": [
+  "text-to-video clip creation",
+  "animating a still image",
+  "video from reference images and audio",
+  "character-consistent video generation"
+ ],
+ "triggers": [
+  "seedance 2.0 fast",
+  "bytedance seedance video generation",
+  "text to video fast",
+  "image to video bytedance",
+  "reference to video with audio",
+  "seedance studio video",
+  "generate video with synchronized audio",
+  "byteplus video generator"
+ ],
+ "example": {
+  "prompt": "@Image1 is the character. She walks through a rainy street at night, camera follows from behind.",
+  "reference_images": [
+   "https://example.com/character-portrait.png"
+  ],
+  "resolution": "720p",
+  "ratio": "9:16",
+  "duration": 6,
+  "generate_audio": true
+ },
+ "example_note": "Uses one reference image for character consistency, a vertical 720p clip, with synchronized audio enabled.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 28770,
+  "discount": 0,
+  "charged": 28770
+ }
+}

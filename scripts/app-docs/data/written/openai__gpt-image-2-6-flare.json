@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates or edits images from text prompts, with optional markup, transparent backgrounds, and animated GIF or SVG output.",
+ "use_cases": [
+  "text-to-image generation for quick drafts",
+  "marked-up edits to an existing image",
+  "animated GIF creation from a text prompt",
+  "vector SVG image generation"
+ ],
+ "triggers": [
+  "gpt image 2.6",
+  "openai image generator",
+  "gpt-image-2-6-flare",
+  "text to image openai",
+  "ai image editing with markup",
+  "generate transparent background image",
+  "text to animated gif ai",
+  "generate svg from prompt"
+ ],
+ "example": {
+  "prompt": "A red fox sitting on a snowy hill, soft morning light, flat illustration style.",
+  "width": 1024,
+  "height": 1024,
+  "quality": "medium",
+  "output_format": "png"
+ },
+ "example_note": "Generates one 1024 by 1024 PNG illustration of a fox from a text prompt.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.7,
+ "cost": {
+  "total": 31180,
+  "discount": 0,
+  "charged": 31180
+ }
+}

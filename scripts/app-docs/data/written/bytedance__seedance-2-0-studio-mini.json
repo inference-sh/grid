@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates short videos from text prompts, images, or reference media, with optional synchronized audio.",
+ "use_cases": [
+  "text-to-video clip creation",
+  "animating a still image",
+  "character-consistent video from reference images",
+  "video with synchronized audio"
+ ],
+ "triggers": [
+  "seedance 2.0 studio mini",
+  "bytedance seedance mini video",
+  "byteplus video generation",
+  "text to video generator",
+  "image to video animation",
+  "reference image video generator",
+  "generate video with audio",
+  "seedance mini video model"
+ ],
+ "example": {
+  "prompt": "A red fox walks through a snowy forest at sunrise, camera slowly tracking forward.",
+  "resolution": "720p",
+  "ratio": "16:9",
+  "duration": 6,
+  "generate_audio": false
+ },
+ "example_note": "Creates a six-second 720p text-to-video clip in 16:9 without generated audio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 26500,
+  "discount": 0,
+  "charged": 26500
+ }
+}

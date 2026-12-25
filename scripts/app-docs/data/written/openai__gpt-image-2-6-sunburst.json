@@ -1,0 +1,38 @@
+{
+ "purpose": "Generates and edits detailed images, including SVG and animated GIF output, from text prompts and reference files.",
+ "use_cases": [
+  "detailed text-to-image generation",
+  "masked or annotated image edits",
+  "transparent-background subject isolation",
+  "animated GIF creation from prompts"
+ ],
+ "triggers": [
+  "gpt image 2.6",
+  "openai gpt image 2.6",
+  "gpt-image-2-6 sunburst",
+  "openai image generation",
+  "text to image openai",
+  "gpt image mask edit",
+  "image editing with markup",
+  "generate svg image openai",
+  "animated gif from prompt",
+  "transparent background image generator"
+ ],
+ "example": {
+  "prompt": "A red fox sitting in tall grass, soft morning light, detailed fur, photorealistic.",
+  "width": 1024,
+  "height": 1024,
+  "quality": "high",
+  "output_format": "png",
+  "background": "transparent"
+ },
+ "example_note": "Generates one detailed fox image at 1024 by 1024 pixels with a transparent background.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 29780,
+  "discount": 0,
+  "charged": 29780
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "purpose": "Searches the web using Exa neural and keyword methods and returns ranked results with optional summaries.",
+ "use_cases": [
+  "Find recent news articles on a topic",
+  "Locate research papers from specific domains",
+  "Search GitHub repositories for code examples",
+  "Find company websites by category"
+ ],
+ "triggers": [
+  "exa search",
+  "exa neural search",
+  "search web with exa",
+  "exa ai web search",
+  "find pages with exa api",
+  "exa keyword search",
+  "neural web search exa",
+  "search research papers exa",
+  "exa search news articles",
+  "exa search github repos"
+ ],
+ "example": {
+  "query": "open source vector databases",
+  "search_type": "neural",
+  "num_results": 5,
+  "category": "github"
+ },
+ "example_note": "Runs a neural search for GitHub content about open source vector databases, returning five results.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "task_id": "6t2ff0ceg8055tjf1xszv60j6y",
+ "cost": null
+}

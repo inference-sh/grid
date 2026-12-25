@@ -1,0 +1,31 @@
+{
+ "purpose": "Upscales a 480p or 768p video to 1080p, 2K or 4K while keeping frames, frame rate and audio.",
+ "use_cases": [
+  "upscale a 480p video to 1080p",
+  "upscale a 768p Pika H3 Flex draft to 4K",
+  "increase video resolution to 2K"
+ ],
+ "triggers": [
+  "pika h3 flex upscale",
+  "pika h3 video upscaler",
+  "upscale pika video to 4k",
+  "pika flex video upsampler",
+  "480p to 1080p video upscale",
+  "768p video to 4k upscale",
+  "pika h3 flex 2k upscale",
+  "video upscale keep audio pika"
+ ],
+ "example": {
+  "video": "https://example.com/pika-draft-768p-city-walk.mp4",
+  "resolution": "4k"
+ },
+ "example_note": "Upscales a 768p Pika draft video to 4K, keeping its audio and frame rate.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 21120,
+  "discount": 0,
+  "charged": 21120
+ }
+}

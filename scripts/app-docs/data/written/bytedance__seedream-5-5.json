@@ -1,0 +1,40 @@
+{
+ "purpose": "Generates and edits images from text prompts and optional reference images using the Seedream 5.5 model.",
+ "use_cases": [
+  "text-to-image illustration",
+  "editing a reference photo",
+  "multi-reference image composition",
+  "transparent PNG product graphic"
+ ],
+ "triggers": [
+  "seedream 5.5",
+  "seedream image generator",
+  "bytedance image model",
+  "byteplus modelark image",
+  "text to image bytedance",
+  "image editing seedream",
+  "multi reference image generation",
+  "transparent png ai image",
+  "seedream 2k image",
+  "bytedance image editing"
+ ],
+ "example": {
+  "prompt": "Replace the sky with a clear sunset over a calm lake. Keep the trees and the house unchanged.",
+  "images": [
+   "https://example.com/house-landscape.jpg"
+  ],
+  "size": "2K",
+  "aspect_ratio": "16:9",
+  "output_format": "png",
+  "background": "opaque"
+ },
+ "example_note": "This example edits one reference photo, sets a 2K 16:9 output, and returns an opaque PNG image.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 25920,
+  "discount": 0,
+  "charged": 25920
+ }
+}

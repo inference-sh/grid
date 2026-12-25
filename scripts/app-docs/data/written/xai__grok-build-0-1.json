@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates code, text, and reasoning responses from text, image, and file inputs using xAI's Grok Build 0.1 model.",
+ "use_cases": [
+  "Write and debug source code",
+  "Analyze images and attached files",
+  "Plan multi-step coding tasks with tool calls"
+ ],
+ "triggers": [
+  "grok build 0.1",
+  "xai grok coding model",
+  "grok build api",
+  "xai agentic coding model",
+  "grok coding assistant",
+  "grok vision model api",
+  "xai responses api model",
+  "grok reasoning model",
+  "grok build openai compatible"
+ ],
+ "example": {
+  "text": "Review this Python function and suggest a fix for the off-by-one error.",
+  "files": [
+   "https://example.com/sort_utils.py"
+  ],
+  "role": "user",
+  "reasoning_effort": "medium",
+  "max_tokens": 1024
+ },
+ "example_note": "Sends a user request with a Python file for review, using medium reasoning effort and a 1024-token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.7,
+ "cost": {
+  "total": 24820,
+  "discount": 0,
+  "charged": 24820
+ }
+}

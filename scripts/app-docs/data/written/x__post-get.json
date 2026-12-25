@@ -1,0 +1,33 @@
+{
+ "purpose": "Retrieves a post from X.com by its ID, returning text, author ID, creation date, and engagement metrics.",
+ "use_cases": [
+  "Look up a specific X post",
+  "Check post engagement counts",
+  "Retrieve post text and timestamp",
+  "Get media URLs from a post"
+ ],
+ "triggers": [
+  "x post lookup",
+  "get tweet by id",
+  "x.com post api",
+  "fetch tweet text and likes",
+  "twitter post metrics lookup",
+  "x api get post by id",
+  "retrieve tweet retweet count",
+  "x post engagement data"
+ ],
+ "example": {
+  "tweet_id": "1789012345678901234",
+  "include_author": true,
+  "include_media": false
+ },
+ "example_note": "Retrieves the post with the given ID and includes author profile info, without media URLs.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 19470,
+  "discount": 0,
+  "charged": 19470
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "purpose": "Runs multi-step web research and returns a synthesized answer with source-backed citations.",
+ "use_cases": [
+  "Multi-step web research question",
+  "Research answer with citations",
+  "Source list for a research topic",
+  "Comparison of research depth levels"
+ ],
+ "triggers": [
+  "you.com deep research api",
+  "you.com research api",
+  "deep research api with citations",
+  "web research api with sources",
+  "multi-step web research api",
+  "you.com deep research citations",
+  "research api configurable effort levels",
+  "source-backed research api"
+ ],
+ "example": {
+  "query": "What are the main differences between solid-state and lithium-ion batteries for electric vehicles?",
+  "research_effort": "standard"
+ },
+ "example_note": "Sends a battery research question with standard effort for a balanced answer.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "task_id": "4z2qnqyrfcqt0ajdr8vjmkbd8v",
+ "cost": {
+  "total": 17850,
+  "discount": 0,
+  "charged": 17850
+ }
+}

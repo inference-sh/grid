@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 0.6B model with text, image and video input on inference.sh GPU",
+  "the job needs vision input and the smallest parameter count listed here, 0.6B",
+  "you want GPU time billed per second on the inference.sh GPU route"
+ ],
+ "choose_other": [
+  "Pick `d3-lite` when you need the 0.8B parameter size instead of 0.6B, with the same text, image and video inputs.",
+  "Pick `d3-mini` when you need a 4B parameter model, with the same text, image and video inputs and inference.sh GPU route.",
+  "Pick `d3-flash` when you need a 9B parameter model, with the same text, image and video inputs and inference.sh GPU route."
+ ],
+ "dropped": [],
+ "facts_hash": "fbcd7d420278",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 21860,
+  "discount": 0,
+  "charged": 21860
+ }
+}

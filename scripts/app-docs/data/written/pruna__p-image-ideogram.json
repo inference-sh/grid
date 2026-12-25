@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates high-quality images from text prompts, with strong rendering of typography and text in images.",
+ "use_cases": [
+  "poster with rendered headline text",
+  "logo concept with lettering",
+  "product mockup with readable labels",
+  "social media graphic with text"
+ ],
+ "triggers": [
+  "ideogram text to image",
+  "p-image ideogram",
+  "pruna ideogram image generation",
+  "text to image with typography",
+  "generate image with text in it",
+  "ideogram ai image generator",
+  "pruna text to image model",
+  "image generator with readable text",
+  "create poster from prompt",
+  "ideogram prompt to image"
+ ],
+ "example": {
+  "prompt": "A minimalist coffee shop poster with the headline 'FRESH ROAST' in bold serif letters, warm brown tones",
+  "aspect_ratio": "3:4",
+  "image_size": "2K",
+  "output_format": "png"
+ },
+ "example_note": "Creates a portrait poster with rendered headline text, at 2K size, saved as PNG.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.8,
+ "cost": {
+  "total": 24730,
+  "discount": 0,
+  "charged": 24730
+ }
+}

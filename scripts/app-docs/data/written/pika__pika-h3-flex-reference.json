@@ -1,0 +1,40 @@
+{
+ "purpose": "Generates a video with synchronized audio from up to 9 reference images, 3 videos and 3 audio clips.",
+ "use_cases": [
+  "Reference-guided video generation",
+  "Image-to-video animation with sound",
+  "Video-to-video restyling with audio",
+  "Audio-synced short clip creation"
+ ],
+ "triggers": [
+  "pika h3 flex reference to video",
+  "pika reference to video",
+  "pika h3 image to video",
+  "pika video to video with audio",
+  "generate video from reference images ...",
+  "pika native audio video generator",
+  "animate image with sound pika",
+  "pika h3 flex video model"
+ ],
+ "example": {
+  "prompt": "@Image1 is the main character. She walks through a rain-soaked street at night. Slow dolly-in camera, warm neon lighting. Rain and distant traffic sounds, @Audio1 plays as background music.",
+  "reference_images": [
+   "https://example.com/street-woman-portrait.png"
+  ],
+  "reference_audios": [
+   "https://example.com/rain-ambient-track.wav"
+  ],
+  "duration": 8,
+  "aspect_ratio": "9:16",
+  "resolution": "1080p"
+ },
+ "example_note": "Animates one reference image with a background audio clip as an 8-second vertical 1080p video.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 3.1,
+ "cost": {
+  "total": 35970,
+  "discount": 0,
+  "charged": 35970
+ }
+}

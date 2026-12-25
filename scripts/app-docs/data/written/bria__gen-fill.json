@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates new image content in masked regions of a source image, guided by a text prompt.",
+ "use_cases": [
+  "remove unwanted objects from photos",
+  "replace background areas in an image",
+  "extend or fill missing image regions"
+ ],
+ "triggers": [
+  "bria gen fill",
+  "bria inpainting api",
+  "generative fill image",
+  "ai inpaint masked area",
+  "bria image editing",
+  "replace object with ai",
+  "fill masked region with prompt",
+  "generative image fill mask"
+ ],
+ "example": {
+  "image": "https://example.com/beach-photo.jpg",
+  "mask": "https://example.com/beach-photo-mask.png",
+  "prompt": "a red wooden bench facing the ocean",
+  "seed": 42
+ },
+ "example_note": "Fills the white masked area of the beach photo with a red bench, using a fixed seed.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 19280,
+  "discount": 0,
+  "charged": 19280
+ }
+}

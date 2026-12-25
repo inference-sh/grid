@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 4.21B parameter Decision model with 16,384 context and text input.",
+  "the job fits a $0.08 input price on the inference.sh GPU route.",
+  "cost is a secondary concern and you want more parameters than the 2B or 0.8B options."
+ ],
+ "choose_other": [
+  "Choose `decision-2-0-lux-9b` when you need a 7.94B parameter model with a $0.05 input price.",
+  "Choose `decision-2-0-sol-2b` when you need a 1.88B parameter model with a $0.04 input price.",
+  "Choose `decision-2-0-eos-0-8b` when you need a 0.75B parameter model with a $0.03 input price and the fast tier."
+ ],
+ "dropped": [],
+ "facts_hash": "f490f5d9275f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 23350,
+  "discount": 0,
+  "charged": 23350
+ }
+}

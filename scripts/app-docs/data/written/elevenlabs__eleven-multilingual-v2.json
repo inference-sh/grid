@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates speech audio from text using the Eleven Multilingual v2 text to speech model.",
+ "use_cases": [
+  "Convert long-form articles to spoken audio",
+  "Create multilingual voiceover narration",
+  "Produce audiobook-style speech from text",
+  "Generate spoken audio files from scripts"
+ ],
+ "triggers": [
+  "eleven multilingual v2",
+  "elevenlabs text to speech",
+  "elevenlabs multilingual tts",
+  "multilingual text to speech",
+  "long form text to speech",
+  "convert text to speech audio",
+  "elevenlabs voiceover generator",
+  "tts for long articles"
+ ],
+ "example": {
+  "text": "Welcome to the weekly product update. This week we released three new features.",
+  "voice": "aria",
+  "output_format": "mp3_44100_128",
+  "stability": 0.5
+ },
+ "example_note": "This input converts a short text to speech using the aria voice in standard quality MP3.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 24310,
+  "discount": 0,
+  "charged": 24310
+ }
+}

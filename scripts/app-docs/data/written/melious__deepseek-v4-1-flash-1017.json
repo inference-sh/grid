@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates text responses from text, image, and file inputs using the DeepSeek V4.1 Flash 1017 model.",
+ "use_cases": [
+  "Answer questions about uploaded images",
+  "Write and review code",
+  "Solve multi-step reasoning problems"
+ ],
+ "triggers": [
+  "deepseek v4.1 flash",
+  "deepseek v4.1 flash 1017",
+  "deepseek flash model api",
+  "deepseek multimodal chat model",
+  "melious deepseek v4.1",
+  "deepseek reasoning model api",
+  "deepseek vision chat",
+  "deepseek coding model"
+ ],
+ "example": {
+  "text": "Describe the chart in this image and list the main trend.",
+  "images": [
+   "https://example.com/sales-chart-q3.png"
+  ]
+ },
+ "example_note": "Sends one text prompt with one image so the model describes the chart and its trend.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 23100,
+  "discount": 0,
+  "charged": 23100
+ }
+}

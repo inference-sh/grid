@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a 128K max output with 1M context and direct OpenAI API routing",
+  "you need cached input at $0.01 and text, image, and file inputs with low, medium, or high reasoning"
+ ],
+ "choose_other": [
+  "Choose `glm-5-3-flash` when you want cached input at $0.023 and a parameter count of 320B listed.",
+  "Choose `gemini-2-5-flash-lite` when you want output priced at $0.40 per 1M tokens via Vertex AI.",
+  "Choose `gpt-6-luna-daybreak` when you want the same GPT-6 Luna capabilities routed through BYOK OpenAI Daybreak instead of direct API."
+ ],
+ "dropped": [
+  "you need the lowest output price of the fast-tier models listed here at $0.50 per 1M tokens"
+ ],
+ "facts_hash": "1c5a4f2be199",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 29500,
+  "discount": 0,
+  "charged": 29500
+ }
+}

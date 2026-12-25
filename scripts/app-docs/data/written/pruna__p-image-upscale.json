@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates a higher-resolution version of an input image, up to 128 megapixels, with detail and realism enhancement.",
+ "use_cases": [
+  "Upscale a low-resolution photo",
+  "Increase resolution of AI-generated images",
+  "Enhance fine details in an image",
+  "Prepare an image for large-format printing"
+ ],
+ "triggers": [
+  "p-image-upscale",
+  "pruna image upscale",
+  "pruna ai upscaler",
+  "upscale image to 128 megapixels",
+  "ai image upscaling",
+  "increase image resolution ai",
+  "enhance image details ai",
+  "upscale ai generated image",
+  "pruna upscale photo"
+ ],
+ "example": {
+  "image": "https://example.com/mountain-landscape-small.jpg",
+  "megapixels": 16,
+  "output_format": "png",
+  "enhance_details": true
+ },
+ "example_note": "Upscales a landscape photo to 16 megapixels as PNG with enhanced fine details.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 3.1,
+ "cost": {
+  "total": 22060,
+  "discount": 0,
+  "charged": 22060
+ }
+}

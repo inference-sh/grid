@@ -1,0 +1,46 @@
+{
+ "purpose": "Generates a video scene by composing 1-3 reference images with text-guided motion.",
+ "use_cases": [
+  "compose product images into video scene",
+  "animate character reference images into video",
+  "combine subject and background into short clip",
+  "create reference-based video with motion"
+ ],
+ "triggers": [
+  "pixverse fusion",
+  "pixverse reference to video",
+  "pixverse video from reference images",
+  "pixverse fusion video generation",
+  "reference images to video ai",
+  "compose images into video pixverse",
+  "pixverse c1 video model",
+  "pixverse v6 reference video",
+  "multi image reference video generator"
+ ],
+ "example": {
+  "prompt": "@dog plays in the park",
+  "image_references": [
+   {
+    "ref_name": "dog",
+    "url": "https://example.com/golden-dog.png"
+   },
+   {
+    "ref_name": "park",
+    "url": "https://example.com/sunny-park.jpg"
+   }
+  ],
+  "model": "v6",
+  "quality": "720p",
+  "duration": 5,
+  "aspect_ratio": "16:9"
+ },
+ "example_note": "Composes a dog and a park reference image into a 5-second, 720p landscape video.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 24750,
+  "discount": 0,
+  "charged": 24750
+ }
+}

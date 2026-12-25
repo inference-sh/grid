@@ -1,0 +1,43 @@
+{
+ "purpose": "Returns probability answers to typed questions about text, images and videos using the Decision 3.0 d3-lite model.",
+ "use_cases": [
+  "Classify support messages by topic",
+  "Score content for moderation risk",
+  "Route requests to the right team",
+  "Answer yes or no questions about images"
+ ],
+ "triggers": [
+  "decision 3.0 d3-lite",
+  "d3-lite 0.8b model",
+  "vllm semantic router classification",
+  "vllm-sr d3-lite api",
+  "text image video classification model",
+  "content moderation probability model",
+  "yes no question model with probabilities",
+  "open weights routing model"
+ ],
+ "example": {
+  "state": "Customer message: My order arrived damaged and I want a refund.",
+  "choices": [
+   {
+    "id": "topic",
+    "question": "Which topic does the message belong to?",
+    "options": [
+     "billing",
+     "shipping",
+     "returns",
+     "other"
+    ]
+   }
+  ]
+ },
+ "example_note": "Sends one text message and asks for a topic choice with a probability for each option.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 24300,
+  "discount": 0,
+  "charged": 24300
+ }
+}

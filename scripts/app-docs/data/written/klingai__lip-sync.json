@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates a lip-synced video by driving mouth movements of a visible face with a supplied audio file.",
+ "use_cases": [
+  "Dubbing a video with new speech",
+  "Adding speech to a silent video",
+  "Replacing dialogue in a video clip",
+  "Syncing a face to an audio track"
+ ],
+ "triggers": [
+  "kling lip sync",
+  "kling ai lip sync",
+  "lip sync video",
+  "sync lips to audio",
+  "kling lip sync api",
+  "dub video with audio",
+  "replace dialogue in video",
+  "add speech to silent video",
+  "kling mouth movement video",
+  "lip sync face to voice"
+ ],
+ "example": {
+  "video": "https://example.com/interview-clip.mp4",
+  "audio": "https://example.com/new-voiceover.mp3",
+  "original_audio_volume": 0
+ },
+ "example_note": "Mutes the original video audio and syncs the mouth to a new voiceover file.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 21630,
+  "discount": 0,
+  "charged": 21630
+ }
+}

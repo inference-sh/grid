@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates short videos from text prompts, with optional image, reference, and audio inputs, using Veo 3.1 on Vertex AI.",
+ "use_cases": [
+  "Text-to-video clip generation",
+  "Animating a still image into video",
+  "Extending an existing MP4 video",
+  "Generating video with native audio"
+ ],
+ "triggers": [
+  "veo 3.1",
+  "google veo 3.1 video generation",
+  "vertex ai veo video",
+  "text to video google veo",
+  "image to video veo 3.1",
+  "generate video with audio veo",
+  "veo 3.1 reference images video",
+  "extend video veo 3.1",
+  "frame interpolation video ai"
+ ],
+ "example": {
+  "prompt": "A red fox walks through snowy pine trees at dawn, soft morning light, camera slowly tracking forward.",
+  "aspect_ratio": "16:9",
+  "duration": 8,
+  "resolution": "1080p",
+  "generate_audio": true
+ },
+ "example_note": "This example creates one 8-second landscape video with 1080p resolution and generated audio from a text prompt.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "task_id": "7qqvw109kjbawxs020msq7xhw7",
+ "cost": {
+  "total": 26310,
+  "discount": 0,
+  "charged": 26310
+ }
+}

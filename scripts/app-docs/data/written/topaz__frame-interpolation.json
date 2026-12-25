@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates interpolated video frames to raise frame rate or create slow motion from an input video.",
+ "use_cases": [
+  "slow motion video creation",
+  "frame rate increase for video",
+  "smoother playback of footage",
+  "removing duplicate frames before interpolation"
+ ],
+ "triggers": [
+  "topaz frame interpolation",
+  "frame interpolation online",
+  "video slow motion maker",
+  "increase video fps",
+  "apollo frame interpolation",
+  "chronos optical flow interpolation",
+  "aion large motion interpolation",
+  "make video smoother 60fps",
+  "slowmo video converter",
+  "video frame rate boost"
+ ],
+ "example": {
+  "video": "https://example.com/beach-waves-clip.mp4",
+  "model": "apollo",
+  "slowmo": 4,
+  "target_fps": 60
+ },
+ "example_note": "This example applies apollo at 4x slowmo and a target of 60 frames per second to a video file.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 21490,
+  "discount": 0,
+  "charged": 21490
+ }
+}

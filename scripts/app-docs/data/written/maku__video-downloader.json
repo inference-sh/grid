@@ -1,0 +1,34 @@
+{
+ "purpose": "Downloads videos and audio from YouTube, Instagram, Twitter/X, TikTok and 1000+ sites with selectable format and quality.",
+ "use_cases": [
+  "Extract audio from a video",
+  "Download a video in chosen resolution",
+  "Get a transcript of a video",
+  "Save a clip for offline playback"
+ ],
+ "triggers": [
+  "download youtube video",
+  "youtube to mp3 converter",
+  "download instagram video",
+  "save tiktok video without watermark",
+  "twitter video downloader",
+  "extract audio from video url",
+  "download video from 1000 sites",
+  "video downloader api with proxy"
+ ],
+ "example": {
+  "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+  "export_format": "audio_only",
+  "audio_quality": "320",
+  "audio_codec": "mp3"
+ },
+ "example_note": "This input downloads the audio of a YouTube video as a 320 kbps MP3 file.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 26970,
+  "discount": 0,
+  "charged": 26970
+ }
+}

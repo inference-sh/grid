@@ -1,0 +1,32 @@
+{
+ "purpose": "Lists the accounts a user follows, returning profiles with bios, follower counts, and join dates.",
+ "use_cases": [
+  "List accounts followed by a user",
+  "Export following list with profile details",
+  "Review follower counts of followed accounts",
+  "Check when followed accounts joined"
+ ],
+ "triggers": [
+  "x following list",
+  "twitter following list",
+  "get x following",
+  "x following api",
+  "list accounts someone follows on x",
+  "twitter following export",
+  "x user following profiles",
+  "fetch x followed accounts"
+ ],
+ "example": {
+  "username": "example_user",
+  "max_results": 50
+ },
+ "example_note": "Lists up to 50 accounts followed by the username example_user.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 15870,
+  "discount": 0,
+  "charged": 15870
+ }
+}

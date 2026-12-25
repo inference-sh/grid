@@ -1,0 +1,32 @@
+{
+ "purpose": "Runs Kimi K2 Thinking, an open-weights reasoning model, to solve complex multi-step problems and use tools over extended operations.",
+ "use_cases": [
+  "Complex multi-step problem solving",
+  "Extended tool-using agent tasks",
+  "Open-weights reasoning chat"
+ ],
+ "triggers": [
+  "kimi k2 thinking",
+  "kimi k2 thinking openrouter",
+  "moonshot kimi reasoning model",
+  "open-weights thinking agent",
+  "open source reasoning chat model",
+  "multi-step problem solving ai",
+  "ai agent with tool calling",
+  "openrouter kimi reasoning"
+ ],
+ "example": {
+  "text": "Break down this problem into steps and check each step before giving the final answer: how many distinct routes exist from A to D in a grid of 3 by 3 squares moving only right and down?",
+  "reasoning_effort": "high",
+  "context_size": 8192
+ },
+ "example_note": "Sends a multi-step math question with high reasoning effort and an 8192-token context size.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 28880,
+  "discount": 0,
+  "charged": 28880
+ }
+}

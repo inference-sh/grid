@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates probabilities for typed questions about a state, without text generation, using a reasoning model.",
+ "use_cases": [
+  "moderation of user messages",
+  "routing of support requests",
+  "logical and multi-step classification"
+ ],
+ "triggers": [
+  "decision 2.0 sol 2b reasoning",
+  "decision-2-0-sol-2b-reasoning",
+  "vllm semantic router classification",
+  "vllm sr routing model",
+  "open-weights classification model",
+  "yes no probability classifier",
+  "multi-step reasoning classifier",
+  "content moderation vllm"
+ ],
+ "example": {
+  "state": "User: My order arrived broken and I want a refund. Can you check the policy? Policy: refunds are allowed within 30 days of delivery.",
+  "nouls": [
+   {
+    "id": "refund_eligible",
+    "question": "Is the user asking for a refund within the allowed period?"
+   }
+  ]
+ },
+ "example_note": "Sends a support message and asks one yes/no question about refund eligibility.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 23610,
+  "discount": 0,
+  "charged": 23610
+ }
+}

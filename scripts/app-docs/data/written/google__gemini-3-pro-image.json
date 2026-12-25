@@ -1,0 +1,38 @@
+{
+ "purpose": "Generates or edits images from a text prompt and optional input images using Gemini 3 Pro Image via Vertex AI.",
+ "use_cases": [
+  "generate images from text descriptions",
+  "edit existing photos with text instructions",
+  "create images in 4K resolution",
+  "produce multiple image variations"
+ ],
+ "triggers": [
+  "gemini 3 pro image",
+  "gemini pro image generation",
+  "nanobanana pro",
+  "google vertex ai image generation",
+  "gemini image editing",
+  "text to image gemini",
+  "vertex ai image editor",
+  "google cloud image model",
+  "gemini 3 image edit"
+ ],
+ "example": {
+  "prompt": "Change the sky in this photo to a sunset with orange and purple clouds.",
+  "images": [
+   "https://example.com/beach-photo.jpg"
+  ],
+  "aspect_ratio": "16:9",
+  "resolution": "2K",
+  "num_images": 2
+ },
+ "example_note": "Edits one input beach photo into a sunset scene and returns two images in 16:9 at 2K.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 27280,
+  "discount": 0,
+  "charged": 27280
+ }
+}

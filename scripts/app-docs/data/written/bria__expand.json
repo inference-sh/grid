@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates expanded image canvases by adding AI-generated content that matches the original scene.",
+ "use_cases": [
+  "Extend image borders to new aspect ratio",
+  "Outpaint background around a photo",
+  "Change image to a wider canvas size",
+  "Fill empty edges of a picture"
+ ],
+ "triggers": [
+  "bria expand image",
+  "bria outpaint",
+  "ai image canvas expansion",
+  "extend image borders ai",
+  "bria image outpainting",
+  "expand photo canvas ai",
+  "uncrop image bria",
+  "ai fill image edges",
+  "change aspect ratio ai image",
+  "bria ai image expand api"
+ ],
+ "example": {
+  "image": "https://example.com/landscape-photo.jpg",
+  "aspect_ratio": "16:9",
+  "prompt": "a grassy field under a clear blue sky"
+ },
+ "example_note": "This input expands the image to 16:9 and guides the new edge area with a sky and field prompt.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 22700,
+  "discount": 0,
+  "charged": 22700
+ }
+}

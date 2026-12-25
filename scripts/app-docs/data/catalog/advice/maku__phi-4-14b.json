@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need text, image, or file input with a 14B model on the inference.sh GPU route.",
+  "you want tool use and reasoning efforts low, medium, or high at 14B parameters."
+ ],
+ "choose_other": [
+  "Pick `gemma-3-12b-it` when you want a smaller Gemma model with text, image, and file input on the inference.sh GPU route.",
+  "Pick `gemma-3-27b-it` when you want a Gemma model with the same inputs and reasoning levels at a larger scale.",
+  "Pick `phi-4` when the job includes audio input, since it lists audio alongside text, image, and file."
+ ],
+ "dropped": [
+  "the job needs audio input, which only phi-4 in this neighbour set also accepts."
+ ],
+ "facts_hash": "40983ec26837",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 21830,
+  "discount": 0,
+  "charged": 21830
+ }
+}

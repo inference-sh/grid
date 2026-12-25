@@ -1,0 +1,48 @@
+{
+ "purpose": "Evaluates a state and returns answer probabilities for typed questions in one forward pass.",
+ "use_cases": [
+  "Classify a support message by topic",
+  "Score content against ordered risk levels",
+  "Check whether a record meets a yes/no policy"
+ ],
+ "triggers": [
+  "decision 2.0 eos 0.8b",
+  "vllm semantic router decision model",
+  "vllm-sr decision classifier",
+  "small decision model for routing",
+  "open-weights moderation classifier",
+  "probability per answer without text ...",
+  "fast yes/no question classifier",
+  "vllm semantic router eos model"
+ ],
+ "example": {
+  "state": "Customer writes: My order arrived damaged and I want a refund.",
+  "choices": [
+   {
+    "id": "topic",
+    "question": "Which topic fits the message?",
+    "options": [
+     "billing",
+     "shipping",
+     "product_quality",
+     "other"
+    ]
+   }
+  ],
+  "nouls": [
+   {
+    "id": "needs_human",
+    "question": "Does the message need a human agent?"
+   }
+  ]
+ },
+ "example_note": "Asks for one topic choice and one yes/no answer about a customer message.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 3.0,
+ "cost": {
+  "total": 28320,
+  "discount": 0,
+  "charged": 28320
+ }
+}

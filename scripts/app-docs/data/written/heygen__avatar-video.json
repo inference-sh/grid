@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates talking avatar videos from a script using HeyGen digital or photo avatars.",
+ "use_cases": [
+  "talking avatar video creation",
+  "script-based spokesperson video",
+  "photo avatar speaking video",
+  "multilingual avatar narration video"
+ ],
+ "triggers": [
+  "heygen avatar video",
+  "heygen talking avatar",
+  "create talking avatar video",
+  "heygen avatar iv",
+  "heygen avatar v video",
+  "photo avatar speaking video",
+  "avatar video from script",
+  "heygen text to video avatar"
+ ],
+ "example": {
+  "avatar_id": "avatar_marketing_presenter_01",
+  "script": "Welcome to our quarterly product update. Today we will review the new features.",
+  "engine": "avatar_iv",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9"
+ },
+ "example_note": "Renders a 1080p landscape video of a presenter avatar speaking the given script with Avatar IV.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 24630,
+  "discount": 0,
+  "charged": 24630
+ }
+}

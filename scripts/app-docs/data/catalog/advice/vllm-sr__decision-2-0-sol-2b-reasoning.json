@@ -1,0 +1,19 @@
+{
+ "choose_this": [
+  "the job needs reasoning and text input, and no other route is listed for comparison."
+ ],
+ "choose_other": [],
+ "dropped": [
+  "you need a text-only model with 1.88B parameters from vLLM Semantic Router.",
+  "Other routes are not listed in the provided JSON, so no alternative can be named from these facts.",
+  "Neighbours are also empty in the provided JSON, so no comparison can be made."
+ ],
+ "facts_hash": "8a841701a18a",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 11290,
+  "discount": 0,
+  "charged": 11290
+ }
+}

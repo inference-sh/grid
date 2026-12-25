@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates MP4 videos from text prompts using Alibaba's Wan 2.7 model through the DashScope API.",
+ "use_cases": [
+  "Text-to-video clip generation",
+  "Short video creation from written descriptions",
+  "Video prototyping from text prompts",
+  "Bilingual Chinese and English video generation"
+ ],
+ "triggers": [
+  "wan 2.7 text to video",
+  "alibaba text to video",
+  "dashscope video generation",
+  "generate video from text",
+  "text to video api",
+  "wan video generator",
+  "ai video from prompt",
+  "720p 1080p text to video",
+  "alibaba wan 2.7 mp4"
+ ],
+ "example": {
+  "prompt": "A red fox walks through a snowy pine forest at sunrise, slow camera pan from left to right.",
+  "negative_prompt": "blurry, text, watermark",
+  "resolution": "1080P",
+  "duration": 6
+ },
+ "example_note": "This example generates a six-second 1080P video of a fox in a snowy forest, excluding blur and text.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 23720,
+  "discount": 0,
+  "charged": 23720
+ }
+}

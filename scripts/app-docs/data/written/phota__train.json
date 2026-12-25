@@ -1,0 +1,63 @@
+{
+ "purpose": "Trains a Phota identity profile from 30 to 50 face images and reports its status.",
+ "use_cases": [
+  "Create identity profile from face photos",
+  "Check training status of profile",
+  "List or delete existing identity profiles"
+ ],
+ "triggers": [
+  "phota identity training",
+  "train phota face profile",
+  "phota face images training",
+  "create phota identity profile",
+  "phota profile status poll",
+  "delete phota identity profile",
+  "phota identity model training",
+  "train identity from face photos"
+ ],
+ "example": {
+  "images": [
+   "https://example.com/subject-face-01.jpg",
+   "https://example.com/subject-face-02.jpg",
+   "https://example.com/subject-face-03.jpg",
+   "https://example.com/subject-face-04.jpg",
+   "https://example.com/subject-face-05.jpg",
+   "https://example.com/subject-face-06.jpg",
+   "https://example.com/subject-face-07.jpg",
+   "https://example.com/subject-face-08.jpg",
+   "https://example.com/subject-face-09.jpg",
+   "https://example.com/subject-face-10.jpg",
+   "https://example.com/subject-face-11.jpg",
+   "https://example.com/subject-face-12.jpg",
+   "https://example.com/subject-face-13.jpg",
+   "https://example.com/subject-face-14.jpg",
+   "https://example.com/subject-face-15.jpg",
+   "https://example.com/subject-face-16.jpg",
+   "https://example.com/subject-face-17.jpg",
+   "https://example.com/subject-face-18.jpg",
+   "https://example.com/subject-face-19.jpg",
+   "https://example.com/subject-face-20.jpg",
+   "https://example.com/subject-face-21.jpg",
+   "https://example.com/subject-face-22.jpg",
+   "https://example.com/subject-face-23.jpg",
+   "https://example.com/subject-face-24.jpg",
+   "https://example.com/subject-face-25.jpg",
+   "https://example.com/subject-face-26.jpg",
+   "https://example.com/subject-face-27.jpg",
+   "https://example.com/subject-face-28.jpg",
+   "https://example.com/subject-face-29.jpg",
+   "https://example.com/subject-face-30.jpg"
+  ],
+  "wait": true,
+  "poll_interval": 10
+ },
+ "example_note": "Trains a profile from 30 face images and polls status every 10 seconds until complete.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 3.6,
+ "cost": {
+  "total": 44000,
+  "discount": 0,
+  "charged": 44000
+ }
+}

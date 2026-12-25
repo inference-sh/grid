@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast tier model with a 1M context window and text, image and file inputs.",
+  "the job needs low input cost at $1.25 and cached input at $0.20 per 1M tokens.",
+  "you want a direct xAI API route with low, medium and high reasoning efforts."
+ ],
+ "choose_other": [
+  "Pick `glm-5-3` when you need the GLM family with 744B parameters at input $1.14 and output $3.41 per 1M tokens.",
+  "Pick `glm-5-2` when you need GLM 744B at input $1.14 and output $4.55 per 1M tokens, with cached input $0.28.",
+  "Pick `openrouter-glm-5-2` when you want the GLM 5.2 flagship tier through OpenRouter at input $1.00 and output $4.00 per 1M tokens."
+ ],
+ "dropped": [],
+ "facts_hash": "81a3b95b1a81",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 25970,
+  "discount": 0,
+  "charged": 25970
+ }
+}

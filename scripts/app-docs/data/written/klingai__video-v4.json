@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates short videos from a text prompt or a start frame image, with optional end frame and native audio.",
+ "use_cases": [
+  "text-to-video clip creation",
+  "animating a still image",
+  "video with start and end frames",
+  "short social media video"
+ ],
+ "triggers": [
+  "kling video v4",
+  "kling v4 video generation",
+  "kling ai text to video",
+  "kling image to video",
+  "klingai video v4 api",
+  "kling v4 start end frame video",
+  "generate video with native audio",
+  "kling 1080p video generator"
+ ],
+ "example": {
+  "prompt": "A red fox walks through a snowy pine forest at dawn, soft morning light, gentle wind sounds",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "duration": 5
+ },
+ "example_note": "Creates a five-second 1080p widescreen text-to-video clip with a snowy forest scene.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "task_id": "4c742frqggzx8ym7pjb6aq0t6f",
+ "cost": {
+  "total": 21510,
+  "discount": 0,
+  "charged": 21510
+ }
+}

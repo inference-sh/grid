@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 262K context window with text, image, and file inputs at $0.60 input and $2.50 output per 1M tokens.",
+  "the job needs cached input at $0.60 per 1M tokens, routed through OpenRouter.",
+  "cost is a priority and you want low, medium, or high reasoning effort with tool use."
+ ],
+ "choose_other": [
+  "Choose `grok-build-0-1` when you need a direct xAI API route with cached input at $0.20 per 1M tokens.",
+  "Choose `kimi-k2-thinking` when you need the same Kimi family inputs but cached input at $0.15 per 1M tokens.",
+  "Choose `qwen3-6-27b` when you need a 27B parameter model with input at $0.23 and output at $1.36 per 1M tokens via melious."
+ ],
+ "dropped": [],
+ "facts_hash": "403c9d3f884b",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 25340,
+  "discount": 0,
+  "charged": 25340
+ }
+}

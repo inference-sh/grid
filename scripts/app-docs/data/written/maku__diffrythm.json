@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates complete songs from LRC lyrics using latent diffusion technology.",
+ "use_cases": [
+  "Create a full song from lyrics",
+  "Generate music in a chosen style",
+  "Produce a song matching a reference audio",
+  "Edit selected segments of a reference song"
+ ],
+ "triggers": [
+  "diffrythm song generator",
+  "diffrythm music generation",
+  "generate song from lyrics",
+  "lyrics to music ai",
+  "lrc lyrics to song",
+  "diffusion song generator",
+  "ai full song generation",
+  "generate music with style prompt",
+  "diffrythm reference audio",
+  "edit song segments with ai"
+ ],
+ "example": {
+  "lyrics": "[00:00.00]Sunlight on the water\n[00:08.50]Waves are carrying me home",
+  "style_prompt": "gentle acoustic folk with soft guitar",
+  "audio_length": 95
+ },
+ "example_note": "This example generates a 95-second acoustic folk song from two lyric lines.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 22050,
+  "discount": 0,
+  "charged": 22050
+ }
+}

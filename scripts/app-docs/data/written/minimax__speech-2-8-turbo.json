@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates spoken audio from text using the MiniMax Speech 2.8 Turbo text-to-speech model.",
+ "use_cases": [
+  "convert text to speech",
+  "create narration audio",
+  "generate voice with emotion style",
+  "produce multilingual spoken audio"
+ ],
+ "triggers": [
+  "text to speech",
+  "tts api",
+  "minimax speech",
+  "minimax speech 2.8 turbo",
+  "text to speech 40 languages",
+  "emotional text to speech",
+  "custom voice tts",
+  "low latency speech generation"
+ ],
+ "example": {
+  "text": "Welcome to our store. Today we have a special offer for you.",
+  "emotion": "happy",
+  "format": "mp3"
+ },
+ "example_note": "This example converts a short greeting to happy-style speech and returns an MP3 file.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 19820,
+  "discount": 0,
+  "charged": 19820
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates multilingual text embeddings using Microsoft's Harrier OSS v1 models for retrieval, clustering, and similarity tasks.",
+ "use_cases": [
+  "Semantic search over document collections",
+  "Clustering of text passages",
+  "Measuring semantic similarity between texts",
+  "Embedding long documents in chunks"
+ ],
+ "triggers": [
+  "harrier oss v1 embeddings",
+  "microsoft harrier text embedding",
+  "multilingual text embeddings",
+  "generate embeddings from text",
+  "semantic similarity embeddings",
+  "embed text files jsonl",
+  "text embedding for retrieval",
+  "mteb v2 embedding model",
+  "text clustering embeddings",
+  "embed long documents chunks"
+ ],
+ "example": {
+  "texts": [
+   "How do I reset my password?",
+   "Steps to change account credentials"
+  ],
+  "instruction": "Given a web search query, retrieve relevant passages that answer the query"
+ },
+ "example_note": "Embeds two short texts, using a retrieval instruction for query-side encoding.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 25940,
+  "discount": 0,
+  "charged": 25940
+ }
+}

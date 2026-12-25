@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need Claude Sonnet 5 through the Claude Code route with BYOK billing.",
+  "you want text, image, and file inputs with low, medium, or high reasoning effort.",
+  "the job runs in Claude Code and pricing per token is not required from this entry."
+ ],
+ "choose_other": [
+  "Pick `claude-sonnet-5` when you need the direct API route, a 1M context window, or listed per-token prices.",
+  "Pick `claude-code-sonnet-4-6` when you want the earlier Sonnet 4.6 model on the same Claude Code route.",
+  "Pick `claude-code-fable-5` when you want the Claude Fable 5 model on the Claude Code route instead."
+ ],
+ "dropped": [],
+ "facts_hash": "6ac61310cb05",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 25080,
+  "discount": 0,
+  "charged": 25080
+ }
+}

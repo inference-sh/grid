@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses from the GPT-5.6 Sol model, with optional images, files, and tool use.",
+ "use_cases": [
+  "Answer questions with a flagship model",
+  "Analyze images and attached files",
+  "Run reasoning tasks with adjustable effort",
+  "Call tools through a direct API"
+ ],
+ "triggers": [
+  "gpt-5.6 sol",
+  "gpt-5.6 sol api",
+  "openai gpt-5.6 sol",
+  "gpt 5.6 sol chat",
+  "openai flagship model api",
+  "gpt-5.6 vision model",
+  "gpt-5.6 reasoning model",
+  "openai chat completions gpt-5.6"
+ ],
+ "example": {
+  "text": "Summarize the attached report in five bullet points.",
+  "files": [
+   "https://example.com/quarterly-sales-report.pdf"
+  ],
+  "role": "user",
+  "reasoning_effort": "medium"
+ },
+ "example_note": "Sends a user question with a PDF file and sets medium reasoning effort for a summary.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 26120,
+  "discount": 0,
+  "charged": 26120
+ }
+}

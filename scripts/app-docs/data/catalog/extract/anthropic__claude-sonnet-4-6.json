@@ -1,0 +1,24 @@
+{
+ "raw": {
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Sonnet 4.6",
+  "version": "4.6",
+  "tier": "mid",
+  "tier_quote": "Best balance of speed and intelligence",
+  "context_window": "1M",
+  "max_output": "64k",
+  "parameters": null,
+  "input_modalities": [
+   "image"
+  ],
+  "byok": null
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.4,
+ "cost": {
+  "total": 13540,
+  "discount": 0,
+  "charged": 13540
+ }
+}

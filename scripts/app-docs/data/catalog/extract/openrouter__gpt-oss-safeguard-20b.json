@@ -1,0 +1,22 @@
+{
+ "raw": {
+  "provider": null,
+  "family": "GPT",
+  "model": "GPT-OSS Safeguard 20B",
+  "version": null,
+  "tier": null,
+  "tier_quote": null,
+  "context_window": null,
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [],
+  "byok": null
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.1,
+ "cost": {
+  "total": 10500,
+  "discount": 0,
+  "charged": 10500
+ }
+}

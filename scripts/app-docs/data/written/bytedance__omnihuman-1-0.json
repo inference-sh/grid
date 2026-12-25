@@ -1,0 +1,32 @@
+{
+ "purpose": "Generates an avatar video of a person speaking or singing in sync with an audio file, from a portrait image.",
+ "use_cases": [
+  "talking avatar video from portrait",
+  "lip-sync video for audio clip",
+  "singing portrait video generation",
+  "animate a photo to match speech"
+ ],
+ "triggers": [
+  "bytedance omnihuman 1.0",
+  "omnihuman lip sync",
+  "omnihuman talking avatar",
+  "audio driven avatar video",
+  "portrait image to talking video",
+  "make photo speak with audio",
+  "lip-sync video from image and audio",
+  "omnihuman singing video"
+ ],
+ "example": {
+  "image": "https://example.com/portrait-front-face.jpg",
+  "audio": "https://example.com/speech-clip-10s.mp3"
+ },
+ "example_note": "A front-facing portrait and a 10-second speech clip, within the recommended audio duration.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.7,
+ "cost": {
+  "total": 20160,
+  "discount": 0,
+  "charged": 20160
+ }
+}

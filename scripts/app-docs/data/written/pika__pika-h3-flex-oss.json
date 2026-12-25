@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates a 5 to 15 second video with synchronized stereo audio from a text prompt or image frames.",
+ "use_cases": [
+  "text-to-video clip generation",
+  "image-to-video animation",
+  "first and last frame transition video",
+  "video with native audio and dialogue"
+ ],
+ "triggers": [
+  "pika h3 flex video generation",
+  "pika h3 flex open weights",
+  "self-hosted pika video model",
+  "text to video with audio",
+  "image to video first last frame",
+  "generate video with synchronized sound",
+  "pika open source video model",
+  "short video from prompt 480p 768p"
+ ],
+ "example": {
+  "prompt": "A red fox walks across fresh snow at dawn. The camera tracks slowly from the left at fox height. Soft wind and crunching snow are heard. No dialogue.",
+  "duration": 5,
+  "aspect_ratio": "16:9",
+  "resolution": "480p"
+ },
+ "example_note": "Generates a 5 second 480p widescreen clip with a tracking shot and snow ambience.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.9,
+ "cost": {
+  "total": 30790,
+  "discount": 0,
+  "charged": 30790
+ }
+}

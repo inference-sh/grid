@@ -1,0 +1,34 @@
+{
+ "purpose": "Answers questions, summarizes content, and reasons over text and image inputs in multiple languages.",
+ "use_cases": [
+  "Question answering over text",
+  "Summarizing long documents",
+  "Reasoning about image inputs",
+  "Multilingual text tasks"
+ ],
+ "triggers": [
+  "gemma 3 27b instruct",
+  "gemma 3 27b chat",
+  "maku gemma 3 27b",
+  "gemma 3 image reasoning",
+  "gemma 3 summarize text",
+  "gemma 3 multilingual chat",
+  "google gemma 27b it",
+  "gemma 27b question answering"
+ ],
+ "example": {
+  "text": "Summarize the main points of this report in three bullet points.",
+  "system_prompt": "You are a helpful assistant. Answer in clear, short sentences.",
+  "temperature": 0.3,
+  "max_tokens": 300
+ },
+ "example_note": "Sends a summarization request with a system prompt, low temperature, and a token limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 26920,
+  "discount": 0,
+  "charged": 26920
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "raw": {
+  "provider": "MiniMax",
+  "family": "MiniMax",
+  "model": "MiniMax M2.7 Highspeed",
+  "version": "M2.7",
+  "tier": "fast",
+  "tier_quote": "M2.7 performance with significantly accelerated inference",
+  "context_window": "200K",
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.4,
+ "cost": {
+  "total": 12390,
+  "discount": 0,
+  "charged": 12390
+ }
+}

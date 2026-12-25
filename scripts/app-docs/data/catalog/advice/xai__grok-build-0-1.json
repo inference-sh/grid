@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a 256K context window at a lower input price than grok-4-3",
+  "the job needs text, image, and file input with reasoning effort set to low, medium, or high",
+  "cost matters and cached input at $0.20 per 1M tokens is acceptable",
+  "you want xAI models through the direct API (xai) route"
+ ],
+ "choose_other": [
+  "Pick `kimi-k2` when you need a 262K context window and can use OpenRouter, with input priced at $0.60 per 1M tokens.",
+  "Pick `claude-haiku-4-5` when you need a 200K context window with max output of 64K and cached input at $0.10 per 1M tokens.",
+  "Pick `grok-4-3` when you need a 1M context window and can accept input priced at $1.25 per 1M tokens."
+ ],
+ "dropped": [],
+ "facts_hash": "0913bd4b1df6",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 25620,
+  "discount": 0,
+  "charged": 25620
+ }
+}

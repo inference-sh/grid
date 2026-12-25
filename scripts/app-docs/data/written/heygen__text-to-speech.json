@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates natural speech audio from text using the HeyGen Starfish TTS engine.",
+ "use_cases": [
+  "Narration for video scripts",
+  "Audio versions of written articles",
+  "Voiceovers with adjustable speed"
+ ],
+ "triggers": [
+  "heygen text to speech",
+  "heygen tts",
+  "starfish tts engine",
+  "convert text to speech heygen",
+  "generate voiceover from text",
+  "text to audio narration",
+  "ssml speech generation heygen",
+  "multilingual text to speech api"
+ ],
+ "example": {
+  "text": "Welcome to our product tour. This video shows the main features.",
+  "voice_id": "starfish_voice_en_01",
+  "input_type": "text",
+  "speed": 1.0
+ },
+ "example_note": "This input converts a short English script to speech at normal speed using plain text.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 22320,
+  "discount": 0,
+  "charged": 22320
+ }
+}

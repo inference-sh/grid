@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-6 Sol",
+  "version": "6",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": "1M",
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [
+   "image",
+   "file"
+  ],
+  "byok": true
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 12900,
+  "discount": 0,
+  "charged": 12900
+ }
+}

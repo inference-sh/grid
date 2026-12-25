@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates an upscaled version of an input video using Topaz Starlight generative upscaling models.",
+ "use_cases": [
+  "upscale low-resolution video footage",
+  "increase video resolution by up to 4x",
+  "enhance video detail with generative models",
+  "speed up video upscaling with fast model"
+ ],
+ "triggers": [
+  "topaz starlight video upscale",
+  "starlight generative video upscaling",
+  "upscale video with topaz starlight",
+  "topaz starlight precise-2.5 model",
+  "topaz starlight hq model",
+  "topaz starlight mini model",
+  "topaz starlight sharp model",
+  "topaz starlight fast-2 model",
+  "generative video upscaler topaz"
+ ],
+ "example": {
+  "video": "https://example.com/holiday-clip-720p.mp4",
+  "model": "hq",
+  "scale": 2
+ },
+ "example_note": "Upscales a 720p holiday clip by factor 2 using the high quality model.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 21380,
+  "discount": 0,
+  "charged": 21380
+ }
+}

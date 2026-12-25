@@ -1,0 +1,30 @@
+{
+ "purpose": "Generates a cloned voice from an audio sample and returns a voice ID for use with ElevenLabs apps.",
+ "use_cases": [
+  "Clone a custom voice from audio",
+  "Create a voice ID for text-to-speech",
+  "Preview a cloned voice with sample text",
+  "Remove background noise before cloning"
+ ],
+ "triggers": [
+  "elevenlabs voice clone",
+  "clone voice from audio sample",
+  "elevenlabs instant voice cloning",
+  "create custom voice elevenlabs",
+  "elevenlabs voice id from recording",
+  "clone my voice elevenlabs",
+  "elevenlabs voice clone preview",
+  "voice cloning elevenlabs tts"
+ ],
+ "example": {
+  "audio": "https://example.com/narrator-sample.mp3",
+  "name": "Narrator Voice",
+  "remove_background_noise": true,
+  "preview_text": "Welcome to the training course."
+ },
+ "example_note": "Clones a narrator voice from an MP3 sample, removes background noise, and generates a preview.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": null
+}

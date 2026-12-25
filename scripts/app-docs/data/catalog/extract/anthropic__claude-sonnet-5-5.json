@@ -1,0 +1,24 @@
+{
+ "raw": {
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Sonnet 5.5",
+  "version": "5.5",
+  "tier": "fast",
+  "tier_quote": "fastest frontier Sonnet",
+  "context_window": "1M",
+  "max_output": "128k",
+  "parameters": null,
+  "input_modalities": [
+   "image"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.4,
+ "cost": {
+  "total": 12300,
+  "discount": 0,
+  "charged": 12300
+ }
+}

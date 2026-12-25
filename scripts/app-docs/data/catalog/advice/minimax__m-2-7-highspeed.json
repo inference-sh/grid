@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need MiniMax M2.7 Highspeed with a 200K context window and text, image, and file inputs",
+  "the job needs low, medium, or high reasoning effort with tool use over the direct minimax route at $0.30 input and $1.20 output",
+  "cost matters and you want the same $0.30 input and $1.20 output pricing as minimax-m-2-7 with the fast tier label"
+ ],
+ "choose_other": [
+  "Pick `qwen3-6-27b` when you need a 262K context window or a 27B parameter model routed through melious at $0.23 input and $1.36 output.",
+  "Pick `minimax-m3` when you need a 1M context window or video input in addition to text, image, and file inputs.",
+  "Pick `minimax-m-2-7` when you want the same 200K context and $0.30 input and $1.20 output pricing without the highspeed tier label."
+ ],
+ "dropped": [],
+ "facts_hash": "03d531651fa7",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 26250,
+  "discount": 0,
+  "charged": 26250
+ }
+}

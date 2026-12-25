@@ -1,0 +1,40 @@
+{
+ "purpose": "Posts a sequential reply chain of 2 to 25 tweets on X.com as a thread.",
+ "use_cases": [
+  "publish a multi-part X thread",
+  "post a long article as tweets",
+  "share a step-by-step guide on X"
+ ],
+ "triggers": [
+  "x thread composer",
+  "post thread on x",
+  "twitter thread generator",
+  "x.com thread poster",
+  "twitter thread api",
+  "post multiple tweets in a reply chain",
+  "schedule twitter thread",
+  "x thread with images"
+ ],
+ "example": {
+  "tweets": [
+   {
+    "text": "Here is how to set up a home backup server. Thread below."
+   },
+   {
+    "text": "Step 1: Choose a drive with at least 2 TB of free space."
+   },
+   {
+    "text": "Step 2: Install the backup tool and set a daily schedule."
+   }
+  ]
+ },
+ "example_note": "Posts a three-tweet thread that gives a short setup guide in order.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 20460,
+  "discount": 0,
+  "charged": 20460
+ }
+}

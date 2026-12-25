@@ -1,0 +1,58 @@
+{
+ "purpose": "Returns probability answers to typed questions about a given state in one forward pass.",
+ "use_cases": [
+  "Route customer support messages to the correct team",
+  "Score message toxicity on ordered severity levels",
+  "Check whether a policy record meets a yes/no rule"
+ ],
+ "triggers": [
+  "decision 2.0 sol 2b",
+  "vllm semantic router decision model",
+  "text classification without generation",
+  "message routing classifier",
+  "content moderation probability model",
+  "yes no probability forward pass",
+  "open-weights classification model 2b",
+  "vllm-sr decision model"
+ ],
+ "example": {
+  "state": "Customer writes: My invoice shows a double charge for March and I need a refund.",
+  "choices": [
+   {
+    "id": "team",
+    "question": "Which team should handle this message?",
+    "options": [
+     "billing",
+     "technical support",
+     "sales"
+    ]
+   }
+  ],
+  "scores": [
+   {
+    "id": "urgency",
+    "question": "How urgent is this message?",
+    "levels": [
+     "low",
+     "medium",
+     "high"
+    ]
+   }
+  ],
+  "nouls": [
+   {
+    "id": "refund_request",
+    "question": "Does the customer ask for a refund?"
+   }
+  ]
+ },
+ "example_note": "Routes a billing message by team, rates urgency, and checks for a refund request.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 26470,
+  "discount": 0,
+  "charged": 26470
+ }
+}

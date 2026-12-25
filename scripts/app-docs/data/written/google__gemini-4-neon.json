@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates text responses, reasoning, and tool calls using the Gemini 4 Neon model via Vertex AI.",
+ "use_cases": [
+  "Coding assistance and code generation",
+  "Knowledge work and document analysis",
+  "Scientific reasoning and problem solving",
+  "Image-based question answering"
+ ],
+ "triggers": [
+  "gemini 4 neon",
+  "gemini 4 neon vertex ai",
+  "google gemini 4 chat",
+  "vertex ai gemini chat model",
+  "gemini 1m token context",
+  "gemini thinking levels api",
+  "google vertex ai coding model",
+  "gemini 4 openai compatible api"
+ ],
+ "example": {
+  "text": "Explain the main steps to debug a memory leak in a Python web service.",
+  "reasoning_effort": "medium",
+  "max_tokens": 800,
+  "temperature": 0.3
+ },
+ "example_note": "Sends a coding question with medium reasoning effort and a capped output length.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 25640,
+  "discount": 0,
+  "charged": 25640
+ }
+}

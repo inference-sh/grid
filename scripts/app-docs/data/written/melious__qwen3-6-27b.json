@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates text responses from text, images, and files using the Qwen 3.6 27B vision-language model.",
+ "use_cases": [
+  "Write and review source code",
+  "Answer questions about uploaded images",
+  "Reason through multi-step problems",
+  "Summarize text and attached documents"
+ ],
+ "triggers": [
+  "qwen 3.6 27b",
+  "qwen3-6-27b api",
+  "qwen 27b vision model",
+  "qwen vision language chat",
+  "qwen coding model api",
+  "qwen multimodal reasoning",
+  "melious qwen chat",
+  "qwen 3.6 thinking mode",
+  "openai compatible qwen api"
+ ],
+ "example": {
+  "text": "Review this Python function and list any bugs.",
+  "images": [
+   "https://example.com/code-screenshot.png"
+  ],
+  "reasoning_effort": "medium",
+  "max_tokens": 1024
+ },
+ "example_note": "Sends a question with one screenshot and asks the model to find bugs in it.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 25180,
+  "discount": 0,
+  "charged": 25180
+ }
+}

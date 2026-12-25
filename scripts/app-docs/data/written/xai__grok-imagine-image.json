@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates or edits images from a text prompt using xAI's Grok Imagine model.",
+ "use_cases": [
+  "text-to-image generation",
+  "editing an existing image with a prompt",
+  "creating several image variants",
+  "images in a specific aspect ratio"
+ ],
+ "triggers": [
+  "grok imagine",
+  "xai image generator",
+  "grok image generation",
+  "text to image with grok",
+  "xai image editing",
+  "edit image with grok",
+  "generate image xai",
+  "grok imagine aspect ratio"
+ ],
+ "example": {
+  "prompt": "A red bicycle leaning against a white wall in morning sunlight",
+  "aspect_ratio": "3:2",
+  "n": 2
+ },
+ "example_note": "Generates two images of a red bicycle in a 3:2 aspect ratio from a text prompt.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 22850,
+  "discount": 0,
+  "charged": 22850
+ }
+}

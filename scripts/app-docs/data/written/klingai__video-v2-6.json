@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates short videos from text prompts or start-frame images, with optional synchronized native audio and voice-driven character speech.",
+ "use_cases": [
+  "Text-to-video clip creation",
+  "Animate a still image into video",
+  "Voice-driven character speech video",
+  "Video with synchronized sound"
+ ],
+ "triggers": [
+  "klingai video v2.6",
+  "kling video v2.6",
+  "kling ai video generator",
+  "klingai text-to-video",
+  "klingai image-to-video",
+  "kling v2.6 native audio",
+  "kling video with voice control",
+  "klingai video with sound"
+ ],
+ "example": {
+  "prompt": "A woman in a red coat walks through a snowy street at night. She says @narrator: Welcome to the winter market.",
+  "voice_id": "narrator",
+  "sound": true,
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "duration": 5
+ },
+ "example_note": "Creates a 5-second 1080p widescreen video with synchronized audio and a voice-driven line.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 23870,
+  "discount": 0,
+  "charged": 23870
+ }
+}

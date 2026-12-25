@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates talking head videos from a portrait image using text or audio-driven speech.",
+ "use_cases": [
+  "talking head video from portrait",
+  "avatar video from typed script",
+  "lip-synced video from audio file",
+  "multilingual speaking avatar clip"
+ ],
+ "triggers": [
+  "p-video-avatar",
+  "pruna talking avatar",
+  "pruna p-video-avatar",
+  "talking head video generator",
+  "portrait to talking video",
+  "audio driven avatar video",
+  "text to speech avatar video",
+  "pruna video avatar model",
+  "make photo talk ai",
+  "lip sync portrait video"
+ ],
+ "example": {
+  "image": "https://example.com/portrait-presenter.jpg",
+  "voice_script": "Welcome to our product update. Today we review the three main changes.",
+  "voice": "Kore (Female)",
+  "voice_language": "English (US)",
+  "resolution": "720p"
+ },
+ "example_note": "Uses a portrait image and a text script with a female English voice at 720p resolution.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 28030,
+  "discount": 0,
+  "charged": 28030
+ }
+}

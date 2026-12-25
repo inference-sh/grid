@@ -1,0 +1,31 @@
+{
+ "purpose": "Reads, writes, and manages Google Sheets spreadsheets, including creating spreadsheets and clearing or appending rows.",
+ "use_cases": [
+  "Read data from a spreadsheet",
+  "Append new rows to a sheet",
+  "Clear a range of cells",
+  "Create a new spreadsheet"
+ ],
+ "triggers": [
+  "google sheets",
+  "google sheets api",
+  "google sheets integration",
+  "read google spreadsheet",
+  "write to google sheets",
+  "append rows google sheets",
+  "create google spreadsheet",
+  "google sheets spreadsheet automation"
+ ],
+ "example": {
+  "spreadsheet_id": "1BxiMVs0XRA5nFMdKvBdBZjgmUUqptlbs74OgvE2upms"
+ },
+ "example_note": "Retrieves the title, sheets, and URL of the specified spreadsheet by its ID.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 20280,
+  "discount": 0,
+  "charged": 20280
+ }
+}

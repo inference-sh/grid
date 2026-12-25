@@ -1,0 +1,30 @@
+{
+ "purpose": "Gets recent posts that mention the authenticated user on X.",
+ "use_cases": [
+  "Review recent mentions of your account",
+  "Monitor replies and mentions to your profile",
+  "List posts that tag your username"
+ ],
+ "triggers": [
+  "x mentions",
+  "x user mentions",
+  "get x mentions",
+  "twitter mentions",
+  "x recent mentions api",
+  "list posts mentioning my x account",
+  "x mentions for authenticated user",
+  "fetch x mentions"
+ ],
+ "example": {
+  "max_results": 25
+ },
+ "example_note": "Requests up to 25 recent mentions of the authenticated user.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 14310,
+  "discount": 0,
+  "charged": 14310
+ }
+}

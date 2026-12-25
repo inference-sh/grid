@@ -1,0 +1,32 @@
+{
+ "purpose": "Generates text responses with the Kimi K2 model, including tool calls and code output.",
+ "use_cases": [
+  "Write and debug source code",
+  "Answer questions with external tools",
+  "Summarize long documents"
+ ],
+ "triggers": [
+  "kimi k2 chat",
+  "kimi k2 instruct",
+  "moonshot ai kimi k2",
+  "kimi k2 coding model",
+  "kimi k2 tool use",
+  "openrouter kimi k2",
+  "open-weights kimi model",
+  "kimi k2 api"
+ ],
+ "example": {
+  "text": "Write a Python function that checks whether a string is a palindrome.",
+  "temperature": 0.2,
+  "max_tokens": 500
+ },
+ "example_note": "Sends a coding request with low temperature and a token limit of 500.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 24610,
+  "discount": 0,
+  "charged": 24610
+ }
+}

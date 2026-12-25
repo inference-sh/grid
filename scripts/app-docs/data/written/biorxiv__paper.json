@@ -1,0 +1,32 @@
+{
+ "purpose": "Retrieves a specific bioRxiv or medRxiv preprint by its DOI and returns its metadata, with an optional PDF download.",
+ "use_cases": [
+  "retrieve preprint metadata by DOI",
+  "download a bioRxiv preprint PDF",
+  "fetch a medRxiv paper by DOI"
+ ],
+ "triggers": [
+  "biorxiv paper by doi",
+  "medrxiv paper by doi",
+  "get biorxiv preprint metadata",
+  "download biorxiv pdf",
+  "fetch medrxiv paper",
+  "biorxiv api doi lookup",
+  "find preprint by doi biorxiv",
+  "medrxiv pdf download by doi"
+ ],
+ "example": {
+  "doi": "10.1101/2023.01.01.123456",
+  "server": "biorxiv",
+  "fetch_pdf": true
+ },
+ "example_note": "Fetches a bioRxiv paper by DOI and downloads its PDF file.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 9.8,
+ "cost": {
+  "total": 19730,
+  "discount": 0,
+  "charged": 19730
+ }
+}

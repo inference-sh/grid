@@ -1,0 +1,36 @@
+{
+ "purpose": "Edits an input video using natural language instructions and optional reference images, preserving original motion.",
+ "use_cases": [
+  "Replace clothing in a video",
+  "Change a character's appearance in a clip",
+  "Apply a reference image style to video",
+  "Edit video content with text instructions"
+ ],
+ "triggers": [
+  "happyhorse video edit",
+  "happyhorse 1.0 video editing",
+  "alibaba video to video edit",
+  "edit video with text prompt",
+  "video edit with reference images",
+  "change clothing in video ai",
+  "dashscope video edit model",
+  "natural language video editing"
+ ],
+ "example": {
+  "prompt": "Make the character wear the striped sweater from the image",
+  "video": "https://example.com/street-walk-clip.mp4",
+  "reference_images": [
+   "https://example.com/striped-sweater.png"
+  ],
+  "resolution": "1080P"
+ },
+ "example_note": "This input changes the character's clothing to the sweater in the reference image, at 1080P output.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 24030,
+  "discount": 0,
+  "charged": 24030
+ }
+}

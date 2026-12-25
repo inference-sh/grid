@@ -1,0 +1,22 @@
+{
+ "raw": {
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Sonnet 4.6",
+  "version": "4.6",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": null,
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [],
+  "byok": true
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.1,
+ "cost": {
+  "total": 11310,
+  "discount": 0,
+  "charged": 11310
+ }
+}

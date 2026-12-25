@@ -1,0 +1,22 @@
+{
+ "raw": {
+  "provider": "vLLM Semantic Router",
+  "family": "Decision",
+  "model": "Decision 2.0 Vega 27B",
+  "version": "2.0",
+  "tier": "flagship",
+  "tier_quote": "The largest Decision 2.0 model",
+  "context_window": "32k",
+  "max_output": null,
+  "parameters": "29.37B",
+  "input_modalities": [],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.4,
+ "cost": {
+  "total": 14120,
+  "discount": 0,
+  "charged": 14120
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates or edits videos from a text prompt, with optional source video, mask and reference images.",
+ "use_cases": [
+  "text-to-video generation",
+  "video-to-video editing",
+  "character-consistent video from reference images",
+  "masked area video editing"
+ ],
+ "triggers": [
+  "vace video generation",
+  "vace-14b text to video",
+  "pruna vace",
+  "pruna video model",
+  "text to video with reference images",
+  "video editing with mask",
+  "video to video prompt editing",
+  "vace 14b video editor"
+ ],
+ "example": {
+  "prompt": "A young woman in a red raincoat walks through a quiet city street at night, wet pavement reflecting neon signs, camera slowly tracking forward.",
+  "size": "832*480",
+  "frame_num": 49,
+  "seed": 42
+ },
+ "example_note": "Creates a 49-frame clip at 832*480 from a specific prompt with a fixed seed.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 23190,
+  "discount": 0,
+  "charged": 23190
+ }
+}

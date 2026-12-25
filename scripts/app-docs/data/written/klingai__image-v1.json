@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates images from a text prompt or transforms a reference image in a given style.",
+ "use_cases": [
+  "text-to-image illustration from a written description",
+  "style transfer of a reference image",
+  "generating several image variations at once",
+  "creating images in a chosen aspect ratio"
+ ],
+ "triggers": [
+  "kling image v1",
+  "kling ai image generator",
+  "kolors v1.0 text to image",
+  "kling text to image",
+  "kling image to image",
+  "kolors image generation",
+  "cheap ai image generator",
+  "kling ai style transfer"
+ ],
+ "example": {
+  "prompt": "A red fox sitting in a snowy forest at dawn, soft light",
+  "negative_prompt": "blurry, low quality",
+  "aspect_ratio": "3:2",
+  "n": 2
+ },
+ "example_note": "Generates two images of a fox in snow, in 3:2 aspect ratio, avoiding blur.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 20330,
+  "discount": 0,
+  "charged": 20330
+ }
+}

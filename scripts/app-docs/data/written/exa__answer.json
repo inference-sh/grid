@@ -1,0 +1,30 @@
+{
+ "purpose": "Generates an LLM-written answer to a query, informed by Exa web search results.",
+ "use_cases": [
+  "Answer a factual question from web sources",
+  "Research a topic with cited references",
+  "Summarize current information on a subject"
+ ],
+ "triggers": [
+  "exa answer api",
+  "exa ai answer",
+  "exa llm answer with citations",
+  "exa web search answer",
+  "exa deep research answer",
+  "llm answer grounded in web search",
+  "exa answer cited sources",
+  "answer questions with exa search"
+ ],
+ "example": {
+  "query": "What are the main differences between solid-state and lithium-ion batteries?"
+ },
+ "example_note": "Sends a research question with only the required query field; full text stays disabled.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 16900,
+  "discount": 0,
+  "charged": 16900
+ }
+}

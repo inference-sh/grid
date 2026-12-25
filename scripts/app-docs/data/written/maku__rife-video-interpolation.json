@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates extra video frames with AI to raise the frame rate and increase motion smoothness.",
+ "use_cases": [
+  "Smooth choppy video footage",
+  "Raise video frame rate to 60 FPS",
+  "Create slow-motion video from existing footage",
+  "Convert 24 FPS video to 120 FPS"
+ ],
+ "triggers": [
+  "rife video interpolation",
+  "rife frame interpolation",
+  "ai frame interpolation",
+  "increase video fps with ai",
+  "smooth video motion ai",
+  "interpolate video frames",
+  "rife open weights video",
+  "make video smoother ai",
+  "ai slow motion video",
+  "video frame rate upscale"
+ ],
+ "example": {
+  "video": "https://example.com/beach-walk-24fps.mp4",
+  "target_fps": 60,
+  "slow_motion": false
+ },
+ "example_note": "Interpolates a 24 FPS beach clip to 60 FPS with slow-motion mode disabled.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 20870,
+  "discount": 0,
+  "charged": 20870
+ }
+}

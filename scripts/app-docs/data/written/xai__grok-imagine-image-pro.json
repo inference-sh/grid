@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates and edits images using xAI's Grok Imagine Pro model from text prompts and optional input images.",
+ "use_cases": [
+  "text-to-image generation from a written description",
+  "editing an existing image with a text prompt",
+  "creating images in a specific aspect ratio",
+  "producing up to ten image variants in one run"
+ ],
+ "triggers": [
+  "grok imagine pro",
+  "xai image generator",
+  "grok imagine image",
+  "xai text to image",
+  "grok image editing",
+  "generate image with grok",
+  "xai image edit model",
+  "grok imagine pro api",
+  "text to image xai",
+  "edit photo with xai grok"
+ ],
+ "example": {
+  "prompt": "Replace the sky with a clear sunset over a calm lake",
+  "image": "https://example.com/lake-photo.jpg",
+  "aspect_ratio": "16:9",
+  "n": 2
+ },
+ "example_note": "Edits the input lake photo with a new sunset sky and returns two images in 16:9.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 22890,
+  "discount": 0,
+  "charged": 22890
+ }
+}

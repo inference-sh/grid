@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text, reasoning, and tool calls from user input, images, and files using the GPT-6.3 Astra model.",
+ "use_cases": [
+  "answer questions about uploaded images",
+  "analyze documents and files",
+  "reason through multi-step problems",
+  "call external tools from a conversation"
+ ],
+ "triggers": [
+  "gpt-6.3 astra",
+  "openai gpt-6-3-astra",
+  "gpt 6.3 astra api",
+  "openai frontier model",
+  "gpt-6.3 vision reasoning",
+  "openai responses api file input",
+  "gpt-6.3 astra chat completions",
+  "gpt-6.3 tool use"
+ ],
+ "example": {
+  "text": "Describe the main chart in this image and list its key trends.",
+  "images": [
+   "https://example.com/quarterly-sales-chart.png"
+  ],
+  "reasoning_effort": "medium",
+  "max_tokens": 500
+ },
+ "example_note": "Sends one chart image with a text question and asks for medium reasoning and a 500-token limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.8,
+ "cost": {
+  "total": 25960,
+  "discount": 0,
+  "charged": 25960
+ }
+}

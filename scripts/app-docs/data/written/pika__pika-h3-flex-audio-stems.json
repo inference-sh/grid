@@ -1,0 +1,32 @@
+{
+ "purpose": "Splits the soundtrack of an audio or video file into Dialogue, Music and Effect WAV stems.",
+ "use_cases": [
+  "Separate dialogue from background music",
+  "Isolate sound effects from a video soundtrack",
+  "Extract music stems from short audio clips",
+  "Prepare stems for remixing or re-mastering"
+ ],
+ "triggers": [
+  "pika h3 flex audio stems",
+  "pika audio stem separation",
+  "split audio into dialogue music effects",
+  "pika h3 stem separator",
+  "separate video soundtrack into stems",
+  "extract dialogue from video audio",
+  "isolate music and effects wav",
+  "pika audio-to-audio stems"
+ ],
+ "example": {
+  "audio": "https://example.com/interview-clip-scene-04.mp4",
+  "channel_mode": "stereo"
+ },
+ "example_note": "Separates a 120-second or shorter video into stems, keeping both stereo channels in every stem.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 23960,
+  "discount": 0,
+  "charged": 23960
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates short videos from text, images, or references using ByteDance Seedance 2.6 through BytePlus ModelArk.",
+ "use_cases": [
+  "text-to-video clip creation",
+  "image-to-video animation from a first frame",
+  "video editing and extension",
+  "video generation with synchronized audio"
+ ],
+ "triggers": [
+  "seedance 2.6 video generation",
+  "bytedance seedance text to video",
+  "seedance image to video",
+  "byteplus modelark video generator",
+  "seedance video editing",
+  "seedance video extension",
+  "generate video with native audio",
+  "seedance 4k video generator"
+ ],
+ "example": {
+  "prompt": "A red fox walks across a snowy field at sunrise, slow camera pan to the left.",
+  "ratio": "16:9",
+  "duration": 6,
+  "resolution": "720p",
+  "generate_audio": false
+ },
+ "example_note": "Creates a 6-second 720p 16:9 video from a text prompt without audio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "task_id": "480cksjjxyvcdd30mnzr7sgyvs",
+ "cost": {
+  "total": 28070,
+  "discount": 0,
+  "charged": 28070
+ }
+}

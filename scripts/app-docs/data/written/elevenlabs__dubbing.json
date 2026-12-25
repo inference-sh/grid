@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates a dubbed audio file of input audio or video in a target language.",
+ "use_cases": [
+  "Dub a video into Spanish",
+  "Translate a voice recording to French",
+  "Localize podcast audio for German listeners",
+  "Create dubbed audio from an MP4 clip"
+ ],
+ "triggers": [
+  "elevenlabs dubbing",
+  "elevenlabs dub video",
+  "dub audio to another language",
+  "automatic video dubbing",
+  "elevenlabs translate audio",
+  "dub mp4 to spanish",
+  "elevenlabs voice translation",
+  "localize video audio",
+  "ai dubbing elevenlabs",
+  "dub podcast to french"
+ ],
+ "example": {
+  "audio": "https://example.com/product-demo-en.mp4",
+  "target_lang": "es"
+ },
+ "example_note": "Dubs an English product demo video into Spanish, with source language auto-detected.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 20960,
+  "discount": 0,
+  "charged": 20960
+ }
+}

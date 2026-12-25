@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates a talking avatar video from a portrait image, using an audio file or text-to-speech input.",
+ "use_cases": [
+  "Animate a portrait photo with speech",
+  "Create a talking avatar from text",
+  "Lip-sync a portrait to an audio clip",
+  "Produce a 1080p avatar video"
+ ],
+ "triggers": [
+  "pixverse avatar",
+  "pixverse talking avatar",
+  "talking avatar video from photo",
+  "portrait to talking video",
+  "animate portrait with audio",
+  "text to speech avatar video",
+  "lip sync portrait pixverse",
+  "pixverse avatar 1080p"
+ ],
+ "example": {
+  "image": "https://example.com/portrait-presenter.jpg",
+  "tts_text": "Welcome to our quarterly update. Today we review sales results, new product launches, and next steps for the team.",
+  "tts_speaker_id": "auto",
+  "quality": "1080p"
+ },
+ "example_note": "Animates a portrait with text-to-speech at 1080p, using automatic voice selection.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 23430,
+  "discount": 0,
+  "charged": 23430
+ }
+}

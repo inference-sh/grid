@@ -1,0 +1,32 @@
+{
+ "purpose": "Generates text responses from a fast reasoning model for agentic workflows, multi-turn chat, and coding help.",
+ "use_cases": [
+  "Multi-turn chat assistance",
+  "Coding help and code review",
+  "Agentic workflow reasoning"
+ ],
+ "triggers": [
+  "gemini 3 flash preview",
+  "gemini 3 flash preview api",
+  "google gemini 3 flash openrouter",
+  "fast reasoning model for coding",
+  "gemini flash chat model",
+  "agentic workflow llm",
+  "openrouter gemini flash",
+  "gemini coding assistant"
+ ],
+ "example": {
+  "text": "Write a Python function that checks whether a string is a palindrome, ignoring case and spaces.",
+  "reasoning_effort": "low",
+  "max_tokens": 500
+ },
+ "example_note": "Sends a coding request with low reasoning effort and a 500-token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 26970,
+  "discount": 0,
+  "charged": 26970
+ }
+}

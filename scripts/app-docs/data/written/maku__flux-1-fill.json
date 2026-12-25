@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates new image content inside a masked area of an existing image, guided by a text prompt.",
+ "use_cases": [
+  "Remove unwanted object from photo",
+  "Replace background region of image",
+  "Extend or repair damaged image area",
+  "Add new element to selected image area"
+ ],
+ "triggers": [
+  "flux.1 fill",
+  "flux fill model",
+  "black forest labs flux inpainting",
+  "flux image inpainting",
+  "fill masked area with ai",
+  "ai inpaint image with text prompt",
+  "replace object in photo with ai",
+  "flux.1 fill api",
+  "image fill with mask and prompt"
+ ],
+ "example": {
+  "prompt": "a wooden park bench under a tree",
+  "image": "https://example.com/park-scene.png",
+  "mask": "https://example.com/park-scene-mask.png",
+  "guidance_scale": 30,
+  "num_inference_steps": 28,
+  "seed": 42
+ },
+ "example_note": "Fills the white masked area of the park photo with a wooden bench, using a fixed seed.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 3.0,
+ "cost": {
+  "total": 21900,
+  "discount": 0,
+  "charged": 21900
+ }
+}

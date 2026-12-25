@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses and reasoning from prompts, images, and tool calls using the Grok 4.3 model.",
+ "use_cases": [
+  "Answer questions about uploaded images",
+  "Analyze documents with step-by-step reasoning",
+  "Call external tools during a chat session",
+  "Generate text with a 1M token context"
+ ],
+ "triggers": [
+  "grok 4.3 api",
+  "xai grok model",
+  "grok 4.3 image input",
+  "xai responses api",
+  "grok reasoning model",
+  "grok chat completions api",
+  "grok low cost model",
+  "xai grok vision api"
+ ],
+ "example": {
+  "text": "Describe the main objects in this photo and explain what the scene shows.",
+  "images": [
+   "https://example.com/kitchen-scene.jpg"
+  ],
+  "reasoning_effort": "low",
+  "max_tokens": 300
+ },
+ "example_note": "Sends one image with a short question and sets low reasoning effort for a fast answer.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.9,
+ "cost": {
+  "total": 24970,
+  "discount": 0,
+  "charged": 24970
+ }
+}

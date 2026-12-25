@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates and edits images from text prompts and up to 16 reference images.",
+ "use_cases": [
+  "text-to-image illustration from a written description",
+  "editing an existing photo with a text instruction",
+  "combining several reference images into one composition",
+  "producing a set of up to 10 image variants"
+ ],
+ "triggers": [
+  "minimax h3 image",
+  "minimax image generator",
+  "minimax text to image",
+  "minimax image editing",
+  "h3 image generation",
+  "generate image from reference images",
+  "ai image editor with multiple references",
+  "4k ai image generator"
+ ],
+ "example": {
+  "prompt": "Place the product from Picture 1 on a wooden table in soft morning light.",
+  "images": [
+   "https://example.com/product-bottle.png"
+  ],
+  "aspect_ratio": "4:3",
+  "resolution": "2K"
+ },
+ "example_note": "Edits one reference image into a new scene, at 2K resolution and 4:3 aspect ratio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 25400,
+  "discount": 0,
+  "charged": 25400
+ }
+}

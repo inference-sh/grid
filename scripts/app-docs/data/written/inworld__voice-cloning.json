@@ -1,0 +1,34 @@
+{
+ "purpose": "Clones a voice from a 5-15 second audio sample and returns a voice ID for use with Inworld TTS models.",
+ "use_cases": [
+  "Create a custom narrator voice",
+  "Clone a voice from a short audio clip",
+  "Generate a preview of a cloned voice",
+  "Get a voice ID for Inworld TTS"
+ ],
+ "triggers": [
+  "inworld voice cloning",
+  "clone voice from audio sample",
+  "inworld instant voice clone",
+  "create custom tts voice",
+  "inworld tts custom voice id",
+  "voice cloning 15 seconds audio",
+  "inworld voice id api",
+  "clone my voice inworld"
+ ],
+ "example": {
+  "audio": "https://example.com/narrator-sample.wav",
+  "display_name": "Warm Narrator",
+  "language": "EN_US",
+  "description": "Warm female narrator with British accent"
+ },
+ "example_note": "Clones an English voice from a WAV sample and names it Warm Narrator.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 24390,
+  "discount": 0,
+  "charged": 24390
+ }
+}

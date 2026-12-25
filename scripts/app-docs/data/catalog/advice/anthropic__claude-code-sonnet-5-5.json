@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need Claude Sonnet 5.5 through the BYOK Claude Code route rather than a direct API key.",
+  "the job needs text, image, or file input with low, medium, or high reasoning effort and tool use.",
+  "you want the mid-tier Claude Sonnet 5.5 model with the same modalities as its neighbours."
+ ],
+ "choose_other": [
+  "Pick `claude-sonnet-5-5` if you want direct API access with a 1M context window, 128K max output, and listed per-token prices.",
+  "Pick `claude-code-sonnet-5` if you need the Claude Sonnet 5 version on the same BYOK Claude Code route.",
+  "Pick `claude-code-sonnet-4-6` if you need the Claude Sonnet 4.6 version on the same BYOK Claude Code route."
+ ],
+ "dropped": [],
+ "facts_hash": "b84301eb1bcc",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 27230,
+  "discount": 0,
+  "charged": 27230
+ }
+}

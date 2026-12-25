@@ -1,0 +1,41 @@
+{
+ "purpose": "Generates MP4 videos that keep subject characters from up to nine reference images using the DashScope API.",
+ "use_cases": [
+  "Character-consistent video from reference images",
+  "Product or object shown in a new scene",
+  "Scene video using a reference location image",
+  "Short clip with a fixed subject appearance"
+ ],
+ "triggers": [
+  "happyhorse 1.0 reference-to-video",
+  "happyhorse reference to video",
+  "alibaba happyhorse video generation",
+  "reference images to video",
+  "character consistent video from images",
+  "subject preserving video generator",
+  "dashscope reference-to-video",
+  "multi image reference video",
+  "keep character identity in video",
+  "happyhorse r2v"
+ ],
+ "example": {
+  "prompt": "[Image 1] walks across a beach at sunset, camera tracks slowly from the left. The woman in [Image 1] wears the red jacket shown in [Image 2].",
+  "reference_images": [
+   "https://example.com/woman-portrait.png",
+   "https://example.com/red-jacket.jpg"
+  ],
+  "resolution": "1080P",
+  "ratio": "16:9",
+  "duration": 5,
+  "seed": 42
+ },
+ "example_note": "Uses two reference images to keep the subject and jacket in a beach scene.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.8,
+ "cost": {
+  "total": 28090,
+  "discount": 0,
+  "charged": 28090
+ }
+}

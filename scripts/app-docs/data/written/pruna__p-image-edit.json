@@ -1,0 +1,35 @@
+{
+ "purpose": "Edits or composes images from text instructions and 1 to 5 reference images.",
+ "use_cases": [
+  "Edit a single photo with a text instruction",
+  "Combine several reference images into one composition",
+  "Change the aspect ratio of an edited image",
+  "Produce reproducible edits with a fixed seed"
+ ],
+ "triggers": [
+  "p-image-edit",
+  "pruna p-image-edit",
+  "pruna image editing",
+  "text instruction image edit",
+  "multi-image composition ai",
+  "image-to-image pruna",
+  "edit image with text prompt",
+  "fast image editing pruna"
+ ],
+ "example": {
+  "prompt": "Replace the background with a sunny beach and keep the person unchanged.",
+  "images": [
+   "https://example.com/portrait-street.jpg"
+  ],
+  "aspect_ratio": "4:3"
+ },
+ "example_note": "Edits one reference photo, replacing the background and setting a 4:3 output ratio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 24030,
+  "discount": 0,
+  "charged": 24030
+ }
+}

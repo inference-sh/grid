@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates a PNG image card of an X post with author, text, and engagement metrics.",
+ "use_cases": [
+  "render X post as image",
+  "create dark theme tweet card",
+  "export post card with engagement metrics"
+ ],
+ "triggers": [
+  "x post card renderer",
+  "twitter post to png",
+  "render tweet as image",
+  "x/twitter card generator",
+  "tweet screenshot image api",
+  "x post image dark theme",
+  "twitter card png with metrics",
+  "x/post-render app"
+ ],
+ "example": {
+  "text": "Shipping the new renderer today.",
+  "author": {
+   "name": "Jane Doe",
+   "username": "janedoe"
+  },
+  "like_count": 42,
+  "retweet_count": 7,
+  "theme": "dark"
+ },
+ "example_note": "Renders a dark theme card for one post with author info, likes, and retweets.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 19390,
+  "discount": 0,
+  "charged": 19390
+ }
+}

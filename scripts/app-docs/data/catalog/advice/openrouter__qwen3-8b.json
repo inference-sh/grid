@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need text, image, or file input with low, medium, or high reasoning effort and tool use",
+  "the job needs vision and file input without a listed price comparison against the neighbours",
+  "you want a Qwen model with tool use and no per-token price data is required for this choice"
+ ],
+ "choose_other": [
+  "Pick `intellect-3` when you need the same modalities, reasoning levels, tool use, vision, and file input from that listing.",
+  "Pick `minimax-m-25` when you need the MiniMax family with the same modalities, reasoning levels, tool use, vision, and file input."
+ ],
+ "dropped": [
+  "Pick `qwen3-32b` when you want the same Qwen family via OpenRouter at $0.08 input and $0.28 output per 1M tokens."
+ ],
+ "facts_hash": "356b850d3ce2",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 21500,
+  "discount": 0,
+  "charged": 21500
+ }
+}

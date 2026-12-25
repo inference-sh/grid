@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses from text, images, and files using the Gemini 3.6 Flash model via Vertex AI.",
+ "use_cases": [
+  "Write and review code",
+  "Analyze images and documents",
+  "Answer questions with step-by-step reasoning",
+  "Summarize multimodal knowledge work"
+ ],
+ "triggers": [
+  "gemini 3.6 flash",
+  "gemini flash api",
+  "vertex ai gemini",
+  "google gemini chat model",
+  "gemini coding model",
+  "gemini image analysis",
+  "gemini multimodal api",
+  "gemini 3.6 flash openai compatible"
+ ],
+ "example": {
+  "text": "Review this Python function and list any bugs.",
+  "files": [
+   "https://example.com/sort_utils.py"
+  ],
+  "temperature": 0.2,
+  "max_tokens": 800
+ },
+ "example_note": "Sends a code file with a review request and sets low temperature and a token limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 24680,
+  "discount": 0,
+  "charged": 24680
+ }
+}

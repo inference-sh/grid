@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 1M context window with text, image, and file input at $2.00 input and $10.00 output per 1M tokens",
+  "cost matters and you want cached input at $0.10, lower than gpt-6-sol's $0.20 cached rate",
+  "you want direct API routing through openai with low, medium, or high reasoning effort"
+ ],
+ "choose_other": [
+  "Pick `gpt-6-2-sol` when you need the same pricing and capabilities but want the 6.2 version.",
+  "Pick `gpt-6-sol` when you want the mid-tier model at the same input and output prices but a $0.20 cached rate.",
+  "Pick `gpt-5-6-terra` when you need the same context and inputs but can accept $12.00 output per 1M tokens instead of $10.00."
+ ],
+ "dropped": [],
+ "facts_hash": "04151118a878",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 28120,
+  "discount": 0,
+  "charged": 28120
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses from text and image inputs for questions, summaries, reasoning, and image understanding.",
+ "use_cases": [
+  "Answer questions about text",
+  "Summarize long documents",
+  "Understand and describe images",
+  "Perform step-by-step reasoning tasks"
+ ],
+ "triggers": [
+  "gemma 3 12b",
+  "gemma 3 12b it",
+  "google gemma model",
+  "open source gemma chat",
+  "gemma image understanding",
+  "gemma summarize text",
+  "gemma vision model",
+  "google gemma 12b chat"
+ ],
+ "example": {
+  "system_prompt": "You are a helpful assistant. Answer in short sentences.",
+  "text": "Summarize the attached report in three bullet points.",
+  "temperature": 0.3,
+  "images": [
+   "https://example.com/quarterly-sales-chart.png"
+  ]
+ },
+ "example_note": "Sends a text request with one chart image and a low temperature for a short summary.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 23670,
+  "discount": 0,
+  "charged": 23670
+ }
+}

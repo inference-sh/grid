@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates images from a text prompt or transforms an input image using FLUX.1 [dev] LoRA models.",
+ "use_cases": [
+  "text-to-image generation",
+  "image-to-image transformation",
+  "custom style adaptation",
+  "fine-tuned model image variations"
+ ],
+ "triggers": [
+  "flux.1 dev lora image generation",
+  "flux dev lora text to image",
+  "black forest labs flux lora",
+  "flux lora image to image",
+  "generate image with flux dev",
+  "custom style image flux lora",
+  "flux.1 dev image transform"
+ ],
+ "example": {
+  "prompt": "A red fox in a snowy forest at sunrise, watercolor style",
+  "width": 1024,
+  "height": 1024,
+  "num_images": 1
+ },
+ "example_note": "This example creates one 1024 by 1024 pixel image from a text prompt only.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 25440,
+  "discount": 0,
+  "charged": 25440
+ }
+}

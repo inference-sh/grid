@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need the smallest context window of the group at 8,192 tokens.",
+  "cost matters more than the 16,384 context offered by the neighbours."
+ ],
+ "choose_other": [
+  "Pick `decision-2-0-eos-0-8b` when you need a 16,384 context window and can accept a 0.75B parameter model.",
+  "Pick `decision-2-0-sol-2b` when you need a 16,384 context window and a larger 1.88B parameter model at $0.04 input.",
+  "Pick `jev-9b` when your input includes images, since it accepts text and image modalities."
+ ],
+ "dropped": [
+  "the job is text-only input and you want the lowest input price of the group at $0.03."
+ ],
+ "facts_hash": "3b29687c0607",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 20880,
+  "discount": 0,
+  "charged": 20880
+ }
+}

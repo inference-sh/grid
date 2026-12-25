@@ -1,0 +1,41 @@
+{
+ "purpose": "Returns calibrated probabilities for typed questions about text and images, without generating text.",
+ "use_cases": [
+  "Classify support messages by topic",
+  "Score content against moderation levels",
+  "Answer yes/no questions about images"
+ ],
+ "triggers": [
+  "jev-27b-vl",
+  "autotrust jev model",
+  "open-weights vision classifier",
+  "image classification api",
+  "content moderation model",
+  "yes no probability model",
+  "decision model with vision",
+  "text and image routing model"
+ ],
+ "example": {
+  "state": "The customer reports that the device does not power on after the update.",
+  "choices": [
+   {
+    "id": "topic",
+    "question": "Which topic does the message belong to?",
+    "options": [
+     "billing",
+     "technical fault",
+     "shipping"
+    ]
+   }
+  ]
+ },
+ "example_note": "Sends one text state and one choice question to classify the message topic.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 3.1,
+ "cost": {
+  "total": 23810,
+  "discount": 0,
+  "charged": 23810
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast model with text, image, and file input plus tool use",
+  "the job needs low, medium, or high reasoning effort on inference.sh GPU",
+  "you want the GLM family with vision on the inference.sh GPU route"
+ ],
+ "choose_other": [
+  "Pick `glm-5-3-flash` when you need a 1M context window or published per-token prices of $0.11 input and $0.45 output.",
+  "Pick `gemma-3n-e4b-it` when your input includes audio, since it lists audio among its input modalities.",
+  "Pick `devstral-small-2505` when you want a Mistral AI provider model with the same text, image, and file inputs."
+ ],
+ "dropped": [],
+ "facts_hash": "c809c4127789",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 22190,
+  "discount": 0,
+  "charged": 22190
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses from images, files, and context using Google's Gemini 2.5 Pro model via Vertex AI.",
+ "use_cases": [
+  "Answer questions about uploaded images",
+  "Analyze documents and files",
+  "Write and review code",
+  "Solve math and science problems"
+ ],
+ "triggers": [
+  "gemini 2.5 pro",
+  "gemini 2.5 pro vertex ai",
+  "google gemini chat model",
+  "gemini reasoning model",
+  "gemini coding assistant",
+  "gemini image analysis",
+  "vertex ai gemini chat",
+  "google thinking model"
+ ],
+ "example": {
+  "text": "Explain what this diagram shows and list the main steps.",
+  "images": [
+   "https://example.com/process-flow-diagram.png"
+  ],
+  "reasoning_effort": "high",
+  "max_tokens": 1024
+ },
+ "example_note": "Sends an image with a question and asks for high reasoning effort and a 1024-token limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 27920,
+  "discount": 0,
+  "charged": 27920
+ }
+}

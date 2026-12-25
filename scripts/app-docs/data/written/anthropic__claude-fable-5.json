@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses from Claude Fable 5, a large language model that accepts text and images and uses tools.",
+ "use_cases": [
+  "Answer complex questions",
+  "Analyze uploaded images",
+  "Write and review code",
+  "Call external tools"
+ ],
+ "triggers": [
+  "claude fable 5",
+  "claude fable 5 api",
+  "anthropic claude fable 5",
+  "anthropic most capable model",
+  "claude 1m context model",
+  "claude vision reasoning model",
+  "claude chat api direct",
+  "anthropic claude tool use"
+ ],
+ "example": {
+  "text": "Describe the main risks shown in this network diagram.",
+  "images": [
+   "https://example.com/network-diagram.png"
+  ],
+  "reasoning_effort": "medium",
+  "max_tokens": 1024
+ },
+ "example_note": "Sends a text question with one image and asks the model to think at medium effort.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 26600,
+  "discount": 0,
+  "charged": 26600
+ }
+}

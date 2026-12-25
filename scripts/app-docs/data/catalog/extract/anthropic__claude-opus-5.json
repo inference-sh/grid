@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Opus 5",
+  "version": "5",
+  "tier": "flagship",
+  "tier_quote": "Anthropic's frontier Opus",
+  "context_window": "1M",
+  "max_output": "128k",
+  "parameters": null,
+  "input_modalities": [
+   "text",
+   "image"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.3,
+ "cost": {
+  "total": 13490,
+  "discount": 0,
+  "charged": 13490
+ }
+}

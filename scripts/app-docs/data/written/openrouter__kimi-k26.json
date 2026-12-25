@@ -1,0 +1,32 @@
+{
+ "purpose": "Generates text responses from the Kimi K2.6 chat model, with optional reasoning and tool calls.",
+ "use_cases": [
+  "answer a user question",
+  "reason through a multi-step problem",
+  "analyze attached images or files"
+ ],
+ "triggers": [
+  "kimi k2.6",
+  "kimi k2.6 chat",
+  "moonshot kimi model",
+  "kimi reasoning model",
+  "moonshot ai chat api",
+  "openrouter kimi k2.6",
+  "kimi chat completions",
+  "kimi thinking model"
+ ],
+ "example": {
+  "text": "Explain the difference between a list and a tuple in Python.",
+  "reasoning_effort": "low",
+  "max_tokens": 500
+ },
+ "example_note": "Sends a short text question with low reasoning effort and a 500-token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 5.9,
+ "cost": {
+  "total": 22600,
+  "discount": 0,
+  "charged": 22600
+ }
+}

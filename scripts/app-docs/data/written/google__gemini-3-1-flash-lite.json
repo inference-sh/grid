@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses from text, images, and files using the Gemini 3.1 Flash-Lite model via Vertex AI.",
+ "use_cases": [
+  "Answer questions about uploaded images",
+  "Summarize long documents",
+  "Run reasoning tasks on text prompts",
+  "Call tools in a chat conversation"
+ ],
+ "triggers": [
+  "gemini 3.1 flash-lite",
+  "gemini flash-lite api",
+  "vertex ai gemini flash lite",
+  "google gemini 3 low cost model",
+  "gemini high throughput model",
+  "gemini 1m context model",
+  "gemini vision chat",
+  "gemini flash lite openai compatible"
+ ],
+ "example": {
+  "text": "Describe the chart in this image and list the main trend.",
+  "images": [
+   "https://example.com/sales-chart-2025.png"
+  ],
+  "temperature": 0.2,
+  "max_tokens": 300
+ },
+ "example_note": "Sends a chart image with a prompt, low temperature, and a 300-token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 26120,
+  "discount": 0,
+  "charged": 26120
+ }
+}

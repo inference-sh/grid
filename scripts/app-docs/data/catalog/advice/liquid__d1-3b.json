@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a 3B model with text and image input that runs on inference.sh GPU, billed per second",
+  "the job needs vision support at small scale and you want GPU time billing rather than per-token prices"
+ ],
+ "choose_other": [
+  "Pick `decider-v1-1-27b` when you need a 27B vision model and can accept the listed $0.30 input price.",
+  "Pick `jev-27b-v1-1` when you need a 27B vision model with listed input price $0.12 instead.",
+  "Pick `jev-27b-vl` when you need a 27B vision model with listed input price $0.25 and its specific VL variant."
+ ],
+ "dropped": [
+  "cost matters most and you can accept GPU time billing instead of per-token pricing"
+ ],
+ "facts_hash": "93e5199730ad",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 20560,
+  "discount": 0,
+  "charged": 20560
+ }
+}

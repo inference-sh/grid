@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates or edits images from a text prompt using the Gemini Nano Banana 2.1 model via Vertex AI.",
+ "use_cases": [
+  "Generate images from text descriptions",
+  "Edit existing images with text instructions",
+  "Create images at up to 4K resolution",
+  "Ground images in real-world subjects with web search"
+ ],
+ "triggers": [
+  "gemini nano banana 2.1",
+  "nano banana 2.1 image generation",
+  "google vertex ai image model",
+  "gemini image editing",
+  "nano banana image editor",
+  "text to image gemini vertex",
+  "gemini mask editing images",
+  "generate 4k image google ai"
+ ],
+ "example": {
+  "prompt": "Replace the sky in this photo with a clear sunset over the sea.",
+  "images": [
+   "https://example.com/beach-photo.jpg"
+  ],
+  "aspect_ratio": "16:9",
+  "resolution": "2K"
+ },
+ "example_note": "This example edits one input photo with a new sky, at 16:9 and 2K resolution.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "task_id": "049hwxh9ngj7j8hgnc337p44cq",
+ "cost": {
+  "total": 27280,
+  "discount": 0,
+  "charged": 27280
+ }
+}

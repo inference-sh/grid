@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a 1M context window with text, image, and file inputs on the BYOK OpenAI Daybreak route",
+  "the job requires tool use with low, medium, or high reasoning effort and you bring your own OpenAI Daybreak key",
+  "cost is less important than routing through the Daybreak API key, since no price is listed for this model"
+ ],
+ "choose_other": [
+  "Choose `gpt-6-2-sol` when you want direct API routing via openai with listed prices of $2.00 input and $10.00 output.",
+  "Choose `gpt-6-luna` when you need the fast tier with a 128K max output and listed prices of $0.10 input and $0.50 output."
+ ],
+ "dropped": [
+  "Choose `openai-decisions` when your inputs are text and image only, and you want the listed direct API price of $0.10 input."
+ ],
+ "facts_hash": "d9c216e6004e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 28760,
+  "discount": 0,
+  "charged": 28760
+ }
+}

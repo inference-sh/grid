@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates animated videos from text prompts and optional background audio.",
+ "use_cases": [
+  "Animate a static scene from text",
+  "Create short 5 or 10 second videos",
+  "Produce vertical videos for social media",
+  "Add background music to generated video"
+ ],
+ "triggers": [
+  "wan 2.5 video generation",
+  "falai wan-2-5",
+  "text to video model",
+  "generate video from prompt",
+  "animate image with ai",
+  "ai video generator text prompt",
+  "wan 2.5 text-to-video",
+  "create short ai video"
+ ],
+ "example": {
+  "prompt": "A red fox walks through snow at sunrise, soft camera pan to the left.",
+  "aspect_ratio": "16:9",
+  "resolution": "720p",
+  "duration": "5"
+ },
+ "example_note": "This example creates a 5 second, 720p, 16:9 video of a fox in snow.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 22390,
+  "discount": 0,
+  "charged": 22390
+ }
+}

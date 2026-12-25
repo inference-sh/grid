@@ -1,0 +1,36 @@
+{
+ "purpose": "Runs Claude Opus 4.8 through Claude Code, using your own Claude Pro or Max plan for usage.",
+ "use_cases": [
+  "Answer complex reasoning questions",
+  "Write and review code",
+  "Analyze attached files and images",
+  "Check your Claude plan usage"
+ ],
+ "triggers": [
+  "claude opus 4.8",
+  "claude code",
+  "claude opus 4.8 api",
+  "claude setup-token",
+  "claude pro plan api",
+  "claude max plan api",
+  "anthropic claude coding model",
+  "claude reasoning model",
+  "claude code openai compatible"
+ ],
+ "example": {
+  "text": "Review this Python function for bugs and suggest a fix.",
+  "files": [
+   "https://example.com/parse_orders.py"
+  ],
+  "reasoning_effort": "high"
+ },
+ "example_note": "Sends a code file for review with high reasoning effort to the Claude model.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 24000,
+  "discount": 0,
+  "charged": 24000
+ }
+}
