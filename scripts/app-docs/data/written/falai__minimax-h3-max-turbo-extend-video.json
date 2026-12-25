@@ -1,0 +1,37 @@
+{
+ "purpose": "Extends an existing video with new prompt-guided footage using MiniMax H3 Max Turbo via fal.",
+ "use_cases": [
+  "Continue a short video clip",
+  "Add new footage to a source video",
+  "Generate a continuation with audio references",
+  "Produce a standalone continuation clip"
+ ],
+ "triggers": [
+  "minimax h3 max turbo extend video",
+  "minimax video extension",
+  "extend video with ai",
+  "video continuation generator",
+  "fal minimax h3 video extend",
+  "extend video clip ai",
+  "ai video to video extension",
+  "minimax h3 continuation video",
+  "add seconds to video with ai",
+  "minimax video extend 2k"
+ ],
+ "example": {
+  "video": "https://example.com/beach-walk-source.mp4",
+  "prompt": "The camera follows the walker as they reach the shoreline and a wave rolls in.",
+  "duration": 5,
+  "output": "extended",
+  "resolution": "1080P"
+ },
+ "example_note": "Adds five seconds of new footage to a source beach clip, returned as one combined video at 1080P.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 26420,
+  "discount": 0,
+  "charged": 26420
+ }
+}

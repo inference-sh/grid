@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a fast model with a 200K context window and a 64K max output",
+  "the job needs text, image, and file input with low, medium, or high reasoning effort",
+  "cost matters and you want $1.00 input and $5.00 output per 1M tokens with $0.10 cached",
+  "you want to call the model through the direct API (anthropic) route"
+ ],
+ "choose_other": [
+  "Pick `grok-build-0-1` when you need a 256K context window at $2.00 output per 1M tokens instead.",
+  "Pick `kimi-k2` when you want a 1T parameter model at $0.60 input and $2.50 output per 1M tokens through OpenRouter.",
+  "Pick `gpt-6-1-terra` when you need a 1050K context window and a 128K max output on the direct API (openai) route."
+ ],
+ "dropped": [],
+ "facts_hash": "e5d7daf5419e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 27940,
+  "discount": 0,
+  "charged": 27940
+ }
+}

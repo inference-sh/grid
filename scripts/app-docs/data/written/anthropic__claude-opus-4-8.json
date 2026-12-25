@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates text responses from Claude Opus 4.8, Anthropic's most capable Opus model, through the direct API.",
+ "use_cases": [
+  "Answer complex questions",
+  "Analyze images and documents",
+  "Write and review code",
+  "Use tools in multi-step tasks"
+ ],
+ "triggers": [
+  "claude opus 4.8",
+  "anthropic claude opus",
+  "claude opus 4.8 api",
+  "anthropic most capable model",
+  "claude vision reasoning",
+  "claude 1m context model",
+  "claude extended thinking api",
+  "anthropic direct api chat"
+ ],
+ "example": {
+  "text": "Summarize the main risks in this contract and list them as numbered points.",
+  "files": [
+   "https://example.com/vendor-contract-2024.pdf"
+  ],
+  "stream": false,
+  "reasoning_effort": "medium",
+  "max_tokens": 2000
+ },
+ "example_note": "Sends a contract file with a prompt and requests a complete, non-streamed risk summary.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 28590,
+  "discount": 0,
+  "charged": 28590
+ }
+}

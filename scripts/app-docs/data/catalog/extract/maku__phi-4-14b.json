@@ -1,0 +1,22 @@
+{
+ "raw": {
+  "provider": "Microsoft",
+  "family": "Phi",
+  "model": "Phi-4 14B",
+  "version": "4",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": null,
+  "max_output": null,
+  "parameters": "14B",
+  "input_modalities": [],
+  "byok": null
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.2,
+ "cost": {
+  "total": 10890,
+  "discount": 0,
+  "charged": 10890
+ }
+}

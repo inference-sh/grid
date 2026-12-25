@@ -1,0 +1,32 @@
+{
+ "purpose": "Generates realistic dialogue speech from text, with emotion control, nonverbal sounds, and optional voice cloning.",
+ "use_cases": [
+  "multi-speaker dialogue audio",
+  "speech with laughs or sighs",
+  "voice cloning from reference audio",
+  "natural-sounding narration audio"
+ ],
+ "triggers": [
+  "dia tts",
+  "dia text to speech",
+  "maku dia tts",
+  "dialogue text to speech",
+  "multi speaker tts",
+  "tts with nonverbals",
+  "voice cloning tts",
+  "realistic dialogue speech generator",
+  "text to speech with emotion"
+ ],
+ "example": {
+  "text": "[S1] Welcome to the show. (laughs) [S2] Thanks for having me. I am excited to be here."
+ },
+ "example_note": "Creates two-speaker dialogue with a laughing nonverbal sound from the first speaker.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 19910,
+  "discount": 0,
+  "charged": 19910
+ }
+}

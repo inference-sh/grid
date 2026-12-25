@@ -1,0 +1,34 @@
+{
+ "purpose": "Upscales a photo or render to a higher resolution with fine detail reconstruction.",
+ "use_cases": [
+  "Enlarge a low-resolution photo for print",
+  "Upscale a render to 4K or 8K",
+  "Prepare a large-format image from a small source",
+  "Add fine detail to a soft or compressed image"
+ ],
+ "triggers": [
+  "letzai upscaler",
+  "letzai image upscale",
+  "upscale image to 4k",
+  "upscale image to 8k",
+  "image super resolution letzai",
+  "letzai super-resolution",
+  "enlarge photo 36k",
+  "tiled image upscaler",
+  "upscale render letzai"
+ ],
+ "example": {
+  "image": "https://example.com/mountain-lake-photo.jpg",
+  "resolution": "8k",
+  "strength": 2
+ },
+ "example_note": "Upscales the mountain lake photo to 8k on the long edge with medium detail reconstruction.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 21430,
+  "discount": 0,
+  "charged": 21430
+ }
+}

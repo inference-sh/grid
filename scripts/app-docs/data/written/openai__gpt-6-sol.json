@@ -1,0 +1,37 @@
+{
+ "purpose": "Runs OpenAI's GPT-6 Sol model to generate text responses from text, image, and file inputs.",
+ "use_cases": [
+  "Answer questions about uploaded images",
+  "Summarize a file or document",
+  "Reason through a multi-step problem",
+  "Generate text with tool calls"
+ ],
+ "triggers": [
+  "gpt-6 sol",
+  "openai gpt-6 sol api",
+  "gpt-6 sol vision model",
+  "gpt-6 sol reasoning",
+  "openai gpt-6 mid-tier model",
+  "gpt-6 sol responses api",
+  "gpt-6 sol file input",
+  "use gpt-6 sol"
+ ],
+ "example": {
+  "text": "Describe the chart in this image and list the highest value.",
+  "images": [
+   "https://example.com/sales-chart-q3.png"
+  ],
+  "role": "user",
+  "reasoning_effort": "medium"
+ },
+ "example_note": "Sends a user question with one image and sets medium reasoning effort.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "task_id": "66at3rdxhcxzgbxjv2zx6pwkzh",
+ "cost": {
+  "total": 24950,
+  "discount": 0,
+  "charged": 24950
+ }
+}

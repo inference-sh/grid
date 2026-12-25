@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates short videos from a text prompt or a first-frame image, with optional last frame and pinned audio.",
+ "use_cases": [
+  "text-to-video clip generation",
+  "image-to-video animation from a first frame",
+  "video with a fixed soundtrack",
+  "video between a first and last frame"
+ ],
+ "triggers": [
+  "minimax h3 max turbo",
+  "minimax h3 video generation",
+  "fal minimax h3 text to video",
+  "fal image to video first last frame",
+  "h3 max turbo video with audio",
+  "minimax fast text to video 1080p",
+  "generate video from image minimax",
+  "fal ai native audio video model"
+ ],
+ "example": {
+  "prompt": "[0s-3s] A red kite rises over a green hill. [3s-6s] The kite turns toward the sun.",
+  "duration": 6,
+  "resolution": "768P",
+  "aspect_ratio": "16:9",
+  "prompt_expansion_mode": "balanced"
+ },
+ "example_note": "Creates a six-second 768P text-to-video clip with timeline markers and balanced prompt expansion.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 29610,
+  "discount": 0,
+  "charged": 29610
+ }
+}

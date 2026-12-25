@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates or edits photorealistic images from a text prompt and an optional reference image.",
+ "use_cases": [
+  "photorealistic product image generation",
+  "editing an existing photo with text instructions",
+  "creating multiple image variations from one prompt",
+  "generating images in a specific aspect ratio"
+ ],
+ "triggers": [
+  "mai image 2.5",
+  "microsoft mai image model",
+  "microsoft photorealistic image generator",
+  "text to image microsoft",
+  "ai image editing with prompt",
+  "generate photorealistic image from text",
+  "microsoft image editing model",
+  "pixel-level image control ai",
+  "mai-image-2-5 api"
+ ],
+ "example": {
+  "prompt": "Replace the background with a sunlit beach at sunset, keep the subject unchanged",
+  "image": "https://example.com/portrait-studio-photo.jpg",
+  "num_images": 2,
+  "aspect_ratio": "3:4",
+  "output_format": "png"
+ },
+ "example_note": "This example edits a reference photo, generates two images, and sets portrait aspect ratio and PNG output.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 23900,
+  "discount": 0,
+  "charged": 23900
+ }
+}

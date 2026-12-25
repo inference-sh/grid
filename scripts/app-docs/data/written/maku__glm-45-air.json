@@ -1,0 +1,40 @@
+{
+ "purpose": "Runs the GLM-4.5 Air model to answer chat prompts and perform multi-step logical analysis.",
+ "use_cases": [
+  "multi-step problem solving",
+  "logical analysis of a question",
+  "building an intelligent agent",
+  "answering chat prompts"
+ ],
+ "triggers": [
+  "glm-4.5 air",
+  "glm 4.5 air chat",
+  "zhipu glm-4.5 air api",
+  "glm-4.5 air openai compatible",
+  "run glm-4.5 air model",
+  "glm-4.5 air agent",
+  "glm-4.5 air logical analysis",
+  "maku glm-45-air"
+ ],
+ "example": {
+  "system_prompt": "You are a careful analyst. Answer in short steps.",
+  "model": "glm-4.5-air",
+  "temperature": 0.2,
+  "max_tokens": 512,
+  "context": [
+   {
+    "role": "user",
+    "text": "A train leaves at 09:15 and travels 180 km at 60 km/h. What time does it arrive?"
+   }
+  ]
+ },
+ "example_note": "Sends a short logic question with a system prompt and low temperature to the run function.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 26660,
+  "discount": 0,
+  "charged": 26660
+ }
+}

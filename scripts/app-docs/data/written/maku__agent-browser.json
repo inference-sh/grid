@@ -1,0 +1,34 @@
+{
+ "purpose": "Automates browser sessions for AI agents, letting them navigate pages, interact with @e element refs, take screenshots, record video, and run JavaScript.",
+ "use_cases": [
+  "Navigate a web page and read its elements",
+  "Take a screenshot of a web page",
+  "Record a video of a browser session",
+  "Run JavaScript on a loaded page"
+ ],
+ "triggers": [
+  "agent browser",
+  "browser automation for ai agents",
+  "ai agent web navigation tool",
+  "maku agent-browser",
+  "browser automation with @e refs",
+  "ai agent screenshot tool",
+  "ai agent record browser video",
+  "browser proxy configuration for agents"
+ ],
+ "example": {
+  "url": "https://example.com/products",
+  "width": 1280,
+  "height": 720,
+  "show_cursor": true
+ },
+ "example_note": "Opens the products page in a 1280 by 720 viewport and shows the cursor indicator.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 8.0,
+ "cost": {
+  "total": 22960,
+  "discount": 0,
+  "charged": 22960
+ }
+}

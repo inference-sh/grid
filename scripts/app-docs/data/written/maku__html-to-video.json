@@ -1,0 +1,36 @@
+{
+ "purpose": "Renders HTML, CSS, and JavaScript animations to a video file, with optional audio.",
+ "use_cases": [
+  "render GSAP timeline animation to MP4",
+  "export CSS animation as video clip",
+  "create transparent animated overlay video",
+  "convert web animation to GIF"
+ ],
+ "triggers": [
+  "html to video",
+  "render html animation to mp4",
+  "gsap timeline to video",
+  "css animation to video",
+  "web animations api export video",
+  "convert html animation to gif",
+  "html to video maku",
+  "render html with transparent background ..."
+ ],
+ "example": {
+  "html": "<div id=\"box\" style=\"width:100px;height:100px;background:red\"></div><script>gsap.to('#box',{x:300,duration:2});</script>",
+  "width": 640,
+  "height": 360,
+  "fps": 30,
+  "duration": 2,
+  "codec": "h264"
+ },
+ "example_note": "Renders a red box moving across the frame over two seconds as an H.264 video.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 22790,
+  "discount": 0,
+  "charged": 22790
+ }
+}

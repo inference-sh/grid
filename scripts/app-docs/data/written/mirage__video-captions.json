@@ -1,0 +1,31 @@
+{
+ "purpose": "Burns styled, animated captions onto a vertical video using Mirage caption templates, from an upload or an existing Mirage video ID.",
+ "use_cases": [
+  "add captions to a vertical video",
+  "apply an animated caption style",
+  "preview available caption templates"
+ ],
+ "triggers": [
+  "mirage video captions",
+  "burn captions onto video",
+  "animated captions for vertical video",
+  "add styled subtitles to mp4",
+  "caption template for short video",
+  "mirage caption style",
+  "add captions to 9:16 video",
+  "mirage video id captions"
+ ],
+ "example": {
+  "video": "https://example.com/morning-routine-clip.mp4",
+  "caption_style": "Alcyone"
+ },
+ "example_note": "This input captions a vertical MP4 upload with the Alcyone caption style.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 21720,
+  "discount": 0,
+  "charged": 21720
+ }
+}

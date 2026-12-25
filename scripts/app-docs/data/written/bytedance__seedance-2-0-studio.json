@@ -1,0 +1,39 @@
+{
+ "purpose": "Generates videos from text prompts, first-frame images, or multimodal reference images, videos, and audio.",
+ "use_cases": [
+  "Text-to-video clip creation",
+  "Image-to-video animation from a first frame",
+  "Multimodal reference-to-video generation",
+  "Video generation with synchronized audio"
+ ],
+ "triggers": [
+  "seedance 2.0 studio",
+  "seedance 2.0 video generation",
+  "bytedance seedance video",
+  "bytedance text-to-video",
+  "bytedance image-to-video",
+  "seedance reference-to-video",
+  "generate 4k video with audio",
+  "animate image into video seedance",
+  "multimodal video generator bytedance"
+ ],
+ "example": {
+  "prompt": "@Image1 is the style reference. A red paper crane flies over a calm lake at sunrise.",
+  "reference_images": [
+   "https://example.com/paper-crane-style.png"
+  ],
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "duration": 6,
+  "generate_audio": true
+ },
+ "example_note": "Generates a 6-second 16:9 video using one reference image for style, with synchronized audio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 3.2,
+ "cost": {
+  "total": 33860,
+  "discount": 0,
+  "charged": 33860
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "purpose": "Removes background noise from an audio file and returns the isolated voice audio.",
+ "use_cases": [
+  "Clean up noisy voice recordings",
+  "Remove background noise from interviews",
+  "Isolate speech from podcast audio",
+  "Prepare voiceovers without background sound"
+ ],
+ "triggers": [
+  "elevenlabs voice isolator",
+  "remove background noise from audio",
+  "isolate voice from audio file",
+  "elevenlabs noise removal",
+  "clean up voice recording",
+  "voice isolation online",
+  "remove noise from mp3",
+  "extract voice from background music",
+  "elevenlabs audio enhancement",
+  "denoise speech recording"
+ ],
+ "example": {
+  "audio": "https://example.com/interview-noisy-cafe.mp3"
+ },
+ "example_note": "This input sends one MP3 recording with background cafe noise for voice isolation.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": null
+}

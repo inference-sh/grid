@@ -1,0 +1,29 @@
+{
+ "purpose": "Runs the xLAM 2 32B model to perform multi-step reasoning and produce actionable plans from text prompts.",
+ "use_cases": [
+  "Multi-step reasoning over a task",
+  "Creating actionable plans",
+  "Language and context analysis"
+ ],
+ "triggers": [
+  "xlam 2 32b",
+  "xlam 2 32b chat",
+  "maku xlam-2-32b",
+  "xlam 2 32b planning",
+  "xlam 2 32b reasoning",
+  "run xlam 2 32b",
+  "xlam 2 32b openai compatible",
+  "xlam 2 32b action plan"
+ ],
+ "example": {
+  "system_prompt": "You are a planning assistant. Give short, numbered steps.",
+  "text": "Plan the steps to move a small office to a new building in four weeks.",
+  "temperature": 0.2,
+  "max_tokens": 500
+ },
+ "example_note": "Sends a planning request with a short system prompt and low temperature for stable numbered steps.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": null
+}

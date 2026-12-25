@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text, image, and file inputs with low, medium, or high reasoning effort on inference.sh GPU",
+  "the job needs tool use and vision, billed per millisecond of GPU time",
+  "you want the mistral-small-3-2-24b-it-2506 fast tier with the same input types as its neighbours"
+ ],
+ "choose_other": [
+  "Pick `gemma-3n-e4b-it` when you also need audio input, since it accepts audio and this model does not.",
+  "Pick `devstral-small-2505` when you want the Mistral AI provider listed for the model.",
+  "Pick `magistral-small-2506` when you need the same inputs and inference.sh GPU route with per-millisecond billing."
+ ],
+ "dropped": [],
+ "facts_hash": "b48efeb58258",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 22560,
+  "discount": 0,
+  "charged": 22560
+ }
+}

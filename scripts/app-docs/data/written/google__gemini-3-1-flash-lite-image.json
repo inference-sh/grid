@@ -1,0 +1,41 @@
+{
+ "purpose": "Generates or edits images from a text prompt and optional input images using Gemini 3.1 Flash Lite Image.",
+ "use_cases": [
+  "Text-to-image generation from a written description",
+  "Editing an existing photo with a text instruction",
+  "Creating wide banner images with extreme aspect ratios",
+  "Producing several image variations from one prompt"
+ ],
+ "triggers": [
+  "gemini 3.1 flash lite image",
+  "nanobanana 2 lite",
+  "gemini image generation",
+  "vertex ai image generation",
+  "fast text to image",
+  "gemini image editing",
+  "low latency image generator",
+  "google text to image model",
+  "generate image from text",
+  "edit image with prompt"
+ ],
+ "example": {
+  "prompt": "Change the background to a sunny beach, keep the person unchanged",
+  "images": [
+   "https://example.com/portrait-photo.jpg"
+  ],
+  "num_images": 2,
+  "aspect_ratio": "auto",
+  "resolution": "1K",
+  "output_format": "png",
+  "safety_tolerance": "BLOCK_MEDIUM_AND_ABOVE"
+ },
+ "example_note": "This input edits one portrait photo and returns two PNG images at 1K resolution.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 28780,
+  "discount": 0,
+  "charged": 28780
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates photorealistic images from a text prompt, with optional image-to-image editing.",
+ "use_cases": [
+  "photorealistic product or scene image",
+  "image-to-image variation of a photo",
+  "style-matched image from reference images",
+  "2K image for visual concepts"
+ ],
+ "triggers": [
+  "krea 2 large",
+  "krea ai image generator",
+  "krea text to image",
+  "krea photorealistic image",
+  "krea image to image",
+  "krea 2 large api",
+  "photorealistic text to image model",
+  "krea style reference image generation",
+  "2k image generation krea"
+ ],
+ "example": {
+  "prompt": "A ceramic coffee mug on a wooden table, soft morning light, shallow depth of field",
+  "aspect_ratio": "4:5",
+  "creativity": "low",
+  "seed": 42
+ },
+ "example_note": "Creates a photorealistic mug image in portrait ratio with low creativity and a fixed seed.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 22170,
+  "discount": 0,
+  "charged": 22170
+ }
+}

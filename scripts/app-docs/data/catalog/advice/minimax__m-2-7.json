@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a 200K context window with text, image, and file input",
+  "the job needs tool use, vision, and low, medium, or high reasoning effort",
+  "cost matters at $0.30 input and $1.20 output per 1M tokens",
+  "you want direct API access through the minimax route"
+ ],
+ "choose_other": [
+  "Pick `minimax-m-2-7-highspeed` when you want the fast tier with the same $0.30 and $1.20 prices and 200K context.",
+  "Pick `qwen3-6-27b` when you need a 262K context window and can accept $0.23 input and $1.36 output per 1M tokens.",
+  "Pick `minimax-m3` when you need a 1M context window or video input, at the same $0.30 and $1.20 prices."
+ ],
+ "dropped": [],
+ "facts_hash": "4295547a7a6f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 24200,
+  "discount": 0,
+  "charged": 24200
+ }
+}

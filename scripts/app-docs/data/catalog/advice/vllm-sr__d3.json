@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need image, video, or text input with vision on a flagship-tier model",
+  "the job needs a 27B model on inference.sh GPU, billed per second of GPU time"
+ ],
+ "choose_other": [
+  "Pick `d3-edge` when you need a 0.6B fast-tier model with text, image, and video input.",
+  "Pick `d3-lite` when you need a 0.8B fast-tier model with text, image, and video input.",
+  "Pick `d1-3b` when you need a 3B model from Liquid AI that accepts text and image input, without video."
+ ],
+ "dropped": [
+  "you need the largest parameter count of the listed Decision 3.0 models, at 27B"
+ ],
+ "facts_hash": "704ee756956f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 20420,
+  "discount": 0,
+  "charged": 20420
+ }
+}

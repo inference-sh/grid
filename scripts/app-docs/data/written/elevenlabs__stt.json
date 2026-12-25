@@ -1,0 +1,30 @@
+{
+ "purpose": "Transcribes audio files into text, with optional speaker identification and audio event tags.",
+ "use_cases": [
+  "Transcribe a recorded meeting",
+  "Identify speakers in an interview",
+  "Convert a podcast episode to text",
+  "Transcribe Spanish or French audio"
+ ],
+ "triggers": [
+  "elevenlabs speech to text",
+  "elevenlabs scribe transcription",
+  "scribe v2 transcribe audio",
+  "audio to text with speaker diarization",
+  "transcribe mp3 to text",
+  "speech to text api",
+  "elevenlabs transcribe audio file",
+  "transcribe interview with speakers"
+ ],
+ "example": {
+  "audio": "https://example.com/team-meeting-2024-05-12.mp3",
+  "model": "scribe_v2",
+  "diarize": true
+ },
+ "example_note": "Transcribes a meeting MP3 with the scribe_v2 model and identifies each speaker.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "task_id": "7az7vkxkjhk4yfbtp0ktm43wjb",
+ "cost": null
+}

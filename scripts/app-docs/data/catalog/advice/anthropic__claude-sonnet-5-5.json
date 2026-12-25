@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a direct Anthropic API route with 1M context and 128K max output",
+  "cached input is priced at $0.20, the same as Claude Sonnet 5 and GPT-6 Sol",
+  "the job needs text, image, or file input with low, medium, or high reasoning effort"
+ ],
+ "choose_other": [
+  "Pick `claude-sonnet-5` when you want the same Anthropic route, context, and prices but no max_output field is listed for it.",
+  "Pick `gpt-6-1-sol` when you want OpenAI's flagship tier with $0.10 cached input instead of $0.20.",
+  "Pick `claude-code-sonnet-5-5` when you want to use Claude Code through BYOK instead of the direct API route."
+ ],
+ "dropped": [],
+ "facts_hash": "1ee6ea8de0be",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 27370,
+  "discount": 0,
+  "charged": 27370
+ }
+}

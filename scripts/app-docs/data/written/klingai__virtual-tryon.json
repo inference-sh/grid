@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates a try-on image that shows a person wearing clothes from a clothing image.",
+ "use_cases": [
+  "Preview a clothing item on a person photo",
+  "Try on an upper and lower clothing combo",
+  "Check how a product photo looks on a model"
+ ],
+ "triggers": [
+  "virtual try on",
+  "ai clothing try on",
+  "kling virtual try on",
+  "kolors virtual try on",
+  "try clothes on photo",
+  "virtual fitting room ai",
+  "put clothes on person photo",
+  "outfit try on from product image",
+  "kling try on v1.5",
+  "upper and lower clothing try on"
+ ],
+ "example": {
+  "human_image": "https://example.com/person-full-body.jpg",
+  "cloth_image": "https://example.com/white-background-jacket.png",
+  "model": "kolors-virtual-try-on-v1"
+ },
+ "example_note": "This example sends a full body person photo and a jacket image to the v1 model.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 24260,
+  "discount": 0,
+  "charged": 24260
+ }
+}

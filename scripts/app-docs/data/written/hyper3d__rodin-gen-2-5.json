@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates 3D models from a text prompt or from one to five images of an object.",
+ "use_cases": [
+  "text to 3D model generation",
+  "3D model from product photos",
+  "quad mesh model for animation",
+  "PBR textured 3D asset export"
+ ],
+ "triggers": [
+  "hyper3d rodin",
+  "rodin gen-2.5",
+  "text to 3d model",
+  "image to 3d model",
+  "generate 3d model from image",
+  "hyper3d 3d generation",
+  "deemos rodin",
+  "3d model from text prompt",
+  "pbr textured 3d model",
+  "quad mesh 3d generator"
+ ],
+ "example": {
+  "prompt": "A wooden chair with a round seat and four thin legs",
+  "tier": "Gen-2.5-Medium",
+  "mesh_mode": "Quad",
+  "geometry_file_format": "glb"
+ },
+ "example_note": "Creates a quad mesh GLB model of a wooden chair from a text prompt.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 29860,
+  "discount": 0,
+  "charged": 29860
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates a talking video from a portrait photo using HeyGen, with speech, motion, and expressiveness settings.",
+ "use_cases": [
+  "Animate a portrait photo into a talking video",
+  "Lip-sync a face image to an audio file",
+  "Create a talking avatar from a script",
+  "Add a motion prompt to a still face image"
+ ],
+ "triggers": [
+  "heygen photo to video",
+  "heygen talking photo",
+  "animate portrait photo with heygen",
+  "heygen image to video",
+  "heygen talking avatar from photo",
+  "lip sync photo heygen",
+  "make photo speak heygen",
+  "heygen photo video generator",
+  "heygen avatar from image"
+ ],
+ "example": {
+  "image": "https://example.com/portrait-woman-studio.jpg",
+  "script": "Welcome to our product overview. Let's begin.",
+  "voice_id": "en-US-voice-01",
+  "aspect_ratio": "16:9"
+ },
+ "example_note": "Animates a studio portrait to speak a welcome script in a 16:9 video using a specified voice.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 24690,
+  "discount": 0,
+  "charged": 24690
+ }
+}

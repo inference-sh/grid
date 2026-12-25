@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates short animated videos from a still image and a text prompt.",
+ "use_cases": [
+  "animate a still photo",
+  "create a short video from an image",
+  "add motion described by a text prompt",
+  "produce a 480p or 720p clip from an image"
+ ],
+ "triggers": [
+  "pruna wan image to video",
+  "wan i2v video generation",
+  "pruna image to video",
+  "animate image with text prompt",
+  "turn photo into video",
+  "wan image-to-video model",
+  "pruna video generator",
+  "generate video from still image",
+  "pruna wan i2v api"
+ ],
+ "example": {
+  "prompt": "The camera slowly pans right as clouds drift across the sky.",
+  "image": "https://example.com/mountain-lake-photo.jpg",
+  "resolution": "720p",
+  "seed": 42
+ },
+ "example_note": "Animates a lake photo with a slow camera pan, at 720p, using a fixed seed.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 20300,
+  "discount": 0,
+  "charged": 20300
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "purpose": "Generates a video in which people from reference images replace characters in a source video, keeping its motion, timing, camera, and scene.",
+ "use_cases": [
+  "Replace a person in an existing video",
+  "Swap a character using reference photos",
+  "Put a specific person into footage",
+  "Keep original video motion and camera"
+ ],
+ "triggers": [
+  "p-video-replace",
+  "pruna video replace",
+  "pruna p-video",
+  "video character replacement",
+  "replace person in video",
+  "swap actor in video",
+  "video-to-video face swap",
+  "reference image video replacement",
+  "pruna ai video editing"
+ ],
+ "example": {
+  "video": "https://example.com/street-walk-source.mp4",
+  "images": [
+   "https://example.com/reference-woman-01.jpg"
+  ],
+  "instruction_prompt": "Replace the person in the source video with the woman from reference image 1. Keep the original motion and camera.",
+  "resolution": "720p",
+  "target_fps": "original"
+ },
+ "example_note": "Replaces the person in a source video with one reference woman, at 720p and the source frame rate.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.7,
+ "cost": {
+  "total": 25090,
+  "discount": 0,
+  "charged": 25090
+ }
+}

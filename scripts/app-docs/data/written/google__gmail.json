@@ -1,0 +1,32 @@
+{
+ "purpose": "Reads, sends, drafts, and organizes Gmail messages and labels for the user.",
+ "use_cases": [
+  "list all gmail labels",
+  "search and read gmail messages",
+  "send or draft gmail emails",
+  "download gmail attachments"
+ ],
+ "triggers": [
+  "gmail",
+  "google gmail",
+  "google mail api",
+  "gmail email",
+  "read gmail messages",
+  "send gmail email",
+  "create gmail draft",
+  "gmail labels",
+  "organize gmail inbox",
+  "google/gmail"
+ ],
+ "example": {},
+ "example_note": "This example has no input fields, because list_labels takes no input.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "task_id": "1ydyp95321w772sn6kqewj27k4",
+ "cost": {
+  "total": 15680,
+  "discount": 0,
+  "charged": 15680
+ }
+}

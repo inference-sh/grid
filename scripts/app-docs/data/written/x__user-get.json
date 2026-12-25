@@ -1,0 +1,31 @@
+{
+ "purpose": "Gets a user profile from X.com by user ID or username, returning bio, counts, verified status, and image URL.",
+ "use_cases": [
+  "Look up an X account profile",
+  "Check follower and following counts",
+  "Confirm verified status of an account",
+  "Retrieve profile image URL"
+ ],
+ "triggers": [
+  "x.com user profile lookup",
+  "get twitter user by username",
+  "x user api get profile",
+  "twitter user info by id",
+  "x.com follower count checker",
+  "lookup x account bio and verification",
+  "twitter profile api x/user-get",
+  "get x user details by handle"
+ ],
+ "example": {
+  "username": "elonmusk"
+ },
+ "example_note": "Looks up the X profile for the username elonmusk, without the @ sign.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 17820,
+  "discount": 0,
+  "charged": 17820
+ }
+}

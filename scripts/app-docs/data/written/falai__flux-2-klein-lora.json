@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates images from text prompts or edits existing images using FLUX.2 [klein] LoRA models.",
+ "use_cases": [
+  "Text-to-image generation from a written description",
+  "Image-to-image editing of uploaded pictures",
+  "Custom style adaptation with LoRA weights",
+  "Fine-tuned model variations for specific looks"
+ ],
+ "triggers": [
+  "flux.2 klein lora",
+  "flux klein image generation",
+  "black forest labs image model",
+  "flux 2 klein text to image",
+  "flux klein image to image",
+  "flux lora style generator",
+  "generate image with flux klein 9b",
+  "flux 2 klein 4b fast image"
+ ],
+ "example": {
+  "prompt": "A red bicycle leaning against a stone wall in morning light",
+  "model_size": "9b",
+  "width": 1024,
+  "height": 1024,
+  "output_format": "png"
+ },
+ "example_note": "Generates a square PNG image from a text prompt using the 9B model size.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 27910,
+  "discount": 0,
+  "charged": 27910
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "purpose": "Trains a custom LoRA style for Krea 2 Medium Turbo from uploaded training images, returning a style ID.",
+ "use_cases": [
+  "Train a custom art style",
+  "Create an object LoRA from photos",
+  "Build a character LoRA for generation",
+  "Save a reusable style for prompts"
+ ],
+ "triggers": [
+  "krea 2 medium turbo lora training",
+  "train lora krea 2",
+  "krea medium turbo custom style",
+  "krea 2 character lora",
+  "train custom style krea",
+  "krea 2 object lora training",
+  "krea lora from images",
+  "krea 2 medium turbo style id"
+ ],
+ "example": {
+  "name": "watercolor-botanical",
+  "images": [
+   "https://example.com/watercolor-botanical-01.png",
+   "https://example.com/watercolor-botanical-02.png",
+   "https://example.com/watercolor-botanical-03.png",
+   "https://example.com/watercolor-botanical-04.png",
+   "https://example.com/watercolor-botanical-05.png"
+  ],
+  "type": "Style",
+  "trigger_word": "wcbotanical",
+  "max_train_steps": 1000
+ },
+ "example_note": "Trains a style LoRA from five watercolor images, using a trigger word and 1000 steps.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 26040,
+  "discount": 0,
+  "charged": 26040
+ }
+}

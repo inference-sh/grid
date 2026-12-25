@@ -1,0 +1,38 @@
+{
+ "purpose": "Generates videos featuring characters from reference images and videos, with multi-character interaction and voice cloning.",
+ "use_cases": [
+  "Character video from reference image",
+  "Multi-character scene with two subjects",
+  "Video with cloned voice timbre",
+  "Scene composition from first frame"
+ ],
+ "triggers": [
+  "wan 2.7 reference to video",
+  "alibaba wan reference-to-video",
+  "wan 2.7 r2v",
+  "character video from reference image",
+  "reference image to video generator",
+  "voice timbre cloning video",
+  "multi-character video generation",
+  "first frame video control"
+ ],
+ "example": {
+  "prompt": "Image 1 walks through a rainy street and waves at Image 2.",
+  "reference_images": [
+   "https://example.com/character-hero.png",
+   "https://example.com/character-friend.png"
+  ],
+  "resolution": "720P",
+  "ratio": "16:9",
+  "duration": 5
+ },
+ "example_note": "Uses two reference images, a 720P output, a 16:9 ratio, and a 5 second duration.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 26710,
+  "discount": 0,
+  "charged": 26710
+ }
+}

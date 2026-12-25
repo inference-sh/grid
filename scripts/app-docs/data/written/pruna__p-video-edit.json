@@ -1,0 +1,32 @@
+{
+ "purpose": "Generates an edited video from a source video, a text prompt, and optional reference images.",
+ "use_cases": [
+  "Replace the sky in a video",
+  "Change the style of a video clip",
+  "Edit a short video from a text prompt",
+  "Apply identity or style from reference images"
+ ],
+ "triggers": [
+  "p-video-edit",
+  "pruna p-video-edit",
+  "pruna video editing",
+  "text prompt video edit",
+  "video to video ai edit",
+  "edit video with text prompt",
+  "ai video style transfer pruna",
+  "video edit with reference images"
+ ],
+ "example": {
+  "video": "https://example.com/beach-walk.mp4",
+  "prompt": "Replace the sky with a sunset"
+ },
+ "example_note": "Sends a 15-second-or-shorter clip and asks the app to replace the sky with a sunset.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 22350,
+  "discount": 0,
+  "charged": 22350
+ }
+}

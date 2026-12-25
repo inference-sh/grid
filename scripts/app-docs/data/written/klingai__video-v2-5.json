@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates short videos from text prompts or start frame images using Kling Video V2.5 Turbo.",
+ "use_cases": [
+  "text-to-video clip generation",
+  "animating a still image",
+  "start and end frame interpolation",
+  "short 1080p video creation"
+ ],
+ "triggers": [
+  "kling video v2.5 turbo",
+  "kling v2.5 turbo video generator",
+  "kling ai text to video",
+  "kling image to video",
+  "generate video from text",
+  "animate image into video",
+  "kling start end frame video",
+  "fast ai video generation 1080p"
+ ],
+ "example": {
+  "prompt": "A red fox walks through snow-covered pine trees at sunrise, slow camera pan to the right.",
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "duration": 5
+ },
+ "example_note": "This example generates a 5-second 16:9 1080p video from a text prompt only.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.7,
+ "cost": {
+  "total": 24020,
+  "discount": 0,
+  "charged": 24020
+ }
+}

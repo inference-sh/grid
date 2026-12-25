@@ -1,0 +1,30 @@
+{
+ "purpose": "Generates styled QR codes for URLs, Wi-Fi, contacts, events, payments and other data types.",
+ "use_cases": [
+  "Create a QR code for a website link",
+  "Make a printable QR code with a logo",
+  "Export a QR code as vector SVG or PDF"
+ ],
+ "triggers": [
+  "qr code generator",
+  "make qr code for url",
+  "styled qr code with logo",
+  "qr code generator maku",
+  "custom qr code colors and gradient",
+  "free qr code png svg download",
+  "qr code for website link",
+  "qr code with frame and caption"
+ ],
+ "example": {
+  "url": "https://example.com/spring-menu"
+ },
+ "example_note": "Creates a QR code that opens the given link; the default style and output settings are used.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 21510,
+  "discount": 0,
+  "charged": 21510
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates text responses for coding, complex reasoning, and tool-integrated tasks using an open-weights language model.",
+ "use_cases": [
+  "Write and debug source code",
+  "Solve multi-step reasoning problems",
+  "Call external tools for complex tasks",
+  "Answer questions with step-by-step analysis"
+ ],
+ "triggers": [
+  "glm-4.6",
+  "glm 4.6 model",
+  "zhipu glm-4.6",
+  "openrouter glm-4.6",
+  "open-weights coding model",
+  "open-source reasoning llm",
+  "glm-4.6 code generation",
+  "free coding llm with tools"
+ ],
+ "example": {
+  "text": "Write a Python function that checks whether a string is a valid IPv4 address. Include three test cases.",
+  "temperature": 0.2,
+  "max_tokens": 800,
+  "reasoning_effort": "medium"
+ },
+ "example_note": "Sends a coding request with low temperature, a token limit, and medium reasoning effort.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 25530,
+  "discount": 0,
+  "charged": 25530
+ }
+}

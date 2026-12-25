@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates chat responses with GPT-6 Sol, using your Daybreak-enabled OpenAI project key, with text, images, files, and tools.",
+ "use_cases": [
+  "Answer questions about text, images, and files",
+  "Analyze security-related material",
+  "Run tool calls with a 1M context model"
+ ],
+ "triggers": [
+  "gpt-6 sol",
+  "gpt-6 sol daybreak",
+  "openai gpt-6",
+  "openai daybreak model",
+  "daybreak cyber access chat",
+  "gpt-6 security reasoning",
+  "openai chat completions gpt-6",
+  "gpt-6 vision file analysis"
+ ],
+ "example": {
+  "text": "Summarize the main security risks in this log file and list the next steps.",
+  "files": [
+   "https://example.com/server-audit-log.txt"
+  ],
+  "role": "user",
+  "reasoning_effort": "medium"
+ },
+ "example_note": "Sends a log file and asks for a risk summary, with medium reasoning effort.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 25750,
+  "discount": 0,
+  "charged": 25750
+ }
+}

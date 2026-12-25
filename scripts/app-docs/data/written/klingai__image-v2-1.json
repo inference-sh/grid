@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates images from a text prompt, or from a text prompt plus reference images, using Kling Image V2.1.",
+ "use_cases": [
+  "text-to-image generation from a written description",
+  "multi-image reference composition",
+  "generating several image variations at once",
+  "creating images in a chosen aspect ratio"
+ ],
+ "triggers": [
+  "kling image v2.1",
+  "kling image v2",
+  "kolors v2.1 image generation",
+  "kling text to image",
+  "kling multi image reference",
+  "kolors text to image",
+  "kling image generator",
+  "kling image to image",
+  "generate image with kling ai",
+  "kling ai image composition"
+ ],
+ "example": {
+  "prompt": "A red bicycle leaning against a white stone wall, morning sunlight, soft shadows",
+  "negative_prompt": "blurry, extra wheels, text",
+  "aspect_ratio": "3:2",
+  "n": 2
+ },
+ "example_note": "This input requests two 3:2 images of a red bicycle, excluding blur, extra wheels, and text.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 22210,
+  "discount": 0,
+  "charged": 22210
+ }
+}

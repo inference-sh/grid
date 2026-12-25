@@ -1,0 +1,32 @@
+{
+ "purpose": "Searches ChemRxiv chemistry preprints through the Crossref API and returns matching papers with metadata.",
+ "use_cases": [
+  "Find chemistry preprints by keyword",
+  "Retrieve recent ChemRxiv papers by publication date",
+  "Get DOI and abstract for a research topic"
+ ],
+ "triggers": [
+  "search chemrxiv preprints",
+  "chemrxiv search",
+  "find chemistry preprints",
+  "crossref chemrxiv papers",
+  "search chemrxiv by keyword",
+  "list recent chemrxiv papers",
+  "chemrxiv doi lookup",
+  "crossref api preprint search"
+ ],
+ "example": {
+  "query": "perovskite solar cells",
+  "rows": 10,
+  "sort": "published-desc"
+ },
+ "example_note": "Searches for perovskite solar cell preprints and returns the 10 most recent results.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 21520,
+  "discount": 0,
+  "charged": 21520
+ }
+}

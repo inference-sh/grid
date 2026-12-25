@@ -1,0 +1,34 @@
+{
+ "purpose": "Extracts and analyzes text content from a single web page URL using Exa's content retrieval.",
+ "use_cases": [
+  "Extract full text from a web page",
+  "Summarize the content of a web page",
+  "Get links and images from a web page",
+  "Prepare web page content as LLM context"
+ ],
+ "triggers": [
+  "exa extract web page text",
+  "exa content retrieval from url",
+  "extract text from url with exa",
+  "exa web page summary",
+  "exa web scraping from a single url",
+  "scrape page content exa api",
+  "exa extract links from page",
+  "exa create llm context from webpage"
+ ],
+ "example": {
+  "url": "https://example.com/annual-report-2024.html",
+  "get_text": true,
+  "get_summary": true,
+  "summary_query": "List the main financial results"
+ },
+ "example_note": "Extracts the full page text and generates a summary guided by a financial results query.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 24710,
+  "discount": 0,
+  "charged": 24710
+ }
+}

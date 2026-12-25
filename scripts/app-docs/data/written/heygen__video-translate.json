@@ -1,0 +1,34 @@
+{
+ "purpose": "Translates videos into 30+ languages with voice cloning and lip-sync using HeyGen.",
+ "use_cases": [
+  "Translate a video into another language",
+  "Dub a video with a cloned voice",
+  "Add captions to a translated video",
+  "Translate only the audio track of a video"
+ ],
+ "triggers": [
+  "heygen video translate",
+  "heygen dubbing",
+  "translate video with lip sync",
+  "heygen voice cloning video",
+  "ai video dubbing heygen",
+  "translate video to spanish heygen",
+  "heygen lip-sync translation",
+  "dub video into multiple languages heygen"
+ ],
+ "example": {
+  "video": "https://example.com/product-demo-en.mp4",
+  "output_language": "Spanish (Spain)",
+  "mode": "precision",
+  "enable_caption": true
+ },
+ "example_note": "Translates an English product demo to Spanish with high-quality mode and captions enabled.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 22470,
+  "discount": 0,
+  "charged": 22470
+ }
+}

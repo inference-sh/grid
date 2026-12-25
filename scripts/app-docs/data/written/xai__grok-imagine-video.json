@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates or edits videos from text, images, or existing videos using xAI's Grok Imagine Video model.",
+ "use_cases": [
+  "text-to-video clip generation",
+  "animating a still image into video",
+  "editing an existing video from a prompt"
+ ],
+ "triggers": [
+  "grok imagine video",
+  "xai video generation",
+  "grok text to video",
+  "grok image to video",
+  "xai video editing",
+  "generate video with grok",
+  "animate image with xai",
+  "grok video model"
+ ],
+ "example": {
+  "prompt": "A red kite flies over a calm beach at sunset, camera slowly pans left.",
+  "duration": 5,
+  "aspect_ratio": "16:9",
+  "resolution": "720p"
+ },
+ "example_note": "This example generates a 5-second, 16:9, 720p video from a text prompt only.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 23420,
+  "discount": 0,
+  "charged": 23420
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates a new image by combining a text prompt with 1 to 6 reference images.",
+ "use_cases": [
+  "combine two reference photos into one image",
+  "place a person from one image into another scene",
+  "create an image from text and reference images",
+  "remix several reference images with a text description"
+ ],
+ "triggers": [
+  "reve remix",
+  "reve image remix",
+  "reve remix image generator",
+  "remix images with reve",
+  "reve text to image",
+  "reve image to image",
+  "combine reference images with reve",
+  "reve remix ai",
+  "reve model image remix"
+ ],
+ "example": {
+  "images": [
+   "https://example.com/woman-portrait.jpg",
+   "https://example.com/red-car.png"
+  ],
+  "prompt": "The woman from 0 driving the car from 1",
+  "aspect_ratio": "16:9"
+ },
+ "example_note": "Combines two reference images, placing the woman from image 0 in the car from image 1, in 16:9.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 21860,
+  "discount": 0,
+  "charged": 21860
+ }
+}

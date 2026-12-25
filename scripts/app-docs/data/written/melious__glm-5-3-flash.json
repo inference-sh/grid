@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses from a multimodal GLM 5.3 Flash model, accepting text, images, and files as input.",
+ "use_cases": [
+  "Answer questions about an image",
+  "Summarize a document or file",
+  "Reason through a multi-step problem",
+  "Chat with a long conversation context"
+ ],
+ "triggers": [
+  "glm 5.3 flash",
+  "glm-5-3-flash api",
+  "zai glm 5 multimodal model",
+  "glm 5 image input chat",
+  "melious glm api",
+  "glm flash long context 1m",
+  "zai mixture of experts chat model",
+  "glm vision reasoning model"
+ ],
+ "example": {
+  "text": "What objects are visible in this photo, and what is the person doing?",
+  "images": [
+   "https://example.com/park-scene.jpg"
+  ],
+  "temperature": 0.7,
+  "max_tokens": 512
+ },
+ "example_note": "Sends one image with a question. Sets sampling temperature and a maximum output of 512 tokens.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 25290,
+  "discount": 0,
+  "charged": 25290
+ }
+}

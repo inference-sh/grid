@@ -1,0 +1,42 @@
+{
+ "purpose": "Returns a probability for each answer to typed questions about text, images and videos.",
+ "use_cases": [
+  "Classify support tickets into routing categories",
+  "Moderate user-posted images against a policy",
+  "Score customer messages by urgency level"
+ ],
+ "triggers": [
+  "decision 3.0 d3-flash",
+  "d3-flash 9b model",
+  "vllm semantic router classification",
+  "vllm-sr decision model",
+  "text image video classification api",
+  "open-weights moderation model",
+  "probability for each answer routing",
+  "vllm semantic router d3-flash"
+ ],
+ "example": {
+  "state": "My order arrived broken and I want a refund today.",
+  "choices": [
+   {
+    "id": "intent",
+    "question": "What is the main intent of the message?",
+    "options": [
+     "refund",
+     "shipping",
+     "product question",
+     "other"
+    ]
+   }
+  ]
+ },
+ "example_note": "Sends one customer message and asks for the main intent, with four options.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 23010,
+  "discount": 0,
+  "charged": 23010
+ }
+}

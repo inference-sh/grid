@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates chat responses from text, images, and files using the GPT-6.3 Astra Healthcare model through an OpenAI-compatible API.",
+ "use_cases": [
+  "healthcare question answering",
+  "medical image interpretation",
+  "clinical document analysis",
+  "reasoning over patient-related text"
+ ],
+ "triggers": [
+  "gpt-6.3 astra healthcare",
+  "gpt-6.3 astra api",
+  "openai healthcare chat model",
+  "healthcare ai chat with vision",
+  "analyze medical images with openai",
+  "openai healthcare reasoning model",
+  "gpt-6.3 astra direct api",
+  "healthcare document analysis ai"
+ ],
+ "example": {
+  "text": "Describe the main findings in this chest X-ray and list any items that need review by a clinician.",
+  "images": [
+   "https://example.com/chest-xray-frontal.png"
+  ],
+  "role": "user",
+  "reasoning_effort": "medium"
+ },
+ "example_note": "Sends a chest X-ray image with a text request, using medium reasoning effort for a summary.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.8,
+ "cost": {
+  "total": 29930,
+  "discount": 0,
+  "charged": 29930
+ }
+}

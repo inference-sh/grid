@@ -1,0 +1,30 @@
+{
+ "purpose": "Gets trending topics on X for a given location, using a WOEID value.",
+ "use_cases": [
+  "Check worldwide trending topics",
+  "Find trends for a specific country",
+  "Compare trends across locations"
+ ],
+ "triggers": [
+  "x trending topics api",
+  "x trends by location",
+  "twitter trending topics api",
+  "get x trends woeid",
+  "x worldwide trends",
+  "x trending topics for country",
+  "twitter trends by woeid",
+  "x trends api"
+ ],
+ "example": {
+  "woeid": 23424977
+ },
+ "example_note": "Requests trending topics for the United States using WOEID 23424977.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 14850,
+  "discount": 0,
+  "charged": 14850
+ }
+}

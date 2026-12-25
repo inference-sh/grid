@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast model that accepts text, image, and file inputs with low, medium, or high reasoning effort",
+  "you need tool use and vision on the inference.sh GPU route without audio input",
+  "the job needs file input and tool use on the inference.sh GPU route"
+ ],
+ "choose_other": [
+  "Pick `gemma-3n-e4b-it` when your job needs audio input alongside text, image, and file inputs.",
+  "Pick `magistral-small-2506` when you want GPU time billed per millisecond, which the JSON lists for it.",
+  "Pick `mistral-small-3-2-24b-it-2506` when you want a Mistral Small 3.2 24B Instruct model with the same inputs and billing as neighbours."
+ ],
+ "dropped": [],
+ "facts_hash": "2e67eb5a4d8b",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 23010,
+  "discount": 0,
+  "charged": 23010
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates images from a text description using the Pruna Wan Image Small model.",
+ "use_cases": [
+  "rapid visual prototyping",
+  "batch image generation",
+  "quick concept image drafts",
+  "multiple image variations from one prompt"
+ ],
+ "triggers": [
+  "pruna wan image small",
+  "pruna text to image",
+  "wan image small generator",
+  "fast text to image model",
+  "batch text to image generation",
+  "rapid prototyping image generator",
+  "pruna image generation api",
+  "generate images from text fast"
+ ],
+ "example": {
+  "prompt": "A red bicycle leaning against a white wall in morning sunlight",
+  "aspect_ratio": "4:3",
+  "num_outputs": 2,
+  "seed": 42
+ },
+ "example_note": "Generates two 4:3 images of a bicycle with a fixed seed for repeatable results.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 19690,
+  "discount": 0,
+  "charged": 19690
+ }
+}

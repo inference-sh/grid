@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-6.3 Astra Healthcare",
+  "version": "6.3",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": "1.05M",
+  "max_output": "128k",
+  "parameters": null,
+  "input_modalities": [
+   "image",
+   "file"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.2,
+ "cost": {
+  "total": 12170,
+  "discount": 0,
+  "charged": 12170
+ }
+}

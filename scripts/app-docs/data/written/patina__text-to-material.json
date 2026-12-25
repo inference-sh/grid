@@ -1,0 +1,41 @@
+{
+ "purpose": "Generates tiling PBR materials up to 8K from a text prompt using fal.ai PATINA.",
+ "use_cases": [
+  "seamless tiling wood texture",
+  "PBR material for 3D asset",
+  "stone surface texture variation",
+  "inpainting regions of an existing texture"
+ ],
+ "triggers": [
+  "patina text to material",
+  "fal.ai patina",
+  "text to pbr material",
+  "generate tileable texture from text",
+  "seamless texture generator",
+  "pbr material generator",
+  "text to texture 8k",
+  "patina tiling texture ai",
+  "fal text to material"
+ ],
+ "example": {
+  "prompt": "weathered oak wood planks with worn varnish and fine grain",
+  "image_size": "square_hd",
+  "num_inference_steps": 4,
+  "tiling_mode": "both",
+  "basecolor": true,
+  "normal": true,
+  "roughness": true,
+  "output_format": "png"
+ },
+ "example_note": "This example generates an oak wood texture with basecolor, normal, and roughness maps in PNG format.",
+ "problems": [
+  "banned word in purpose"
+ ],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 29400,
+  "discount": 0,
+  "charged": 29400
+ }
+}

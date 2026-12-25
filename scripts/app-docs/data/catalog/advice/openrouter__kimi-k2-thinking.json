@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need cached input priced at $0.15 rather than $0.60 per 1M tokens.",
+  "the job needs text, image, and file input with low, medium, or high reasoning on OpenRouter.",
+  "cost matters more than the 262K context window that kimi-k2 offers."
+ ],
+ "choose_other": [
+  "Pick `kimi-k2` when you need a 262K context window and 1T parameters, since this model's context is not listed.",
+  "Pick `kimi-k26` when you want its listed $0.75 input and $3.50 output prices instead of this model's $0.60 and $2.50.",
+  "Pick `gemini-3-flash-preview` when you want the fast tier, with $0.50 input, $3.00 output, and $0.05 cached pricing."
+ ],
+ "dropped": [],
+ "facts_hash": "5c73a03a740e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 25600,
+  "discount": 0,
+  "charged": 25600
+ }
+}

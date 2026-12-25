@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates 3D models from a text prompt or from one to four images, in several file formats.",
+ "use_cases": [
+  "text to 3D model",
+  "image to 3D model",
+  "textured mesh with PBR maps",
+  "3D model for game or print"
+ ],
+ "triggers": [
+  "meshy 7.1",
+  "meshy text to 3d",
+  "meshy image to 3d",
+  "generate 3d model from text",
+  "convert image to 3d model",
+  "3d mesh from photo",
+  "pbr texture 3d generator",
+  "meshy glb fbx obj export",
+  "ai 3d model generator"
+ ],
+ "example": {
+  "prompt": "A wooden stool with three legs and a round seat",
+  "should_texture": true,
+  "enable_pbr": true,
+  "texture_resolution": "4k",
+  "format": "glb"
+ },
+ "example_note": "This input makes a textured 3D stool with PBR maps and exports it as a GLB file.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 29220,
+  "discount": 0,
+  "charged": 29220
+ }
+}

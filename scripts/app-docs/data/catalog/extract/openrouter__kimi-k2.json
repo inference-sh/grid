@@ -1,0 +1,22 @@
+{
+ "raw": {
+  "provider": "Moonshot AI",
+  "family": "Kimi",
+  "model": "Kimi K2 Instruct (0905)",
+  "version": "0905",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": "262K",
+  "max_output": null,
+  "parameters": "1T",
+  "input_modalities": [],
+  "byok": null
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.3,
+ "cost": {
+  "total": 13090,
+  "discount": 0,
+  "charged": 13090
+ }
+}

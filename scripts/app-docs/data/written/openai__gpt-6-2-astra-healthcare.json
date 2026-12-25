@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses from GPT-6.2 Astra Healthcare, accepting text, images, files, and tool definitions through a Chat Completions compatible API.",
+ "use_cases": [
+  "Answer healthcare questions from text",
+  "Analyze medical images with reasoning",
+  "Review uploaded healthcare documents",
+  "Call tools during a chat session"
+ ],
+ "triggers": [
+  "gpt-6.2 astra healthcare",
+  "openai healthcare model",
+  "gpt-6.2 astra api",
+  "healthcare chat with vision",
+  "openai healthcare reasoning model",
+  "analyze medical images openai",
+  "healthcare document review ai",
+  "gpt-6.2 astra direct api"
+ ],
+ "example": {
+  "text": "Summarize the key findings in this uploaded clinical report and list any items that need follow-up.",
+  "files": [
+   "https://example.com/clinical-report-summary.pdf"
+  ],
+  "role": "user",
+  "reasoning_effort": "medium"
+ },
+ "example_note": "Sends a clinical report file with a summary request and medium reasoning effort.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 27330,
+  "discount": 0,
+  "charged": 27330
+ }
+}

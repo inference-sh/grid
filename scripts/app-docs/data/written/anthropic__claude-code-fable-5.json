@@ -1,0 +1,31 @@
+{
+ "purpose": "Runs Claude Fable 5 through Claude Code on your own Claude Pro or Max plan.",
+ "use_cases": [
+  "Answer coding questions",
+  "Reason through technical problems",
+  "Check usage of your Claude plan"
+ ],
+ "triggers": [
+  "claude fable 5",
+  "claude code",
+  "claude code subscription",
+  "claude pro plan api",
+  "claude max plan model",
+  "claude setup-token",
+  "claude code reasoning model",
+  "claude coding assistant"
+ ],
+ "example": {
+  "text": "Explain what this Python function does and list any bugs.",
+  "reasoning_effort": "medium"
+ },
+ "example_note": "Sends a coding question with medium reasoning effort to the model.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 23490,
+  "discount": 0,
+  "charged": 23490
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "raw": {
+  "provider": "zhipu",
+  "family": "GLM",
+  "model": "GLM 5.2",
+  "version": "5.2",
+  "tier": "flagship",
+  "tier_quote": "zhipu's latest flagship language model",
+  "context_window": "1M",
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [
+   "text"
+  ],
+  "byok": null
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.2,
+ "cost": {
+  "total": 11470,
+  "discount": 0,
+  "charged": 11470
+ }
+}

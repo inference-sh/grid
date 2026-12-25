@@ -1,0 +1,32 @@
+{
+ "purpose": "Generates text responses with enhanced reasoning using the Kimi K2.5 model from Moonshot AI.",
+ "use_cases": [
+  "Answering complex questions",
+  "Solving multi-step reasoning problems",
+  "Analyzing text and attached files"
+ ],
+ "triggers": [
+  "kimi k2.5",
+  "kimi k2.5 model",
+  "moonshot ai kimi",
+  "kimi k2.5 chat",
+  "moonshot kimi reasoning model",
+  "openrouter kimi k2.5",
+  "kimi k2.5 api",
+  "chat with kimi k2.5"
+ ],
+ "example": {
+  "text": "Explain step by step how to find the derivative of x squared times sine x.",
+  "reasoning_effort": "high",
+  "temperature": 1.0
+ },
+ "example_note": "This input asks a math question with high reasoning effort and the recommended thinking temperature.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 24460,
+  "discount": 0,
+  "charged": 24460
+ }
+}

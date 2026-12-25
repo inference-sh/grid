@@ -1,0 +1,31 @@
+{
+ "purpose": "Searches the web with Ceramic AI and returns a formatted summary and a list of results.",
+ "use_cases": [
+  "Find current web pages on a topic",
+  "Summarize search results for a query",
+  "Retrieve short descriptions of web results"
+ ],
+ "triggers": [
+  "ceramic ai search",
+  "ceramic web search",
+  "web search with ceramic",
+  "ceramic ai web results",
+  "search the web ceramic",
+  "ceramic search api",
+  "find web pages ceramic ai",
+  "ceramic ai search summary"
+ ],
+ "example": {
+  "query": "renewable energy storage batteries",
+  "max_description_length": 2000
+ },
+ "example_note": "Searches the web for a keyword query and limits each result description to 2000 characters.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 16770,
+  "discount": 0,
+  "charged": 16770
+ }
+}

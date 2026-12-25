@@ -1,0 +1,32 @@
+{
+ "purpose": "Lists followers of an X user and returns their profiles, bios, follower counts, and join dates.",
+ "use_cases": [
+  "List followers of an X account",
+  "Export follower profiles with bios",
+  "Check follower counts and join dates",
+  "Review who follows a specific user"
+ ],
+ "triggers": [
+  "x followers list",
+  "get x followers",
+  "twitter followers list",
+  "list followers on x",
+  "x follower profiles export",
+  "twitter follower count and bios",
+  "x user followers api",
+  "export twitter followers"
+ ],
+ "example": {
+  "username": "exampleuser",
+  "max_results": 50
+ },
+ "example_note": "Gets up to 50 followers of the account named exampleuser, without the @ symbol.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 18820,
+  "discount": 0,
+  "charged": 18820
+ }
+}

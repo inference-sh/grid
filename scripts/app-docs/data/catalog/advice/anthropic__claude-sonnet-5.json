@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a Claude model with a 1M context window, direct Anthropic API access, and $2.00 input pricing.",
+  "the job needs text, image, or file input with low, medium, or high reasoning effort and cached input at $0.20.",
+  "cost matters and you want a mid-tier model priced at $2.00 input and $10.00 output per 1M tokens."
+ ],
+ "choose_other": [
+  "Pick `claude-sonnet-5-5` when you want the same pricing and 1M context but also need a stated max_output of 128K.",
+  "Pick `gpt-6-sol` when you prefer an OpenAI model with the same $2.00 input and $10.00 output prices and 128K max output.",
+  "Pick `claude-code-sonnet-5` when you want this Claude model through the BYOK Claude Code route instead of the direct API."
+ ],
+ "dropped": [],
+ "facts_hash": "9513de8bfdfb",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 28830,
+  "discount": 0,
+  "charged": 28830
+ }
+}

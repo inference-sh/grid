@@ -1,0 +1,33 @@
+{
+ "purpose": "Searches arXiv papers by query, with field prefixes, boolean operators, category filter, and sorting.",
+ "use_cases": [
+  "Find recent papers on a topic",
+  "Search papers by author name",
+  "List papers in one arXiv category"
+ ],
+ "triggers": [
+  "search arxiv papers",
+  "find arxiv preprints on a topic",
+  "arxiv papers by author",
+  "search arxiv by title keyword",
+  "filter arxiv papers by category",
+  "list latest arxiv submissions",
+  "arxiv search with boolean operators",
+  "find research papers on arxiv"
+ ],
+ "example": {
+  "query": "au:Hinton AND abs:neural",
+  "max_results": 10,
+  "sort_by": "submittedDate",
+  "sort_order": "descending"
+ },
+ "example_note": "Finds ten papers by author Hinton with neural in the abstract, newest first.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 7.4,
+ "cost": {
+  "total": 23040,
+  "discount": 0,
+  "charged": 23040
+ }
+}

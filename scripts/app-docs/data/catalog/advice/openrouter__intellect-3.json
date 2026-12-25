@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text, image, and file inputs with low, medium, or high reasoning effort.",
+  "the job needs tool use and vision alongside file input from a single skill.",
+  "you want the intellect-3 route, which lists tool use, vision, and file input as supported."
+ ],
+ "choose_other": [
+  "Choose `deepseek-v4-pro-0813` when you need a context window of 1M and a 1.6T parameter flagship tier.",
+  "Choose `qwen3-8b` when you want the Qwen family with the same text, image, and file input modalities.",
+  "Choose `minimax-m-25` when you want the MiniMax family with the same text, image, and file input modalities."
+ ],
+ "dropped": [],
+ "facts_hash": "ff6503d6ddba",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 21750,
+  "discount": 0,
+  "charged": 21750
+ }
+}

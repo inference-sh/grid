@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a direct OpenAI API route with cached input priced at $1.00",
+  "the job needs text, image, or file input with a 1M context window and 128K max output",
+  "you want reasoning effort set to low, medium, or high on the GPT family"
+ ],
+ "choose_other": [
+  "Pick `claude-fable-5-1` when you want Anthropic's direct API with cached input priced at $0.25 instead of $1.00.",
+  "Pick `claude-mythos-5` when you prefer an Anthropic model with the same $10.00 input and $50.00 output prices.",
+  "Pick `gpt-6-astra-daybreak` when you have your own OpenAI Daybreak API key and want to use the BYOK route."
+ ],
+ "dropped": [],
+ "facts_hash": "5d45d7515071",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 27000,
+  "discount": 0,
+  "charged": 27000
+ }
+}

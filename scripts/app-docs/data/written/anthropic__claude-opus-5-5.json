@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses from Claude Opus 5.5 for long agentic coding and knowledge work tasks.",
+ "use_cases": [
+  "Long-running agentic coding tasks",
+  "Knowledge work and document analysis",
+  "Image understanding and visual questions",
+  "Tool-using agent workflows"
+ ],
+ "triggers": [
+  "claude opus 5.5",
+  "anthropic claude opus",
+  "claude opus 5.5 api",
+  "anthropic opus coding model",
+  "claude agentic coding",
+  "claude 1m context model",
+  "claude vision reasoning api",
+  "anthropic direct api claude"
+ ],
+ "example": {
+  "text": "Review this function and list any bugs.",
+  "images": [
+   "https://example.com/screenshot-of-function.png"
+  ],
+  "reasoning_effort": "high",
+  "max_tokens": 2000
+ },
+ "example_note": "Sends a code question with one image and asks for high reasoning effort.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 27490,
+  "discount": 0,
+  "charged": 27490
+ }
+}

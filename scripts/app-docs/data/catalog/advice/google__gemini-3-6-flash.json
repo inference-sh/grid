@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast Gemini model with text, image, and file input at $1.50 input and $7.50 output per 1M tokens",
+  "the job needs low, medium, or high reasoning effort on the direct Vertex AI route and no context window is listed",
+  "cost matters and you want the same $1.50 and $7.50 pricing as the neighbours without a 1M context window"
+ ],
+ "choose_other": [
+  "Pick `gemini-3-7-flash` when you need a 1M context window alongside the same prices, inputs, and reasoning efforts.",
+  "Pick `gemini-3-8-flash` when you need a 1M context window alongside the same prices, inputs, and reasoning efforts.",
+  "Pick `gemini-4-hydrogen` when you need a 1M context window alongside the same prices, inputs, and reasoning efforts."
+ ],
+ "dropped": [],
+ "facts_hash": "539587bd887d",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 26080,
+  "discount": 0,
+  "charged": 26080
+ }
+}

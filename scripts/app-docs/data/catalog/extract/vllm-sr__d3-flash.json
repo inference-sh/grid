@@ -1,0 +1,26 @@
+{
+ "raw": {
+  "provider": "vLLM Semantic Router",
+  "family": "Decision",
+  "model": "Decision 3.0 d3-flash 9B",
+  "version": "3.0",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": null,
+  "max_output": null,
+  "parameters": "9B",
+  "input_modalities": [
+   "text",
+   "image",
+   "video"
+  ],
+  "byok": null
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.2,
+ "cost": {
+  "total": 12120,
+  "discount": 0,
+  "charged": 12120
+ }
+}

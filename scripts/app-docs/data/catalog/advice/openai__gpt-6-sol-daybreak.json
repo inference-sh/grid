@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 1M context window with text, image, and file inputs on the OpenAI Daybreak BYOK route.",
+  "the job needs low, medium, or high reasoning effort with tool use and vision on the Daybreak route.",
+  "you already hold an OpenAI Daybreak API key and want this GPT-6 Sol variant without a direct API price."
+ ],
+ "choose_other": [
+  "Choose `gpt-6-2-sol` when you want a direct OpenAI API route with listed prices of $2.00 input and $10.00 output.",
+  "Choose `gpt-6-sol` when you need the direct API route with a 128K max output and $0.20 cached input pricing.",
+  "Choose `gpt-6-luna-daybreak` when you want the same Daybreak route, 1M context, and input modalities under the Luna title."
+ ],
+ "dropped": [],
+ "facts_hash": "1271988ec8d6",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 29260,
+  "discount": 0,
+  "charged": 29260
+ }
+}

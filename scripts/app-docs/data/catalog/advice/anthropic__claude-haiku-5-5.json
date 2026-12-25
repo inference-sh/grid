@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a direct Anthropic API route with 128K max output and file input",
+  "the job needs $0.50 output pricing and $0.01 cached input, matching the neighbour prices exactly",
+  "you want low, medium, or high reasoning effort with text, image, and file inputs"
+ ],
+ "choose_other": [
+  "Pick `gemini-2-5-flash-lite` when you want output priced at $0.40 and can accept a route through Vertex AI.",
+  "Pick `glm-5-3-flash` when you need its listed input price of $0.11 and output price of $0.45 via melious.",
+  "Pick `claude-code-haiku-5-5` when you already use Claude Code with your own key and want the BYOK route."
+ ],
+ "dropped": [],
+ "facts_hash": "643736b4f455",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 26760,
+  "discount": 0,
+  "charged": 26760
+ }
+}

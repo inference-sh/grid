@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates images from text prompts or reference images using the Kling Image 3O model.",
+ "use_cases": [
+  "text-to-image illustration",
+  "image-to-image style transfer",
+  "series image generation",
+  "native 4K image output"
+ ],
+ "triggers": [
+  "kling image 3o",
+  "kolors image-3o",
+  "kling image generator",
+  "kling text to image",
+  "kling image to image",
+  "kolors text to image",
+  "generate 4k image with kling",
+  "kling series image generation",
+  "kling element control image"
+ ],
+ "example": {
+  "prompt": "A red bicycle leaning against a white brick wall, morning light, soft shadows",
+  "aspect_ratio": "3:2",
+  "resolution": "2k",
+  "n": 2
+ },
+ "example_note": "Creates two 2K images in 3:2 aspect ratio from a text description of a bicycle.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 22840,
+  "discount": 0,
+  "charged": 22840
+ }
+}

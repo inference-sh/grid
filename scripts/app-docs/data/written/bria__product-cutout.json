@@ -1,0 +1,32 @@
+{
+ "purpose": "Cuts out a product from an image and returns the product with a transparent background.",
+ "use_cases": [
+  "product photo background removal",
+  "e-commerce product cutout",
+  "transparent background for product images",
+  "remove background from product photo"
+ ],
+ "triggers": [
+  "bria product cutout",
+  "bria background removal",
+  "remove product background",
+  "product cutout transparent background",
+  "cut out product from image",
+  "bria rmbg product photo",
+  "transparent png product image",
+  "remove background bria ai"
+ ],
+ "example": {
+  "image": "https://example.com/red-sneaker-photo.jpg",
+  "preserve_alpha": false
+ },
+ "example_note": "Uses a sneaker photo URL and keeps alpha transparency disabled, so the background is removed.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 17010,
+  "discount": 0,
+  "charged": 17010
+ }
+}

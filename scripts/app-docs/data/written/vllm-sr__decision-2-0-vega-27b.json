@@ -1,0 +1,48 @@
+{
+ "purpose": "Returns probability answers for typed questions about a state in one model pass.",
+ "use_cases": [
+  "Classify customer support messages",
+  "Route requests to the right team",
+  "Score content for moderation risk"
+ ],
+ "triggers": [
+  "decision 2.0 vega 27b",
+  "vllm semantic router decision model",
+  "vllm-sr decision 2.0",
+  "open-weights text classification model",
+  "probability answers for text questions",
+  "route support tickets with llm",
+  "moderate content with probability scores",
+  "27b classification model vllm"
+ ],
+ "example": {
+  "state": "Customer writes: My order arrived damaged and I want a refund today.",
+  "choices": [
+   {
+    "id": "team",
+    "question": "Which team should handle this message?",
+    "options": [
+     "billing",
+     "shipping",
+     "returns",
+     "other"
+    ]
+   }
+  ],
+  "nouls": [
+   {
+    "id": "urgent",
+    "question": "Does the message need same-day action?"
+   }
+  ]
+ },
+ "example_note": "Sends one customer message with a choice question and a yes/no question.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 22860,
+  "discount": 0,
+  "charged": 22860
+ }
+}

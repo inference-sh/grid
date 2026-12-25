@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates a talking or singing avatar video from a portrait image and an audio file, with lip sync.",
+ "use_cases": [
+  "lip-synced talking avatar video",
+  "singing portrait video from audio",
+  "driving one person in a group photo"
+ ],
+ "triggers": [
+  "omnihuman 1.5 api",
+  "bytedance omnihuman",
+  "audio driven avatar video",
+  "portrait to talking video",
+  "lip sync avatar generator",
+  "talking avatar from photo and audio",
+  "multi character lip sync video",
+  "singing portrait video ai",
+  "bytedance lip-sync model"
+ ],
+ "example": {
+  "image": "https://example.com/group-photo-office.jpg",
+  "audio": "https://example.com/speech-intro.mp3",
+  "mask_index": 1
+ },
+ "example_note": "Drives the second largest detected subject in a group photo with a speech audio file.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 20320,
+  "discount": 0,
+  "charged": 20320
+ }
+}

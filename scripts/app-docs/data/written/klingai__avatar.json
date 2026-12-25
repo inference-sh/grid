@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates a broadcast-style talking head video of a digital human from a single face photo.",
+ "use_cases": [
+  "talking head video from a photo",
+  "digital human presenter video",
+  "avatar video from recorded audio"
+ ],
+ "triggers": [
+  "kling avatar",
+  "kling ai talking avatar",
+  "talking head video generator",
+  "photo to talking video",
+  "digital human video from photo",
+  "avatar speaks from audio",
+  "kling talking avatar api",
+  "make face photo talk"
+ ],
+ "example": {
+  "image": "https://example.com/presenter-front-face.jpg",
+  "audio": "https://example.com/welcome-narration.mp3",
+  "mode": "std",
+  "aspect_ratio": "16:9"
+ },
+ "example_note": "Uses a front-facing photo and an audio narration to create a 16:9 standard-mode video.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 23030,
+  "discount": 0,
+  "charged": 23030
+ }
+}

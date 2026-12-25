@@ -1,0 +1,38 @@
+{
+ "purpose": "Generates text responses from text, image, and audio inputs using a small, efficient open-weights model.",
+ "use_cases": [
+  "Describe the content of an image",
+  "Answer questions about a text document",
+  "Summarize or respond to an audio file",
+  "Run a chat conversation with a small model"
+ ],
+ "triggers": [
+  "gemma 3n e4b it",
+  "gemma 3n e4b instruct",
+  "maku gemma 3n",
+  "gemma 3n chat",
+  "gemma open weights model",
+  "small model image analysis",
+  "gemma vision model",
+  "gemma 3n openai compatible api",
+  "analyze image with gemma",
+  "run gemma 3n on small device"
+ ],
+ "example": {
+  "text": "Describe the main objects in this photo.",
+  "images": [
+   "https://example.com/kitchen-table-photo.jpg"
+  ],
+  "temperature": 0.7,
+  "max_tokens": 300
+ },
+ "example_note": "Sends one image and a text question, with moderate temperature and a 300-token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 25530,
+  "discount": 0,
+  "charged": 25530
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates speech audio from text using the Eleven Flash v2.5 text to speech model.",
+ "use_cases": [
+  "Convert long text to speech",
+  "Produce high volume narration audio",
+  "Create audio from a custom voice ID"
+ ],
+ "triggers": [
+  "eleven flash v2.5",
+  "elevenlabs flash text to speech",
+  "elevenlabs eleven flash",
+  "fast text to speech api",
+  "low cost text to speech",
+  "long text to speech conversion",
+  "high volume text to audio",
+  "elevenlabs tts model"
+ ],
+ "example": {
+  "text": "Welcome to the product guide. Press the power button to start the device.",
+  "voice": "adam",
+  "output_format": "mp3_44100_128",
+  "stability": 0.5
+ },
+ "example_note": "Converts a short two-sentence text to MP3 audio using the adam premade voice.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 23250,
+  "discount": 0,
+  "charged": 23250
+ }
+}

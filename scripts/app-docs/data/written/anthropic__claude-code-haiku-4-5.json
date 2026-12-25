@@ -1,0 +1,32 @@
+{
+ "purpose": "Runs Claude Haiku 4.5 through Claude Code on your own Claude Pro or Max plan for chat, reasoning, and coding tasks.",
+ "use_cases": [
+  "Answer questions with Claude Haiku 4.5",
+  "Write and review code",
+  "Reason through a multi-step problem"
+ ],
+ "triggers": [
+  "claude haiku 4.5",
+  "claude code haiku",
+  "anthropic haiku api",
+  "claude pro plan api",
+  "claude max plan inference",
+  "claude setup-token",
+  "claude code coding model",
+  "run claude haiku online"
+ ],
+ "example": {
+  "text": "Write a Python function that checks whether a string is a palindrome, ignoring case and spaces.",
+  "reasoning_effort": "low",
+  "max_tokens": 512
+ },
+ "example_note": "Sends one coding request with low reasoning effort and a 512-token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 24080,
+  "discount": 0,
+  "charged": 24080
+ }
+}

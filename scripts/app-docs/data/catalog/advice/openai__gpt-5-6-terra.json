@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need the $12.00 output price rate rather than $10.00 used by neighbours",
+  "cost of cached input is $0.20, matching gpt-6-sol but above gpt-6-1-sol and gpt-6-2-sol",
+  "the job needs a tier of mid with 1M context and 128K max output"
+ ],
+ "choose_other": [
+  "Pick `gpt-6-sol` when output price of $10.00 matters more than $12.00 output.",
+  "Pick `gpt-6-1-sol` when the flagship tier and cached input price of $0.10 are needed.",
+  "Pick `gpt-6-2-sol` when cached input at $0.10 and output at $10.00 are the priority."
+ ],
+ "dropped": [],
+ "facts_hash": "85f948290458",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 24620,
+  "discount": 0,
+  "charged": 24620
+ }
+}

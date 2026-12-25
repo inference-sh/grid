@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need Kimi K2.6 with image and file input plus tool use at $0.75 input and $3.50 output per 1M tokens",
+  "the job needs low, medium or high reasoning effort on OpenRouter and you want the lower $0.75 input price than kimi-k2",
+  "cost of input tokens matters more than a 1M context window, since this model's price is lower than openrouter-glm-5-2"
+ ],
+ "choose_other": [
+  "Pick `kimi-k2` when you want a $0.60 input and $2.50 output price with a 262K context window.",
+  "Pick `kimi-k2-thinking` when you need the same $0.60 input price and a cached price of $0.15 for repeated prompts.",
+  "Pick `openrouter-glm-5-2` when you need a 1M context window and can accept $1.00 input and $4.00 output per 1M tokens."
+ ],
+ "dropped": [],
+ "facts_hash": "b352186812bd",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 25980,
+  "discount": 0,
+  "charged": 25980
+ }
+}

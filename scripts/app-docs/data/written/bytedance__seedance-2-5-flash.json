@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates short videos with synchronized audio from text, image, video, and audio references.",
+ "use_cases": [
+  "text-to-video clip generation",
+  "image-to-video animation from a first frame",
+  "multimodal video from reference images",
+  "video with synchronized audio"
+ ],
+ "triggers": [
+  "seedance 2.5 flash",
+  "bytedance seedance video",
+  "byteplus ark video generation",
+  "text to video model",
+  "image to video generator",
+  "reference to video ai",
+  "ai video with native audio",
+  "seedance flash 720p video"
+ ],
+ "example": {
+  "prompt": "@Image1 is the first frame. The camera slowly pushes in while the leaves move in the wind.",
+  "image": "https://example.com/forest-first-frame.png",
+  "resolution": "720p",
+  "ratio": "adaptive",
+  "duration": 6,
+  "output_format": "mp4",
+  "generate_audio": true
+ },
+ "example_note": "Animates a first-frame image into a six-second 720p clip with generated synchronized audio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 30110,
+  "discount": 0,
+  "charged": 30110
+ }
+}

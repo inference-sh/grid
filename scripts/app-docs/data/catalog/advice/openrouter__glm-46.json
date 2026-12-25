@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "the job uses text, image, or file input with reasoning efforts low, medium, or high and tool use",
+  "you do not need a stated 1M context window, since this model's entry lists none"
+ ],
+ "choose_other": [
+  "Pick `kimi-k25` when you want Moonshot AI's Kimi K2.5 at $0.40 input and $1.90 output per 1M tokens.",
+  "Pick `melious-minimax-m3` when you need a 1M context window and cached input at $0.11, via direct API (melious).",
+  "Pick `deepseek-v4-1-flash-1017` when you need a 1M context window, the fast tier, and cached input at $0.034, via direct API (melious)."
+ ],
+ "dropped": [
+  "you need the lowest listed input price here at $0.43 per 1M tokens, routed via OpenRouter"
+ ],
+ "facts_hash": "035448b6ac36",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 24920,
+  "discount": 0,
+  "charged": 24920
+ }
+}

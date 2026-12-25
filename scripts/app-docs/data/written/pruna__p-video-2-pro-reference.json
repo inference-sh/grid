@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates a video with audio from a text prompt and up to 9 image, 3 video and 3 audio references.",
+ "use_cases": [
+  "Consistent character video from reference images",
+  "Motion transfer from a reference video",
+  "Video with a soundtrack from a reference audio file",
+  "Video between a first and last frame image"
+ ],
+ "triggers": [
+  "p-video-2-pro-reference",
+  "minimax h3 video generation",
+  "reference to video model",
+  "image to video with references",
+  "consistent character video generator",
+  "motion transfer video from reference",
+  "video generation with reference audio",
+  "generate video from images and prompt"
+ ],
+ "example": {
+  "prompt": "The character from the reference images walks through a city street at dusk, camera follows from behind.",
+  "images": [
+   "https://example.com/character-front.png"
+  ],
+  "duration": 8,
+  "resolution": "768p"
+ },
+ "example_note": "Uses one character reference image to create an 8-second 768p video with a consistent character.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.9,
+ "cost": {
+  "total": 29160,
+  "discount": 0,
+  "charged": 29160
+ }
+}

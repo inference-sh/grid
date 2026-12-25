@@ -1,0 +1,38 @@
+{
+ "purpose": "Generates text responses, reasoning, and tool calls from Kimi K3 for chat, vision, and coding tasks.",
+ "use_cases": [
+  "Long-horizon coding and debugging",
+  "Reasoning over long documents",
+  "Image and screenshot analysis",
+  "Agentic tool-calling workflows"
+ ],
+ "triggers": [
+  "kimi k3",
+  "kimi k3 api",
+  "moonshot kimi k3",
+  "open-weight multimodal model",
+  "kimi vision model api",
+  "long context coding model",
+  "melious kimi k3",
+  "1m context reasoning model",
+  "openai compatible kimi api",
+  "kimi agentic model"
+ ],
+ "example": {
+  "text": "Review this screenshot of a failing build and explain the likely cause.",
+  "images": [
+   "https://example.com/build-error-screenshot.png"
+  ],
+  "reasoning_effort": "high",
+  "max_tokens": 1024
+ },
+ "example_note": "Sends a build-error screenshot and asks for diagnosis with high reasoning effort.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 26020,
+  "discount": 0,
+  "charged": 26020
+ }
+}

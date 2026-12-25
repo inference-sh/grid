@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need the direct Anthropic API route with cached input at $1.00",
+  "the job needs a 1M context window with text, image, and file inputs",
+  "cost matters and the $10.00 input and $50.00 output prices suit the budget"
+ ],
+ "choose_other": [
+  "Pick `claude-fable-5-1` when you need cached input priced at $0.25 instead of $1.00.",
+  "Pick `gpt-6-astra` when you want an OpenAI route with the same $10.00 input and $50.00 output prices.",
+  "Pick `claude-code-fable-5` when you already have Claude Code access and prefer a BYOK route instead of the direct API."
+ ],
+ "dropped": [],
+ "facts_hash": "2d93bcfa7a7e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 25830,
+  "discount": 0,
+  "charged": 25830
+ }
+}

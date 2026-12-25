@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates a character performance video by transferring facial expressions, gestures, and body movement from a reference video.",
+ "use_cases": [
+  "animate a character image with a performance",
+  "transfer facial expressions to a character video",
+  "apply reference gestures to a character",
+  "create a character lip-sync performance clip"
+ ],
+ "triggers": [
+  "runway act-two",
+  "runway act two video",
+  "runway character performance transfer",
+  "runway video-to-video animation",
+  "animate character image from reference ...",
+  "transfer facial expressions to ...",
+  "runway act-two body control",
+  "character performance transfer runway"
+ ],
+ "example": {
+  "character": "https://example.com/hero-portrait.png",
+  "character_type": "image",
+  "reference_video": "https://example.com/actor-performance-clip.mp4",
+  "ratio": "1280:720",
+  "expression_intensity": 3
+ },
+ "example_note": "Animates a character image using a reference performance video, in 16:9 at medium expression intensity.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 22330,
+  "discount": 0,
+  "charged": 22330
+ }
+}

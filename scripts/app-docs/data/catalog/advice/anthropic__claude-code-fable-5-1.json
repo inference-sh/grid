@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need Claude Fable 5.1 through Claude Code using your own key (BYOK)",
+  "the job needs text, image, and file input with low, medium, or high reasoning effort",
+  "you want tool use and vision in the Claude Code route rather than the direct API",
+  "you are working inside Claude Code and want the Fable 5.1 model there"
+ ],
+ "choose_other": [
+  "Pick `claude-fable-5-1` when you want direct API access with a 1M context window, 128K max output, and listed per-token prices.",
+  "Pick `claude-code-fable-5` when you want the earlier Fable 5 model in Claude Code with the same inputs and reasoning levels.",
+  "Pick `claude-code-haiku-4-5` or `claude-code-haiku-5-5` when the job is better served by the fast tier in Claude Code."
+ ],
+ "dropped": [],
+ "facts_hash": "039fde13fcd5",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 27210,
+  "discount": 0,
+  "charged": 27210
+ }
+}

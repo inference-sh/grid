@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates text responses and reasoning with the GLM 5.3 model for complex coding and long-horizon agentic tasks.",
+ "use_cases": [
+  "Complex coding task",
+  "Long-horizon agentic workflow",
+  "Code generation and review",
+  "Multi-step reasoning question"
+ ],
+ "triggers": [
+  "glm 5.3",
+  "glm-5-3 model",
+  "zai glm 5.3 api",
+  "melious glm 5.3",
+  "glm coding model",
+  "glm agentic model",
+  "glm 1m context model",
+  "glm reasoning model"
+ ],
+ "example": {
+  "text": "Write a Python function that parses a CSV file and returns the row count per column.",
+  "context_size": 1000000,
+  "reasoning_effort": "high",
+  "max_tokens": 2048
+ },
+ "example_note": "Sends a coding request with high reasoning effort and a bounded output length.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 22800,
+  "discount": 0,
+  "charged": 22800
+ }
+}

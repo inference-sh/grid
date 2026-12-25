@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates text responses and reasoning with DeepSeek V4 Pro 0813, a text-only model for agentic and coding tasks.",
+ "use_cases": [
+  "Agentic task planning",
+  "Code writing and review",
+  "Multi-step reasoning questions",
+  "Long-document text analysis"
+ ],
+ "triggers": [
+  "deepseek v4 pro",
+  "deepseek v4 pro 0813",
+  "deepseek reasoning model",
+  "deepseek coding model",
+  "melious deepseek api",
+  "deepseek 1m context model",
+  "deepseek agentic model",
+  "text generation with deepseek"
+ ],
+ "example": {
+  "text": "Write a Python function that returns the longest common prefix of a list of strings.",
+  "reasoning_effort": "high",
+  "temperature": 0.2,
+  "max_tokens": 1024
+ },
+ "example_note": "Sends a coding request with high reasoning effort and low temperature for a precise Python function.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 24030,
+  "discount": 0,
+  "charged": 24030
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a direct Google Vertex AI route with 1M context and text, image, and file input",
+  "the job needs low, medium, or high reasoning effort at $4.00 input and $20.00 output per 1M tokens",
+  "cost matters less than having no cached-input price listed for this model in the JSON"
+ ],
+ "choose_other": [
+  "Choose `gemini-4-argon` when you want the same Google Gemini flagship specs, pricing, and Vertex AI route as this model.",
+  "Choose `claude-opus-5-5` when you need a 128K max output and a listed cached input price of $0.20 per 1M tokens.",
+  "Choose `gpt-5-6-sol` when you need a 128K max output and a listed cached input price of $0.40 per 1M tokens, routed directly through OpenAI."
+ ],
+ "dropped": [],
+ "facts_hash": "223168d005e7",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 26090,
+  "discount": 0,
+  "charged": 26090
+ }
+}

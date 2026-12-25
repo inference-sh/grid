@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "the job is a direct Google route through Vertex AI with text, image, and file input",
+  "cost matters more than cached-input pricing, since no cached price is listed for this model"
+ ],
+ "choose_other": [
+  "Pick `claude-haiku-5-5` when you need a 128K max output and cached input at $0.01.",
+  "Pick `gpt-6-luna` when you need a 128K max output and cached input at $0.01 via the OpenAI route.",
+  "Pick `glm-5-3-flash` when you need cached input at $0.023 or a 320B parameter count."
+ ],
+ "dropped": [
+  "you need the lowest output price of the listed options at $0.40 per 1M tokens"
+ ],
+ "facts_hash": "753cbcc29204",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 25260,
+  "discount": 0,
+  "charged": 25260
+ }
+}

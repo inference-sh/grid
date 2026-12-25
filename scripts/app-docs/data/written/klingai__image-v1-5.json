@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates images from a text prompt, with optional subject or face reference for character consistency.",
+ "use_cases": [
+  "text-to-image illustration",
+  "character image with consistent face",
+  "portrait generation from reference photo",
+  "product or scene image in set aspect ratio"
+ ],
+ "triggers": [
+  "kling image v1.5",
+  "kling ai image generator",
+  "kolors v1.5 text to image",
+  "kling image face reference",
+  "kling text to image",
+  "kling subject reference image",
+  "generate image keep same face",
+  "kolors image generator api",
+  "kling ai character consistency image"
+ ],
+ "example": {
+  "prompt": "A woman in a red raincoat walking through a quiet city street at dusk, cinematic lighting",
+  "image": "https://example.com/portrait-reference.jpg",
+  "image_reference": "face",
+  "aspect_ratio": "9:16",
+  "n": 2
+ },
+ "example_note": "Generates two vertical images of a person in a red raincoat, keeping the face from the reference photo.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 23220,
+  "discount": 0,
+  "charged": 23220
+ }
+}

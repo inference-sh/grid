@@ -1,0 +1,44 @@
+{
+ "purpose": "Evaluates text and images against typed questions and returns structured answers that code can act on.",
+ "use_cases": [
+  "Classify support messages into categories",
+  "Route incoming content to the right team",
+  "Moderate user posts and images against a policy",
+  "Score content on ordered levels"
+ ],
+ "triggers": [
+  "jev classification api",
+  "jev model routing text",
+  "typesafe jev content moderation",
+  "jev image classification",
+  "classify text with jev",
+  "typesafe jev structured answers",
+  "jev vision moderation",
+  "jev noul probability yes no"
+ ],
+ "example": {
+  "model": "jev-latest",
+  "state": "Customer message: My order arrived broken and I want a refund.",
+  "choices": [
+   {
+    "id": "topic",
+    "question": "What is the main topic of the message?",
+    "options": [
+     "billing",
+     "shipping",
+     "product_damage",
+     "other"
+    ]
+   }
+  ]
+ },
+ "example_note": "Sends one customer message and asks Jev to pick its main topic from four options.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 27360,
+  "discount": 0,
+  "charged": 27360
+ }
+}

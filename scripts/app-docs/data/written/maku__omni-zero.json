@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates stylized portraits from a base image, a composition image, a style image, and an identity image.",
+ "use_cases": [
+  "Stylized portrait generation from photos",
+  "Applying a reference art style to a face",
+  "Keeping a person's identity across styled images"
+ ],
+ "triggers": [
+  "omnizero",
+  "maku omnizero",
+  "omni zero image model",
+  "stylized portrait generator",
+  "text to image portrait",
+  "image to image style transfer",
+  "face identity style transfer",
+  "maku image app",
+  "portrait without training data"
+ ],
+ "example": {
+  "prompt": "a stylized portrait of a woman with soft lighting",
+  "base_image": "https://example.com/base-portrait.jpg",
+  "composition_image": "https://example.com/composition-pose.jpg",
+  "style_image": "https://example.com/style-watercolor.png",
+  "identity_image": "https://example.com/identity-face.jpg"
+ },
+ "example_note": "This input sets a text prompt and provides the four required image files for a styled portrait.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 21950,
+  "discount": 0,
+  "charged": 21950
+ }
+}

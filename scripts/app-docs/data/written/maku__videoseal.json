@@ -1,0 +1,34 @@
+{
+ "purpose": "Embeds or detects imperceptible watermarks in images and videos.",
+ "use_cases": [
+  "Add invisible watermark to video",
+  "Embed ownership message in image",
+  "Detect watermark in media file",
+  "Verify origin of video file"
+ ],
+ "triggers": [
+  "videoseal watermark",
+  "invisible watermark for video",
+  "embed watermark in image",
+  "detect watermark in video",
+  "videoseal maku",
+  "imperceptible image watermarking",
+  "video watermark detection tool",
+  "embed message in video file"
+ ],
+ "example": {
+  "file": "https://example.com/product-demo-clip.mp4",
+  "mode": "embed",
+  "scaling_w": 0.2,
+  "message": "owner-2024"
+ },
+ "example_note": "Embeds the message owner-2024 into a demo video with default watermark strength.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 22150,
+  "discount": 0,
+  "charged": 22150
+ }
+}

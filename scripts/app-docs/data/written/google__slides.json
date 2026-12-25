@@ -1,0 +1,31 @@
+{
+ "purpose": "Reads, creates, and edits Google Slides presentations, including slide content and text boxes.",
+ "use_cases": [
+  "Read text from a presentation",
+  "Create a new slide deck",
+  "Add a text box to a slide",
+  "Delete an unused slide"
+ ],
+ "triggers": [
+  "google slides api",
+  "read google slides presentation",
+  "create google slides with ai",
+  "edit google slides automatically",
+  "google slides text extraction",
+  "add slide to google slides",
+  "google slides agent tool",
+  "google slides integration"
+ ],
+ "example": {
+  "presentation_id": "1aBcD3eFgHiJkLmNoPqRsTuVwXyZ0123456789"
+ },
+ "example_note": "Gets the slides and text of one presentation by its presentation ID.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 18530,
+  "discount": 0,
+  "charged": 18530
+ }
+}

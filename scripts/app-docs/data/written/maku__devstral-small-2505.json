@@ -1,0 +1,34 @@
+{
+ "purpose": "Runs Devstral Small 25.05, an agent model for software engineering tasks created by Mistral AI and All Hands AI.",
+ "use_cases": [
+  "software engineering task automation",
+  "code editing with an agent",
+  "agent-based coding assistance"
+ ],
+ "triggers": [
+  "devstral small 25.05",
+  "devstral small",
+  "devstral model",
+  "mistral devstral",
+  "all hands ai devstral",
+  "mistral ai coding agent",
+  "software engineering agent model",
+  "devstral openai compatible api",
+  "run devstral small"
+ ],
+ "example": {
+  "system_prompt": "You are a software engineering agent. Read the code and make the requested change.",
+  "context_size": 8192,
+  "temperature": 0.2,
+  "max_tokens": 1024
+ },
+ "example_note": "This input sets a system prompt, context size, low temperature, and maximum output tokens for the run function.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 25390,
+  "discount": 0,
+  "charged": 25390
+ }
+}

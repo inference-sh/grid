@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates images from a text prompt, optionally using custom LoRA weights and an input image.",
+ "use_cases": [
+  "text-to-image generation from a prompt",
+  "image-to-image transformation of an input image",
+  "applying custom LoRA styles from HuggingFace",
+  "generating multiple image variations from one prompt"
+ ],
+ "triggers": [
+  "flux dev lora image generation",
+  "p-image-lora flux text to image",
+  "generate image with flux.1 dev",
+  "flux lora huggingface image",
+  "flux image to image transformation",
+  "pruna flux dev lora",
+  "text to image with custom lora",
+  "flux img2img with lora weights"
+ ],
+ "example": {
+  "prompt": "a red bicycle leaning against a stone wall, morning light",
+  "lora": "owner/watercolor-style",
+  "lora_scale": 1,
+  "aspect_ratio": "3:2",
+  "num_outputs": 2
+ },
+ "example_note": "Generates two 3:2 images of a bicycle using a watercolor LoRA at scale 1.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 29310,
+  "discount": 0,
+  "charged": 29310
+ }
+}

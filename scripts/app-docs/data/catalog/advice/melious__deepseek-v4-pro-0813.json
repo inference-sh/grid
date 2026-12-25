@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 1.6T-parameter flagship with a 1M context window and image or file input",
+  "you need tool use, vision and file input plus low, medium or high reasoning effort",
+  "the job requires no per-token price figures, since this model's JSON lists no price"
+ ],
+ "choose_other": [
+  "Pick `claude-fable-5` when you want a listed $10.00 input and $50.00 output price with $1.00 cached input.",
+  "Pick `claude-fable-5-1` when you want a listed $0.25 cached input price while keeping the same $10.00 input and $50.00 output prices.",
+  "Pick `claude-mythos-5` when you want a 128K max output with the same listed $10.00 input and $50.00 output prices."
+ ],
+ "dropped": [],
+ "facts_hash": "cd1c0e0eab67",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 24720,
+  "discount": 0,
+  "charged": 24720
+ }
+}

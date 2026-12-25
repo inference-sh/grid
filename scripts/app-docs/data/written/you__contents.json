@@ -1,0 +1,35 @@
+{
+ "purpose": "Fetches clean markdown or HTML content from up to 10 URLs per request.",
+ "use_cases": [
+  "Extract article text from web pages",
+  "Convert web pages to markdown",
+  "Batch-fetch content from several URLs"
+ ],
+ "triggers": [
+  "you.com contents api",
+  "you.com fetch url as markdown",
+  "you.com web scraping api",
+  "you.com batch url content fetch",
+  "you.com html extraction",
+  "you.com scrape pages to markdown",
+  "you.com url to clean text",
+  "you.com contents api crawl timeout"
+ ],
+ "example": {
+  "urls": [
+   "https://example.com/product-overview.html",
+   "https://example.com/pricing-guide.html"
+  ],
+  "format": "markdown",
+  "crawl_timeout": 25
+ },
+ "example_note": "Fetches two pages as markdown, with a 25-second timeout for JavaScript-heavy pages.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 22730,
+  "discount": 0,
+  "charged": 22730
+ }
+}

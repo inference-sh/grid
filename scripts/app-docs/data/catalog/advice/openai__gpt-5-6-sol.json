@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a cached input price of $0.40 per 1M tokens, versus $0.20 for claude-opus-5-5.",
+  "the job needs up to 128K max output with a 1M context window, plus text, image, and file input.",
+  "you want a direct OpenAI API route rather than Anthropic or Vertex AI."
+ ],
+ "choose_other": [
+  "Pick `claude-opus-5-5` when you want a cached input price of $0.20 per 1M tokens instead of $0.40.",
+  "Pick `gemini-4-argon` when you want a Vertex AI route and do not need a listed max output of 128K.",
+  "Pick `gemini-4-carbon` when you want a Vertex AI route with the same listed prices and modalities as the Gemini 4 Argon option."
+ ],
+ "dropped": [],
+ "facts_hash": "a607a2f07db0",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 25590,
+  "discount": 0,
+  "charged": 25590
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "purpose": "Generates audio from a text prompt, with optional video or audio conditioning inputs.",
+ "use_cases": [
+  "sound effect generation",
+  "video-to-audio soundtrack creation",
+  "audio generation from reference audio"
+ ],
+ "triggers": [
+  "audio-x generator",
+  "maku audio-x",
+  "audio-x sound effects",
+  "generate sound effects from text",
+  "video to audio ai",
+  "add audio to video automatically",
+  "open weights audio generation",
+  "text to audio generator",
+  "audiox video-to-audio"
+ ],
+ "example": {
+  "prompt": "A dog barks twice in a quiet park, then birds chirp.",
+  "seconds_total": 10
+ },
+ "example_note": "Generates a 10-second audio clip from a text prompt describing a dog and birds.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 9.4,
+ "cost": {
+  "total": 22360,
+  "discount": 0,
+  "charged": 22360
+ }
+}

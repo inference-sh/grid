@@ -1,0 +1,22 @@
+{
+ "raw": {
+  "provider": "Google",
+  "family": "Gemini",
+  "model": "Gemini 4 Neon",
+  "version": "4",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": "1M",
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [],
+  "byok": null
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.1,
+ "cost": {
+  "total": 10890,
+  "discount": 0,
+  "charged": 10890
+ }
+}

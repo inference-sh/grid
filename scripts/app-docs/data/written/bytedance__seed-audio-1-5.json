@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates synced sound effects, ambience, music and dialogue for a video from a text prompt.",
+ "use_cases": [
+  "Add sound effects to a video",
+  "Create background music for a clip",
+  "Dub speech in a video into 30 languages",
+  "Separate speech and music from a mixed audio track"
+ ],
+ "triggers": [
+  "seed audio 1.5",
+  "bytedance seed audio",
+  "byteplus seed audio",
+  "video to audio ai",
+  "add sound effects to video",
+  "ai video dubbing",
+  "bytedance video dubbing",
+  "ai audio track separation",
+  "generate music for video ai",
+  "text to audio bytedance"
+ ],
+ "example": {
+  "video": "https://example.com/forest-walk-clip.mp4",
+  "prompt": "Soft wind through pine trees, distant birds, and light acoustic guitar music at low volume."
+ },
+ "example_note": "Sends a forest video with a prompt for wind, birds, and soft guitar music.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 29910,
+  "discount": 0,
+  "charged": 29910
+ }
+}

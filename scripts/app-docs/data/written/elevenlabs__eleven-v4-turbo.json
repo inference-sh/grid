@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates speech audio from text, or speaks streamed text as it is written, using the Eleven v4 Turbo model.",
+ "use_cases": [
+  "Convert article text to an audio file",
+  "Narrate short scripts with a premade voice",
+  "Speak live text over a socket stream",
+  "Create speech with a custom cloned voice"
+ ],
+ "triggers": [
+  "eleven v4 turbo text to speech",
+  "elevenlabs v4 turbo tts",
+  "elevenlabs text to speech api",
+  "low latency text to speech",
+  "realtime text to speech streaming",
+  "text to speech mp3 file",
+  "elevenlabs streaming tts socket",
+  "convert text to audio elevenlabs"
+ ],
+ "example": {
+  "text": "Welcome to the team. [excited] Your first task is ready in the project folder.",
+  "voice": "sarah",
+  "output_format": "mp3_44100_128"
+ },
+ "example_note": "Converts a two-sentence welcome message to standard quality MP3 using the Sarah premade voice.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 26110,
+  "discount": 0,
+  "charged": 26110
+ }
+}

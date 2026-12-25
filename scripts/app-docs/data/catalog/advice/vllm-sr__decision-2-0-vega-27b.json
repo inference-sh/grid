@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a larger context window of 32K than the 16,384 offered by the Nox 4B"
+ ],
+ "choose_other": [
+  "Pick `decision-2-0-nox-4b` when you need a smaller 4.21B model with input priced at $0.08.",
+  "Pick `jev-27b-vl` when your job includes images, since it accepts text and image input at $0.25.",
+  "Pick `decider-v1-1-27b` when you need image input and can accept $0.30 input pricing."
+ ],
+ "dropped": [
+  "the job is text-only and you want the $0.20 input price over the $0.25 or $0.30 neighbours",
+  "cost matters more than image input, since this model accepts text only"
+ ],
+ "facts_hash": "d537a7ab0315",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 20490,
+  "discount": 0,
+  "charged": 20490
+ }
+}

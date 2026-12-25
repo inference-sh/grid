@@ -1,0 +1,34 @@
+{
+ "purpose": "Converts images and PDF files into structured markdown text using document OCR with reading-order detection.",
+ "use_cases": [
+  "Convert scanned research paper to markdown",
+  "Extract tables from PDF document",
+  "Read math formulas from document image",
+  "Extract plain text from photographed page"
+ ],
+ "triggers": [
+  "deepseek ocr 2",
+  "deepseek ocr",
+  "document ocr to markdown",
+  "pdf to markdown converter",
+  "ocr for math and tables",
+  "extract tables from pdf image",
+  "image to structured markdown",
+  "deepseek ocr online"
+ ],
+ "example": {
+  "image": "https://example.com/research-paper-page-4.pdf",
+  "task": "markdown",
+  "mode": "gundam",
+  "auto_rotate": true
+ },
+ "example_note": "Converts a rotated PDF page of a research paper to markdown using the gundam mode.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 20560,
+  "discount": 0,
+  "charged": 20560
+ }
+}

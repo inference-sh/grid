@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a 7.94B parameter model with a 16,384 context window and text input",
+  "the job needs a larger model than the 0.75B, 1.88B, or 4.21B neighbours offer"
+ ],
+ "choose_other": [
+  "Pick `decision-2-0-nox-4b` when you need a 4.21B model with the same 16,384 context window and text input."
+ ],
+ "dropped": [
+  "cost is less important than size, since this model's input price is $0.05 per 1M tokens",
+  "Pick `decision-2-0-sol-2b` when you need a smaller 1.88B model with input price $0.04 per 1M tokens.",
+  "Pick `decision-2-0-eos-0-8b` when you need a 0.75B model with input price $0.03 per 1M tokens and a fast tier."
+ ],
+ "facts_hash": "bfe834199206",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 22800,
+  "discount": 0,
+  "charged": 22800
+ }
+}

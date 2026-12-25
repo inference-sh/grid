@@ -1,0 +1,34 @@
+{
+ "purpose": "Replaces the background of an input video with a new image or another video.",
+ "use_cases": [
+  "replace video background",
+  "swap background with image",
+  "change background of video clip",
+  "put video subject on new scene"
+ ],
+ "triggers": [
+  "bria video replace background",
+  "bria background replacement video",
+  "replace video background with image",
+  "change video background online",
+  "swap video background with another video",
+  "bria video-to-video background",
+  "video background replacement ai",
+  "remove and replace video background"
+ ],
+ "example": {
+  "video_url": "https://example.com/presenter-talking-head.mp4",
+  "background_url": "https://example.com/office-skyline-backdrop.jpg",
+  "output_container_and_codec": "mp4_h264",
+  "preserve_audio": true
+ },
+ "example_note": "Replaces the background of a talking-head MP4 with a skyline image and keeps the original audio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 20120,
+  "discount": 0,
+  "charged": 20120
+ }
+}

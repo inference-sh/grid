@@ -1,0 +1,39 @@
+{
+ "purpose": "Generates 3D models from text descriptions or from up to five reference images.",
+ "use_cases": [
+  "text-to-3D model creation",
+  "image-to-3D model conversion",
+  "3D model export in multiple file formats",
+  "3D asset generation with PBR materials"
+ ],
+ "triggers": [
+  "rodin 3d generator",
+  "rodin text to 3d",
+  "rodin image to 3d",
+  "generate 3d model from text",
+  "generate 3d model from image",
+  "text to 3d model generator",
+  "image to 3d model generator",
+  "3d model from photo",
+  "maku rodin 3d",
+  "convert image to glb"
+ ],
+ "example": {
+  "prompt": "A futuristic robot with sleek metallic design",
+  "input_images": [
+   "https://example.com/robot-reference-front.png"
+  ],
+  "geometry_file_format": "glb",
+  "material": "PBR",
+  "quality_mesh_option": "150K Triangle"
+ },
+ "example_note": "This example sets a text prompt, one reference image, GLB output, PBR material, and a 150K triangle mesh.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 28000,
+  "discount": 0,
+  "charged": 28000
+ }
+}

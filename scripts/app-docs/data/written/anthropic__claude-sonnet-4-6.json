@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates text responses from a language model that accepts text and images and supports tool use.",
+ "use_cases": [
+  "Answer questions about uploaded images",
+  "Reason through multi-step technical problems",
+  "Write and review code",
+  "Call external tools during a conversation"
+ ],
+ "triggers": [
+  "claude sonnet 4.6",
+  "anthropic claude sonnet",
+  "claude sonnet api",
+  "claude vision model",
+  "claude extended thinking",
+  "anthropic direct api",
+  "claude 1m context model",
+  "claude chat with images"
+ ],
+ "example": {
+  "text": "Describe the main components in this diagram and list any errors.",
+  "images": [
+   "https://example.com/system-architecture-diagram.png"
+  ],
+  "stream": false
+ },
+ "example_note": "Sends one image and a text question, and returns the full response without streaming.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 25790,
+  "discount": 0,
+  "charged": 25790
+ }
+}

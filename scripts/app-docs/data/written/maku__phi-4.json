@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates text responses, summaries, translations, and answers to questions using the Phi-4 language model.",
+ "use_cases": [
+  "Summarize long documents",
+  "Translate text between languages",
+  "Answer questions about provided content",
+  "Interpret charts, tables, and images"
+ ],
+ "triggers": [
+  "phi-4 chat model",
+  "microsoft phi-4 text generation",
+  "phi-4 summarize text",
+  "phi-4 translate text",
+  "phi-4 answer questions",
+  "phi-4 analyze chart image",
+  "phi-4 language model api",
+  "phi-4 openai compatible chat"
+ ],
+ "example": {
+  "system_prompt": "You are a helpful assistant. Answer in short sentences.",
+  "text": "Summarize the main points of the attached report in three bullet points.",
+  "files": [
+   "https://example.com/quarterly-sales-report.pdf"
+  ],
+  "temperature": 0.2,
+  "max_tokens": 300
+ },
+ "example_note": "Sends a summarization request with one attached report, using low temperature and a short output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 25520,
+  "discount": 0,
+  "charged": 25520
+ }
+}

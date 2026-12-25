@@ -1,0 +1,32 @@
+{
+ "purpose": "Lists users who liked a specific post and returns their profiles with follower counts.",
+ "use_cases": [
+  "Find users who liked a post",
+  "Review profiles of post likers",
+  "Compare follower counts of likers",
+  "Collect likers for audience analysis"
+ ],
+ "triggers": [
+  "x post likers",
+  "twitter post likers api",
+  "list users who liked tweet",
+  "get likers of x post",
+  "x likes profiles follower count",
+  "twitter tweet likes list",
+  "x post engagement users",
+  "who liked my tweet x api"
+ ],
+ "example": {
+  "tweet_id": "1789012345678901234",
+  "max_results": 50
+ },
+ "example_note": "Requests up to 50 users who liked the post with the given tweet ID.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 16550,
+  "discount": 0,
+  "charged": 16550
+ }
+}

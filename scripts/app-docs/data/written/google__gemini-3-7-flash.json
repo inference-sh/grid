@@ -1,0 +1,34 @@
+{
+ "purpose": "Runs the Gemini 3.7 Flash model to answer chat prompts, reason over text and images, and write code.",
+ "use_cases": [
+  "Write and review software code",
+  "Build web development components",
+  "Run multi-step agentic workflows",
+  "Analyze images and reason over text"
+ ],
+ "triggers": [
+  "gemini 3.7 flash",
+  "gemini 3.7 flash vertex ai",
+  "google gemini 3.7 flash chat",
+  "gemini flash coding model",
+  "gemini flash web development",
+  "gemini flash agentic workflow",
+  "gemini flash vision reasoning",
+  "vertex ai gemini flash model"
+ ],
+ "example": {
+  "text": "Write a Python function that checks whether a string is a palindrome. Include two test cases.",
+  "temperature": 0.2,
+  "max_tokens": 500
+ },
+ "example_note": "Sends a coding request with low temperature and a output limit of 500 tokens.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "task_id": "0bkcjjve8gtw6mxqs5reec8ry9",
+ "cost": {
+  "total": 27000,
+  "discount": 0,
+  "charged": 27000
+ }
+}

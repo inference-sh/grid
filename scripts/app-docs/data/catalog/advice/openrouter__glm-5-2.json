@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 1M context window with text, image, and file input on OpenRouter",
+  "cost matters more than a $3.41 or $5.00 output price, at $4.00 per 1M output tokens",
+  "the job needs tool use and reasoning efforts low, medium, or high on the OpenRouter route"
+ ],
+ "choose_other": [
+  "Pick `glm-5-3` when you want the direct ZAI API route via melious, priced at $1.14 input and $3.41 output.",
+  "Pick `gpt-6-1-terra` when you need a 1050K context window and a 128K max output, priced at $1.00 input and $5.00 output.",
+  "Pick `grok-4-3` when you want the direct xAI API route, priced at $1.25 input and $2.50 output per 1M tokens."
+ ],
+ "dropped": [],
+ "facts_hash": "011801f9e229",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 27820,
+  "discount": 0,
+  "charged": 27820
+ }
+}

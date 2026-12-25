@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates stylized images by combining a subject from a content image with a style from a style image.",
+ "use_cases": [
+  "subject-preserving style transfer",
+  "identity-consistent portrait stylization",
+  "text-guided image generation from a reference"
+ ],
+ "triggers": [
+  "bytedance uso image generation",
+  "uso image editor",
+  "bytedance uso style transfer",
+  "uso identity preserving image",
+  "bytedance uso text to image",
+  "uso image to image editing",
+  "combine subject and style image ai",
+  "bytedance uso face style"
+ ],
+ "example": {
+  "prompt": "A woman reading a book in a sunlit cafe, watercolor style",
+  "content_image": "https://example.com/portrait-woman.jpg",
+  "style_image": "https://example.com/watercolor-reference.png",
+  "width": 1024,
+  "height": 1024,
+  "guidance": 3.5,
+  "seed": 42
+ },
+ "example_note": "Applies a watercolor style to a portrait while keeping the subject identity from the content image.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 23580,
+  "discount": 0,
+  "charged": 23580
+ }
+}

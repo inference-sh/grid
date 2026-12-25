@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need image, file, and video input in one model",
+  "you want a 1M context window at $0.30 input and $1.20 output per 1M tokens",
+  "the job needs low, medium, or high reasoning effort with tool use and direct MiniMax API routing"
+ ],
+ "choose_other": [
+  "Pick `deepseek-v4-1-flash` when you want lower input pricing at $0.23 per 1M tokens and do not need video input.",
+  "Pick `gpt-5-6-luna` when you need a 128K max output and OpenAI as the provider, with cached input at $0.02 per 1M tokens.",
+  "Pick `melious-minimax-m3` when you want the same MiniMax M3 model through the melious route with 428B parameters and cached input at $0.11."
+ ],
+ "dropped": [],
+ "facts_hash": "a322d8253432",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 27400,
+  "discount": 0,
+  "charged": 27400
+ }
+}

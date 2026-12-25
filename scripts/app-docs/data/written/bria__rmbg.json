@@ -1,0 +1,32 @@
+{
+ "purpose": "Removes the background from an image and produces a transparent cutout.",
+ "use_cases": [
+  "remove background from photo",
+  "create transparent png cutout",
+  "isolate subject from image background"
+ ],
+ "triggers": [
+  "remove background",
+  "background removal",
+  "bria background removal",
+  "bria rmbg",
+  "transparent background png",
+  "cut out subject from photo",
+  "remove image background online",
+  "bria remove background"
+ ],
+ "example": {
+  "image": "https://example.com/portrait-studio-photo.jpg",
+  "preserve_alpha": true
+ },
+ "example_note": "Removes the background from a portrait photo and keeps partially transparent areas.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "task_id": "2zwn7s4n4dm6m4kqtk1k1x93dw",
+ "cost": {
+  "total": 15370,
+  "discount": 0,
+  "charged": 15370
+ }
+}

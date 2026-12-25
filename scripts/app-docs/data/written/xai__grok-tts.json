@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates natural speech audio from text using xAI's Text to Speech API.",
+ "use_cases": [
+  "convert article text to audio",
+  "create voiceover for short video",
+  "produce spoken audio in multiple languages",
+  "generate expressive narration with speech tags"
+ ],
+ "triggers": [
+  "grok tts",
+  "xai text to speech",
+  "xai tts api",
+  "grok text to speech",
+  "text to speech with grok",
+  "convert text to speech xai",
+  "natural voice generator xai",
+  "xai speech synthesis",
+  "tts mp3 xai",
+  "grok voice narration"
+ ],
+ "example": {
+  "text": "Welcome to the update. [pause] Today we added three new features.",
+  "voice": "eve",
+  "language": "en",
+  "codec": "mp3",
+  "sample_rate": 24000
+ },
+ "example_note": "Converts a short English sentence with a pause tag into an MP3 file at 24000 Hz.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 23050,
+  "discount": 0,
+  "charged": 23050
+ }
+}

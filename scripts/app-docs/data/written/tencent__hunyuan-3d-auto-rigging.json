@@ -1,0 +1,32 @@
+{
+ "purpose": "Rigs and skins a T-posed character model and can apply a preset animation to it.",
+ "use_cases": [
+  "rig a T-posed character",
+  "skin a 3D character model",
+  "apply a preset animation to a rigged character",
+  "preview a rigged character render"
+ ],
+ "triggers": [
+  "hunyuan 3d auto rigging",
+  "tencent hunyuan 3d rigging",
+  "auto rig 3d character",
+  "rig fbx model",
+  "rig obj character",
+  "skin 3d character automatically",
+  "add animation to 3d character",
+  "tencent hunyuan rigging tool"
+ ],
+ "example": {
+  "model": "https://example.com/t-pose-warrior.fbx",
+  "animation": "walk-1"
+ },
+ "example_note": "Rigs a T-posed FBX warrior model and applies the walk-1 preset animation.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 21910,
+  "discount": 0,
+  "charged": 21910
+ }
+}

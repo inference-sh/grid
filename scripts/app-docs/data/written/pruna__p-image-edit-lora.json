@@ -1,0 +1,40 @@
+{
+ "purpose": "Edits images using a text instruction and optional custom LoRA style presets.",
+ "use_cases": [
+  "Image editing from text instruction",
+  "Applying a LoRA style to a photo",
+  "Photo-to-anime style transformation",
+  "Skin retouching of a portrait"
+ ],
+ "triggers": [
+  "p-image-edit lora",
+  "pruna p-image-edit",
+  "pruna image editing lora",
+  "lora image edit",
+  "image to image lora editing",
+  "edit image with text prompt lora",
+  "photo to anime lora pruna",
+  "skin retouching lora",
+  "custom lora image transformation",
+  "pruna image-to-image editing"
+ ],
+ "example": {
+  "prompt": "Turn image 1 into a dotted illustration style, keep the same composition.",
+  "images": [
+   "https://example.com/city-street-photo.jpg"
+  ],
+  "lora_preset": "dotted-illustration",
+  "lora_scale": 1,
+  "turbo": true,
+  "aspect_ratio": "match_input_image"
+ },
+ "example_note": "Applies the dotted-illustration preset to one photo, keeping its original aspect ratio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.8,
+ "cost": {
+  "total": 30390,
+  "discount": 0,
+  "charged": 30390
+ }
+}

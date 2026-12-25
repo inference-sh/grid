@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates or edits images from text prompts and reference images, with output up to 4K resolution.",
+ "use_cases": [
+  "Text-to-image generation",
+  "Editing existing images with a text prompt",
+  "Multi-reference image generation",
+  "Consistent image sets of one character"
+ ],
+ "triggers": [
+  "wan 2.7 image pro",
+  "wan 2.7 text to image",
+  "alibaba image generation model",
+  "alibaba wan image editing",
+  "generate 4k image from text",
+  "edit image with text prompt",
+  "multi reference image generator",
+  "alibaba ai image model",
+  "consistent character image set"
+ ],
+ "example": {
+  "prompt": "A red bicycle leaning against a white brick wall, morning light, photorealistic",
+  "size": "2K",
+  "num_images": 2,
+  "seed": 42
+ },
+ "example_note": "Generates two 2K images of a red bicycle from a text prompt, using a fixed seed.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 26060,
+  "discount": 0,
+  "charged": 26060
+ }
+}

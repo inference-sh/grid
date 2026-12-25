@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates speech audio from text, and also creates multi-voice dialogue and real-time spoken output.",
+ "use_cases": [
+  "Text to speech audio file",
+  "Multi-voice conversation audio",
+  "Real-time spoken text streaming"
+ ],
+ "triggers": [
+  "eleven v4 text to speech",
+  "elevenlabs eleven v4",
+  "elevenlabs text to speech",
+  "text to speech with audio tags",
+  "elevenlabs realtime speech",
+  "stream text to speech",
+  "elevenlabs dialogue generator",
+  "expressive ai voice generator"
+ ],
+ "example": {
+  "text": "Welcome back! [excited] Your order has shipped and will arrive on Friday. [laughs]",
+  "voice": "aria",
+  "output_format": "mp3_44100_128",
+  "stability": 0.4
+ },
+ "example_note": "Converts the text to speech with the aria voice, using expressive stability and standard MP3 output.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 27650,
+  "discount": 0,
+  "charged": 27650
+ }
+}

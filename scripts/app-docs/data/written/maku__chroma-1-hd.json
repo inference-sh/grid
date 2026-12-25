@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates high-definition images from text descriptions. Developers can customize the model as a base.",
+ "use_cases": [
+  "High-definition image from text description",
+  "Custom base model for developer projects",
+  "Image generation with LoRA adaptation"
+ ],
+ "triggers": [
+  "chroma 1 hd",
+  "maku chroma-1-hd",
+  "text to image hd",
+  "generate hd image from text",
+  "high definition text-to-image",
+  "maku text to image model",
+  "customizable text to image base",
+  "text to image with lora"
+ ],
+ "example": {
+  "prompt": "A red bicycle leaning against a stone wall in morning light",
+  "width": 1024,
+  "height": 1024,
+  "seed": 42
+ },
+ "example_note": "This input generates a square image from a text prompt with a fixed seed.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 21440,
+  "discount": 0,
+  "charged": 21440
+ }
+}

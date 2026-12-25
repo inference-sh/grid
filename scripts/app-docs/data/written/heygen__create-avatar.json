@@ -1,0 +1,33 @@
+{
+ "purpose": "Creates HeyGen avatars from video footage, a photo, or a text prompt, and returns a look ID for use with avatar-video.",
+ "use_cases": [
+  "Create digital twin avatar from video",
+  "Create photo avatar from image",
+  "Generate AI avatar from text description",
+  "Attach avatar look to existing group"
+ ],
+ "triggers": [
+  "heygen create avatar",
+  "heygen digital twin",
+  "heygen photo avatar",
+  "heygen ai avatar from prompt",
+  "create talking avatar heygen",
+  "heygen avatar look id",
+  "make heygen avatar from video",
+  "heygen avatar group"
+ ],
+ "example": {
+  "type": "photo",
+  "name": "Marketing Presenter",
+  "file": "https://example.com/presenter-headshot.jpg"
+ },
+ "example_note": "Creates a photo avatar named Marketing Presenter from an uploaded image file.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 20900,
+  "discount": 0,
+  "charged": 20900
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "purpose": "Animates a reference image subject using the motion and audio of a source video, at 720p or 1080p.",
+ "use_cases": [
+  "Animate a still image with video motion",
+  "Transfer motion from a video to a subject",
+  "Create a 1080p animated clip from a photo"
+ ],
+ "triggers": [
+  "p-video-animate",
+  "pruna p-video animate",
+  "pruna video to video animation",
+  "animate image with source video motion",
+  "transfer video motion to image subject",
+  "pruna video editing",
+  "animate subject from reference image",
+  "video to video animate 1080p"
+ ],
+ "example": {
+  "video": "https://example.com/dance-source-clip.mp4",
+  "image": "https://example.com/portrait-reference.png",
+  "resolution": "720p"
+ },
+ "example_note": "Uses a source dance clip and a portrait image, generated at 720p resolution.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.9,
+ "cost": {
+  "total": 23690,
+  "discount": 0,
+  "charged": 23690
+ }
+}

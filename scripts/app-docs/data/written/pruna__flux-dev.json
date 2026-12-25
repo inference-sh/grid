@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates images from a text prompt, with selectable aspect ratios and speed levels.",
+ "use_cases": [
+  "text-to-image illustration",
+  "concept art for a poster",
+  "social media image in 16:9",
+  "portrait image in 4:5"
+ ],
+ "triggers": [
+  "flux dev text to image",
+  "pruna flux dev",
+  "p-image flux.1 dev",
+  "generate image from text prompt",
+  "flux.1 dev image generator",
+  "text to image with aspect ratio",
+  "fast flux image generation",
+  "pruna ai image model"
+ ],
+ "example": {
+  "prompt": "A red fox sitting in a snowy forest at sunrise, soft light, detailed fur",
+  "aspect_ratio": "16:9",
+  "output_format": "png"
+ },
+ "example_note": "This input sets a text prompt, a 16:9 aspect ratio, and PNG output format.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 22030,
+  "discount": 0,
+  "charged": 22030
+ }
+}

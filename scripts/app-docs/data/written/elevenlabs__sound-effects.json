@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates custom sound effects from a text description and returns an audio file.",
+ "use_cases": [
+  "cinematic sound effect creation",
+  "horror ambience generation",
+  "short game audio clips",
+  "custom foley sound design"
+ ],
+ "triggers": [
+  "elevenlabs sound effects",
+  "elevenlabs sound effect generator",
+  "generate sound effects from text",
+  "text to sound effect elevenlabs",
+  "custom sound effect generator",
+  "elevenlabs sfx api",
+  "create audio effect from prompt",
+  "ai sound effect maker"
+ ],
+ "example": {
+  "text": "Cinematic braam, horror",
+  "duration_seconds": 4,
+  "prompt_influence": 0.7
+ },
+ "example_note": "Generates a 4-second horror braam sound, with prompt influence set to 0.7.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 18820,
+  "discount": 0,
+  "charged": 18820
+ }
+}

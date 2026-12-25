@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates short videos from text prompts or from input images using the PixVerse C1 model.",
+ "use_cases": [
+  "text-to-video clip creation",
+  "image-to-video animation",
+  "short social media video generation",
+  "product motion preview video"
+ ],
+ "triggers": [
+  "pixverse c1",
+  "pixverse text to video",
+  "pixverse image to video",
+  "pixverse c1 video generator",
+  "generate video from text pixverse",
+  "animate image with pixverse",
+  "ai video generator 1080p",
+  "pixverse video model"
+ ],
+ "example": {
+  "prompt": "A calm mountain lake at sunrise, mist rising slowly from the water, soft golden light on the pine trees along the shore, gentle ripples moving across the surface, camera slowly pushing forward over the water.",
+  "quality": "720p",
+  "duration": 8,
+  "aspect_ratio": "16:9",
+  "motion_mode": "normal"
+ },
+ "example_note": "This example creates an 8-second 720p landscape video from a text prompt with normal motion.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 23960,
+  "discount": 0,
+  "charged": 23960
+ }
+}

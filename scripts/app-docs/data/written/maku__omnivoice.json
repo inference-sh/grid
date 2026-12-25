@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates speech audio from text, with optional voice cloning from reference audio or voice design from attributes.",
+ "use_cases": [
+  "Clone a voice from a short audio sample",
+  "Convert text into spoken audio",
+  "Design a voice by describing its attributes",
+  "Generate speech in over 600 languages"
+ ],
+ "triggers": [
+  "omnivoice text to speech",
+  "omnivoice tts",
+  "omnivoice voice cloning",
+  "zero-shot text to speech",
+  "clone my voice from audio",
+  "text to speech 600 languages",
+  "voice design tts",
+  "maku omnivoice"
+ ],
+ "example": {
+  "text": "Welcome to our product demo. [laughter] Let us begin.",
+  "mode": "voice_design",
+  "instruct": "female, low pitch, british accent",
+  "speed": 1.0
+ },
+ "example_note": "This input generates speech from text using a designed female voice with a British accent at normal speed.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 26230,
+  "discount": 0,
+  "charged": 26230
+ }
+}

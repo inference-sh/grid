@@ -1,0 +1,22 @@
+{
+ "raw": {
+  "provider": null,
+  "family": "xLAM",
+  "model": "xLAM 2 32B",
+  "version": "2",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": null,
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.4,
+ "cost": {
+  "total": 10440,
+  "discount": 0,
+  "charged": 10440
+ }
+}

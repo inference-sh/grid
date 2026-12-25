@@ -1,0 +1,32 @@
+{
+ "purpose": "Generates synthesized financial research answers with inline citations from filings, macro data, and sources.",
+ "use_cases": [
+  "Research company filings and disclosures",
+  "Analyze macroeconomic trends and indicators",
+  "Compile sourced financial research summaries"
+ ],
+ "triggers": [
+  "you.com finance research",
+  "you.com finance research api",
+  "financial research api",
+  "agentic financial research",
+  "finance research with sources",
+  "sec filings research api",
+  "macro data research api",
+  "institutional financial research tool",
+  "deep research finance you.com"
+ ],
+ "example": {
+  "query": "How did Company X's operating margin change across its last three annual 10-K filings, and what drove the change?",
+  "research_effort": "deep"
+ },
+ "example_note": "Asks for a thorough analysis of margin trends across recent annual filings.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 18200,
+  "discount": 0,
+  "charged": 18200
+ }
+}

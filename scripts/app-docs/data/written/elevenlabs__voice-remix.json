@@ -1,0 +1,29 @@
+{
+ "purpose": "Generates remixed voice previews by modifying accent, gender, style, and pacing of an existing voice.",
+ "use_cases": [
+  "Change accent of an existing voice",
+  "Make a voice sound younger or older",
+  "Adjust speaking pace of a voice",
+  "Create previews for picking a voice ID"
+ ],
+ "triggers": [
+  "elevenlabs voice remix",
+  "elevenlabs remix voice",
+  "change voice accent elevenlabs",
+  "modify voice style elevenlabs",
+  "elevenlabs voice pacing change",
+  "elevenlabs voice design remix",
+  "elevenlabs change voice gender",
+  "remix voice id elevenlabs"
+ ],
+ "example": {
+  "voice_id": "premade_voice_001",
+  "description": "Make it sound younger with an American accent and faster pacing",
+  "prompt_strength": 0.6
+ },
+ "example_note": "Remixes a premade voice toward a younger American accent with faster pacing, using moderate prompt strength.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": null
+}

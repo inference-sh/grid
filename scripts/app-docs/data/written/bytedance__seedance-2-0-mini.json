@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates short videos from text prompts, images, video, and audio references using the Seedance 2.0 Mini model.",
+ "use_cases": [
+  "text-to-video clip generation",
+  "image-to-video animation from a first frame",
+  "multimodal reference-based video creation",
+  "video with synchronized audio"
+ ],
+ "triggers": [
+  "seedance 2.0 mini",
+  "bytedance seedance mini video",
+  "byteplus ark video generation",
+  "text to video api",
+  "image to video generator",
+  "reference to video ai",
+  "seedance mini native audio video",
+  "cheap ai video generation"
+ ],
+ "example": {
+  "prompt": "A red paper boat floats down a calm river at sunrise, gentle camera pan left.",
+  "resolution": "720p",
+  "ratio": "16:9",
+  "duration": 6,
+  "generate_audio": true
+ },
+ "example_note": "Creates a 6-second 720p 16:9 video from a text prompt, with synchronized audio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 26970,
+  "discount": 0,
+  "charged": 26970
+ }
+}

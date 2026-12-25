@@ -1,0 +1,34 @@
+{
+ "purpose": "Edits an image according to a natural language text instruction and returns the edited image.",
+ "use_cases": [
+  "change background of a photo",
+  "remove an object from an image",
+  "adjust colors in a picture",
+  "add an element to a photo"
+ ],
+ "triggers": [
+  "bria image edit",
+  "bria edit",
+  "bria ai image editing",
+  "edit image with text prompt",
+  "natural language image edit",
+  "bria/edit api",
+  "text instruction photo edit",
+  "modify image with ai prompt",
+  "bria image editor"
+ ],
+ "example": {
+  "image": "https://example.com/living-room-photo.jpg",
+  "instruction": "Replace the beige sofa with a dark green velvet sofa.",
+  "seed": 42
+ },
+ "example_note": "Sends a room photo with a text instruction to change the sofa color, using a fixed seed.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 17760,
+  "discount": 0,
+  "charged": 17760
+ }
+}

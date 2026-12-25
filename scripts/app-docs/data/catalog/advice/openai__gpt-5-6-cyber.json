@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need the GPT-5.6 Cyber route through an OpenAI Daybreak API key.",
+  "you need reasoning effort set to low, medium, or high.",
+  "you need text, image, and file inputs with a 400K context window."
+ ],
+ "choose_other": [
+  "Pick `openai-chat-latest` when you want direct API access with listed pricing of $5.00 input and $30.00 output.",
+  "Pick `grok-4-7` when you want a 500K context window with listed pricing of $2.00 input and $6.00 output.",
+  "Pick `gpt-5-5-cyber` when you want the earlier GPT-5.5 Cyber model with the same BYOK Daybreak route."
+ ],
+ "dropped": [],
+ "facts_hash": "d92dd89b4597",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 24490,
+  "discount": 0,
+  "charged": 24490
+ }
+}

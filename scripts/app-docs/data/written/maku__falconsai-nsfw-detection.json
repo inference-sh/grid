@@ -1,0 +1,35 @@
+{
+ "purpose": "Detects NSFW content in images and videos using the Falconsai/nsfw_image_detection model.",
+ "use_cases": [
+  "Check image for NSFW content",
+  "Screen video for NSFW frames",
+  "Classify uploaded media as NSFW or SAFE",
+  "Review sampled video frames for moderation"
+ ],
+ "triggers": [
+  "nsfw detection",
+  "nsfw image detection",
+  "falconsai nsfw",
+  "falconsai/nsfw_image_detection",
+  "detect nsfw in video",
+  "image moderation nsfw",
+  "check image for nsfw",
+  "video nsfw frame sampling",
+  "content moderation nsfw classifier"
+ ],
+ "example": {
+  "file": "https://example.com/uploaded-clip.mp4",
+  "frame_interval_seconds": 2.0,
+  "max_frames": 10,
+  "nsfw_threshold": 0.6
+ },
+ "example_note": "Samples one frame every two seconds, analyzes up to ten frames, and uses a 0.6 threshold.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 23360,
+  "discount": 0,
+  "charged": 23360
+ }
+}

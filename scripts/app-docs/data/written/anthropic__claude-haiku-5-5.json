@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates text responses, reasoning, and tool calls from Claude Haiku 5.5 using a direct API.",
+ "use_cases": [
+  "High-volume text generation",
+  "Latency-sensitive chat responses",
+  "Image and document analysis",
+  "Tool-based task automation"
+ ],
+ "triggers": [
+  "claude haiku 5.5",
+  "anthropic claude haiku",
+  "claude haiku api",
+  "fast claude model",
+  "low cost claude",
+  "claude vision model",
+  "anthropic chat completions",
+  "claude tool use api"
+ ],
+ "example": {
+  "text": "Summarize the attached quarterly report in five bullet points.",
+  "files": [
+   "https://example.com/quarterly-report-q3.pdf"
+  ],
+  "stream": false,
+  "max_tokens": 500,
+  "temperature": 0.3
+ },
+ "example_note": "Asks the model to summarize a PDF in five bullets with low randomness and a 500-token limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.9,
+ "cost": {
+  "total": 24940,
+  "discount": 0,
+  "charged": 24940
+ }
+}

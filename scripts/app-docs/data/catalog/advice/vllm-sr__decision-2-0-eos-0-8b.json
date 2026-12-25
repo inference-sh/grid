@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need the smallest parameter count of this family at 0.75B."
+ ],
+ "choose_other": [
+  "Choose `decision-2-0-sol-2b` when you need 1.88B parameters at a $0.04 input price with the same 16,384 context.",
+  "Choose `decision-2-0-lux-9b` when you need 7.94B parameters at a $0.05 input price with 16,384 context.",
+  "Choose `decision-2-0-kai-0-6b` when you need an 8,192 context window at $0.03 input price."
+ ],
+ "dropped": [
+  "cost matters more than capacity and input price is $0.03 per 1M tokens.",
+  "you need a 16,384 context window with text-only input."
+ ],
+ "facts_hash": "a92860121bfe",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 21390,
+  "discount": 0,
+  "charged": 21390
+ }
+}

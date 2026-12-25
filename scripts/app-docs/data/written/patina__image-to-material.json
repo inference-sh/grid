@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates PBR material maps from a single input image using the fal.ai PATINA model.",
+ "use_cases": [
+  "Create PBR material maps from a photograph",
+  "Derive normal and roughness maps from a render",
+  "Generate seamless basecolor and height maps"
+ ],
+ "triggers": [
+  "pbr material from image",
+  "image to pbr maps",
+  "photo to material maps",
+  "generate normal map from image",
+  "roughness and metalness map from photo",
+  "patina fal.ai material",
+  "seamless material texture generator",
+  "height map from image"
+ ],
+ "example": {
+  "image": "https://example.com/brick-wall-photo.jpg",
+  "basecolor": true,
+  "normal": true,
+  "roughness": true,
+  "output_format": "png"
+ },
+ "example_note": "Predicts basecolor, normal, and roughness maps from a brick wall photo, saved as PNG.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 24240,
+  "discount": 0,
+  "charged": 24240
+ }
+}

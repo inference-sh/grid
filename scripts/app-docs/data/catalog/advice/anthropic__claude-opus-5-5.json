@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 1M context window with a 128K max output and cached input priced at $0.20",
+  "the job needs direct Anthropic API access with text, image, and file inputs plus low, medium, or high reasoning",
+  "cost matters for cached input, since this model lists $0.20 against $0.40 for `gpt-5-6-sol`"
+ ],
+ "choose_other": [
+  "Pick `gemini-4-argon` when you want the same $4.00 input and $20.00 output pricing routed through Vertex AI instead of Anthropic.",
+  "Pick `gpt-5-6-sol` when your stack is built on the OpenAI direct API and cached input at $0.40 is acceptable.",
+  "Pick `claude-code-opus-5-5` when you already use Claude Code with your own key (BYOK) rather than calling the direct Anthropic API."
+ ],
+ "dropped": [],
+ "facts_hash": "630d6b5e49f8",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 28679,
+  "discount": 0,
+  "charged": 28679
+ }
+}

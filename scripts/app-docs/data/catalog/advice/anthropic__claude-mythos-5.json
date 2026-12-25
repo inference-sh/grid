@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need the same $1.00 cached rate and reasoning levels as the Fable 5 neighbour, routed direct to anthropic",
+  "the job needs text, image, and file input with a 1M context window and 128K max output",
+  "cost is a factor and you want $10.00 input and $50.00 output per 1M tokens with $1.00 cached"
+ ],
+ "choose_other": [
+  "Choose `claude-fable-5-1` when cached input pricing matters, since it lists $0.25 cached instead of $1.00 at the same input and output prices.",
+  "Choose `gpt-6-astra` when you want an OpenAI route instead of Anthropic, with the same listed prices, context, and modalities.",
+  "Choose `claude-fable-5` when you want the same Anthropic flagship specs and prices, in case that skill is the one your setup already uses."
+ ],
+ "dropped": [],
+ "facts_hash": "7f450485aa9a",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 27090,
+  "discount": 0,
+  "charged": 27090
+ }
+}

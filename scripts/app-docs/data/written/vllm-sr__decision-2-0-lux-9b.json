@@ -1,0 +1,44 @@
+{
+ "purpose": "Generates probability answers to typed questions about a given state using one forward pass.",
+ "use_cases": [
+  "classify support ticket intent",
+  "route customer messages to teams",
+  "score message risk for moderation"
+ ],
+ "triggers": [
+  "decision 2.0 lux 9b",
+  "vllm semantic router classification",
+  "vllm-sr decision model",
+  "route text to category without ...",
+  "yes no probability for text",
+  "moderation scoring open weights model",
+  "classify messages with vllm",
+  "probability per answer single forward ..."
+ ],
+ "example": {
+  "state": "Customer writes: My order arrived broken and I want a refund today.",
+  "choices": [
+   {
+    "id": "intent",
+    "question": "What is the main intent of the customer message?",
+    "options": [
+     "refund request",
+     "shipping question",
+     "product question",
+     "other"
+    ]
+   }
+  ],
+  "nouls": [
+   {
+    "id": "urgent",
+    "question": "Does the message ask for an urgent response?"
+   }
+  ]
+ },
+ "example_note": "Sends one customer message with a choice question and a yes/no question.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": null
+}

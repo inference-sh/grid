@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-6 Luna",
+  "version": "6",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": null,
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [
+   "text",
+   "image"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.2,
+ "cost": {
+  "total": 12530,
+  "discount": 0,
+  "charged": 12530
+ }
+}

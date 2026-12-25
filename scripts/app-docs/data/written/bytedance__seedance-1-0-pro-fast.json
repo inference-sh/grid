@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates short videos up to 1080p from text prompts, with optional first-frame image control, using Seedance 1.0 Pro Fast.",
+ "use_cases": [
+  "text-to-video clip creation",
+  "animating a still image from a first frame",
+  "fixed-camera static shot generation"
+ ],
+ "triggers": [
+  "seedance 1.0 pro fast",
+  "bytedance seedance video generation",
+  "text to video 1080p",
+  "image to video first frame",
+  "fast ai video generator",
+  "bytedance text-to-video model",
+  "generate video from prompt",
+  "static camera video ai",
+  "seedance image-to-video"
+ ],
+ "example": {
+  "prompt": "A red fox runs across a snowy meadow at sunrise. The camera tracks the fox from the side.",
+  "resolution": "720p",
+  "duration": "5",
+  "camera_fixed": false
+ },
+ "example_note": "Generates a 5-second 720p clip of a running fox with a moving camera, using text only.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 22610,
+  "discount": 0,
+  "charged": 22610
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates and edits images from text prompts and reference images using the Seedream 5.0 Pro model.",
+ "use_cases": [
+  "Infographic image generation",
+  "Pixel-level regional image editing",
+  "Multi-reference image blending",
+  "Native multilingual text rendering in images"
+ ],
+ "triggers": [
+  "seedream 5.0 pro",
+  "seedream image generator",
+  "bytedance image model",
+  "byteplus ark image generation",
+  "generate infographic from text",
+  "regional image edit ai",
+  "blend multiple reference images",
+  "text to image bytedance",
+  "image editing with text prompt",
+  "render text in image 14 languages"
+ ],
+ "example": {
+  "prompt": "A clean infographic showing three steps of water recycling, with labeled arrows and short captions in English.",
+  "size": "2K",
+  "aspect_ratio": "16:9",
+  "output_format": "png"
+ },
+ "example_note": "Creates a 2K widescreen PNG infographic with labeled steps from a text prompt.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 26500,
+  "discount": 0,
+  "charged": 26500
+ }
+}

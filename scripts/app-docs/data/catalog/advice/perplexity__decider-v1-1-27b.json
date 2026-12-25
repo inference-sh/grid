@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need image input alongside text in a 27B model.",
+  "cost matters and you want $0.30 input pricing rather than $0.12 to $0.25 on the vision neighbours.",
+  "the job runs on the inference.sh GPU route with vision support."
+ ],
+ "choose_other": [
+  "Pick `jev-27b-v1-1` when you want a 27B model with image input at $0.12 input pricing.",
+  "Pick `jev-27b-vl` when you need image input at $0.25 input pricing instead of $0.30."
+ ],
+ "dropped": [
+  "Pick `decision-2-0-vega-27b` when your input is text only and you want $0.20 input pricing with a 32K context window."
+ ],
+ "facts_hash": "c263f7c2415a",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 20400,
+  "discount": 0,
+  "charged": 20400
+ }
+}

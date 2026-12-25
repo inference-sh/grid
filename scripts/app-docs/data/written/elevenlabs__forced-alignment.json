@@ -1,0 +1,31 @@
+{
+ "purpose": "Aligns text to an audio file and returns word-level timestamps.",
+ "use_cases": [
+  "Word-level timestamp generation",
+  "Subtitle timing from transcript",
+  "Audio-to-text synchronization check"
+ ],
+ "triggers": [
+  "elevenlabs forced alignment",
+  "elevenlabs word timestamps",
+  "align text to audio",
+  "forced alignment audio",
+  "word level timestamps from audio",
+  "elevenlabs audio alignment",
+  "sync transcript with audio",
+  "elevenlabs timestamp alignment"
+ ],
+ "example": {
+  "audio": "https://example.com/interview-clip.mp3",
+  "text": "Thank you for joining us today. Let us begin with the first question."
+ },
+ "example_note": "Aligns a short spoken transcript to its matching MP3 audio clip.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 18050,
+  "discount": 0,
+  "charged": 18050
+ }
+}

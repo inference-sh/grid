@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 9B fast model with text, image, and video input on inference.sh GPU",
+  "the job needs more parameters than the 4B d3-mini or 2B d3-nano but still a fast tier",
+  "you accept GPU time billed per second as the billing basis"
+ ],
+ "choose_other": [
+  "Pick `d3-mini` when you need a 4B fast Decision 3.0 model with text, image, and video input on the same inference.sh GPU route.",
+  "Pick `d3-nano` when you need a 2B fast model with text, image, and video input and a smaller parameter count than d3-flash.",
+  "Pick `d3-edge` when you need a 0.6B fast Decision 3.0 model with text, image, and video input and the smallest parameter count of these options."
+ ],
+ "dropped": [],
+ "facts_hash": "0582001cd694",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 22680,
+  "discount": 0,
+  "charged": 22680
+ }
+}

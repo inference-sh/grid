@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 744B GLM model with 1M context, image and file input, and direct ZAI routing.",
+  "cost on output matters more than on GLM 5.2 direct, since output is $3.41 versus $4.55.",
+  "the job needs cached input at $0.23, versus $0.28 on glm-5-2 in the same direct route."
+ ],
+ "choose_other": [
+  "Choose `glm-5-2` when you want the same direct route at a higher output price of $4.55 and cached input of $0.28.",
+  "Choose `openrouter-glm-5-2` when you want the flagship tier through OpenRouter at $1.00 input and $4.00 output.",
+  "Choose `grok-4-3` when you want the fast tier from xAI at $1.25 input and $2.50 output, with 1M context."
+ ],
+ "dropped": [],
+ "facts_hash": "fb37d03cc88e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 26870,
+  "discount": 0,
+  "charged": 26870
+ }
+}

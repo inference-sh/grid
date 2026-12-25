@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates images from text prompts, with identity-preserved subjects referenced by [[profile_id]] syntax.",
+ "use_cases": [
+  "text-to-image generation from a written prompt",
+  "generating images of a trained profile subject",
+  "producing 1 to 4 images in a chosen aspect ratio",
+  "creating 4K images in png or jpg format"
+ ],
+ "triggers": [
+  "phota generate",
+  "phota text to image",
+  "generate image from text prompt",
+  "identity preserved image generation",
+  "profile id image generation",
+  "phota image generator",
+  "text to image with trained subject",
+  "phota ai image tool"
+ ],
+ "example": {
+  "prompt": "A photo of [[anna_01]] reading a book in a sunlit cafe, 35mm film look",
+  "num_output_images": 2,
+  "aspect_ratio": "4:3",
+  "resolution": "4K",
+  "output_format": "png"
+ },
+ "example_note": "Generates two 4K png images of the profile anna_01 in a 4:3 aspect ratio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.8,
+ "cost": {
+  "total": 22480,
+  "discount": 0,
+  "charged": 22480
+ }
+}

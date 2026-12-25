@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates expressive illustrations from a text prompt, with optional image-to-image editing.",
+ "use_cases": [
+  "expressive illustration from text",
+  "image-to-image variation of a photo",
+  "illustration with fixed reproducible seed",
+  "image with a chosen aspect ratio"
+ ],
+ "triggers": [
+  "krea 2 medium",
+  "krea 2 medium text to image",
+  "krea 2 medium image generator",
+  "krea expressive illustration generator",
+  "krea image to image",
+  "krea ai illustration model",
+  "generate illustration from text krea",
+  "krea 2 medium api"
+ ],
+ "example": {
+  "prompt": "A small red fox reading a book under a tree, soft watercolor style",
+  "aspect_ratio": "4:5",
+  "creativity": "medium",
+  "seed": 42
+ },
+ "example_note": "This input sets a text prompt, a 4:5 aspect ratio, medium creativity, and a fixed seed.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 25270,
+  "discount": 0,
+  "charged": 25270
+ }
+}

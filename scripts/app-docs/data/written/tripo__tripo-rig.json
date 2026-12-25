@@ -1,0 +1,41 @@
+{
+ "purpose": "Generates a rigged 3D model with bone naming and optional preset animations from an input model.",
+ "use_cases": [
+  "Rig a biped character model",
+  "Rig a quadruped animal model",
+  "Add preset animations to a rigged model",
+  "Export rigged model to Unity or Unreal"
+ ],
+ "triggers": [
+  "auto rig 3d model",
+  "tripo auto rig",
+  "rig biped character",
+  "rig quadruped model",
+  "3d model rigging",
+  "mixamo bone naming",
+  "add animation to 3d model",
+  "rig glb model",
+  "rig fbx for unity",
+  "vrm bone rig"
+ ],
+ "example": {
+  "model": "https://example.com/knight-character.glb",
+  "rig_type": "biped",
+  "spec": "mixamo",
+  "out_format": "fbx",
+  "animations": [
+   "walk",
+   "idle"
+  ],
+  "animate_in_place": true
+ },
+ "example_note": "Rigs a biped knight model with Mixamo bone names, exports FBX, and adds two animations in place.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 24630,
+  "discount": 0,
+  "charged": 24630
+ }
+}

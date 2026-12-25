@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates chat, code and agent responses using the Grok 4.7 model from xAI.",
+ "use_cases": [
+  "Answer questions about uploaded images",
+  "Write and review source code",
+  "Reason through multi-step problems",
+  "Run agent tasks with tool calls"
+ ],
+ "triggers": [
+  "grok 4.7 api",
+  "xai grok 4.7",
+  "grok 4.7 chat",
+  "grok 4.7 coding",
+  "grok 4.7 image input",
+  "grok 4.7 reasoning",
+  "xai api grok",
+  "grok model direct api"
+ ],
+ "example": {
+  "text": "Review this Python function and list any bugs.",
+  "reasoning_effort": "high",
+  "temperature": 0.2,
+  "max_tokens": 800
+ },
+ "example_note": "Sends a code review request with high reasoning effort and low sampling temperature.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 26330,
+  "discount": 0,
+  "charged": 26330
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "purpose": "Returns probability answers to typed questions about text, images and videos.",
+ "use_cases": [
+  "classify support ticket intent",
+  "moderate user-generated content",
+  "score image or video content"
+ ],
+ "triggers": [
+  "decision 3.0 d3 27b",
+  "d3 27b model",
+  "vllm semantic router d3",
+  "vllm-sr d3 classification",
+  "semantic router moderation model",
+  "open-weights routing classifier",
+  "vision video classification model",
+  "d3 27b yes no probability"
+ ],
+ "example": {
+  "state": "My order arrived broken and I want a refund.",
+  "choices": [
+   {
+    "id": "intent",
+    "question": "What is the main intent of the message?",
+    "options": [
+     "refund request",
+     "shipping question",
+     "product question"
+    ]
+   }
+  ],
+  "nouls": [
+   {
+    "id": "is_complaint",
+    "question": "Is the message a complaint?"
+   }
+  ]
+ },
+ "example_note": "Sends one text message with a choice question and a yes/no question.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 23440,
+  "discount": 0,
+  "charged": 23440
+ }
+}

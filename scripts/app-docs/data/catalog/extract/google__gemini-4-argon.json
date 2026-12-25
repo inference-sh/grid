@@ -1,0 +1,22 @@
+{
+ "raw": {
+  "provider": "Google",
+  "family": "Gemini",
+  "model": "Gemini 4 Argon",
+  "version": "4",
+  "tier": "flagship",
+  "tier_quote": "Google's flagship model",
+  "context_window": "1M",
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [],
+  "byok": null
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.4,
+ "cost": {
+  "total": 11030,
+  "discount": 0,
+  "charged": 11030
+ }
+}

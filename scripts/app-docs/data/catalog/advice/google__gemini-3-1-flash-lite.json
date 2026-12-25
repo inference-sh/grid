@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast model with 1M context and $0.25 input pricing",
+  "cost per input token matters more than cached-token discounts",
+  "you want image and file input with low, medium, or high reasoning effort via Vertex AI"
+ ],
+ "choose_other": [
+  "Pick `deepseek-v4-1-flash` when input price of $0.23 and cached pricing of $0.011 are your main concern.",
+  "Pick `gemini-2-5-flash` when you need the Gemini family at $0.30 input and $2.50 output per 1M tokens.",
+  "Pick `deepseek-v4-1-flash-1017` when you want a DeepSeek model with 552B parameters and $1.36 output pricing via melious."
+ ],
+ "dropped": [],
+ "facts_hash": "edea2dd220a6",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 24640,
+  "discount": 0,
+  "charged": 24640
+ }
+}

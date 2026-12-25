@@ -1,0 +1,35 @@
+{
+ "purpose": "Searches for available domains and checks the registration status of domain names.",
+ "use_cases": [
+  "check domain registration status",
+  "find available domain names",
+  "compare aftermarket domain prices",
+  "estimate domain availability via DNS"
+ ],
+ "triggers": [
+  "fastly domain search",
+  "fastly domain status check",
+  "check domain availability fastly",
+  "fastly domain research api",
+  "domain name availability search",
+  "fastly suggest domain names",
+  "check if domain is registered",
+  "fastly estimated domain status"
+ ],
+ "example": {
+  "domains": [
+   "maku.com",
+   "maku.sh"
+  ],
+  "scope": "estimated"
+ },
+ "example_note": "Checks two domains using the estimated DNS and aftermarket scope instead of the registry-level check.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 17270,
+  "discount": 0,
+  "charged": 17270
+ }
+}

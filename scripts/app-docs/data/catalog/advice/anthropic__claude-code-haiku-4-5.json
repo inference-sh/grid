@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need Claude Haiku 4.5 through the BYOK Claude Code route.",
+  "the job needs text, image, or file input with low, medium, or high reasoning.",
+  "you want the fast tier from Anthropic with tool use and vision enabled."
+ ],
+ "choose_other": [
+  "Pick `claude-haiku-4-5` when you want the direct API route with listed context_window of 200K and max_output of 64K.",
+  "Pick `claude-code-haiku-5-5` when you need the Claude Haiku 5.5 model on the same Claude Code route.",
+  "Pick `claude-code-fable-5` or `claude-code-fable-5-1` when you need a Claude Fable model rather than a fast-tier Haiku model."
+ ],
+ "dropped": [],
+ "facts_hash": "42bcb577d9ae",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 27070,
+  "discount": 0,
+  "charged": 27070
+ }
+}

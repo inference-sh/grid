@@ -1,0 +1,32 @@
+{
+ "purpose": "Upscales a video to 720p, 1080p, 2k or 4k, keeping aspect ratio and audio, with optional frame interpolation.",
+ "use_cases": [
+  "Upscale a video to 4K",
+  "Increase video resolution to 1080p",
+  "Raise video frame rate to 60 fps"
+ ],
+ "triggers": [
+  "p-video-upscale",
+  "pruna video upscale",
+  "pruna p-video-upscale",
+  "upscale video to 4k",
+  "video upscaling 1080p",
+  "increase video resolution",
+  "video frame interpolation 60 fps",
+  "pruna video upscaler"
+ ],
+ "example": {
+  "video": "https://example.com/holiday-clip-480p.mp4",
+  "target": "1080p",
+  "fps": 60
+ },
+ "example_note": "Upscales the clip to 1080p and interpolates the frame rate up to 60 fps.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.8,
+ "cost": {
+  "total": 20950,
+  "discount": 0,
+  "charged": 20950
+ }
+}

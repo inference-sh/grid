@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates a high-quality image from a text prompt, with optional reference images and @tag syntax.",
+ "use_cases": [
+  "Text-to-image concept art",
+  "Style-guided image generation from reference images",
+  "Reproducible image variations using a seed"
+ ],
+ "triggers": [
+  "runway gen-4 image",
+  "runway text to image",
+  "runway image generator",
+  "runway gen4 image api",
+  "text to image runway",
+  "image to image runway",
+  "runway reference image generation",
+  "generate image with runway gen-4",
+  "runway @tag image prompt",
+  "runway 720p image generation"
+ ],
+ "example": {
+  "prompt": "A red bicycle leaning against a stone wall in morning light, soft shadows",
+  "ratio": "1920:1080",
+  "seed": 42
+ },
+ "example_note": "Generates a 1920:1080 image from a text prompt, with a fixed seed for reproducible results.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 21170,
+  "discount": 0,
+  "charged": 21170
+ }
+}

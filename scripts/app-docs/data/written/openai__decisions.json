@@ -1,0 +1,44 @@
+{
+ "purpose": "Evaluates text and images against typed questions and returns probabilities for each answer.",
+ "use_cases": [
+  "Classify support ticket messages",
+  "Route incoming customer requests",
+  "Moderate user-submitted images",
+  "Score product description quality"
+ ],
+ "triggers": [
+  "openai decisions api",
+  "gpt-6-luna classification",
+  "gpt-6-luna routing",
+  "openai text classification api",
+  "openai image moderation api",
+  "classify text with probabilities",
+  "decision api without text generation",
+  "gpt-6-luna yes no questions"
+ ],
+ "example": {
+  "model": "gpt-6-luna",
+  "state": "My order arrived broken and I want a refund.",
+  "choices": [
+   {
+    "id": "intent",
+    "question": "What is the main intent of the message?",
+    "options": [
+     "refund",
+     "shipping",
+     "product_question",
+     "other"
+    ]
+   }
+  ]
+ },
+ "example_note": "Sends one support message and asks for the main intent as a choice question.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 25860,
+  "discount": 0,
+  "charged": 25860
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates a continuation of an existing video using AI, extending it by 5 or 8 seconds.",
+ "use_cases": [
+  "extend a short video clip",
+  "add AI continuation to footage",
+  "lengthen a video by a few seconds",
+  "create a higher-resolution video extension"
+ ],
+ "triggers": [
+  "pixverse extend",
+  "pixverse video extension",
+  "extend video with ai",
+  "pixverse extend video",
+  "ai video continuation",
+  "make my video longer ai",
+  "pixverse extend 1080p",
+  "extend mp4 with ai",
+  "ai video extender"
+ ],
+ "example": {
+  "video": "https://example.com/beach-walk-clip.mp4",
+  "prompt": "The camera continues following the person along the shoreline as the sun sets.",
+  "duration": 5,
+  "quality": "720p"
+ },
+ "example_note": "Extends a beach clip by 5 seconds at 720p with a described continuation.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 21630,
+  "discount": 0,
+  "charged": 21630
+ }
+}

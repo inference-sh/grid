@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates text responses and tool calls from Claude Opus 5 for complex coding, reasoning, and long agentic tasks.",
+ "use_cases": [
+  "Complex agentic coding tasks",
+  "Long-horizon multi-step work",
+  "Analyzing images and documents",
+  "Reasoning over large context"
+ ],
+ "triggers": [
+  "claude opus 5",
+  "anthropic claude opus 5 api",
+  "claude opus agentic coding",
+  "anthropic frontier model",
+  "claude opus long context",
+  "claude opus vision tool use",
+  "anthropic opus api chat",
+  "claude opus 5 coding model"
+ ],
+ "example": {
+  "text": "Review this Python function for bugs and suggest a fix.",
+  "stream": false,
+  "reasoning_effort": "high"
+ },
+ "example_note": "Sends a coding review request with high reasoning effort and a complete, non-streamed response.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 24219,
+  "discount": 0,
+  "charged": 24219
+ }
+}

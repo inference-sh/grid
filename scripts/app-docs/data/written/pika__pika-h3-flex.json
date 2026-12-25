@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates an MP4 video with synchronized audio from a text prompt or from first and last frame images.",
+ "use_cases": [
+  "text-to-video clip creation",
+  "image-to-video animation from a first frame",
+  "video transition between two keyframe images",
+  "short video with dialogue or music"
+ ],
+ "triggers": [
+  "pika h3 flex",
+  "pika video generator",
+  "pika text-to-video",
+  "pika image-to-video",
+  "pika first last frame video",
+  "video with native audio",
+  "generate video with sound",
+  "pika 4k video generation",
+  "pika audio stems dialogue music"
+ ],
+ "example": {
+  "prompt": "0-4s: A red kite flies over a green hill. Camera pans slowly left. Soft daylight. Sound: light wind, no music.\n4-8s: The kite lands on a wooden fence. Camera holds still. Sound: wind fades.",
+  "duration": 8,
+  "aspect_ratio": "16:9",
+  "resolution": "768p"
+ },
+ "example_note": "Creates an 8-second 16:9 video at native 768p from a text prompt with timed shots and sound.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.9,
+ "cost": {
+  "total": 32300,
+  "discount": 0,
+  "charged": 32300
+ }
+}

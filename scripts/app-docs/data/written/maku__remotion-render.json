@@ -1,0 +1,37 @@
+{
+ "purpose": "Renders videos from React/Remotion component code and returns an MP4 file.",
+ "use_cases": [
+  "animated title card video",
+  "data visualization motion graphic",
+  "product intro video from code",
+  "social media clip with spring animations"
+ ],
+ "triggers": [
+  "remotion render",
+  "render remotion video",
+  "react video renderer",
+  "tsx to mp4",
+  "remotion component to video",
+  "render react component as video",
+  "remotion mp4 export",
+  "programmatic video from react code",
+  "remotion video generator"
+ ],
+ "example": {
+  "code": "import { useCurrentFrame, interpolate } from 'remotion';\n\nexport default function Title() {\n  const frame = useCurrentFrame();\n  const opacity = interpolate(frame, [0, 30], [0, 1]);\n  return <h1 style={{ opacity, color: 'white', textAlign: 'center' }}>Hello</h1>;\n}",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "duration_seconds": 3,
+  "codec": "h264"
+ },
+ "example_note": "Renders a 3-second 1280x720 title that fades in over the first second, as H.264.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.9,
+ "cost": {
+  "total": 24740,
+  "discount": 0,
+  "charged": 24740
+ }
+}

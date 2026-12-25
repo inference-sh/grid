@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses from Claude Haiku 4.5, a fast chat model that accepts text and images.",
+ "use_cases": [
+  "Answer questions about images",
+  "Summarize long documents",
+  "Draft and edit written text",
+  "Explain code and reasoning steps"
+ ],
+ "triggers": [
+  "claude haiku 4.5",
+  "anthropic claude haiku",
+  "claude haiku api",
+  "fast claude model",
+  "claude vision model",
+  "anthropic chat model",
+  "claude extended thinking",
+  "claude haiku text generation"
+ ],
+ "example": {
+  "text": "Describe the main objects in this photo and list any text you can read.",
+  "images": [
+   "https://example.com/kitchen-photo.jpg"
+  ],
+  "max_tokens": 500,
+  "temperature": 0.3
+ },
+ "example_note": "Sends one image with a question and limits the response to 500 tokens.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.7,
+ "cost": {
+  "total": 26460,
+  "discount": 0,
+  "charged": 26460
+ }
+}

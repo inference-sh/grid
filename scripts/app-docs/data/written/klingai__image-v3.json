@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates images from a text description using the Kling Image V3 model.",
+ "use_cases": [
+  "text-to-image illustration",
+  "concept art from written prompts",
+  "high-resolution 2K image output",
+  "multiple image variations from one prompt"
+ ],
+ "triggers": [
+  "kling image v3",
+  "kling v3 text to image",
+  "kolors v3.0 image generation",
+  "kling ai image generator",
+  "kolors text to image model",
+  "generate image from text kling",
+  "kling 2k image generation",
+  "kling image model high quality"
+ ],
+ "example": {
+  "prompt": "A red fox sitting in a snowy pine forest at dawn, soft light, detailed fur",
+  "negative_prompt": "blurry, text, watermark",
+  "aspect_ratio": "3:2",
+  "resolution": "2k",
+  "n": 2
+ },
+ "example_note": "Creates two 2K images at 3:2 ratio of a fox, avoiding blur, text, and watermarks.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 21400,
+  "discount": 0,
+  "charged": 21400
+ }
+}

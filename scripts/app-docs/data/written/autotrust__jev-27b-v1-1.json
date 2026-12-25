@@ -1,0 +1,48 @@
+{
+ "purpose": "Returns probability scores for typed questions about input text, without generating text.",
+ "use_cases": [
+  "Classify support ticket topics",
+  "Route customer messages to teams",
+  "Score content for moderation risk"
+ ],
+ "triggers": [
+  "autotrust jev-27b",
+  "autotrust-jev-27b-v1.1",
+  "autotrust text classification model",
+  "open weights text classifier",
+  "text routing model api",
+  "content moderation probability model",
+  "yes no probability text model",
+  "autotrust decision model"
+ ],
+ "example": {
+  "state": "My card was charged twice for the same order last Tuesday. Please refund the extra payment.",
+  "choices": [
+   {
+    "id": "topic",
+    "question": "Which department should handle this message?",
+    "options": [
+     "billing",
+     "shipping",
+     "technical support",
+     "sales"
+    ]
+   }
+  ],
+  "nouls": [
+   {
+    "id": "is_urgent",
+    "question": "Does the message ask for a refund?"
+   }
+  ]
+ },
+ "example_note": "Sends one customer message with a choice question for routing and a yes/no question about refunds.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 23890,
+  "discount": 0,
+  "charged": 23890
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses from Claude Sonnet 5.5 through Claude Code, using the user's own Claude plan.",
+ "use_cases": [
+  "Answer technical and coding questions",
+  "Reason through multi-step problems",
+  "Review and explain source code files",
+  "Analyze attached images and documents"
+ ],
+ "triggers": [
+  "claude sonnet 5.5",
+  "claude code sonnet",
+  "claude sonnet 5.5 api",
+  "use claude code with my claude pro plan",
+  "claude max subscription model",
+  "claude setup-token inference",
+  "claude reasoning coding model",
+  "anthropic claude code chat"
+ ],
+ "example": {
+  "text": "Explain what this function does and suggest one way to improve its performance.",
+  "files": [
+   "https://example.com/sort-utils.py"
+  ],
+  "reasoning_effort": "medium",
+  "max_tokens": 1024
+ },
+ "example_note": "Sends a code file with a question and requests a medium-effort reasoning answer.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.7,
+ "cost": {
+  "total": 28310,
+  "discount": 0,
+  "charged": 28310
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "purpose": "Generates videos from text, image, video, and audio references using the Seedance 2.0 model.",
+ "use_cases": [
+  "text-to-video clip creation",
+  "image-to-video animation from a first frame",
+  "multimodal reference-based video generation",
+  "video with synchronized audio"
+ ],
+ "triggers": [
+  "seedance 2.0",
+  "bytedance seedance video generator",
+  "byteplus ark video generation",
+  "text to video with seedance",
+  "image to video seedance",
+  "reference to video bytedance",
+  "generate 4k video bytedance",
+  "seedance native audio video",
+  "ai video from images and audio",
+  "bytedance video model api"
+ ],
+ "example": {
+  "prompt": "@Image1 is the style reference. Show a calm lake at sunrise, with mist moving slowly over the water.",
+  "reference_images": [
+   "https://example.com/lake-style-reference.png"
+  ],
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "duration": 8,
+  "generate_audio": true
+ },
+ "example_note": "Uses one reference image as style guide to create a 8-second 1080p lake video with audio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 29790,
+  "discount": 0,
+  "charged": 29790
+ }
+}

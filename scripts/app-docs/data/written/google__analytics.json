@@ -1,0 +1,28 @@
+{
+ "purpose": "Reads Google Analytics 4 properties and runs traffic, acquisition, and realtime reports.",
+ "use_cases": [
+  "List accessible GA4 properties",
+  "Run traffic and conversion reports",
+  "Check realtime activity on a property"
+ ],
+ "triggers": [
+  "google analytics",
+  "ga4 report",
+  "google analytics 4 properties",
+  "ga4 traffic report",
+  "google analytics realtime",
+  "ga4 acquisition report",
+  "list ga4 properties",
+  "google analytics users and sessions"
+ ],
+ "example": {},
+ "example_note": "This example has no input fields because list_properties takes no input.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 16020,
+  "discount": 0,
+  "charged": 16020
+ }
+}

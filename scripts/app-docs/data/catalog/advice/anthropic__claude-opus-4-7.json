@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need the direct Anthropic API route with 1M context and 128K max output",
+  "the job needs text, image, or file input with reasoning effort set to low, medium, or high",
+  "cost matters and you want $5.00 input, $25.00 output, and $0.50 cached per 1M tokens"
+ ],
+ "choose_other": [
+  "Choose `claude-opus-4-6` when you want the same listed specs and prices but are working with that earlier version.",
+  "Choose `claude-opus-4-8` when you want the same listed specs and prices but are working with that version.",
+  "Choose `claude-code-opus-4-7` when you use Claude Code with your own key (BYOK) instead of the direct API route."
+ ],
+ "dropped": [],
+ "facts_hash": "0fccd2360262",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 26590,
+  "discount": 0,
+  "charged": 26590
+ }
+}

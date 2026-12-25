@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need audio as an input modality, which none of the neighbours list.",
+  "the job needs phi-4's listed text, image, file and audio inputs in one model.",
+  "you want the same low, medium and high reasoning levels plus tool use on the inference.sh GPU route."
+ ],
+ "choose_other": [
+  "Choose `devstral-small-2505` when you need a Mistral AI model in the fast tier with text, image and file inputs but no audio.",
+  "Choose `gemma-3-12b-it` when you need a Google Gemma model with text, image and file inputs, reasoning levels and tool use on inference.sh GPU.",
+  "Choose `gemma-3-27b-it` when you need the Gemma 3 27B Instruct model with the same input modalities and features but no audio."
+ ],
+ "dropped": [],
+ "facts_hash": "a16c5e6fd9e1",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 22710,
+  "discount": 0,
+  "charged": 22710
+ }
+}

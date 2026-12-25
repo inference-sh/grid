@@ -1,0 +1,49 @@
+{
+ "purpose": "Generates up to four text-overlay variants on one video, each with its own font, size and colour.",
+ "use_cases": [
+  "Testing ad hooks on one video",
+  "Comparing headline styles on footage",
+  "Rendering text variants for A/B tests",
+  "Adding captions in several fonts"
+ ],
+ "triggers": [
+  "mirage text overlay",
+  "mirage video text variants",
+  "add text to video mirage",
+  "mirage ad hook testing",
+  "video headline a/b test",
+  "mirage text on mp4",
+  "render text variants video",
+  "mirage video-to-video overlay",
+  "compare caption styles video",
+  "mirage headline testing tool"
+ ],
+ "example": {
+  "video": "https://example.com/summer-campaign-clip.mp4",
+  "texts": [
+   "Save 20% today",
+   "Your summer starts here"
+  ],
+  "fonts": [
+   "Arial",
+   ""
+  ],
+  "sizes": [
+   "48",
+   ""
+  ],
+  "colors": [
+   "#FFFFFF",
+   "#FFD700"
+  ]
+ },
+ "example_note": "Renders two headline variants on one clip, with the second variant's font and size auto-picked.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 24500,
+  "discount": 0,
+  "charged": 24500
+ }
+}

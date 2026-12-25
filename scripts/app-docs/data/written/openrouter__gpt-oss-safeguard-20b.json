@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates text responses from the GPT-OSS Safeguard 20B reasoning model through an OpenAI-compatible interface.",
+ "use_cases": [
+  "Answer questions with step-by-step reasoning",
+  "Classify text against a safety policy",
+  "Generate text with tool calls",
+  "Review content for policy compliance"
+ ],
+ "triggers": [
+  "gpt-oss safeguard 20b",
+  "gpt-oss-safeguard-20b api",
+  "openrouter gpt-oss safeguard",
+  "gpt oss 20b reasoning model",
+  "safeguard 20b chat completions",
+  "openrouter reasoning chat model",
+  "gpt-oss safeguard content moderation",
+  "openai compatible gpt-oss 20b"
+ ],
+ "example": {
+  "text": "Does this message violate a policy against sharing personal phone numbers? Message: 'Call me at 555-0142 tonight.' Answer yes or no and explain briefly.",
+  "role": "user",
+  "reasoning_effort": "low",
+  "max_tokens": 300
+ },
+ "example_note": "Sends one user message asking the model to check a policy and explain its answer.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 28190,
+  "discount": 0,
+  "charged": 28190
+ }
+}

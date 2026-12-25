@@ -1,0 +1,38 @@
+{
+ "purpose": "Generates and edits images from text prompts and reference images, with text rendering and photorealistic scenes.",
+ "use_cases": [
+  "Photorealistic scene generation from text",
+  "Image editing using reference images",
+  "Images with rendered text content"
+ ],
+ "triggers": [
+  "qwen-image-2 image generation",
+  "alibaba qwen image model",
+  "text to image alibaba",
+  "qwen image editing",
+  "generate photorealistic image from text",
+  "edit image with reference photo",
+  "qwen-image-2.0 text rendering",
+  "alibaba multimodal image generator"
+ ],
+ "example": {
+  "prompt": "Image 1 is a red bicycle. Place the bicycle on a sunny city street with photorealistic textures.",
+  "reference_images": [
+   "https://example.com/red-bicycle.png"
+  ],
+  "num_images": 2,
+  "width": 1024,
+  "height": 768,
+  "prompt_extend": false,
+  "seed": 42
+ },
+ "example_note": "Edits a reference bicycle image into a city street scene, generating two images with a fixed seed.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.7,
+ "cost": {
+  "total": 28520,
+  "discount": 0,
+  "charged": 28520
+ }
+}

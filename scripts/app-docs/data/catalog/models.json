@@ -1,0 +1,5908 @@
+[
+ {
+  "app": "anthropic/claude-code-fable-5",
+  "skill": "claude-code-fable-5",
+  "title": "Claude Fable 5 (Claude Code)",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Fable 5",
+  "version": "5",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "BYOK: Claude Code",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Anthropic' not in text"
+  ],
+  "model_key": "claudefable5"
+ },
+ {
+  "app": "anthropic/claude-code-fable-5-1",
+  "skill": "claude-code-fable-5-1",
+  "title": "Claude Fable 5.1 (Claude Code)",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Fable 5.1",
+  "version": "5.1",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "BYOK: Claude Code",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Anthropic' not in text"
+  ],
+  "model_key": "claudefable51"
+ },
+ {
+  "app": "anthropic/claude-code-haiku-4-5",
+  "skill": "claude-code-haiku-4-5",
+  "title": "Claude Haiku 4.5 (Claude Code)",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Haiku 4.5",
+  "version": "4.5",
+  "tier": "fast",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "BYOK: Claude Code",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Anthropic' not in text"
+  ],
+  "model_key": "claudehaiku45"
+ },
+ {
+  "app": "anthropic/claude-code-haiku-5-5",
+  "skill": "claude-code-haiku-5-5",
+  "title": "Claude Haiku 5.5 (Claude Code)",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Haiku 5.5",
+  "version": "5.5",
+  "tier": "fast",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "BYOK: Claude Code",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Anthropic' not in text"
+  ],
+  "model_key": "claudehaiku55"
+ },
+ {
+  "app": "anthropic/claude-code-opus-4-5",
+  "skill": "claude-code-opus-4-5",
+  "title": "Claude Opus 4.5 (Claude Code)",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Opus 4.5",
+  "version": "4.5",
+  "tier": "flagship",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "BYOK: Claude Code",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Anthropic' not in text"
+  ],
+  "model_key": "claudeopus45"
+ },
+ {
+  "app": "anthropic/claude-code-opus-4-6",
+  "skill": "claude-code-opus-4-6",
+  "title": "Claude Opus 4.6 (Claude Code)",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Opus 4.6",
+  "version": "4.6",
+  "tier": "flagship",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "BYOK: Claude Code",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Anthropic' not in text"
+  ],
+  "model_key": "claudeopus46"
+ },
+ {
+  "app": "anthropic/claude-code-opus-4-7",
+  "skill": "claude-code-opus-4-7",
+  "title": "Claude Opus 4.7 (Claude Code)",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Opus 4.7",
+  "version": "4.7",
+  "tier": "flagship",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "BYOK: Claude Code",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Anthropic' not in text"
+  ],
+  "model_key": "claudeopus47"
+ },
+ {
+  "app": "anthropic/claude-code-opus-4-8",
+  "skill": "claude-code-opus-4-8",
+  "title": "Claude Opus 4.8 (Claude Code)",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Opus 4.8",
+  "version": "4.8",
+  "tier": "flagship",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "BYOK: Claude Code",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Anthropic' not in text"
+  ],
+  "model_key": "claudeopus48"
+ },
+ {
+  "app": "anthropic/claude-code-opus-5",
+  "skill": "claude-code-opus-5",
+  "title": "Claude Opus 5 (Claude Code)",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Opus 5",
+  "version": "5",
+  "tier": "flagship",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "BYOK: Claude Code",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Anthropic' not in text"
+  ],
+  "model_key": "claudeopus5"
+ },
+ {
+  "app": "anthropic/claude-code-opus-5-5",
+  "skill": "claude-code-opus-5-5",
+  "title": "Claude Opus 5.5 (Claude Code)",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Opus 5.5",
+  "version": "5.5",
+  "tier": "flagship",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "BYOK: Claude Code",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Anthropic' not in text"
+  ],
+  "model_key": "claudeopus55"
+ },
+ {
+  "app": "anthropic/claude-code-sonnet-4-6",
+  "skill": "claude-code-sonnet-4-6",
+  "title": "Claude Sonnet 4.6 (Claude Code)",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Sonnet 4.6",
+  "version": "4.6",
+  "tier": "mid",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "BYOK: Claude Code",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Anthropic' not in text"
+  ],
+  "model_key": "claudesonnet46"
+ },
+ {
+  "app": "anthropic/claude-code-sonnet-5",
+  "skill": "claude-code-sonnet-5",
+  "title": "Claude Sonnet 5 (Claude Code)",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Sonnet 5",
+  "version": "5",
+  "tier": "mid",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "BYOK: Claude Code",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Anthropic' not in text"
+  ],
+  "model_key": "claudesonnet5"
+ },
+ {
+  "app": "anthropic/claude-code-sonnet-5-5",
+  "skill": "claude-code-sonnet-5-5",
+  "title": "Claude Sonnet 5.5 (Claude Code)",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Sonnet 5.5",
+  "version": "5.5",
+  "tier": "mid",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "BYOK: Claude Code",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Anthropic' not in text"
+  ],
+  "model_key": "claudesonnet55"
+ },
+ {
+  "app": "anthropic/claude-fable-5",
+  "skill": "claude-fable-5",
+  "title": "Claude Fable 5",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Fable 5",
+  "version": "5",
+  "tier": "flagship",
+  "context_window": 1000000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 10.0,
+  "price_output": 50.0,
+  "price_cached": 1.0,
+  "price_cache_write": 12.5,
+  "route": "direct API (anthropic)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "price_cache_write": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "claudefable5"
+ },
+ {
+  "app": "anthropic/claude-fable-5-1",
+  "skill": "claude-fable-5-1",
+  "title": "Claude Fable 5.1",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Fable 5.1",
+  "version": "5.1",
+  "tier": "flagship",
+  "context_window": 1000000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 10.0,
+  "price_output": 50.0,
+  "price_cached": 0.25,
+  "price_cache_write": 12.5,
+  "route": "direct API (anthropic)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "price_cache_write": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "claudefable51"
+ },
+ {
+  "app": "anthropic/claude-haiku-4-5",
+  "skill": "claude-haiku-4-5",
+  "title": "Claude Haiku 4.5",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Haiku 4.5",
+  "version": "4.5",
+  "tier": "fast",
+  "context_window": 200000,
+  "max_output": 64000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 1.0,
+  "price_output": 5.0,
+  "price_cached": 0.1,
+  "price_cache_write": 1.25,
+  "route": "direct API (anthropic)",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "price_cache_write": "pricing",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Anthropic' not in text"
+  ],
+  "model_key": "claudehaiku45"
+ },
+ {
+  "app": "anthropic/claude-haiku-5-5",
+  "skill": "claude-haiku-5-5",
+  "title": "Claude Haiku 5.5",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Haiku 5.5",
+  "version": "5.5",
+  "tier": "fast",
+  "context_window": 1000000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.1,
+  "price_output": 0.5,
+  "price_cached": 0.01,
+  "price_cache_write": 0.125,
+  "long_context_pricing": true,
+  "route": "direct API (anthropic)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "price_cache_write": "pricing",
+   "long_context_pricing": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "claudehaiku55"
+ },
+ {
+  "app": "anthropic/claude-mythos-5",
+  "skill": "claude-mythos-5",
+  "title": "Claude Mythos 5",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Mythos 5",
+  "version": "5",
+  "tier": "flagship",
+  "context_window": 1000000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 10.0,
+  "price_output": 50.0,
+  "price_cached": 1.0,
+  "price_cache_write": 12.5,
+  "route": "direct API (anthropic)",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "price_cache_write": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "claudemythos5"
+ },
+ {
+  "app": "anthropic/claude-opus-4-6",
+  "skill": "claude-opus-4-6",
+  "title": "Claude Opus 4.6",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Opus 4.6",
+  "version": "4.6",
+  "tier": "flagship",
+  "context_window": 1000000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 5.0,
+  "price_output": 25.0,
+  "price_cached": 0.5,
+  "price_cache_write": 6.25,
+  "route": "direct API (anthropic)",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "price_cache_write": "pricing",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Anthropic' not in text"
+  ],
+  "model_key": "claudeopus46"
+ },
+ {
+  "app": "anthropic/claude-opus-4-7",
+  "skill": "claude-opus-4-7",
+  "title": "Claude Opus 4.7",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Opus 4.7",
+  "version": "4.7",
+  "tier": "flagship",
+  "context_window": 1000000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 5.0,
+  "price_output": 25.0,
+  "price_cached": 0.5,
+  "price_cache_write": 6.25,
+  "route": "direct API (anthropic)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "price_cache_write": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "claudeopus47"
+ },
+ {
+  "app": "anthropic/claude-opus-4-8",
+  "skill": "claude-opus-4-8",
+  "title": "Claude Opus 4.8",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Opus 4.8",
+  "version": "4.8",
+  "tier": "flagship",
+  "context_window": 1000000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 5.0,
+  "price_output": 25.0,
+  "price_cached": 0.5,
+  "price_cache_write": 6.25,
+  "route": "direct API (anthropic)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "price_cache_write": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "claudeopus48"
+ },
+ {
+  "app": "anthropic/claude-opus-5",
+  "skill": "claude-opus-5",
+  "title": "Claude Opus 5",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Opus 5",
+  "version": "5",
+  "tier": "flagship",
+  "context_window": 1000000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 5.0,
+  "price_output": 25.0,
+  "price_cached": 0.5,
+  "price_cache_write": 6.25,
+  "route": "direct API (anthropic)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "price_cache_write": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "claudeopus5"
+ },
+ {
+  "app": "anthropic/claude-opus-5-5",
+  "skill": "claude-opus-5-5",
+  "title": "Claude Opus 5.5",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Opus 5.5",
+  "version": "5.5",
+  "tier": "flagship",
+  "context_window": 1000000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 4.0,
+  "price_output": 20.0,
+  "price_cached": 0.2,
+  "price_cache_write": 5.0,
+  "route": "direct API (anthropic)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "price_cache_write": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "claudeopus55"
+ },
+ {
+  "app": "anthropic/claude-sonnet-4-6",
+  "skill": "claude-sonnet-4-6",
+  "title": "Claude Sonnet 4.6",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Sonnet 4.6",
+  "version": "4.6",
+  "tier": "mid",
+  "context_window": 1000000,
+  "max_output": 64000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 3.0,
+  "price_output": 15.0,
+  "price_cached": 0.3,
+  "price_cache_write": 3.75,
+  "route": "direct API (anthropic)",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "price_cache_write": "pricing",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Anthropic' not in text"
+  ],
+  "model_key": "claudesonnet46"
+ },
+ {
+  "app": "anthropic/claude-sonnet-5",
+  "skill": "claude-sonnet-5",
+  "title": "Claude Sonnet 5",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Sonnet 5",
+  "version": "5",
+  "tier": "mid",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 2.0,
+  "price_output": 10.0,
+  "price_cached": 0.2,
+  "price_cache_write": 2.5,
+  "route": "direct API (anthropic)",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "price_cache_write": "pricing",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Anthropic' not in text"
+  ],
+  "model_key": "claudesonnet5"
+ },
+ {
+  "app": "anthropic/claude-sonnet-5-5",
+  "skill": "claude-sonnet-5-5",
+  "title": "Claude Sonnet 5.5",
+  "kind": "chat",
+  "provider": "Anthropic",
+  "family": "Claude",
+  "model": "Claude Sonnet 5.5",
+  "version": "5.5",
+  "tier": "mid",
+  "context_window": 1000000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 2.0,
+  "price_output": 10.0,
+  "price_cached": 0.2,
+  "price_cache_write": 2.5,
+  "route": "direct API (anthropic)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "price_cache_write": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "claudesonnet55"
+ },
+ {
+  "app": "autotrust/jev-27b-v1-1",
+  "skill": "jev-27b-v1-1",
+  "title": "AutoTrust-JEV-27B v1.1",
+  "kind": "decision",
+  "provider": "AutoTrust",
+  "model": "AutoTrust-JEV-27B v1.1",
+  "version": "v1.1",
+  "parameters": "27B",
+  "input_modalities": [
+   "text",
+   "image"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "vision": true,
+  "price_input": 0.12,
+  "price_output": 0.0,
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "vision": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "autotrustjev27bv11"
+ },
+ {
+  "app": "autotrust/jev-27b-vl",
+  "skill": "jev-27b-vl",
+  "title": "JEV-27B-VL",
+  "kind": "decision",
+  "provider": "AutoTrust",
+  "model": "JEV-27B-VL",
+  "input_modalities": [
+   "text",
+   "image"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "vision": true,
+  "price_input": 0.25,
+  "price_output": 0.0,
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "description",
+   "model": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "vision": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "jev27bvl"
+ },
+ {
+  "app": "autotrust/jev-9b",
+  "skill": "jev-9b",
+  "title": "JEV-9B",
+  "kind": "decision",
+  "provider": "AutoTrust",
+  "model": "JEV-9B",
+  "input_modalities": [
+   "text",
+   "image"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "vision": true,
+  "price_input": 0.03,
+  "price_output": 0.0,
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "description",
+   "model": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "vision": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "jev9b"
+ },
+ {
+  "app": "google/gemini-2-5-flash",
+  "skill": "gemini-2-5-flash",
+  "title": "Gemini 2.5 Flash",
+  "kind": "chat",
+  "provider": "Google",
+  "family": "Gemini",
+  "model": "Gemini 2.5 Flash",
+  "version": "2.5",
+  "tier": "fast",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.3,
+  "price_output": 2.5,
+  "route": "direct API (Vertex AI)",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Google' not in text"
+  ],
+  "model_key": "gemini25flash"
+ },
+ {
+  "app": "google/gemini-2-5-flash-lite",
+  "skill": "gemini-2-5-flash-lite",
+  "title": "Gemini 2.5 Flash-Lite",
+  "kind": "chat",
+  "provider": "Google",
+  "family": "Gemini",
+  "model": "Gemini 2.5 Flash-Lite",
+  "version": "2.5",
+  "tier": "fast",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.1,
+  "price_output": 0.4,
+  "route": "direct API (Vertex AI)",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Google' not in text"
+  ],
+  "model_key": "gemini25flashlite"
+ },
+ {
+  "app": "google/gemini-2-5-pro",
+  "skill": "gemini-2-5-pro",
+  "title": "Gemini 2.5 Pro",
+  "kind": "chat",
+  "provider": "Google",
+  "family": "Gemini",
+  "model": "Gemini 2.5 Pro",
+  "version": "2.5",
+  "tier": "flagship",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 1.25,
+  "price_output": 10.0,
+  "long_context_pricing": true,
+  "route": "direct API (Vertex AI)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "long_context_pricing": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gemini25pro"
+ },
+ {
+  "app": "google/gemini-3-1-flash-lite",
+  "skill": "gemini-3-1-flash-lite",
+  "title": "Gemini 3.1 Flash-Lite",
+  "kind": "chat",
+  "provider": "Google",
+  "family": "Gemini",
+  "model": "Gemini 3.1 Flash-Lite",
+  "version": "3.1",
+  "tier": "fast",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.25,
+  "price_output": 1.5,
+  "route": "direct API (Vertex AI)",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Google' not in text"
+  ],
+  "model_key": "gemini31flashlite"
+ },
+ {
+  "app": "google/gemini-3-5-flash-lite",
+  "skill": "gemini-3-5-flash-lite",
+  "title": "Gemini 3.5 Flash-Lite",
+  "kind": "chat",
+  "provider": "Google",
+  "family": "Gemini",
+  "model": "Gemini 3.5 Flash-Lite",
+  "version": "3.5",
+  "tier": "fast",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.3,
+  "price_output": 2.5,
+  "route": "direct API (Vertex AI)",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Google' not in text"
+  ],
+  "model_key": "gemini35flashlite"
+ },
+ {
+  "app": "google/gemini-3-6-flash",
+  "skill": "gemini-3-6-flash",
+  "title": "Gemini 3.6 Flash",
+  "kind": "chat",
+  "provider": "Google",
+  "family": "Gemini",
+  "model": "Gemini 3.6 Flash",
+  "version": "3.6",
+  "tier": "fast",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 1.5,
+  "price_output": 7.5,
+  "route": "direct API (Vertex AI)",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gemini36flash"
+ },
+ {
+  "app": "google/gemini-3-7-flash",
+  "skill": "gemini-3-7-flash",
+  "title": "Gemini 3.7 Flash",
+  "kind": "chat",
+  "provider": "Google",
+  "family": "Gemini",
+  "model": "Gemini 3.7 Flash",
+  "version": "3.7",
+  "tier": "fast",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 1.5,
+  "price_output": 7.5,
+  "route": "direct API (Vertex AI)",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Google' not in text"
+  ],
+  "model_key": "gemini37flash"
+ },
+ {
+  "app": "google/gemini-3-8-flash",
+  "skill": "gemini-3-8-flash",
+  "title": "Gemini 3.8 Flash",
+  "kind": "chat",
+  "provider": "Google",
+  "family": "Gemini",
+  "model": "Gemini 3.8 Flash",
+  "version": "3.8",
+  "tier": "fast",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 1.5,
+  "price_output": 7.5,
+  "route": "direct API (Vertex AI)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gemini38flash"
+ },
+ {
+  "app": "google/gemini-4-argon",
+  "skill": "gemini-4-argon",
+  "title": "Gemini 4 Argon",
+  "kind": "chat",
+  "provider": "Google",
+  "family": "Gemini",
+  "model": "Gemini 4 Argon",
+  "version": "4",
+  "tier": "flagship",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 4.0,
+  "price_output": 20.0,
+  "route": "direct API (Vertex AI)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gemini4argon"
+ },
+ {
+  "app": "google/gemini-4-carbon",
+  "skill": "gemini-4-carbon",
+  "title": "Gemini 4 Carbon",
+  "kind": "chat",
+  "provider": "Google",
+  "family": "Gemini",
+  "model": "Gemini 4 Carbon",
+  "version": "4",
+  "tier": "flagship",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 4.0,
+  "price_output": 20.0,
+  "route": "direct API (Vertex AI)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gemini4carbon"
+ },
+ {
+  "app": "google/gemini-4-hydrogen",
+  "skill": "gemini-4-hydrogen",
+  "title": "Gemini 4 Hydrogen",
+  "kind": "chat",
+  "provider": "Google",
+  "family": "Gemini",
+  "model": "Gemini 4 Hydrogen",
+  "version": "4",
+  "tier": "fast",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 1.5,
+  "price_output": 7.5,
+  "route": "direct API (Vertex AI)",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gemini4hydrogen"
+ },
+ {
+  "app": "google/gemini-4-neon",
+  "skill": "gemini-4-neon",
+  "title": "Gemini 4 Neon",
+  "kind": "chat",
+  "provider": "Google",
+  "family": "Gemini",
+  "model": "Gemini 4 Neon",
+  "version": "4",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 3.0,
+  "price_output": 15.0,
+  "route": "direct API (Vertex AI)",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "unverified": [
+   "provider='Google' not in text"
+  ],
+  "model_key": "gemini4neon"
+ },
+ {
+  "app": "liquid/d1-3b",
+  "skill": "d1-3b",
+  "title": "d1-3B",
+  "kind": "decision",
+  "provider": "Liquid AI",
+  "model": "d1-3B",
+  "parameters": "3B",
+  "input_modalities": [
+   "text",
+   "image"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "vision": true,
+  "billing": "GPU time, billed per second",
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "description",
+   "model": "description",
+   "parameters": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "vision": "schema",
+   "billing": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "d13b"
+ },
+ {
+  "app": "liquid/d1-omni-600m",
+  "skill": "d1-omni-600m",
+  "title": "d1-omni-600M",
+  "kind": "decision",
+  "provider": "Liquid AI",
+  "family": "d1",
+  "model": "d1-omni-600M",
+  "parameters": "587M",
+  "input_modalities": [
+   "text",
+   "image",
+   "audio"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "vision": true,
+  "billing": "GPU time, billed per second",
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "parameters": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "vision": "schema",
+   "billing": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "d1omni600m"
+ },
+ {
+  "app": "maku/devstral-small-2505",
+  "skill": "devstral-small-2505",
+  "title": "Devstral Small 25.05",
+  "kind": "chat",
+  "provider": "Mistral AI",
+  "model": "Devstral Small 25.05",
+  "version": "25.05",
+  "tier": "fast",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "tool_use": "schema",
+   "vision": "schema",
+   "file_input": "schema",
+   "route": "metadata"
+  },
+  "model_key": "devstralsmall2505"
+ },
+ {
+  "app": "maku/gemma-3-12b-it",
+  "skill": "gemma-3-12b-it",
+  "title": "Gemma 3 12B",
+  "kind": "chat",
+  "provider": "Google",
+  "family": "Gemma",
+  "model": "Gemma 3 12B",
+  "version": "3",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "route": "metadata"
+  },
+  "model_key": "gemma312b"
+ },
+ {
+  "app": "maku/gemma-3-27b-it",
+  "skill": "gemma-3-27b-it",
+  "title": "Gemma 3 27B Instruct",
+  "kind": "chat",
+  "family": "Gemma",
+  "model": "Gemma 3 27B Instruct",
+  "version": "3",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "inference.sh GPU",
+  "source": {
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "route": "metadata"
+  },
+  "model_key": "gemma327binstruct"
+ },
+ {
+  "app": "maku/gemma-3n-e4b-it",
+  "skill": "gemma-3n-e4b-it",
+  "title": "Gemma 3n E4B Instruct",
+  "kind": "chat",
+  "family": "Gemma",
+  "model": "Gemma 3n E4B Instruct",
+  "version": "3n",
+  "tier": "fast",
+  "input_modalities": [
+   "text",
+   "image",
+   "file",
+   "audio"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "billing": "GPU time, billed per millisecond",
+  "route": "inference.sh GPU",
+  "source": {
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "input_modalities": "metadata+schema+description",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "billing": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gemma3ne4binstruct"
+ },
+ {
+  "app": "maku/glm-45-air",
+  "skill": "glm-45-air",
+  "title": "GLM-4.5 Air",
+  "kind": "chat",
+  "family": "GLM",
+  "model": "GLM-4.5 Air",
+  "version": "4.5",
+  "tier": "fast",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "inference.sh GPU",
+  "source": {
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "schema",
+   "file_input": "schema",
+   "route": "metadata"
+  },
+  "model_key": "glm45air"
+ },
+ {
+  "app": "maku/magistral-small-2506",
+  "skill": "magistral-small-2506",
+  "title": "Magistral Small 2506",
+  "kind": "chat",
+  "model": "Magistral Small 2506",
+  "version": "2506",
+  "tier": "fast",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "billing": "GPU time, billed per millisecond",
+  "route": "inference.sh GPU",
+  "source": {
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "tool_use": "schema",
+   "vision": "schema",
+   "file_input": "schema",
+   "billing": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "magistralsmall2506"
+ },
+ {
+  "app": "maku/mistral-small-3-2-24b-it-2506",
+  "skill": "mistral-small-3-2-24b-it-2506",
+  "title": "Mistral Small 3.2 24B Instruct",
+  "kind": "chat",
+  "model": "Mistral Small 3.2 24B Instruct",
+  "version": "3.2",
+  "tier": "fast",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "billing": "GPU time, billed per millisecond",
+  "route": "inference.sh GPU",
+  "source": {
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "billing": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "mistralsmall3224binstruct"
+ },
+ {
+  "app": "maku/phi-4",
+  "skill": "phi-4",
+  "title": "Phi-4",
+  "kind": "chat",
+  "model": "Phi-4",
+  "version": "4",
+  "input_modalities": [
+   "text",
+   "image",
+   "file",
+   "audio"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "inference.sh GPU",
+  "source": {
+   "model": "description",
+   "version": "description",
+   "input_modalities": "metadata+schema+description",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "tool_use": "schema",
+   "vision": "schema",
+   "file_input": "schema",
+   "route": "metadata"
+  },
+  "model_key": "phi4"
+ },
+ {
+  "app": "maku/phi-4-14b",
+  "skill": "phi-4-14b",
+  "title": "Phi-4 14B",
+  "kind": "chat",
+  "provider": "Microsoft",
+  "family": "Phi",
+  "model": "Phi-4 14B",
+  "version": "4",
+  "parameters": "14B",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "tool_use": "schema",
+   "vision": "schema",
+   "file_input": "schema",
+   "route": "metadata"
+  },
+  "model_key": "phi414b"
+ },
+ {
+  "app": "maku/qwen3-30b-a3b",
+  "skill": "qwen3-30b-a3b",
+  "title": "Qwen3 30B A3B",
+  "kind": "chat",
+  "family": "Qwen",
+  "model": "Qwen3 30B A3B",
+  "version": "3",
+  "tier": "fast",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "billing": "GPU time, billed per millisecond",
+  "route": "inference.sh GPU",
+  "source": {
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "schema",
+   "file_input": "schema",
+   "billing": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "qwen330ba3b"
+ },
+ {
+  "app": "maku/xlam-2-32b-fc-r-i1",
+  "skill": "xlam-2-32b-fc-r-i1",
+  "title": "xLAM 2 32B",
+  "kind": "chat",
+  "family": "xLAM",
+  "model": "xLAM 2 32B",
+  "version": "2",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "inference.sh GPU",
+  "source": {
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "tool_use": "schema",
+   "vision": "schema",
+   "file_input": "schema",
+   "route": "metadata"
+  },
+  "model_key": "xlam232b"
+ },
+ {
+  "app": "melious/deepseek-v4-1-flash",
+  "skill": "deepseek-v4-1-flash",
+  "title": "DeepSeek V4.1 Flash",
+  "kind": "chat",
+  "family": "DeepSeek",
+  "model": "DeepSeek V4.1 Flash",
+  "version": "V4.1",
+  "parameters": "552B",
+  "tier": "fast",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.22734,
+  "price_output": 1.1367,
+  "price_cached": 0.011367,
+  "route": "direct API (melious)",
+  "source": {
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "tier": "title",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "deepseekv41flash"
+ },
+ {
+  "app": "melious/deepseek-v4-1-flash-1017",
+  "skill": "deepseek-v4-1-flash-1017",
+  "title": "DeepSeek V4.1 Flash 1017",
+  "kind": "chat",
+  "family": "DeepSeek",
+  "model": "DeepSeek V4.1 Flash 1017",
+  "version": "V4.1",
+  "parameters": "552B",
+  "tier": "fast",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.34101,
+  "price_output": 1.36404,
+  "price_cached": 0.034101,
+  "route": "direct API (melious)",
+  "source": {
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "tier": "title",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "deepseekv41flash1017"
+ },
+ {
+  "app": "melious/deepseek-v4-flash-0731",
+  "skill": "deepseek-v4-flash-0731",
+  "title": "DeepSeek V4 Flash 0731",
+  "kind": "chat",
+  "family": "DeepSeek",
+  "model": "DeepSeek V4 Flash 0731",
+  "version": "0731",
+  "parameters": "304B",
+  "tier": "fast",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.11367,
+  "price_output": 0.284175,
+  "price_cached": 0.022734,
+  "route": "direct API (melious)",
+  "source": {
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "tier": "title",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "schema",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "deepseekv4flash0731"
+ },
+ {
+  "app": "melious/deepseek-v4-pro-0813",
+  "skill": "deepseek-v4-pro-0813",
+  "title": "DeepSeek V4 Pro 0813",
+  "kind": "chat",
+  "family": "DeepSeek",
+  "model": "DeepSeek V4 Pro 0813",
+  "version": "0813",
+  "parameters": "1.6T",
+  "tier": "flagship",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "source": {
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "tier": "title",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "schema",
+   "file_input": "schema"
+  },
+  "model_key": "deepseekv4pro0813"
+ },
+ {
+  "app": "melious/glm-5-2",
+  "skill": "glm-5-2",
+  "title": "GLM 5.2",
+  "kind": "chat",
+  "provider": "ZAI",
+  "family": "GLM",
+  "model": "GLM 5.2",
+  "version": "5.2",
+  "parameters": "744B",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 1.1367,
+  "price_output": 4.5468,
+  "price_cached": 0.284175,
+  "route": "direct API (melious)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "schema",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "glm52"
+ },
+ {
+  "app": "melious/glm-5-3",
+  "skill": "glm-5-3",
+  "title": "GLM 5.3",
+  "kind": "chat",
+  "provider": "ZAI",
+  "family": "GLM",
+  "model": "GLM 5.3",
+  "version": "5.3",
+  "parameters": "744B",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 1.1367,
+  "price_output": 3.4101,
+  "price_cached": 0.22734,
+  "route": "direct API (melious)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "schema",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "glm53"
+ },
+ {
+  "app": "melious/glm-5-3-flash",
+  "skill": "glm-5-3-flash",
+  "title": "GLM 5.3 Flash",
+  "kind": "chat",
+  "provider": "ZAI",
+  "family": "GLM",
+  "model": "GLM 5.3 Flash",
+  "version": "5.3",
+  "parameters": "320B",
+  "tier": "fast",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.11367,
+  "price_output": 0.45468,
+  "price_cached": 0.022734,
+  "route": "direct API (melious)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "tier": "title",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "glm53flash"
+ },
+ {
+  "app": "melious/kimi-k3",
+  "skill": "kimi-k3",
+  "title": "Kimi K3",
+  "kind": "chat",
+  "provider": "Moonshot",
+  "family": "Kimi",
+  "model": "Kimi K3",
+  "version": "K3",
+  "parameters": "2.8T",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 3.18276,
+  "price_output": 15.9138,
+  "price_cached": 0.79569,
+  "route": "direct API (melious)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "kimik3"
+ },
+ {
+  "app": "melious/minimax-m3",
+  "skill": "melious-minimax-m3",
+  "title": "MiniMax M3",
+  "kind": "chat",
+  "model": "MiniMax M3",
+  "version": "M3",
+  "parameters": "428B",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.45468,
+  "price_output": 2.2734,
+  "price_cached": 0.11367,
+  "route": "direct API (melious)",
+  "source": {
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "minimaxm3"
+ },
+ {
+  "app": "melious/qwen3-6-27b",
+  "skill": "qwen3-6-27b",
+  "title": "Qwen 3.6 27B",
+  "kind": "chat",
+  "family": "Qwen",
+  "model": "Qwen 3.6 27B",
+  "version": "3.6",
+  "parameters": "27B",
+  "context_window": 262000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.22734,
+  "price_output": 1.36404,
+  "route": "direct API (melious)",
+  "source": {
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "qwen3627b"
+ },
+ {
+  "app": "meta/muse-wonder-1-0",
+  "skill": "muse-wonder-1-0",
+  "title": "Muse Wonder 1.0",
+  "kind": "chat",
+  "provider": "Meta",
+  "model": "Muse Wonder 1.0",
+  "version": "1.0",
+  "tier": "flagship",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file",
+   "video",
+   "audio"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 4.0,
+  "price_output": 20.0,
+  "price_cached": 0.2,
+  "route": "direct API (meta-ai)",
+  "source": {
+   "provider": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema+description",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "musewonder10"
+ },
+ {
+  "app": "minimax/m-2-7",
+  "skill": "minimax-m-2-7",
+  "title": "MiniMax M2.7",
+  "kind": "chat",
+  "provider": "MiniMax",
+  "model": "MiniMax M2.7",
+  "version": "2.7",
+  "context_window": 200000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.3,
+  "price_output": 1.2,
+  "route": "direct API (minimax)",
+  "source": {
+   "provider": "description",
+   "model": "description",
+   "version": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "minimaxm27"
+ },
+ {
+  "app": "minimax/m-2-7-highspeed",
+  "skill": "minimax-m-2-7-highspeed",
+  "title": "MiniMax M2.7 Highspeed",
+  "kind": "chat",
+  "provider": "MiniMax",
+  "family": "MiniMax",
+  "model": "MiniMax M2.7 Highspeed",
+  "version": "M2.7",
+  "tier": "fast",
+  "context_window": 200000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.3,
+  "price_output": 1.2,
+  "route": "direct API (minimax)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "minimaxm27highspeed"
+ },
+ {
+  "app": "minimax/m3",
+  "skill": "minimax-m3",
+  "title": "MiniMax M3",
+  "kind": "chat",
+  "provider": "MiniMax",
+  "model": "MiniMax M3",
+  "version": "M3",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file",
+   "video"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.3,
+  "price_output": 1.2,
+  "route": "direct API (minimax)",
+  "source": {
+   "provider": "description",
+   "model": "description",
+   "version": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema+description",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "minimaxm3"
+ },
+ {
+  "app": "openai/chat-latest",
+  "skill": "openai-chat-latest",
+  "title": "ChatGPT (chat-latest)",
+  "kind": "chat",
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "ChatGPT (chat-latest)",
+  "context_window": 400000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 5.0,
+  "price_output": 30.0,
+  "price_cached": 0.5,
+  "route": "direct API (openai)",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "chatgptchatlatest"
+ },
+ {
+  "app": "openai/decisions",
+  "skill": "openai-decisions",
+  "title": "OpenAI Decisions",
+  "kind": "decision",
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-6 Luna",
+  "version": "6",
+  "input_modalities": [
+   "text",
+   "image"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "vision": true,
+  "price_input": 0.1,
+  "price_output": 0.0,
+  "route": "direct API (openai)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "vision": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gpt6luna"
+ },
+ {
+  "app": "openai/gpt-5-5-cyber",
+  "skill": "gpt-5-5-cyber",
+  "title": "GPT-5.5 Cyber",
+  "kind": "chat",
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-5.5 Cyber",
+  "version": "5.5",
+  "context_window": 400000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "BYOK: OpenAI Daybreak API key",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "route": "metadata"
+  },
+  "model_key": "gpt55cyber"
+ },
+ {
+  "app": "openai/gpt-5-6-cyber",
+  "skill": "gpt-5-6-cyber",
+  "title": "GPT-5.6 Cyber",
+  "kind": "chat",
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-5.6 Cyber",
+  "version": "5.6",
+  "context_window": 400000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "BYOK: OpenAI Daybreak API key",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "route": "metadata"
+  },
+  "model_key": "gpt56cyber"
+ },
+ {
+  "app": "openai/gpt-5-6-luna",
+  "skill": "gpt-5-6-luna",
+  "title": "GPT-5.6 Luna",
+  "kind": "chat",
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-5.6 Luna",
+  "version": "5.6",
+  "tier": "fast",
+  "context_window": 1000000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.2,
+  "price_output": 1.2,
+  "price_cached": 0.02,
+  "route": "direct API (openai)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gpt56luna"
+ },
+ {
+  "app": "openai/gpt-5-6-sol",
+  "skill": "gpt-5-6-sol",
+  "title": "GPT-5.6 Sol",
+  "kind": "chat",
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-5.6 Sol",
+  "version": "5.6",
+  "tier": "flagship",
+  "context_window": 1000000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 4.0,
+  "price_output": 20.0,
+  "price_cached": 0.4,
+  "route": "direct API (openai)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gpt56sol"
+ },
+ {
+  "app": "openai/gpt-5-6-terra",
+  "skill": "gpt-5-6-terra",
+  "title": "GPT-5.6 Terra",
+  "kind": "chat",
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-5.6 Terra",
+  "version": "5.6",
+  "tier": "mid",
+  "context_window": 1000000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 2.0,
+  "price_output": 12.0,
+  "price_cached": 0.2,
+  "route": "direct API (openai)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gpt56terra"
+ },
+ {
+  "app": "openai/gpt-6-1-sol",
+  "skill": "gpt-6-1-sol",
+  "title": "GPT-6.1 Sol",
+  "kind": "chat",
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-6.1 Sol",
+  "version": "6.1",
+  "tier": "flagship",
+  "context_window": 1000000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 2.0,
+  "price_output": 10.0,
+  "price_cached": 0.1,
+  "route": "direct API (openai)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gpt61sol"
+ },
+ {
+  "app": "openai/gpt-6-1-sol-daybreak",
+  "skill": "gpt-6-1-sol-daybreak",
+  "title": "GPT-6.1 Sol (Daybreak)",
+  "kind": "chat",
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-6.1 Sol",
+  "version": "6.1",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "BYOK: OpenAI Daybreak API key",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "route": "metadata"
+  },
+  "model_key": "gpt61sol"
+ },
+ {
+  "app": "openai/gpt-6-1-terra",
+  "skill": "gpt-6-1-terra",
+  "title": "GPT-6.1 Terra",
+  "kind": "chat",
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-6.1 Terra",
+  "version": "6.1",
+  "tier": "fast",
+  "context_window": 1050000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 1.0,
+  "price_output": 5.0,
+  "price_cached": 0.05,
+  "route": "direct API (openai)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gpt61terra"
+ },
+ {
+  "app": "openai/gpt-6-2-astra-healthcare",
+  "skill": "gpt-6-2-astra-healthcare",
+  "title": "GPT-6.2 Astra Healthcare",
+  "kind": "chat",
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-6.2 Astra Healthcare",
+  "version": "6.2",
+  "context_window": 1050000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 8.0,
+  "price_output": 40.0,
+  "price_cached": 0.4,
+  "route": "direct API (openai)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gpt62astrahealthcare"
+ },
+ {
+  "app": "openai/gpt-6-2-sol",
+  "skill": "gpt-6-2-sol",
+  "title": "GPT-6.2 Sol",
+  "kind": "chat",
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-6.2 Sol",
+  "version": "6.2",
+  "context_window": 1000000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 2.0,
+  "price_output": 10.0,
+  "price_cached": 0.1,
+  "route": "direct API (openai)",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gpt62sol"
+ },
+ {
+  "app": "openai/gpt-6-3-astra",
+  "skill": "gpt-6-3-astra",
+  "title": "GPT-6.3 Astra",
+  "kind": "chat",
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-6.3 Astra",
+  "version": "6.3",
+  "tier": "flagship",
+  "context_window": 1050000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 8.0,
+  "price_output": 40.0,
+  "price_cached": 0.4,
+  "route": "direct API (openai)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gpt63astra"
+ },
+ {
+  "app": "openai/gpt-6-3-astra-healthcare",
+  "skill": "gpt-6-3-astra-healthcare",
+  "title": "GPT-6.3 Astra Healthcare",
+  "kind": "chat",
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-6.3 Astra Healthcare",
+  "version": "6.3",
+  "context_window": 1050000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 8.0,
+  "price_output": 40.0,
+  "price_cached": 0.4,
+  "route": "direct API (openai)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gpt63astrahealthcare"
+ },
+ {
+  "app": "openai/gpt-6-astra",
+  "skill": "gpt-6-astra",
+  "title": "GPT-6 Astra",
+  "kind": "chat",
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-6 Astra",
+  "version": "6",
+  "tier": "flagship",
+  "context_window": 1000000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 10.0,
+  "price_output": 50.0,
+  "price_cached": 1.0,
+  "route": "direct API (openai)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gpt6astra"
+ },
+ {
+  "app": "openai/gpt-6-astra-daybreak",
+  "skill": "gpt-6-astra-daybreak",
+  "title": "GPT-6 Astra (Daybreak)",
+  "kind": "chat",
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-6 Astra",
+  "version": "6",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "BYOK: OpenAI Daybreak API key",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "route": "metadata"
+  },
+  "model_key": "gpt6astra"
+ },
+ {
+  "app": "openai/gpt-6-luna",
+  "skill": "gpt-6-luna",
+  "title": "GPT-6 Luna",
+  "kind": "chat",
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-6 Luna",
+  "version": "6",
+  "tier": "fast",
+  "context_window": 1000000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.1,
+  "price_output": 0.5,
+  "price_cached": 0.01,
+  "route": "direct API (openai)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gpt6luna"
+ },
+ {
+  "app": "openai/gpt-6-luna-daybreak",
+  "skill": "gpt-6-luna-daybreak",
+  "title": "GPT-6 Luna (Daybreak)",
+  "kind": "chat",
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-6 Luna",
+  "version": "6",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "BYOK: OpenAI Daybreak",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "route": "metadata"
+  },
+  "model_key": "gpt6luna"
+ },
+ {
+  "app": "openai/gpt-6-sol",
+  "skill": "gpt-6-sol",
+  "title": "GPT-6 Sol",
+  "kind": "chat",
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-6 Sol",
+  "version": "6",
+  "tier": "mid",
+  "context_window": 1000000,
+  "max_output": 128000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 2.0,
+  "price_output": 10.0,
+  "price_cached": 0.2,
+  "route": "direct API (openai)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "context_window": "description",
+   "max_output": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gpt6sol"
+ },
+ {
+  "app": "openai/gpt-6-sol-daybreak",
+  "skill": "gpt-6-sol-daybreak",
+  "title": "GPT-6 Sol (Daybreak)",
+  "kind": "chat",
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-6 Sol",
+  "version": "6",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "route": "BYOK: OpenAI Daybreak",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "route": "metadata"
+  },
+  "model_key": "gpt6sol"
+ },
+ {
+  "app": "openrouter/deepseek-v32",
+  "skill": "deepseek-v32",
+  "title": "DeepSeek V3.2",
+  "kind": "chat",
+  "family": "DeepSeek",
+  "model": "DeepSeek V3.2",
+  "version": "V3.2",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.252,
+  "price_output": 0.378,
+  "route": "OpenRouter",
+  "source": {
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "deepseekv32"
+ },
+ {
+  "app": "openrouter/gemini-3-1-pro-preview",
+  "skill": "gemini-3-1-pro-preview",
+  "title": "Gemini 3.1 Pro Preview",
+  "kind": "chat",
+  "provider": "Google",
+  "family": "Gemini",
+  "model": "Gemini 3.1 Pro Preview",
+  "version": "3.1",
+  "tier": "flagship",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file",
+   "audio",
+   "video"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "low",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 2.0,
+  "price_output": 12.0,
+  "price_cached": 0.2,
+  "price_cache_write": 0.375,
+  "long_context_pricing": true,
+  "route": "OpenRouter",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "context_window": "description",
+   "input_modalities": "metadata+schema+description",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "price_cache_write": "pricing",
+   "long_context_pricing": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gemini31propreview"
+ },
+ {
+  "app": "openrouter/gemini-3-flash-preview",
+  "skill": "gemini-3-flash-preview",
+  "title": "Gemini 3 Flash Preview",
+  "kind": "chat",
+  "family": "Gemini",
+  "model": "Gemini 3 Flash Preview",
+  "version": "3",
+  "tier": "fast",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.5,
+  "price_output": 3.0,
+  "price_cached": 0.05,
+  "price_cache_write": 0.083333,
+  "route": "OpenRouter",
+  "source": {
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "price_cache_write": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gemini3flashpreview"
+ },
+ {
+  "app": "openrouter/glm-46",
+  "skill": "glm-46",
+  "title": "GLM-4.6",
+  "kind": "chat",
+  "family": "GLM",
+  "model": "GLM-4.6",
+  "version": "4.6",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.43,
+  "price_output": 1.74,
+  "route": "OpenRouter",
+  "source": {
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "schema",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "glm46"
+ },
+ {
+  "app": "openrouter/glm-5-2",
+  "skill": "openrouter-glm-5-2",
+  "title": "GLM 5.2",
+  "kind": "chat",
+  "provider": "zhipu",
+  "family": "GLM",
+  "model": "GLM 5.2",
+  "version": "5.2",
+  "tier": "flagship",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 1.0,
+  "price_output": 4.0,
+  "route": "OpenRouter",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "tool_use": "schema",
+   "vision": "schema",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "glm52"
+ },
+ {
+  "app": "openrouter/gpt-oss-safeguard-20b",
+  "skill": "gpt-oss-safeguard-20b",
+  "title": "GPT-OSS Safeguard 20B",
+  "kind": "chat",
+  "family": "GPT",
+  "model": "GPT-OSS Safeguard 20B",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "low",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.075,
+  "price_output": 0.3,
+  "price_cached": 0.0375,
+  "route": "OpenRouter",
+  "source": {
+   "family": "description",
+   "model": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "gptosssafeguard20b"
+ },
+ {
+  "app": "openrouter/hy3-preview",
+  "skill": "hy3-preview",
+  "title": "Hunyuan Turbos Hy3 Preview",
+  "kind": "chat",
+  "provider": "Tencent",
+  "family": "Hunyuan",
+  "model": "Hunyuan Turbos Hy3 Preview",
+  "version": "Hy3",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.18,
+  "price_output": 0.6,
+  "price_cached": 0.06,
+  "route": "OpenRouter",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "schema",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "hunyuanturboshy3preview"
+ },
+ {
+  "app": "openrouter/intellect-3",
+  "skill": "intellect-3",
+  "title": "Intellect 3",
+  "kind": "chat",
+  "model": "Intellect 3",
+  "version": "3",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "source": {
+   "model": "description",
+   "version": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata"
+  },
+  "model_key": "intellect3"
+ },
+ {
+  "app": "openrouter/kimi-k2",
+  "skill": "kimi-k2",
+  "title": "Kimi K2",
+  "kind": "chat",
+  "provider": "Moonshot AI",
+  "family": "Kimi",
+  "model": "Kimi K2 Instruct (0905)",
+  "version": "0905",
+  "parameters": "1T",
+  "context_window": 262000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.6,
+  "price_output": 2.5,
+  "price_cached": 0.6,
+  "route": "OpenRouter",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "schema",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "kimik2instruct0905"
+ },
+ {
+  "app": "openrouter/kimi-k2-thinking",
+  "skill": "kimi-k2-thinking",
+  "title": "Kimi K2 Thinking",
+  "kind": "chat",
+  "family": "Kimi",
+  "model": "Kimi K2 Thinking",
+  "version": "K2",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "low",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.6,
+  "price_output": 2.5,
+  "price_cached": 0.15,
+  "route": "OpenRouter",
+  "source": {
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "schema",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "kimik2thinking"
+ },
+ {
+  "app": "openrouter/kimi-k25",
+  "skill": "kimi-k25",
+  "title": "Kimi K2.5",
+  "kind": "chat",
+  "provider": "Moonshot AI",
+  "family": "Kimi",
+  "model": "Kimi K2.5",
+  "version": "K2.5",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.4,
+  "price_output": 1.9,
+  "route": "OpenRouter",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "schema",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "kimik25"
+ },
+ {
+  "app": "openrouter/kimi-k26",
+  "skill": "kimi-k26",
+  "title": "Kimi K2.6",
+  "kind": "chat",
+  "family": "Kimi",
+  "model": "Kimi K2.6",
+  "version": "2.6",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.75,
+  "price_output": 3.5,
+  "route": "OpenRouter",
+  "source": {
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "kimik26"
+ },
+ {
+  "app": "openrouter/minimax-m-25",
+  "skill": "minimax-m-25",
+  "title": "minimax-m-25",
+  "kind": "chat",
+  "family": "MiniMax",
+  "model": "MiniMax-M2.5",
+  "version": "2.5",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "source": {
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "metadata"
+  },
+  "model_key": "minimaxm25"
+ },
+ {
+  "app": "openrouter/qwen3-32b",
+  "skill": "qwen3-32b",
+  "title": "Qwen3 32B",
+  "kind": "chat",
+  "family": "Qwen",
+  "model": "Qwen3 32B",
+  "version": "3",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 0.08,
+  "price_output": 0.28,
+  "route": "OpenRouter",
+  "source": {
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "schema",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "qwen332b"
+ },
+ {
+  "app": "openrouter/qwen3-8b",
+  "skill": "qwen3-8b",
+  "title": "Qwen3 8B",
+  "kind": "chat",
+  "family": "Qwen",
+  "model": "Qwen3 8B",
+  "version": "3",
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "source": {
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "schema",
+   "file_input": "schema"
+  },
+  "model_key": "qwen38b"
+ },
+ {
+  "app": "perplexity/decider-v1-1-27b",
+  "skill": "decider-v1-1-27b",
+  "title": "Perplexity Decider v1.1 27B",
+  "kind": "decision",
+  "provider": "Perplexity",
+  "model": "Perplexity Decider v1.1 27B",
+  "version": "v1.1",
+  "parameters": "27B",
+  "input_modalities": [
+   "text",
+   "image"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "vision": true,
+  "price_input": 0.3,
+  "price_output": 0.0,
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "vision": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "perplexitydeciderv1127b"
+ },
+ {
+  "app": "typesafe/jev",
+  "skill": "typesafe-jev",
+  "title": "Jev",
+  "kind": "decision",
+  "provider": "TypeSafe",
+  "model": "Jev",
+  "input_modalities": [
+   "text",
+   "image"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "vision": true,
+  "price_input": 0.042,
+  "price_output": 0.0,
+  "route": "direct API (typesafe)",
+  "source": {
+   "provider": "description",
+   "model": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "vision": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "jev"
+ },
+ {
+  "app": "vllm-sr/d3",
+  "skill": "vllm-sr-d3",
+  "title": "Decision 3.0 d3 27B",
+  "kind": "decision",
+  "provider": "vLLM Semantic Router",
+  "family": "Decision 3.0",
+  "model": "Decision 3.0 d3 27B",
+  "version": "3.0",
+  "parameters": "27B",
+  "tier": "flagship",
+  "input_modalities": [
+   "text",
+   "image",
+   "video"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "vision": true,
+  "billing": "GPU time, billed per second",
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "tier": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "vision": "schema",
+   "billing": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "decision30d327b"
+ },
+ {
+  "app": "vllm-sr/d3-edge",
+  "skill": "d3-edge",
+  "title": "Decision 3.0 d3-edge 0.6B",
+  "kind": "decision",
+  "provider": "vLLM Semantic Router",
+  "family": "Decision 3.0",
+  "model": "Decision 3.0 d3-edge 0.6B",
+  "version": "3.0",
+  "parameters": "0.6B",
+  "tier": "fast",
+  "input_modalities": [
+   "text",
+   "image",
+   "video"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "vision": true,
+  "billing": "GPU time, billed per second",
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "vision": "schema",
+   "billing": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "decision30d3edge06b"
+ },
+ {
+  "app": "vllm-sr/d3-flash",
+  "skill": "d3-flash",
+  "title": "Decision 3.0 d3-flash 9B",
+  "kind": "decision",
+  "provider": "vLLM Semantic Router",
+  "family": "Decision",
+  "model": "Decision 3.0 d3-flash 9B",
+  "version": "3.0",
+  "parameters": "9B",
+  "tier": "fast",
+  "input_modalities": [
+   "text",
+   "image",
+   "video"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "vision": true,
+  "billing": "GPU time, billed per second",
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "vision": "schema",
+   "billing": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "decision30d3flash9b"
+ },
+ {
+  "app": "vllm-sr/d3-lite",
+  "skill": "d3-lite",
+  "title": "Decision 3.0 d3-lite 0.8B",
+  "kind": "decision",
+  "provider": "vLLM Semantic Router",
+  "family": "Decision 3.0",
+  "model": "Decision 3.0 d3-lite 0.8B",
+  "version": "3.0",
+  "parameters": "0.8B",
+  "tier": "fast",
+  "input_modalities": [
+   "text",
+   "image",
+   "video"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "vision": true,
+  "billing": "GPU time, billed per second",
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "vision": "schema",
+   "billing": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "decision30d3lite08b"
+ },
+ {
+  "app": "vllm-sr/d3-mini",
+  "skill": "d3-mini",
+  "title": "Decision 3.0 d3-mini 4B",
+  "kind": "decision",
+  "provider": "vLLM Semantic Router",
+  "family": "Decision",
+  "model": "Decision 3.0 d3-mini 4B",
+  "version": "3.0",
+  "parameters": "4B",
+  "tier": "fast",
+  "input_modalities": [
+   "text",
+   "image",
+   "video"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "vision": true,
+  "billing": "GPU time, billed per second",
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "vision": "schema",
+   "billing": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "decision30d3mini4b"
+ },
+ {
+  "app": "vllm-sr/d3-nano",
+  "skill": "d3-nano",
+  "title": "Decision 3.0 d3-nano 2B",
+  "kind": "decision",
+  "provider": "vLLM Semantic Router",
+  "family": "Decision",
+  "model": "Decision 3.0 d3-nano 2B",
+  "version": "3.0",
+  "parameters": "2B",
+  "tier": "fast",
+  "input_modalities": [
+   "text",
+   "image",
+   "video"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "vision": true,
+  "billing": "GPU time, billed per second",
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "tier": "title",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "vision": "schema",
+   "billing": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "decision30d3nano2b"
+ },
+ {
+  "app": "vllm-sr/decision-2-0-eos-0-8b",
+  "skill": "decision-2-0-eos-0-8b",
+  "title": "Decision 2.0 Eos 0.8B",
+  "kind": "decision",
+  "provider": "vLLM Semantic Router",
+  "family": "Decision",
+  "model": "Decision 2.0 Eos 0.8B",
+  "version": "2.0",
+  "parameters": "0.75B",
+  "tier": "fast",
+  "context_window": 16384,
+  "input_modalities": [
+   "text"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "price_input": 0.03,
+  "price_output": 0.0,
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "tier": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "decision20eos08b"
+ },
+ {
+  "app": "vllm-sr/decision-2-0-kai-0-6b",
+  "skill": "decision-2-0-kai-0-6b",
+  "title": "Decision 2.0 Kai 0.6B",
+  "kind": "decision",
+  "provider": "vLLM Semantic Router",
+  "family": "Decision",
+  "model": "Decision 2.0 Kai 0.6B",
+  "version": "2.0",
+  "parameters": "0.60B",
+  "tier": "fast",
+  "context_window": 8192,
+  "input_modalities": [
+   "text"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "price_input": 0.03,
+  "price_output": 0.0,
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "tier": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "decision20kai06b"
+ },
+ {
+  "app": "vllm-sr/decision-2-0-lux-9b",
+  "skill": "decision-2-0-lux-9b",
+  "title": "Decision 2.0 Lux 9B",
+  "kind": "decision",
+  "provider": "vLLM Semantic Router",
+  "family": "Decision",
+  "model": "Decision 2.0 Lux 9B",
+  "version": "2.0",
+  "parameters": "7.94B",
+  "context_window": 16384,
+  "input_modalities": [
+   "text"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "price_input": 0.05,
+  "price_output": 0.0,
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "decision20lux9b"
+ },
+ {
+  "app": "vllm-sr/decision-2-0-nox-4b",
+  "skill": "decision-2-0-nox-4b",
+  "title": "Decision 2.0 Nox 4B",
+  "kind": "decision",
+  "provider": "vLLM Semantic Router",
+  "family": "Decision",
+  "model": "Decision 2.0 Nox 4B",
+  "version": "2.0",
+  "parameters": "4.21B",
+  "context_window": 16384,
+  "input_modalities": [
+   "text"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "price_input": 0.08,
+  "price_output": 0.0,
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "decision20nox4b"
+ },
+ {
+  "app": "vllm-sr/decision-2-0-sol-2b",
+  "skill": "decision-2-0-sol-2b",
+  "title": "Decision 2.0 Sol 2B",
+  "kind": "decision",
+  "provider": "vLLM Semantic Router",
+  "family": "Decision",
+  "model": "Decision 2.0 Sol 2B",
+  "version": "2.0",
+  "parameters": "1.88B",
+  "context_window": 16384,
+  "input_modalities": [
+   "text"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "price_input": 0.04,
+  "price_output": 0.0,
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "metadata",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "decision20sol2b"
+ },
+ {
+  "app": "vllm-sr/decision-2-0-sol-2b-reasoning",
+  "skill": "decision-2-0-sol-2b-reasoning",
+  "title": "Decision 2.0 Sol 2B Reasoning",
+  "kind": "decision",
+  "provider": "vLLM Semantic Router",
+  "model": "Decision 2.0 Sol 2B Reasoning",
+  "version": "2.0",
+  "parameters": "1.88B",
+  "input_modalities": [
+   "text"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "source": {
+   "provider": "metadata",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema"
+  },
+  "model_key": "decision20sol2breasoning"
+ },
+ {
+  "app": "vllm-sr/decision-2-0-vega-27b",
+  "skill": "decision-2-0-vega-27b",
+  "title": "Decision 2.0 Vega 27B",
+  "kind": "decision",
+  "provider": "vLLM Semantic Router",
+  "family": "Decision",
+  "model": "Decision 2.0 Vega 27B",
+  "version": "2.0",
+  "parameters": "29.37B",
+  "tier": "flagship",
+  "context_window": 32000,
+  "input_modalities": [
+   "text"
+  ],
+  "output_modalities": [
+   "probabilities"
+  ],
+  "price_input": 0.2,
+  "price_output": 0.0,
+  "route": "inference.sh GPU",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "parameters": "description",
+   "tier": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "decision20vega27b"
+ },
+ {
+  "app": "xai/grok-4-3",
+  "skill": "grok-4-3",
+  "title": "Grok 4.3",
+  "kind": "chat",
+  "provider": "xAI",
+  "family": "Grok",
+  "model": "Grok 4.3",
+  "version": "4.3",
+  "tier": "fast",
+  "context_window": 1000000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 1.25,
+  "price_output": 2.5,
+  "price_cached": 0.2,
+  "route": "direct API (xai)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "grok43"
+ },
+ {
+  "app": "xai/grok-4-7",
+  "skill": "grok-4-7",
+  "title": "Grok 4.7",
+  "kind": "chat",
+  "provider": "xAI",
+  "family": "Grok",
+  "model": "Grok 4.7",
+  "version": "4.7",
+  "tier": "flagship",
+  "context_window": 500000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 2.0,
+  "price_output": 6.0,
+  "price_cached": 0.5,
+  "route": "direct API (xai)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "tier": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "grok47"
+ },
+ {
+  "app": "xai/grok-build-0-1",
+  "skill": "grok-build-0-1",
+  "title": "Grok Build 0.1",
+  "kind": "chat",
+  "provider": "xAI",
+  "family": "Grok",
+  "model": "Grok Build 0.1",
+  "version": "0.1",
+  "context_window": 256000,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "output_modalities": [
+   "text"
+  ],
+  "reasoning_efforts": [
+   "low",
+   "medium",
+   "high"
+  ],
+  "effort_default": "none",
+  "reasoning": true,
+  "tool_use": true,
+  "vision": true,
+  "file_input": true,
+  "price_input": 1.0,
+  "price_output": 2.0,
+  "price_cached": 0.2,
+  "route": "direct API (xai)",
+  "source": {
+   "provider": "description",
+   "family": "description",
+   "model": "description",
+   "version": "description",
+   "context_window": "description",
+   "input_modalities": "metadata+schema",
+   "output_modalities": "schema",
+   "reasoning_efforts": "schema",
+   "effort_default": "schema",
+   "reasoning": "metadata",
+   "tool_use": "schema",
+   "vision": "metadata",
+   "file_input": "schema",
+   "price_input": "pricing",
+   "price_output": "pricing",
+   "price_cached": "pricing",
+   "route": "metadata"
+  },
+  "model_key": "grokbuild01"
+ }
+]

@@ -1,0 +1,30 @@
+{
+ "purpose": "Generates text responses, code, and analysis from text and image inputs using Claude Sonnet 5.5.",
+ "use_cases": [
+  "Write and debug application code",
+  "Analyze images and answer questions about them",
+  "Draft documents and summarize long text",
+  "Run multi-step agent tasks with tools"
+ ],
+ "triggers": [
+  "claude sonnet 5.5",
+  "anthropic claude sonnet",
+  "claude sonnet 5.5 api",
+  "anthropic chat model",
+  "claude coding model",
+  "claude vision model",
+  "claude agent model api",
+  "anthropic claude 1m context"
+ ],
+ "example": {
+  "text": "Review this Python function for bugs and suggest a fix.",
+  "reasoning_effort": "medium",
+  "max_tokens": 1024
+ },
+ "example_note": "Sends a code review request with medium reasoning effort and a 1024-token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "task_id": "5p3y8djv2b7gknt20qyvjfghh0",
+ "cost": null
+}

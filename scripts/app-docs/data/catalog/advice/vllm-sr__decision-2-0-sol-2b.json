@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a small text model at 1.88B parameters with a 16,384 context window."
+ ],
+ "choose_other": [
+  "Pick `decision-2-0-lux-9b` when you need a larger 7.94B model with the same 16,384 context window and text input."
+ ],
+ "dropped": [
+  "cost matters more than size, at $0.04 input pricing per 1M tokens.",
+  "you want text-only input on the inference.sh GPU route.",
+  "Pick `decision-2-0-eos-0-8b` when the job needs the 0.75B fast tier and $0.03 input pricing per 1M tokens.",
+  "Pick `decision-2-0-nox-4b` when you want a 4.21B model at $0.08 input pricing per 1M tokens on the same route."
+ ],
+ "facts_hash": "e579fb688ca9",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 22250,
+  "discount": 0,
+  "charged": 22250
+ }
+}

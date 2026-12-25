@@ -1,0 +1,35 @@
+{
+ "purpose": "Applies a green or blue screen background to the foreground of an input video.",
+ "use_cases": [
+  "remove video background for compositing",
+  "create green screen video from footage",
+  "prepare clip for chroma keying",
+  "apply blue screen effect to video"
+ ],
+ "triggers": [
+  "bria video green screen",
+  "bria green screen api",
+  "bria blue screen video effect",
+  "green screen video online",
+  "chroma key video background bria",
+  "replace video background with green ...",
+  "bria video-to-video green screen",
+  "make green screen from mp4",
+  "blue screen effect for video bria"
+ ],
+ "example": {
+  "video_url": "https://example.com/presenter-interview.mp4",
+  "green_shade": "chroma_green",
+  "output_container_and_codec": "mp4_h264",
+  "preserve_audio": true
+ },
+ "example_note": "Applies a chroma green screen to an MP4 interview and keeps the original audio track.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 21310,
+  "discount": 0,
+  "charged": 21310
+ }
+}

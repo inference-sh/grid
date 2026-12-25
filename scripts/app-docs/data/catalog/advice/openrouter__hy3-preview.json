@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need image and file inputs at $0.18 input and $0.60 output per 1M tokens",
+  "cost matters and you want cached input at $0.06 per 1M tokens",
+  "you want low, medium, or high reasoning effort with tool use and vision",
+  "you are routing through OpenRouter"
+ ],
+ "choose_other": [
+  "Pick `deepseek-v32` when you want a lower input price of $0.25 per 1M tokens, with output at $0.38.",
+  "Pick `glm-5-3-flash` when you need a 1M context window and 320B parameters, accessed through the direct API.",
+  "Pick `claude-haiku-5-5` when you need a 1M context window, 128K max output, and the direct Anthropic API route."
+ ],
+ "dropped": [],
+ "facts_hash": "6272e2685611",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 24460,
+  "discount": 0,
+  "charged": 24460
+ }
+}

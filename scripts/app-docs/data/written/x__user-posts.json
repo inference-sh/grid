@@ -1,0 +1,31 @@
+{
+ "purpose": "Lists posts from a user, returning text, timestamps, engagement metrics, and article metadata.",
+ "use_cases": [
+  "Retrieve recent posts from a user account",
+  "Review engagement metrics for a user's posts",
+  "Collect post text and timestamps for analysis"
+ ],
+ "triggers": [
+  "x user posts api",
+  "list x posts by username",
+  "get twitter user tweets",
+  "x api user timeline",
+  "fetch posts by user id on x",
+  "x posts engagement metrics",
+  "twitter user posts retrieval",
+  "x user posts search app"
+ ],
+ "example": {
+  "username": "@example_user",
+  "max_results": 20
+ },
+ "example_note": "Fetches up to 20 posts from the account named example_user.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 16550,
+  "discount": 0,
+  "charged": 16550
+ }
+}

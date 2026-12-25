@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates spoken audio from text in several languages and voices.",
+ "use_cases": [
+  "text to speech conversion",
+  "narration of written text",
+  "multilingual voice audio generation"
+ ],
+ "triggers": [
+  "text to speech",
+  "tts audio generator",
+  "convert text to speech",
+  "kokoro tts",
+  "kokoro text to speech",
+  "falai text to speech",
+  "multilingual tts",
+  "generate voice from text"
+ ],
+ "example": {
+  "prompt": "Welcome to our product tour. This video explains the main features.",
+  "language": "british-english",
+  "voice": "bf_emma",
+  "speed": 1.0
+ },
+ "example_note": "Converts an English sentence to speech using a British female voice at default speed.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 22840,
+  "discount": 0,
+  "charged": 22840
+ }
+}

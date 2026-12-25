@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a 500K context window instead of 1M",
+  "cost is the priority and cached input at $0.50 matters",
+  "your work relies on the direct API (xai) route",
+  "you want lower output pricing of $6.00 than the listed neighbours"
+ ],
+ "choose_other": [
+  "Choose `gpt-6-1-sol` when you need a 1M context window and 128K max output with $0.10 cached input.",
+  "Choose `claude-sonnet-5` when you need a 1M context window and direct Anthropic routing at $2.00 input and $10.00 output.",
+  "Choose `claude-sonnet-5-5` when you need a 1M context window and 128K max output on the direct Anthropic route."
+ ],
+ "dropped": [],
+ "facts_hash": "87f118f430ce",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 24490,
+  "discount": 0,
+  "charged": 24490
+ }
+}

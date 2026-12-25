@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates images from text prompts, with optional image-to-image mode and LoRA weights.",
+ "use_cases": [
+  "text-to-image illustration generation",
+  "image variation from a reference image",
+  "style transfer using LoRA weights",
+  "concept art from a text description"
+ ],
+ "triggers": [
+  "pruna qwen-image",
+  "qwen image generator",
+  "pruna text to image",
+  "qwen-image lora generation",
+  "pruna image to image",
+  "generate image from text prompt",
+  "qwen image with lora weights",
+  "pruna ai image generator"
+ ],
+ "example": {
+  "prompt": "A red bicycle leaning against a blue wall, morning light",
+  "aspect_ratio": "3:2",
+  "output_format": "png"
+ },
+ "example_note": "This example generates a landscape image in PNG format from a short text prompt.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 21930,
+  "discount": 0,
+  "charged": 21930
+ }
+}

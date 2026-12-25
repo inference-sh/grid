@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need image input alongside text in a single model call",
+  "the job requires vision and you want the direct TypeSafe API route",
+  "cost at $0.042 input is needed while image understanding matters"
+ ],
+ "choose_other": [
+  "Pick `jev-9b` when you need image input at a lower $0.03 input price via the inference.sh GPU route."
+ ],
+ "dropped": [
+  "Pick `decision-2-0-sol-2b` when you only need text input and a 16,384 context window on inference.sh GPU.",
+  "Pick `decision-2-0-lux-9b` when you need text-only input with the larger 7.94B parameter Decision model on inference.sh GPU."
+ ],
+ "facts_hash": "62cdf17beb53",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 19790,
+  "discount": 0,
+  "charged": 19790
+ }
+}

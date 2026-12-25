@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a 1050K context window with image and file input at $8.00 input and $40.00 output per 1M tokens",
+  "the job needs low, medium, or high reasoning effort over long documents, reached through the direct API (openai) route",
+  "cost matters more than the 1M context of gpt-6-astra, since this model lists $8.00 input versus $10.00",
+  "you want cached input at $0.40 per 1M tokens for repeated prompts"
+ ],
+ "choose_other": [
+  "Pick `gpt-6-3-astra` when you want the same 1050K context, pricing, and route but the flagship tier label.",
+  "Pick `gpt-6-astra` when you need a 1M context window and can accept $10.00 input and $50.00 output per 1M tokens.",
+  "Pick `gpt-6-3-astra-healthcare` when you want the same specifications and pricing as this model under its GPT-6.3 name."
+ ],
+ "dropped": [],
+ "facts_hash": "647d0e5b4ece",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 28209,
+  "discount": 0,
+  "charged": 28209
+ }
+}

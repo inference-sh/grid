@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 1M context window with text, image, and file input at $0.30 input and $2.50 output per 1M tokens.",
+  "the job needs tool use and reasoning efforts low, medium, or high through the direct Vertex AI route.",
+  "cost matters but you want a fast-tier Gemini model rather than a cached-input price."
+ ],
+ "choose_other": [
+  "Pick `gemini-3-1-flash-lite` when you want lower prices of $0.25 input and $1.50 output per 1M tokens within the same Gemini family.",
+  "Pick `melious-minimax-m3` when you need a 428B parameter model at $0.45 input, $2.27 output, and $0.11 cached per 1M tokens.",
+  "Pick `deepseek-v4-1-flash-1017` when you want a 552B parameter fast-tier model at $0.34 input, $1.36 output, and $0.034 cached per 1M tokens."
+ ],
+ "dropped": [],
+ "facts_hash": "438ad2f5f6c7",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 27860,
+  "discount": 0,
+  "charged": 27860
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "purpose": "Manages Google Calendar events, calendars, and calendar sharing rules for the user.",
+ "use_cases": [
+  "Create or update a calendar event",
+  "Check who has access to a calendar",
+  "Share a calendar with a colleague",
+  "List upcoming events from a calendar"
+ ],
+ "triggers": [
+  "google calendar",
+  "google calendar api",
+  "google calendar event",
+  "create google calendar event",
+  "share google calendar",
+  "google calendar sharing",
+  "list google calendar events",
+  "google calendar automation"
+ ],
+ "example": {
+  "calendar_id": "team-planning@group.calendar.google.com"
+ },
+ "example_note": "Lists all sharing rules and access levels for the team planning calendar.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 18520,
+  "discount": 0,
+  "charged": 18520
+ }
+}

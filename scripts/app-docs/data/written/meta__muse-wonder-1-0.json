@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates text responses, reasoning, and tool calls from text, image, file, and audio input using Muse Wonder 1.0.",
+ "use_cases": [
+  "Write and review code",
+  "Run long-horizon agent tasks",
+  "Analyze images, video, and PDF files",
+  "Answer questions with step-by-step reasoning"
+ ],
+ "triggers": [
+  "muse wonder 1.0",
+  "meta muse wonder api",
+  "meta coding model api",
+  "meta long context model",
+  "muse wonder image analysis",
+  "meta agent model direct api",
+  "muse wonder pdf input",
+  "meta model with tools and reasoning"
+ ],
+ "example": {
+  "text": "Review this Python function and list any bugs.",
+  "files": [
+   "https://example.com/data-parser.py"
+  ],
+  "reasoning_effort": "medium"
+ },
+ "example_note": "Sends a code file for review with medium reasoning effort.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 27020,
+  "discount": 0,
+  "charged": 27020
+ }
+}

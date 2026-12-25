@@ -1,0 +1,33 @@
+{
+ "purpose": "Creates posts on X.com with text, optional media, and optional reply or quote of another post.",
+ "use_cases": [
+  "publish a text post on X",
+  "reply to an existing X post",
+  "quote an X post with commentary",
+  "post images or a video to X"
+ ],
+ "triggers": [
+  "post to x.com",
+  "create x post via api",
+  "publish tweet on x",
+  "x post create",
+  "tweet with images on x",
+  "reply to tweet on x",
+  "quote tweet on x",
+  "upload media to x post",
+  "x.com posting agent",
+  "automate tweets on x"
+ ],
+ "example": {
+  "text": "Our new release is live. Read the notes and tell us what you think.",
+  "media": [
+   "https://example.com/release-screenshot.png"
+  ]
+ },
+ "example_note": "Creates a post with text and one attached PNG image.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "task_id": "7dcfbjc8q3m84z9dhqjvh0x59k",
+ "cost": null
+}

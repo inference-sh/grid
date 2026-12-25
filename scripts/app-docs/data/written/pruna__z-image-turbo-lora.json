@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates images from a text prompt using the Pruna Z-Image Turbo model with optional LoRA styles.",
+ "use_cases": [
+  "text-to-image generation",
+  "personalized style images",
+  "image generation with LoRA styles",
+  "fast image generation"
+ ],
+ "triggers": [
+  "pruna z-image turbo",
+  "z-image turbo lora",
+  "pruna text to image",
+  "generate image from text",
+  "lora image generation",
+  "fast text to image model",
+  "pruna image generator",
+  "personalized image with lora",
+  "z-image turbo generator"
+ ],
+ "example": {
+  "prompt": "a watercolor painting of a fox in a snowy forest",
+  "width": 1024,
+  "height": 768,
+  "num_inference_steps": 8,
+  "guidance_scale": 0,
+  "output_format": "png"
+ },
+ "example_note": "This example generates a landscape watercolor fox image using Turbo settings with no guidance.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 24570,
+  "discount": 0,
+  "charged": 24570
+ }
+}

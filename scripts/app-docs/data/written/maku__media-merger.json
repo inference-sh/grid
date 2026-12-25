@@ -1,0 +1,44 @@
+{
+ "purpose": "Merges multiple videos and images into one video with transitions between clips, using FFmpeg.",
+ "use_cases": [
+  "join several video clips",
+  "stitch photos into a slideshow video",
+  "add transitions between clips",
+  "set custom output frame rate"
+ ],
+ "triggers": [
+  "ffmpeg video merger",
+  "merge mp4 clips online",
+  "concatenate videos with transitions",
+  "stitch images into video",
+  "combine mov and mp4 files",
+  "ffmpeg media merger app",
+  "maku media merger",
+  "join webm clips with fps",
+  "inference shell video merge"
+ ],
+ "example": {
+  "media_files": [
+   {
+    "url": "https://example.com/intro-clip.mp4"
+   },
+   {
+    "url": "https://example.com/product-photo.jpg"
+   },
+   {
+    "url": "https://example.com/outro-clip.mov"
+   }
+  ],
+  "output_format": "mp4",
+  "fps": 30
+ },
+ "example_note": "Merges two video clips and one photo into a 30 fps mp4 file.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 21160,
+  "discount": 0,
+  "charged": 21160
+ }
+}

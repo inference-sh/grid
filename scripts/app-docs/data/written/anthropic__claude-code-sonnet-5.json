@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates text responses from Claude Sonnet 5 through Claude Code, using your own Claude plan.",
+ "use_cases": [
+  "Answer reasoning questions",
+  "Write and review code",
+  "Analyze attached files",
+  "Plan multi-step technical tasks"
+ ],
+ "triggers": [
+  "claude sonnet 5",
+  "claude code sonnet 5",
+  "claude sonnet 5 api",
+  "use claude code with my claude plan",
+  "claude setup-token",
+  "anthropic claude code model",
+  "claude sonnet coding assistant",
+  "claude pro max reasoning model"
+ ],
+ "example": {
+  "text": "Review this Python function and list any bugs.",
+  "files": [
+   "https://example.com/parse-orders-function.py"
+  ],
+  "reasoning_effort": "medium"
+ },
+ "example_note": "Sends a code file with a review request and medium reasoning effort.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 26350,
+  "discount": 0,
+  "charged": 26350
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "purpose": "Follows a user on X.com using the user's ID. Succeeds silently if the account is already followed.",
+ "use_cases": [
+  "Follow an account on X",
+  "Grow a follower list by user ID",
+  "Follow a known X user programmatically",
+  "Automate follows for a set of accounts"
+ ],
+ "triggers": [
+  "x.com follow user",
+  "follow user on x",
+  "x user follow api",
+  "twitter follow user by id",
+  "x follow account automation",
+  "follow x user id",
+  "x.com follow agent",
+  "follow user x.com app"
+ ],
+ "example": {
+  "user_id": "1234567890"
+ },
+ "example_note": "Follows the X user whose ID is 1234567890.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 15220,
+  "discount": 0,
+  "charged": 15220
+ }
+}

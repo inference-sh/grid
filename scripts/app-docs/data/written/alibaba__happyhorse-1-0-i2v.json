@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates a short video with smooth, physically realistic motion from a single image and an optional text description.",
+ "use_cases": [
+  "animate a still product photo",
+  "turn a portrait into a short video clip",
+  "create 720P or 1080P video from an image"
+ ],
+ "triggers": [
+  "happyhorse 1.0 image to video",
+  "happyhorse image-to-video",
+  "alibaba happyhorse video generation",
+  "animate image with dashscope",
+  "image to video 1080p",
+  "image to video 720p",
+  "turn photo into video ai",
+  "alibaba dashscope image-to-video"
+ ],
+ "example": {
+  "first_frame": "https://example.com/mountain-lake-sunrise.jpg",
+  "prompt": "Gentle wind moves the tall grass. Light ripples across the lake surface.",
+  "resolution": "1080P",
+  "duration": 5
+ },
+ "example_note": "This example animates a lake photo into a five-second 1080P video with gentle motion.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 22960,
+  "discount": 0,
+  "charged": 22960
+ }
+}

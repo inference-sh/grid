@@ -1,0 +1,31 @@
+{
+ "purpose": "Retweets a post on X.com using its post ID. Succeeds silently if the post is already retweeted.",
+ "use_cases": [
+  "Retweet a post on X",
+  "Share a post to your timeline",
+  "Amplify a post by its ID",
+  "Repost content without re-sharing text"
+ ],
+ "triggers": [
+  "x retweet api",
+  "retweet post on x.com",
+  "x.com post retweet by id",
+  "twitter retweet api",
+  "x api repost tweet",
+  "retweet tweet by id",
+  "automate retweets on x",
+  "x social media retweet tool"
+ ],
+ "example": {
+  "tweet_id": "1789012345678901234"
+ },
+ "example_note": "Retweets the post with ID 1789012345678901234 on X.com.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 16510,
+  "discount": 0,
+  "charged": 16510
+ }
+}

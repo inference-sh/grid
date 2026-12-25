@@ -1,0 +1,37 @@
+{
+ "purpose": "Generates a video from a text prompt, optional reference images, and an optional reference video.",
+ "use_cases": [
+  "text-to-video clip generation",
+  "image-to-video animation from a first frame",
+  "character or scene consistency across shots",
+  "style transfer or editing of an existing video"
+ ],
+ "triggers": [
+  "kling video o1",
+  "kling omni video",
+  "klingai video o1 api",
+  "kling o1 text to video",
+  "kling image to video model",
+  "kling reference to video",
+  "kling video editing ai",
+  "klingai video to video",
+  "kling video generation model"
+ ],
+ "example": {
+  "prompt": "A red bicycle rides along a coastal road at sunset, camera follows from behind. @image_1 defines the bicycle style.",
+  "reference_images": [
+   "https://example.com/red-bicycle-style.png"
+  ],
+  "aspect_ratio": "16:9",
+  "duration": 5
+ },
+ "example_note": "Generates a 5-second 16:9 video using one reference image to guide the bicycle style.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 24570,
+  "discount": 0,
+  "charged": 24570
+ }
+}

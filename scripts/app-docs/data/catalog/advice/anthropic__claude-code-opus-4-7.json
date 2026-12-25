@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need Claude Opus 4.7 through the BYOK Claude Code route rather than the direct API.",
+  "the job needs text, image, and file input with low, medium, or high reasoning effort.",
+  "you want tool use and vision on the Claude Code route without the listed API prices."
+ ],
+ "choose_other": [
+  "Choose `claude-opus-4-7` when you want the direct API route with a 1M context window and 128K max output.",
+  "Choose `claude-code-opus-4-5` when you are working with the Opus 4.5 version on the same BYOK Claude Code route.",
+  "Choose `claude-code-opus-4-8` when you specifically need the Opus 4.8 version on the BYOK Claude Code route."
+ ],
+ "dropped": [],
+ "facts_hash": "b334aec8deb9",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 27000,
+  "discount": 0,
+  "charged": 27000
+ }
+}

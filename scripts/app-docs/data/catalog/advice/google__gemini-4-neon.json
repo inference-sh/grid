@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need Gemini-family tool use, vision, and file input at $3.00 input and $15.00 output per 1M tokens",
+  "the job needs a 1M context window with text, image, and file inputs on the direct Vertex AI route",
+  "cost matters more than the $4.00 input and $20.00 output of gemini-4-argon, since this model is priced lower",
+  "you want low, medium, or high reasoning effort with a 1M context window on Vertex AI"
+ ],
+ "choose_other": [
+  "Pick `kimi-k3` when you need a 2.8T parameter model with a cached input price of $0.80 per 1M tokens, routed through melious.",
+  "Pick `claude-sonnet-4-6` when you want a mid-tier Anthropic model with a 64K max output and a cached input price of $0.30 per 1M tokens.",
+  "Pick `gemini-4-argon` when you need the flagship Gemini tier and accept higher prices of $4.00 input and $20.00 output per 1M tokens."
+ ],
+ "dropped": [],
+ "facts_hash": "716ba1fa837e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 29120,
+  "discount": 0,
+  "charged": 29120
+ }
+}

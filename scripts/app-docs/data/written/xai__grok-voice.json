@@ -1,0 +1,34 @@
+{
+ "purpose": "Runs a live voice conversation with Grok, streaming audio and returning transcribed speech from both sides.",
+ "use_cases": [
+  "real-time voice conversation",
+  "spoken assistant with custom instructions",
+  "voice practice with a chosen voice"
+ ],
+ "triggers": [
+  "grok voice",
+  "xai speech to speech",
+  "grok realtime voice api",
+  "xai voice agent",
+  "grok speech-to-speech",
+  "realtime voice assistant xai",
+  "grok voice conversation transcription",
+  "xai custom voices"
+ ],
+ "example": {
+  "voice": "ara",
+  "instructions": "You are a friendly tutor. Speak slowly and ask one question at a time.",
+  "reasoning": "none",
+  "language": "en",
+  "idle_minutes": 5
+ },
+ "example_note": "Starts a session with the ara voice, a tutor prompt, fast replies, English, and a 5-minute idle timeout.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 28180,
+  "discount": 0,
+  "charged": 28180
+ }
+}

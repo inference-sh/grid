@@ -1,0 +1,33 @@
+{
+ "purpose": "Upscales images by 2x or 4x while preserving the original content, up to 8192x8192 output.",
+ "use_cases": [
+  "Increase image resolution",
+  "Enlarge low-resolution photos",
+  "Prepare images for large-format printing",
+  "Upscale images with transparency"
+ ],
+ "triggers": [
+  "bria increase resolution",
+  "bria image upscaler",
+  "upscale image 2x",
+  "upscale image 4x",
+  "increase image resolution online",
+  "enlarge image without losing quality",
+  "bria ai image upscaling",
+  "image upscaling api bria"
+ ],
+ "example": {
+  "image": "https://example.com/mountain-landscape.jpg",
+  "desired_increase": 4,
+  "preserve_alpha": false
+ },
+ "example_note": "Upscales a JPEG landscape photo by 4x and does not retain alpha channel.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 21430,
+  "discount": 0,
+  "charged": 21430
+ }
+}

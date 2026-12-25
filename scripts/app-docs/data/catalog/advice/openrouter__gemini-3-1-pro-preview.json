@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need audio or video as input, which none of the neighbours list",
+  "you want the Google route through OpenRouter rather than a direct vendor API",
+  "you need input_modalities including audio and video with a 1M context window"
+ ],
+ "choose_other": [
+  "Choose `gpt-6-1-sol` when you need a $10.00 output price and a 128K max output instead.",
+  "Choose `gpt-5-6-terra` when you want a direct OpenAI API route with a 128K max output.",
+  "Choose `claude-sonnet-5` when you want a direct Anthropic API route with a $10.00 output price."
+ ],
+ "dropped": [],
+ "facts_hash": "932dd68d274e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 24550,
+  "discount": 0,
+  "charged": 24550
+ }
+}

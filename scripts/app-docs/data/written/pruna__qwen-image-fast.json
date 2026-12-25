@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates an image from a text prompt using a fast Qwen-based model with creativity control.",
+ "use_cases": [
+  "text-to-image illustration",
+  "concept art from a written description",
+  "square social media picture",
+  "wide landscape image"
+ ],
+ "triggers": [
+  "pruna qwen-image fast",
+  "qwen image generation",
+  "fast text to image",
+  "pruna text-to-image",
+  "qwen text to image model",
+  "generate image from prompt",
+  "creative image generator",
+  "pruna image generation api"
+ ],
+ "example": {
+  "prompt": "A red bicycle leaning against a blue wooden fence in a sunny garden",
+  "aspect_ratio": "1:1",
+  "creativity": 0.4,
+  "seed": 42
+ },
+ "example_note": "Generates a square image of a bicycle with moderate creativity and a fixed seed.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 19820,
+  "discount": 0,
+  "charged": 19820
+ }
+}

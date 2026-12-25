@@ -1,0 +1,35 @@
+{
+ "purpose": "Embeds or detects an inaudible 16-bit watermark in audio using Meta AudioSeal.",
+ "use_cases": [
+  "embed watermark in audio file",
+  "detect watermark in audio",
+  "verify audio provenance",
+  "check audio track of video"
+ ],
+ "triggers": [
+  "audioseal watermark",
+  "meta audioseal",
+  "audio watermarking",
+  "embed watermark in audio",
+  "detect audio watermark",
+  "inaudible audio watermark",
+  "16-bit audio watermark",
+  "audio provenance check"
+ ],
+ "example": {
+  "file": "https://example.com/interview-recording.wav",
+  "mode": "embed",
+  "message": 4242,
+  "strength": 1.0,
+  "output_format": "wav"
+ },
+ "example_note": "Embeds message 4242 into a WAV file at default strength and outputs a WAV file.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 8.4,
+ "cost": {
+  "total": 20610,
+  "discount": 0,
+  "charged": 20610
+ }
+}

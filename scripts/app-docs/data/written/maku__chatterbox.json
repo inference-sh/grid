@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates spoken audio from written text using Chatterbox TTS models.",
+ "use_cases": [
+  "Convert article text to speech",
+  "Create narration with voice cloning",
+  "Produce multilingual spoken audio",
+  "Add laughter tags to speech"
+ ],
+ "triggers": [
+  "chatterbox tts",
+  "text to speech",
+  "chatterbox text to speech",
+  "convert text to audio",
+  "text to voice",
+  "voice cloning from text",
+  "chatterbox turbo tts",
+  "multilingual text to speech",
+  "tts with voice reference",
+  "generate speech from text"
+ ],
+ "example": {
+  "model": "turbo",
+  "mode": "tts",
+  "text": "Welcome back! [laugh] Let's start the lesson.",
+  "voice_reference": "https://example.com/teacher-voice-sample.wav"
+ },
+ "example_note": "Uses the turbo model with a voice reference file and a laugh tag in the text.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 23530,
+  "discount": 0,
+  "charged": 23530
+ }
+}

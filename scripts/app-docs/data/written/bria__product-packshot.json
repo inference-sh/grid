@@ -1,0 +1,32 @@
+{
+ "purpose": "Generates professional 2000x2000 product packshot images from a product photo or cutout.",
+ "use_cases": [
+  "product packshot creation",
+  "white background product photo",
+  "transparent background product cutout",
+  "ecommerce catalog image preparation"
+ ],
+ "triggers": [
+  "bria product packshot",
+  "bria packshot generator",
+  "bria ai product photo",
+  "product packshot 2000x2000",
+  "make product photo white background",
+  "remove background product image bria",
+  "bria ecommerce product image",
+  "professional product packshot ai"
+ ],
+ "example": {
+  "image": "https://example.com/sneaker-cutout.png",
+  "background_color": "#FFFFFF"
+ },
+ "example_note": "Sets a product cutout image with a white background color for the packshot output.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 17400,
+  "discount": 0,
+  "charged": 17400
+ }
+}

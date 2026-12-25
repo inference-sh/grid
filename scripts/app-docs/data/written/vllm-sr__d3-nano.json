@@ -1,0 +1,42 @@
+{
+ "purpose": "Classifies text, images and videos by answering typed questions with probabilities for each answer.",
+ "use_cases": [
+  "Content moderation of text and media",
+  "Routing of support messages to teams",
+  "Scoring severity of submitted images",
+  "Yes/no screening of video clips"
+ ],
+ "triggers": [
+  "d3-nano classification",
+  "decision 3.0 model",
+  "vllm semantic router",
+  "text image video classification",
+  "content moderation model",
+  "open-weights routing model",
+  "probability per answer model",
+  "vision classifier 2b"
+ ],
+ "example": {
+  "state": "My order arrived broken and I want a refund.",
+  "choices": [
+   {
+    "id": "intent",
+    "question": "What is the main intent of the message?",
+    "options": [
+     "refund request",
+     "shipping question",
+     "product question"
+    ]
+   }
+  ]
+ },
+ "example_note": "Sends one text message with a choice question to get intent probabilities.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 22710,
+  "discount": 0,
+  "charged": 22710
+ }
+}

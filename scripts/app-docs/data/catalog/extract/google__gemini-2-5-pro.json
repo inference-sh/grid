@@ -1,0 +1,22 @@
+{
+ "raw": {
+  "provider": "Google",
+  "family": "Gemini",
+  "model": "Gemini 2.5 Pro",
+  "version": "2.5",
+  "tier": "flagship",
+  "tier_quote": "Google's most capable thinking model",
+  "context_window": "1M",
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.4,
+ "cost": {
+  "total": 11370,
+  "discount": 0,
+  "charged": 11370
+ }
+}

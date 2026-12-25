@@ -1,0 +1,32 @@
+{
+ "purpose": "Generates text responses with a reasoning model through an OpenAI-compatible interface.",
+ "use_cases": [
+  "Answer complex questions with step-by-step reasoning",
+  "Solve multi-step analytical problems",
+  "Draft and review written content"
+ ],
+ "triggers": [
+  "intellect 3",
+  "intellect-3 model",
+  "openrouter intellect 3",
+  "intellect 3 reasoning model",
+  "reasoning chat model openrouter",
+  "openai compatible reasoning model",
+  "intellect 3 chat completions",
+  "openrouter reasoning model api"
+ ],
+ "example": {
+  "text": "Explain why the sky is blue in three short steps.",
+  "reasoning_effort": "medium",
+  "temperature": 0.7
+ },
+ "example_note": "Sends a text prompt with medium reasoning effort and a moderate temperature setting.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 24790,
+  "discount": 0,
+  "charged": 24790
+ }
+}

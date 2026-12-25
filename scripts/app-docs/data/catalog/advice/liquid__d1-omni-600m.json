@@ -1,0 +1,20 @@
+{
+ "choose_this": [
+  "you need audio input alongside text and image, since d1-omni-600M lists audio and the neighbours do not",
+  "the job runs on a smaller 587M-parameter model and you want to pay GPU time, billed per second, on inference.sh GPU"
+ ],
+ "choose_other": [
+  "Choose `d1-3b` when you need a larger 3B model with text and image input and do not need audio.",
+  "Choose `decider-v1-1-27b` when you need a 27B vision model with text and image input and its listed price of $0.30 input.",
+  "Choose `jev-27b-v1-1` when you need a 27B vision model with text and image input and its listed price of $0.12 input."
+ ],
+ "dropped": [],
+ "facts_hash": "edb3b0f257ba",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 20180,
+  "discount": 0,
+  "charged": 20180
+ }
+}

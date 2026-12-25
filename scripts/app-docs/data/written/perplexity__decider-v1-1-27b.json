@@ -1,0 +1,57 @@
+{
+ "purpose": "Returns calibrated probabilities for choice, score and yes/no questions about text or images.",
+ "use_cases": [
+  "classify a support message by topic",
+  "route a request to the correct team",
+  "score content for policy violations",
+  "answer yes/no questions about an image"
+ ],
+ "triggers": [
+  "perplexity decider v1.1",
+  "perplexity decider 27b",
+  "pplx-decider-v1.1-27b",
+  "perplexity open decision model",
+  "classify text with perplexity",
+  "perplexity image classification model",
+  "calibrated probability text ...",
+  "perplexity moderation model",
+  "open weights decision model perplexity"
+ ],
+ "example": {
+  "state": "My order arrived with a cracked screen. I want a refund.",
+  "choices": [
+   {
+    "id": "topic",
+    "question": "Which topic does the message belong to?",
+    "options": [
+     "shipping",
+     "refund",
+     "product_quality",
+     "account"
+    ]
+   }
+  ],
+  "scores": [
+   {
+    "id": "urgency",
+    "question": "How urgent is the message?",
+    "levels": [
+     "low",
+     "medium",
+     "high"
+    ]
+   }
+  ],
+  "nouls": [
+   {
+    "id": "needs_human",
+    "question": "Does the message need a human agent?"
+   }
+  ]
+ },
+ "example_note": "Sends one support message with a choice, a score and a yes/no question about it.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.9,
+ "cost": null
+}

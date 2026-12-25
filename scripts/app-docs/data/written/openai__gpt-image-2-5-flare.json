@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates images from text prompts and edits reference images using OpenAI's GPT Image 2.5 Flare model.",
+ "use_cases": [
+  "Text-to-image generation from a written prompt",
+  "Editing a reference image with a text instruction",
+  "Inpainting a masked area of an image",
+  "Creating an isolated subject with a transparent background"
+ ],
+ "triggers": [
+  "gpt image 2.5 flare",
+  "openai gpt-image-2-5-flare",
+  "gpt image 2.5 flare text to image",
+  "openai image generation model",
+  "gpt image 2.5 image editing",
+  "gpt image 2.5 inpainting with mask",
+  "openai transparent background image",
+  "generate image from text openai flare"
+ ],
+ "example": {
+  "prompt": "A red ceramic mug on a wooden table, soft morning light, isolated subject",
+  "width": 1024,
+  "height": 1024,
+  "quality": "high",
+  "background": "transparent",
+  "output_format": "png"
+ },
+ "example_note": "This example generates a square PNG of a mug with a transparent background at high quality.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 26410,
+  "discount": 0,
+  "charged": 26410
+ }
+}

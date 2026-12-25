@@ -1,0 +1,32 @@
+{
+ "purpose": "Merges an audio file with a video file, optionally keeping the original video audio.",
+ "use_cases": [
+  "Replace video soundtrack with new audio",
+  "Add voiceover on top of original audio",
+  "Combine video clip with music track"
+ ],
+ "triggers": [
+  "merge video and audio",
+  "replace video audio",
+  "add audio to video",
+  "combine video with audio file",
+  "keep original video audio",
+  "inference shell video audio merger",
+  "maku video audio merger",
+  "overlay audio on video"
+ ],
+ "example": {
+  "video_file": "https://example.com/product-demo-clip.mp4",
+  "audio_file": "https://example.com/narration-voiceover.mp3",
+  "preserve_original_audio": true
+ },
+ "example_note": "Adds the narration file on top of the original demo clip audio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 17800,
+  "discount": 0,
+  "charged": 17800
+ }
+}

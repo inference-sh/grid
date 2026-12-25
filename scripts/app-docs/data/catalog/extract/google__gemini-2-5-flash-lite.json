@@ -1,0 +1,22 @@
+{
+ "raw": {
+  "provider": "Google",
+  "family": "Gemini",
+  "model": "Gemini 2.5 Flash-Lite",
+  "version": "2.5",
+  "tier": "fast",
+  "tier_quote": "most cost-efficient Gemini 2.5 model optimized for high-throughput, low-latency workloads",
+  "context_window": "1M",
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [],
+  "byok": null
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.4,
+ "cost": {
+  "total": 13230,
+  "discount": 0,
+  "charged": 13230
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "purpose": "Generates a Word (.docx) document from Markdown text or a Markdown file.",
+ "use_cases": [
+  "Convert Markdown notes to Word",
+  "Create styled Word documents from Markdown",
+  "Turn a Markdown file into a .docx file"
+ ],
+ "triggers": [
+  "markdown to word",
+  "convert markdown to docx",
+  "md to word converter",
+  "markdown to word document",
+  "export markdown as docx",
+  "maku markdown to word",
+  "markdown file to word file",
+  "word document from markdown text"
+ ],
+ "example": {
+  "markdown": "# Project Summary\n\nThis document lists the main project steps.\n\n- Define scope\n- Assign tasks\n- Review results"
+ },
+ "example_note": "Converts a short Markdown heading and bullet list into a Word document.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 19930,
+  "discount": 0,
+  "charged": 19930
+ }
+}

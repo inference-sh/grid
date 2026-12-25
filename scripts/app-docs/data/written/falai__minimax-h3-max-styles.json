@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates stylized 768P videos with audio from a text prompt or a first-frame image.",
+ "use_cases": [
+  "Retro VHS style video clip",
+  "Hand-drawn animated short scene",
+  "16-bit pixel game-style animation",
+  "Low-poly 3D style video from image"
+ ],
+ "triggers": [
+  "minimax h3 max video generation",
+  "fal minimax stylized video",
+  "text to video vhs style",
+  "image to video hand-drawn style",
+  "16-bit pixel video generator",
+  "retro 70s toon video ai",
+  "low-poly style video with audio",
+  "minimax h3 max styles"
+ ],
+ "example": {
+  "prompt": "A small robot walks through a neon market at night, camera slowly pans left, soft rain and distant music",
+  "style": "vhs",
+  "duration": 8,
+  "aspect_ratio": "16:9",
+  "damage_level": "medium",
+  "seed": 42
+ },
+ "example_note": "Creates an 8-second VHS-style 16:9 video from a text prompt with medium tape wear.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 25000,
+  "discount": 0,
+  "charged": 25000
+ }
+}

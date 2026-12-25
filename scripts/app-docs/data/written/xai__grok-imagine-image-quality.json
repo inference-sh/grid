@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates and edits high-quality images using xAI's Grok Imagine Quality model at 1K or 2K resolution.",
+ "use_cases": [
+  "text-to-image generation from a written prompt",
+  "editing an existing image with a text prompt",
+  "producing multiple image variants in one request",
+  "creating images in a chosen aspect ratio"
+ ],
+ "triggers": [
+  "grok imagine quality",
+  "xai image generation",
+  "grok image generator",
+  "xai grok text to image",
+  "grok image editing",
+  "generate image with grok",
+  "xai image editor",
+  "grok imagine 2k image",
+  "high quality ai image xai",
+  "grok imagine image edit"
+ ],
+ "example": {
+  "prompt": "Edit this photo so the sky shows a sunset with warm orange light",
+  "image": "https://example.com/beach-photo.jpg",
+  "aspect_ratio": "16:9",
+  "resolution": "2k"
+ },
+ "example_note": "Edits an input beach photo with a sunset sky, outputs a 16:9 image at 2K resolution.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 24870,
+  "discount": 0,
+  "charged": 24870
+ }
+}

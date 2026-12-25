@@ -1,0 +1,36 @@
+{
+ "purpose": "Extends an existing video with new prompt-guided footage using MiniMax H3 Max via fal.",
+ "use_cases": [
+  "extend a short video clip",
+  "generate continuation footage from a prompt",
+  "create a continuation-only clip with source ending",
+  "add new audio guided by reference audio"
+ ],
+ "triggers": [
+  "minimax h3 max",
+  "minimax video extension",
+  "extend video with ai",
+  "h3 max extend video",
+  "fal minimax video continuation",
+  "ai video extender",
+  "continue video with prompt",
+  "minimax video-to-video extension",
+  "fal video extension model"
+ ],
+ "example": {
+  "video": "https://example.com/beach-walk-clip.mp4",
+  "prompt": "The camera follows the walker onto a wooden pier as the sun sets over the water.",
+  "duration": 5,
+  "output": "extended",
+  "resolution": "1080P"
+ },
+ "example_note": "Adds five seconds of new footage to a beach clip, returned as one combined 1080P video.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 25050,
+  "discount": 0,
+  "charged": 25050
+ }
+}

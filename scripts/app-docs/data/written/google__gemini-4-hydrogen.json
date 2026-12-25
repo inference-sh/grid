@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates text responses and reasoning with the Gemini 4 Hydrogen model through Vertex AI.",
+ "use_cases": [
+  "Write and review code",
+  "Answer questions about images and files",
+  "Run multi-step agentic workflows",
+  "Chat with long documents"
+ ],
+ "triggers": [
+  "gemini 4 hydrogen",
+  "gemini 4 hydrogen vertex ai",
+  "gemini 4 hydrogen chat",
+  "gemini 4 hydrogen coding",
+  "vertex ai gemini 4 model",
+  "gemini 4 agentic workflow",
+  "gemini 4 1m context",
+  "google gemini 4 reasoning model"
+ ],
+ "example": {
+  "text": "Review this Python function and list any bugs.",
+  "files": [
+   "https://example.com/parse-orders-script.py"
+  ],
+  "reasoning_effort": "low"
+ },
+ "example_note": "Sends a code file with a review request and sets low reasoning effort for a fast answer.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 6.7,
+ "cost": {
+  "total": 25660,
+  "discount": 0,
+  "charged": 25660
+ }
+}

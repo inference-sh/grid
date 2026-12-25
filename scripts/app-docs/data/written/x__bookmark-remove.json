@@ -1,0 +1,30 @@
+{
+ "purpose": "Removes a bookmarked post from the user's X.com bookmarks list.",
+ "use_cases": [
+  "Remove one saved post",
+  "Clean up old bookmarks",
+  "Unsave a tweet by ID"
+ ],
+ "triggers": [
+  "x remove bookmark",
+  "x.com unbookmark post",
+  "remove tweet from x bookmarks",
+  "x bookmark remove api",
+  "unsave post on x.com",
+  "delete x bookmark by tweet id",
+  "twitter bookmark remove tool",
+  "x.com bookmark removal agent"
+ ],
+ "example": {
+  "tweet_id": "1789234567890123456"
+ },
+ "example_note": "Removes the bookmark for the post with this tweet ID.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 15920,
+  "discount": 0,
+  "charged": 15920
+ }
+}

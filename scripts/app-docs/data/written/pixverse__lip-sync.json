@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates a video in which the mouth movements match a speech track, from an audio file or text-to-speech.",
+ "use_cases": [
+  "Sync speech to a video",
+  "Lip sync a video with text-to-speech",
+  "Replace speech audio in a video clip",
+  "Align a voice track to mouth movement"
+ ],
+ "triggers": [
+  "pixverse lip sync",
+  "pixverse lip-sync video",
+  "lip sync video app",
+  "sync audio to mouth movement",
+  "lip sync with text to speech",
+  "add speech to video lip sync",
+  "pixverse audio lip sync",
+  "video lip sync tts"
+ ],
+ "example": {
+  "video": "https://example.com/interview-clip.mp4",
+  "tts_text": "Welcome to our product overview.",
+  "tts_speaker_id": "auto"
+ },
+ "example_note": "Uses a video file with text-to-speech input and automatic voice selection.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 23290,
+  "discount": 0,
+  "charged": 23290
+ }
+}

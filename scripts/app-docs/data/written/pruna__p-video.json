@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates short videos from a text prompt or an input image, at 720p or 1080p, with optional audio.",
+ "use_cases": [
+  "text-to-video clip creation",
+  "animate a still image into video",
+  "audio-driven video generation",
+  "short 1080p video previews"
+ ],
+ "triggers": [
+  "p-video",
+  "pruna p-video",
+  "pruna text to video",
+  "pruna image to video",
+  "generate video from text",
+  "animate image into video",
+  "text to video with audio",
+  "fast 1080p video generation",
+  "video generation from image"
+ ],
+ "example": {
+  "prompt": "A red fox walks through fresh snow at sunrise, soft light, slow camera pan.",
+  "duration": 5,
+  "resolution": "1080p",
+  "fps": 24
+ },
+ "example_note": "Creates a five-second 1080p video at 24 fps from a text prompt.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 21890,
+  "discount": 0,
+  "charged": 21890
+ }
+}

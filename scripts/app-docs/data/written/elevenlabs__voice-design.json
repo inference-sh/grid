@@ -1,0 +1,28 @@
+{
+ "purpose": "Generates custom AI voice previews from a text description of the desired voice.",
+ "use_cases": [
+  "create custom AI voice",
+  "design voice from text description",
+  "preview voices for text-to-speech",
+  "pick voice_id for dialogue app"
+ ],
+ "triggers": [
+  "elevenlabs voice design",
+  "elevenlabs custom voice",
+  "create ai voice from description",
+  "design ai voice elevenlabs",
+  "elevenlabs voice previews",
+  "custom tts voice generator",
+  "elevenlabs voice from text prompt",
+  "generate voice id elevenlabs"
+ ],
+ "example": {
+  "description": "A warm, mature British female voice with a storytelling quality and slight rasp",
+  "preview_text": "The village sat quietly under the hill. Every evening, the old baker opened his shop door, and the smell of warm bread drifted down the empty street toward the river."
+ },
+ "example_note": "Sets a voice description and a 100-plus character preview text to generate voice previews.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": null
+}

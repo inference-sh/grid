@@ -1,0 +1,34 @@
+{
+ "purpose": "Upscales the resolution of an input video by 2x or 4x using AI super-resolution, with output up to 8K.",
+ "use_cases": [
+  "Upscale low-resolution video to 4K",
+  "Increase video resolution to 8K",
+  "Enhance old video footage resolution",
+  "Prepare clips for high-resolution display"
+ ],
+ "triggers": [
+  "bria video upscale",
+  "bria increase video resolution",
+  "bria ai video super-resolution",
+  "upscale video to 4k with bria",
+  "upscale video to 8k",
+  "video resolution increase ai",
+  "ai video upscaler 2x 4x",
+  "bria video-increase-resolution"
+ ],
+ "example": {
+  "video_url": "https://example.com/low-res-clip.mp4",
+  "desired_increase": 2,
+  "output_container_and_codec": "mp4_h264",
+  "preserve_audio": true
+ },
+ "example_note": "Doubles the resolution of an MP4 clip, outputs MP4 H.264, and keeps the original audio track.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 25510,
+  "discount": 0,
+  "charged": 25510
+ }
+}

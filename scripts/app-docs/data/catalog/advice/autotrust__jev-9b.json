@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "the job requires a direct inference.sh GPU route at $0.03 input rather than the $0.042 input price of the typesafe option"
+ ],
+ "choose_other": [
+  "Choose `typesafe-jev` when you need image input and want a direct API route from TypeSafe rather than inference.sh GPU, accepting its $0.042 input price."
+ ],
+ "dropped": [
+  "you need image input alongside text, since this model accepts text and image while the decision neighbours accept text only",
+  "cost per 1M input tokens matters and the job can use the inference.sh GPU route",
+  "Choose `decision-2-0-eos-0-8b` when you only need text input and a context window of 16,384 tokens on the inference.sh GPU route.",
+  "Choose `decision-2-0-kai-0-6b` when you only need text input and a context window of 8,192 tokens on the inference.sh GPU route."
+ ],
+ "facts_hash": "f69846b8751c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 23620,
+  "discount": 0,
+  "charged": 23620
+ }
+}

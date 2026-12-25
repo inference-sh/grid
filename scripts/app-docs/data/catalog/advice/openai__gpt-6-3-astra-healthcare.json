@@ -1,0 +1,20 @@
+{
+ "choose_this": [
+  "you need a context window of 1050K with a $8.00 input price",
+  "the job needs a $40.00 output price and a $0.40 cached price on the direct openai route"
+ ],
+ "choose_other": [
+  "Choose `gpt-6-2-astra-healthcare` when you want the same specs and prices as this model but the older GPT-6.2 version.",
+  "Choose `gpt-6-astra` when you need a 1M context window and can accept $10.00 input and $50.00 output pricing.",
+  "Choose `gpt-6-3-astra` when you want the general GPT-6.3 Astra flagship with identical listed specs and pricing rather than the healthcare variant."
+ ],
+ "dropped": [],
+ "facts_hash": "e74925594d7c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 24310,
+  "discount": 0,
+  "charged": 24310
+ }
+}

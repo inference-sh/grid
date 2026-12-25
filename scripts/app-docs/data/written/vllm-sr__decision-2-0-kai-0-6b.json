@@ -1,0 +1,49 @@
+{
+ "purpose": "Returns probability answers for choice, score, and yes/no questions about a given state.",
+ "use_cases": [
+  "Classify support messages into categories",
+  "Route requests to the right team",
+  "Moderate user-generated text for policy violations"
+ ],
+ "triggers": [
+  "decision 2.0 kai 0.6b",
+  "vllm semantic router classification",
+  "vllm sr decision model",
+  "open-weights text routing model",
+  "small fast text classifier",
+  "yes no probability classifier",
+  "content moderation small model",
+  "vllm semantic router moderation",
+  "kai 0.6b classification"
+ ],
+ "example": {
+  "state": "Customer message: My invoice from last month shows a charge I do not recognize. Please help.",
+  "choices": [
+   {
+    "id": "topic",
+    "question": "Which topic does the message belong to?",
+    "options": [
+     "billing",
+     "technical support",
+     "sales",
+     "account access"
+    ]
+   }
+  ],
+  "nouls": [
+   {
+    "id": "needs_human",
+    "question": "Does the message need a human agent?"
+   }
+  ]
+ },
+ "example_note": "Sends one customer message with a topic choice and a yes/no question.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 24550,
+  "discount": 0,
+  "charged": 24550
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "purpose": "Runs Claude Opus 5 through Claude Code on your own Claude Pro or Max plan.",
+ "use_cases": [
+  "Answer questions with Claude Opus 5",
+  "Write and review code",
+  "Reason through complex problems",
+  "Check your Claude plan usage"
+ ],
+ "triggers": [
+  "claude opus 5",
+  "claude code",
+  "claude opus 5 api",
+  "use claude pro plan with api",
+  "claude max plan inference",
+  "claude setup-token",
+  "claude code openai compatible",
+  "run claude opus 5 chat"
+ ],
+ "example": {
+  "text": "Explain what this Python function does and suggest one improvement.",
+  "context_size": 8192,
+  "reasoning_effort": "medium",
+  "max_tokens": 1024
+ },
+ "example_note": "Sends a coding question to Claude Opus 5 with medium reasoning effort and a 1024-token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 26740,
+  "discount": 0,
+  "charged": 26740
+ }
+}

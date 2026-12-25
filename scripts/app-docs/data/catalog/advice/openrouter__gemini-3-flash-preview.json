@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast model with image and file input at $0.50 input and $3.00 output per 1M tokens",
+  "cost matters and you want cached input at $0.05 per 1M tokens over OpenRouter",
+  "you want reasoning effort set to low, medium, or high with tool use and vision"
+ ],
+ "choose_other": [
+  "Pick `melious-minimax-m3` when you need a 1M context window at $0.45 input per 1M tokens via direct API.",
+  "Pick `kimi-k2` when you need 1T parameters and a 262K context window with output at $2.50 per 1M tokens.",
+  "Pick `kimi-k2-thinking` when you want the same $0.60 input and $2.50 output pricing with cached input at $0.15."
+ ],
+ "dropped": [],
+ "facts_hash": "6be589a4b852",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 24280,
+  "discount": 0,
+  "charged": 24280
+ }
+}

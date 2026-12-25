@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates short videos from text prompts or from input images using the PixVerse V6 model.",
+ "use_cases": [
+  "text-to-video clip creation",
+  "image-to-video animation",
+  "short social media video generation",
+  "motion test of a still image"
+ ],
+ "triggers": [
+  "pixverse v6",
+  "pixverse video generation",
+  "text to video pixverse",
+  "image to video pixverse",
+  "pixverse v6 api",
+  "generate video from image",
+  "ai video generator 1080p",
+  "pixverse motion video"
+ ],
+ "example": {
+  "prompt": "A red fox walks slowly through a snowy pine forest at dawn. Soft light comes through the trees. The camera follows the fox from behind at a low height. Snow falls gently. The fox stops, turns its head, and looks toward the camera.",
+  "quality": "720p",
+  "duration": 8,
+  "aspect_ratio": "16:9",
+  "motion_mode": "normal"
+ },
+ "example_note": "Creates an 8-second 720p widescreen video of a fox in snow using normal motion.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.7,
+ "cost": {
+  "total": 24260,
+  "discount": 0,
+  "charged": 24260
+ }
+}

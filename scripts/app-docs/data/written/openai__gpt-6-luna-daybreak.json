@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates chat responses, reasoning, and tool calls from text, images, and files using GPT-6 Luna through an OpenAI Daybreak-enabled key.",
+ "use_cases": [
+  "Security analysis of text or code",
+  "Chat with images and files",
+  "Long document review with 1M context",
+  "Tool-assisted reasoning tasks"
+ ],
+ "triggers": [
+  "gpt-6 luna",
+  "gpt-6 luna daybreak",
+  "openai gpt-6 luna chat",
+  "openai daybreak cyber model",
+  "gpt-6 security reasoning",
+  "openai daybreak api key chat",
+  "gpt-6 vision file analysis",
+  "openai gpt-6 tool calling"
+ ],
+ "example": {
+  "text": "Review this login handler for security weaknesses and list each issue.",
+  "files": [
+   "https://example.com/login-handler.py"
+  ],
+  "reasoning_effort": "high",
+  "max_tokens": 1200
+ },
+ "example_note": "Sends a code file for security review with high reasoning effort and a 1200-token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 29650,
+  "discount": 0,
+  "charged": 29650
+ }
+}

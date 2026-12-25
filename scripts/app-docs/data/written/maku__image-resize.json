@@ -1,0 +1,35 @@
+{
+ "purpose": "Resizes an input image by width, height, scale factor, or megapixel target.",
+ "use_cases": [
+  "resize product photo for web",
+  "reduce image file size",
+  "scale image to fixed width",
+  "convert image to webp format"
+ ],
+ "triggers": [
+  "resize image",
+  "image resize",
+  "change image dimensions",
+  "scale image by factor",
+  "image to megapixels",
+  "resize photo online",
+  "maku image resize",
+  "resize image to width and height",
+  "convert image format jpg png webp"
+ ],
+ "example": {
+  "image": "https://example.com/beach-photo.jpg",
+  "width": 1024,
+  "output_format": "webp",
+  "output_quality": 85
+ },
+ "example_note": "Resizes the photo to 1024 pixels wide and saves it as WebP at quality 85.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 20320,
+  "discount": 0,
+  "charged": 20320
+ }
+}

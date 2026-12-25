@@ -1,0 +1,24 @@
+{
+ "raw": {
+  "provider": "vLLM Semantic Router",
+  "family": "Decision",
+  "model": "Decision 2.0 Kai 0.6B",
+  "version": "2.0",
+  "tier": "fast",
+  "tier_quote": "The smallest and fastest Decision 2.0 model",
+  "context_window": "8,192-token input",
+  "max_output": null,
+  "parameters": "0.60B",
+  "input_modalities": [
+   "text"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 15060,
+  "discount": 0,
+  "charged": 15060
+ }
+}

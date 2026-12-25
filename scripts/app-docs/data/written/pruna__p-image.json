@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates an image from a text prompt, with selectable aspect ratios and optional prompt enhancement.",
+ "use_cases": [
+  "text-to-image generation for concept art",
+  "social media image creation in 16:9 or 9:16",
+  "reproducible image generation with a fixed seed"
+ ],
+ "triggers": [
+  "p-image text to image",
+  "pruna p-image",
+  "pruna text-to-image model",
+  "fast text to image generator",
+  "generate image from text prompt",
+  "text to image with aspect ratio",
+  "pruna image generation app",
+  "text to image with lora",
+  "prompt enhancement image generator",
+  "pruna ai image model"
+ ],
+ "example": {
+  "prompt": "A red bicycle leaning against a blue wall in a sunny street",
+  "aspect_ratio": "16:9",
+  "seed": 42
+ },
+ "example_note": "This input creates a 16:9 image from a text prompt, with seed 42 for reproducible output.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 23350,
+  "discount": 0,
+  "charged": 23350
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "purpose": "Generates a transformed video from an input video, guided by a text prompt and optional keyframes.",
+ "use_cases": [
+  "Video-to-video style transformation",
+  "Reframing a video to a new aspect ratio",
+  "Guiding video edits with reference keyframes"
+ ],
+ "triggers": [
+  "runway aleph 2",
+  "runway aleph 2.0 video",
+  "runway video to video",
+  "aleph video transformation",
+  "runway keyframe video edit",
+  "change video aspect ratio runway",
+  "runway text guided video transform",
+  "video to video with reference images"
+ ],
+ "example": {
+  "video": "https://example.com/city-street-clip.mp4",
+  "prompt": "Turn the scene into a snowy winter street at dusk.",
+  "target_aspect_ratio": "9:16"
+ },
+ "example_note": "This example transforms a street clip with a text prompt and sets the output to portrait 9:16.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 3.4,
+ "cost": {
+  "total": 20770,
+  "discount": 0,
+  "charged": 20770
+ }
+}

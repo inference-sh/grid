@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need image or file input with tool use on a GPU route",
+  "the job needs low, medium, or high reasoning effort with vision support",
+  "you want a Gemma 3 12B model that accepts text, image, and file inputs"
+ ],
+ "choose_other": [
+  "Pick `gemma-3-27b-it` when you want the larger Gemma 3 27B Instruct model with the same text, image, and file inputs.",
+  "Pick `gemma-3n-e4b-it` when you need audio input or GPU time billed per millisecond.",
+  "Pick `phi-4` when you want the Phi-4 model, which also accepts audio input on the inference.sh GPU route."
+ ],
+ "dropped": [],
+ "facts_hash": "2e873ba74098",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 21170,
+  "discount": 0,
+  "charged": 21170
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates short videos from text prompts or from first-frame, last-frame, reference, and audio inputs.",
+ "use_cases": [
+  "text-to-video clip generation",
+  "image-to-video animation from a still",
+  "video generation with an end frame",
+  "video motion or style from reference clips"
+ ],
+ "triggers": [
+  "minimax h3 max",
+  "minimax h3 max video generation",
+  "fal minimax h3",
+  "text to video minimax",
+  "image to video minimax",
+  "reference to video minimax",
+  "minimax h3 video with audio",
+  "generate video from image fal"
+ ],
+ "example": {
+  "prompt": "[0s-3s] A red kite flies over a calm lake at sunrise. [3s-6s] The camera slowly pans right across the shoreline.",
+  "duration": 6,
+  "resolution": "768P",
+  "aspect_ratio": "16:9",
+  "prompt_expansion_mode": "balanced"
+ },
+ "example_note": "This input creates a six-second 768P video with two timed scenes in 16:9 aspect ratio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 28310,
+  "discount": 0,
+  "charged": 28310
+ }
+}

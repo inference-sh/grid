@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates text responses from a Qwen3 8B language model, with optional reasoning and tool use.",
+ "use_cases": [
+  "answer general questions",
+  "reason through multi-step problems",
+  "call external tools in a chat workflow"
+ ],
+ "triggers": [
+  "qwen3 8b",
+  "qwen3 8b openrouter",
+  "qwen3 8b chat",
+  "qwen3 reasoning model",
+  "openrouter qwen3",
+  "qwen3 tool use",
+  "qwen3 8b api",
+  "efficient dense language model"
+ ],
+ "example": {
+  "system_prompt": "You are a concise technical assistant.",
+  "text": "Explain the difference between TCP and UDP in three sentences.",
+  "reasoning_effort": "low",
+  "temperature": 0.3
+ },
+ "example_note": "Sends a short question with low reasoning effort and a low temperature for a concise answer.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 23510,
+  "discount": 0,
+  "charged": 23510
+ }
+}

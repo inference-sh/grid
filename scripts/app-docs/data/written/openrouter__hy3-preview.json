@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates text responses from a Mixture-of-Experts model designed for agentic workflows and production use.",
+ "use_cases": [
+  "agentic workflow automation",
+  "production text generation",
+  "multi-step reasoning tasks",
+  "tool-calling assistant tasks"
+ ],
+ "triggers": [
+  "hunyuan hy3 preview",
+  "hy3 preview model",
+  "tencent hunyuan chat",
+  "hunyuan turbos hy3",
+  "tencent moe model",
+  "hy3 agentic workflow",
+  "openrouter hunyuan hy3",
+  "tencent reasoning model"
+ ],
+ "example": {
+  "text": "Summarize the key steps needed to deploy a web service, in short numbered steps.",
+  "reasoning_effort": "low",
+  "temperature": 0.3,
+  "max_tokens": 300
+ },
+ "example_note": "Sends a short text prompt with low reasoning effort and a token limit for a brief numbered answer.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 24410,
+  "discount": 0,
+  "charged": 24410
+ }
+}

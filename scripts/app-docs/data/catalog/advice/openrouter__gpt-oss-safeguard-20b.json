@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a low input price of $0.075 with cached input at $0.037 per 1M tokens",
+  "you need text, image, and file inputs with tool use and reasoning efforts low, medium, or high",
+  "the job runs through OpenRouter rather than a direct provider API"
+ ],
+ "choose_other": [
+  "Pick `deepseek-v4-flash-0731` when you need a 1M context window and a fast tier, routed through direct API (melious).",
+  "Pick `gemini-2-5-flash-lite` when you need a 1M context window and a fast tier, routed through direct API (Vertex AI).",
+  "Pick `qwen3-32b` when you need the Qwen family with the same modalities, reasoning efforts, and OpenRouter route."
+ ],
+ "dropped": [],
+ "facts_hash": "a07063666d02",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 25740,
+  "discount": 0,
+  "charged": 25740
+ }
+}

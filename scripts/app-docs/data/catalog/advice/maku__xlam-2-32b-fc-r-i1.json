@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need tool use with text, image, and file inputs on an inference.sh GPU route",
+  "the job needs reasoning efforts of low, medium, or high alongside tool calling",
+  "you want xLAM 2 32B's function-calling focus over the Gemma and Phi-4 neighbours"
+ ],
+ "choose_other": [
+  "Choose `phi-4` when you also need audio input, since it lists audio while xLAM 2 32B does not.",
+  "Choose `gemma-3-12b-it` when you want a smaller Gemma model from Google on the same inference.sh GPU route.",
+  "Choose `gemma-3-27b-it` when you want a larger Gemma Instruct model with the same text, image, and file inputs."
+ ],
+ "dropped": [],
+ "facts_hash": "0b5a8fd59ac7",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 21850,
+  "discount": 0,
+  "charged": 21850
+ }
+}

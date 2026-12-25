@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need the higher input price of $1.25 and output price of $10.00 accepted for this flagship model",
+  "the job needs the same 1M context, text, image, and file inputs, and reasoning efforts low, medium, or high available",
+  "you want the direct API (Vertex AI) route with tool use and vision enabled"
+ ],
+ "choose_other": [
+  "Pick `gemini-3-7-flash` when you want a fast tier model with input at $1.50 and output at $7.50 per 1M tokens.",
+  "Pick `gemini-3-8-flash` when you want a fast tier model with the same $1.50 input and $7.50 output prices and 1M context.",
+  "Pick `gemini-4-hydrogen` when you want a fast tier model listed at $1.50 input and $7.50 output per 1M tokens."
+ ],
+ "dropped": [],
+ "facts_hash": "d64062dedd7c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 25800,
+  "discount": 0,
+  "charged": 25800
+ }
+}

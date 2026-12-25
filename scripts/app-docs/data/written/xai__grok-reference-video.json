@@ -1,0 +1,38 @@
+{
+ "purpose": "Generates videos from a text prompt and reference images that guide the visual style and content.",
+ "use_cases": [
+  "Style-guided short video clips",
+  "Animating a reference image into motion",
+  "Concept videos from product photos",
+  "Storyboard-based video previews"
+ ],
+ "triggers": [
+  "grok reference video",
+  "xai grok imagine video",
+  "reference image to video",
+  "text to video with reference images",
+  "grok imagine video generator",
+  "xai reference-to-video model",
+  "generate video from reference photo",
+  "style reference video ai",
+  "grok video from images"
+ ],
+ "example": {
+  "prompt": "A red ceramic teapot slowly rotates on a wooden table while steam rises.",
+  "reference_images": [
+   "https://example.com/teapot-style-reference.jpg"
+  ],
+  "duration": 5,
+  "aspect_ratio": "16:9",
+  "resolution": "720p"
+ },
+ "example_note": "Creates a 5-second 16:9 video at 720p using one reference image for visual style.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 23050,
+  "discount": 0,
+  "charged": 23050
+ }
+}

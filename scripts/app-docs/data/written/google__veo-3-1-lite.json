@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates short videos with audio from a text prompt, or from an optional first frame image.",
+ "use_cases": [
+  "Text-to-video clip creation",
+  "Image-to-video animation of a still picture",
+  "Portrait or landscape short video with sound"
+ ],
+ "triggers": [
+  "veo 3.1 lite",
+  "google veo 3.1 lite video",
+  "vertex ai text to video",
+  "text to video with audio",
+  "image to video generator",
+  "veo lite video generation",
+  "generate video from image google",
+  "ai video with native audio"
+ ],
+ "example": {
+  "prompt": "A calm lake at sunrise, mist over the water, a single wooden boat drifting slowly, soft birdsong.",
+  "aspect_ratio": "16:9",
+  "duration": 8,
+  "resolution": "1080p"
+ },
+ "example_note": "Creates an 8-second landscape 1080p video with generated audio from a text prompt.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 21900,
+  "discount": 0,
+  "charged": 21900
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates and edits images from text prompts and optional input images using Gemini 2.5 Flash Image.",
+ "use_cases": [
+  "text-to-image generation from a written description",
+  "editing an uploaded photo with a text instruction",
+  "creating multiple image variations in one run",
+  "generating images in a chosen aspect ratio"
+ ],
+ "triggers": [
+  "gemini 2.5 flash image",
+  "gemini flash image generator",
+  "nanobanana image model",
+  "google vertex ai image generation",
+  "gemini image editing",
+  "text to image gemini",
+  "gemini 2.5 image edit photo",
+  "google cloud image generation model"
+ ],
+ "example": {
+  "prompt": "Change the background of this photo to a sunny beach, keep the person unchanged.",
+  "images": [
+   "https://example.com/portrait-indoor.jpg"
+  ],
+  "aspect_ratio": "4:5",
+  "num_images": 2
+ },
+ "example_note": "Edits one input photo with a new beach background and returns two images in 4:5 ratio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 28440,
+  "discount": 0,
+  "charged": 28440
+ }
+}

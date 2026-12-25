@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses from the GPT-6.2 Sol model, with optional image, file, and tool input.",
+ "use_cases": [
+  "answer a user question",
+  "analyze an image",
+  "summarize a document",
+  "run tool calls through the Responses API"
+ ],
+ "triggers": [
+  "gpt-6.2 sol",
+  "openai gpt-6.2 sol",
+  "gpt-6-2-sol api",
+  "openai sol model",
+  "sol family model chat",
+  "gpt-6.2 sol vision",
+  "gpt-6.2 sol reasoning model",
+  "openai responses api chat"
+ ],
+ "example": {
+  "text": "Describe the main chart trends in this report.",
+  "files": [
+   "https://example.com/q3-sales-report.pdf"
+  ],
+  "reasoning_effort": "medium",
+  "max_tokens": 800
+ },
+ "example_note": "Sends a question with a PDF file and sets medium reasoning effort and an 800 token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.9,
+ "cost": {
+  "total": 27510,
+  "discount": 0,
+  "charged": 27510
+ }
+}

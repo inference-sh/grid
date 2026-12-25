@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates short videos from text prompts or from one or more start, end, or keyframe images, with optional native audio.",
+ "use_cases": [
+  "text-to-video clip creation",
+  "animating a still image",
+  "video between two images",
+  "video with generated soundtrack"
+ ],
+ "triggers": [
+  "flux 3 max video generator",
+  "falai flux-3-max",
+  "fal flux 3 max api",
+  "black forest labs video model",
+  "text to video with native audio",
+  "image to video with end frame",
+  "keyframes to video generator",
+  "flux 3 video 1080p"
+ ],
+ "example": {
+  "prompt": "A red kite lifts off a grassy hill and drifts over a quiet lake at sunrise.",
+  "duration": 10,
+  "resolution": "1080p",
+  "aspect_ratio": "16:9",
+  "generate_audio": true
+ },
+ "example_note": "Creates a 10-second 1080p text-to-video clip with a generated soundtrack and 16:9 aspect ratio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 25020,
+  "discount": 0,
+  "charged": 25020
+ }
+}

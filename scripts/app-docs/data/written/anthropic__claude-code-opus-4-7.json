@@ -1,0 +1,32 @@
+{
+ "purpose": "Runs Claude Opus 4.7 through Claude Code and reports plan usage using your own Claude plan.",
+ "use_cases": [
+  "Answer coding questions",
+  "Analyze reasoning-heavy problems",
+  "Check Claude plan usage"
+ ],
+ "triggers": [
+  "claude opus 4.7",
+  "claude code",
+  "claude opus 4.7 api",
+  "claude setup-token",
+  "use claude pro plan",
+  "claude max plan api",
+  "claude code openai compatible",
+  "claude plan usage check"
+ ],
+ "example": {
+  "text": "Explain what this Python function does and suggest one improvement.",
+  "role": "user",
+  "reasoning_effort": "medium"
+ },
+ "example_note": "Sends a user coding question with medium reasoning effort to Claude Opus 4.7.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 25150,
+  "discount": 0,
+  "charged": 25150
+ }
+}

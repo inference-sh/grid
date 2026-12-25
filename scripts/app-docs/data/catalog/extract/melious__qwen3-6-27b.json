@@ -1,0 +1,24 @@
+{
+ "raw": {
+  "provider": null,
+  "family": "Qwen",
+  "model": "Qwen 3.6 27B",
+  "version": "3.6",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": "262K",
+  "max_output": null,
+  "parameters": "27B",
+  "input_modalities": [
+   "image"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.4,
+ "cost": {
+  "total": 12640,
+  "discount": 0,
+  "charged": 12640
+ }
+}

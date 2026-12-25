@@ -1,0 +1,26 @@
+{
+ "raw": {
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-6.1 Sol",
+  "version": "6.1",
+  "tier": "flagship",
+  "tier_quote": "OpenAI's near-Astra flagship at a fraction of the cost",
+  "context_window": "1M",
+  "max_output": "128k",
+  "parameters": null,
+  "input_modalities": [
+   "text",
+   "image",
+   "file"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.4,
+ "cost": {
+  "total": 14570,
+  "discount": 0,
+  "charged": 14570
+ }
+}

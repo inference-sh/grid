@@ -1,0 +1,40 @@
+{
+ "purpose": "Generates tiling textures and PBR material maps from a region of a source image.",
+ "use_cases": [
+  "Extract tileable texture from photo",
+  "Create PBR material maps",
+  "Generate basecolor and normal maps",
+  "Produce seamless surface textures for 3D"
+ ],
+ "triggers": [
+  "patina extract material",
+  "fal.ai patina",
+  "extract tileable texture from image",
+  "image to pbr material",
+  "seamless texture extraction",
+  "generate normal and roughness maps",
+  "photo to tileable material",
+  "patina pbr texture generator"
+ ],
+ "example": {
+  "prompt": "weathered red brick wall surface",
+  "image": "https://example.com/brick-building-photo.jpg",
+  "image_size": "square_hd",
+  "tiling_mode": "both",
+  "basecolor": true,
+  "normal": true,
+  "roughness": true,
+  "output_format": "png"
+ },
+ "example_note": "Extracts a tileable brick texture with basecolor, normal, and roughness maps as PNG files.",
+ "problems": [
+  "banned word in purpose"
+ ],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 28570,
+  "discount": 0,
+  "charged": 28570
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "purpose": "Runs Python code in a safe environment and returns standard output, standard error, and any generated files.",
+ "use_cases": [
+  "run Python code",
+  "test a Python script",
+  "generate output files from code"
+ ],
+ "triggers": [
+  "run python code online",
+  "python code executor",
+  "execute python script",
+  "run python in sandbox",
+  "maku python executor",
+  "inference shell python",
+  "python code runner",
+  "execute python safely"
+ ],
+ "example": {
+  "code": "print('Hello, world!')",
+  "timeout": 10,
+  "capture_output": true
+ },
+ "example_note": "Runs a short print statement with a 10-second timeout and captures the output.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 17880,
+  "discount": 0,
+  "charged": 17880
+ }
+}

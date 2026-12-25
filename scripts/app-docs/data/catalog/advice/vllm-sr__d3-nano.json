@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a vision-capable model with a 2B parameter size and GPU time billing.",
+  "the job calls for text, image, or video input on the inference.sh GPU route.",
+  "you want the d3-nano 2B tier when the fast tier must run with per-second GPU billing."
+ ],
+ "choose_other": [
+  "Choose `d3-flash` when you need the larger 9B parameter size from the same Decision family.",
+  "Choose `d3-mini` when you want the 4B parameter size with the same text, image, and video inputs.",
+  "Choose `d3-edge` when you want the 0.6B parameter size from the Decision 3.0 family."
+ ],
+ "dropped": [],
+ "facts_hash": "5178ba769a8d",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 20630,
+  "discount": 0,
+  "charged": 20630
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "purpose": "Generates a short video from a static image and a text prompt describing the motion.",
+ "use_cases": [
+  "animate a still product photo",
+  "turn a portrait into a moving clip",
+  "create video from an image with background music"
+ ],
+ "triggers": [
+  "wan 2.5 image to video",
+  "wan 2.5 i2v",
+  "falai wan 2.5 video",
+  "image to video generator",
+  "animate image into video",
+  "wan 2.5 video from photo",
+  "convert still image to video",
+  "falai image-to-video model"
+ ],
+ "example": {
+  "prompt": "The camera slowly pushes in while the leaves move gently in the wind.",
+  "image": "https://example.com/forest-path-photo.jpg",
+  "resolution": "720p"
+ },
+ "example_note": "Uses a required prompt and image with 720p resolution to animate a still forest photo.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 21000,
+  "discount": 0,
+  "charged": 21000
+ }
+}

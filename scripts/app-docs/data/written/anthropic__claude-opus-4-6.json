@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses from Claude Opus 4.6 for chat, vision, reasoning, and tool use tasks.",
+ "use_cases": [
+  "Answer questions about uploaded images",
+  "Analyze long documents and files",
+  "Solve multi-step reasoning problems",
+  "Call tools and return structured results"
+ ],
+ "triggers": [
+  "claude opus 4.6",
+  "anthropic claude opus 4.6 api",
+  "claude opus 4.6 vision",
+  "claude opus 4.6 reasoning",
+  "claude opus 4.6 chat",
+  "use claude opus 4.6 with tools",
+  "claude opus 4.6 long context",
+  "anthropic opus model direct api"
+ ],
+ "example": {
+  "text": "Describe the main chart in this image and list its three key trends.",
+  "images": [
+   "https://example.com/sales-chart-q3.png"
+  ],
+  "stream": false,
+  "max_tokens": 1024
+ },
+ "example_note": "Sends an image and a text question, and returns a complete response with a maximum of 1024 tokens.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 29090,
+  "discount": 0,
+  "charged": 29090
+ }
+}

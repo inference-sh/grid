@@ -1,0 +1,43 @@
+{
+ "purpose": "Returns probability answers to typed choice, score, and yes/no questions about text and images in one pass.",
+ "use_cases": [
+  "Message moderation classification",
+  "Routing support tickets to teams",
+  "Image content yes/no checks"
+ ],
+ "triggers": [
+  "d1-3b model",
+  "liquid ai d1-3b",
+  "liquidai d1 3b api",
+  "open weights decision model",
+  "text and image classification model",
+  "content moderation probability model",
+  "ticket routing classifier",
+  "yes no probability image check",
+  "liquid ai decision model"
+ ],
+ "example": {
+  "state": "Customer message: My order arrived broken and I want a refund today.",
+  "choices": [
+   {
+    "id": "route",
+    "question": "Which team should handle this message?",
+    "options": [
+     "billing",
+     "shipping",
+     "returns",
+     "technical"
+    ]
+   }
+  ]
+ },
+ "example_note": "Sends one customer message and asks which team should handle it, returning option probabilities.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 25320,
+  "discount": 0,
+  "charged": 25320
+ }
+}

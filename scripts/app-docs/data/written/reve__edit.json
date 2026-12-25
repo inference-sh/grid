@@ -1,0 +1,34 @@
+{
+ "purpose": "Edits images using natural language instructions provided by the user.",
+ "use_cases": [
+  "Remove people from background",
+  "Change object colors in photo",
+  "Replace background of product image",
+  "Adjust scene lighting or style"
+ ],
+ "triggers": [
+  "reve edit",
+  "reve image editing",
+  "edit image with text prompt",
+  "natural language image editor",
+  "reve edit ai image",
+  "remove objects from photo ai",
+  "change photo with instructions",
+  "reve edit leaderboard model",
+  "ai photo editing tool reve"
+ ],
+ "example": {
+  "image": "https://example.com/street-photo-crowd.jpg",
+  "edit_instruction": "Remove all people in the background",
+  "aspect_ratio": "16:9"
+ },
+ "example_note": "Removes background people from a street photo and sets a 16:9 output ratio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 20240,
+  "discount": 0,
+  "charged": 20240
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates spoken audio from text using the MiniMax Speech 2.8 HD text-to-speech model.",
+ "use_cases": [
+  "convert article text to speech",
+  "create narration for a video",
+  "generate audio with a custom cloned voice",
+  "produce a happy-toned voice greeting"
+ ],
+ "triggers": [
+  "minimax speech 2.8 hd",
+  "minimax text to speech",
+  "minimax tts api",
+  "text to speech 40 languages",
+  "text to speech with emotions",
+  "custom voice cloning tts",
+  "convert text to audio minimax",
+  "high quality tts minimax"
+ ],
+ "example": {
+  "text": "Welcome to our store. Today we have a special offer on all shoes.",
+  "emotion": "happy",
+  "format": "mp3"
+ },
+ "example_note": "This example converts a short promotional sentence to an MP3 file with a happy emotion.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 20900,
+  "discount": 0,
+  "charged": 20900
+ }
+}

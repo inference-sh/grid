@@ -1,0 +1,46 @@
+{
+ "purpose": "Generates a video from one image with keyframed camera orbit, elevation, and distance using MiniMax H3 Max.",
+ "use_cases": [
+  "orbit camera around a still image",
+  "animate camera move on a single frame",
+  "create frozen-scene camera fly-around video"
+ ],
+ "triggers": [
+  "minimax h3 max camera control",
+  "image to video camera orbit",
+  "minimax h3 max keyframe camera",
+  "camera trajectory video from image",
+  "fal minimax h3 max video",
+  "orbit camera image to video",
+  "frozen scene camera move video",
+  "minimax image to video camera elevation"
+ ],
+ "example": {
+  "image": "https://example.com/living-room-chair.jpg",
+  "camera_trajectory": [
+   {
+    "time": 0,
+    "orbit": 0,
+    "elevation": 0,
+    "distance": 1
+   },
+   {
+    "time": 4,
+    "orbit": 45,
+    "elevation": 10,
+    "distance": 1.2
+   }
+  ],
+  "duration": 5,
+  "resolution": "768P"
+ },
+ "example_note": "Orbits the camera around a living room chair over five seconds at 768P resolution.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 28020,
+  "discount": 0,
+  "charged": 28020
+ }
+}

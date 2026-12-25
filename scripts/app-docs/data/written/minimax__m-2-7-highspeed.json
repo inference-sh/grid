@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates text responses with MiniMax M2.7 high-speed inference, supporting chat, reasoning, and tool use.",
+ "use_cases": [
+  "Answer questions in a chat",
+  "Reason through complex problems",
+  "Process long documents with 200K context"
+ ],
+ "triggers": [
+  "minimax m2.7",
+  "minimax m-2-7 highspeed",
+  "minimax m2.7 highspeed api",
+  "fast minimax chat model",
+  "minimax reasoning model",
+  "minimax 200k context",
+  "minimax direct api chat",
+  "minimax m2.7 fast inference"
+ ],
+ "example": {
+  "text": "Summarize the main steps to reset a router to factory settings.",
+  "role": "user",
+  "temperature": 0.3,
+  "max_tokens": 400
+ },
+ "example_note": "Sends a user question with low temperature and a token limit for a short answer.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.6,
+ "cost": {
+  "total": 26590,
+  "discount": 0,
+  "charged": 26590
+ }
+}

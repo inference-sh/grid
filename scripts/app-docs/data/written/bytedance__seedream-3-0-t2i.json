@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates cinematic quality images from text prompts using the Seedream 3.0 T2I model via the BytePlus ARK API.",
+ "use_cases": [
+  "Cinematic scene illustration from text",
+  "Images with accurate rendered text",
+  "Square or rectangular image creation",
+  "Visual concept generation from written descriptions"
+ ],
+ "triggers": [
+  "seedream 3.0 t2i",
+  "seedream text to image",
+  "bytedance text to image",
+  "byteplus ark image generation",
+  "generate cinematic image from text",
+  "text to image with accurate text ...",
+  "bytedance seedream image model",
+  "seedream image generator",
+  "ai image from prompt bytedance"
+ ],
+ "example": {
+  "prompt": "A cinematic night scene of a rain-soaked city street, neon signs reflecting on wet asphalt, a lone figure with an umbrella, wide-angle composition, muted teal and orange color grading.",
+  "size": "1536x1024"
+ },
+ "example_note": "Creates a wide cinematic landscape image from a descriptive prompt, with no watermark option set.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 23940,
+  "discount": 0,
+  "charged": 23940
+ }
+}

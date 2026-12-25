@@ -1,0 +1,34 @@
+{
+ "purpose": "Processes a video file with a utility model for motion deblur, black-and-white colorization, or SDR to HDR conversion.",
+ "use_cases": [
+  "Remove motion blur from a video",
+  "Colorize a black-and-white video",
+  "Convert SDR video to HDR"
+ ],
+ "triggers": [
+  "topaz video utilities",
+  "topaz themis-2 motion deblur",
+  "topaz deblur video",
+  "topaz video colorization",
+  "colorize black and white video",
+  "topaz hyperion-2 sdr to hdr",
+  "convert sdr video to hdr",
+  "video motion deblur tool",
+  "topaz video enhancement"
+ ],
+ "example": {
+  "video": "https://example.com/street-scene-blurred.mp4",
+  "model": "themis-2",
+  "video_type": "progressive",
+  "focus_fix": "normal"
+ },
+ "example_note": "Runs the themis-2 motion deblur model on a progressive video with normal focus fix.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 23920,
+  "discount": 0,
+  "charged": 23920
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "purpose": "Returns engagement analytics, such as impressions and engagements, for specific posts over a chosen time period.",
+ "use_cases": [
+  "Measure impressions for specific posts",
+  "Compare post engagement across days",
+  "Review total engagement for a campaign period"
+ ],
+ "triggers": [
+  "x post analytics",
+  "twitter post engagement stats",
+  "x impressions per tweet",
+  "tweet engagement metrics api",
+  "x post performance over time",
+  "get twitter analytics for tweet ids",
+  "x daily engagement report",
+  "tweet impressions and engagements"
+ ],
+ "example": {
+  "tweet_ids": [
+   "1789012345678901234"
+  ],
+  "start_time": "2024-01-01T00:00:00Z",
+  "end_time": "2024-01-31T23:59:59Z",
+  "granularity": "day"
+ },
+ "example_note": "This example requests daily analytics for one post across January 2024.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 19930,
+  "discount": 0,
+  "charged": 19930
+ }
+}

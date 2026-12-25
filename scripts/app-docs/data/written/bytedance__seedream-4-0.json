@@ -1,0 +1,34 @@
+{
+ "purpose": "Generates high-quality 2K or 4K images from text prompts, with optional image-to-image generation.",
+ "use_cases": [
+  "text-to-image illustration",
+  "image-to-image variation from a reference",
+  "high-resolution 4K image generation",
+  "descriptive scene visualization"
+ ],
+ "triggers": [
+  "seedream 4.0",
+  "seedream image generator",
+  "bytedance text to image",
+  "byteplus ark image generation",
+  "generate 4k image from text",
+  "image to image bytedance",
+  "high resolution ai image",
+  "seedream 2k image",
+  "bytedance image model"
+ ],
+ "example": {
+  "prompt": "A calm mountain lake at sunrise, soft pastel sky, pine trees in the foreground, photorealistic style, wide composition.",
+  "size": "4K",
+  "watermark": false
+ },
+ "example_note": "Creates a 4K landscape image from a text description, without a watermark, and uses no reference image.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 20900,
+  "discount": 0,
+  "charged": 20900
+ }
+}

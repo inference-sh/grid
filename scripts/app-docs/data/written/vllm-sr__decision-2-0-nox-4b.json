@@ -1,0 +1,48 @@
+{
+ "purpose": "Returns probability answers to typed questions about a given state in one forward pass.",
+ "use_cases": [
+  "Classify support messages into routing categories",
+  "Score records on ordered risk levels",
+  "Moderate content with yes/no probability checks"
+ ],
+ "triggers": [
+  "decision 2.0 nox 4b",
+  "vllm semantic router classification",
+  "open-weights text routing model",
+  "probability answers without text ...",
+  "classify text into choices",
+  "score content on ordered levels",
+  "yes/no probability moderation",
+  "vllm-sr decision model"
+ ],
+ "example": {
+  "state": "Customer message: My invoice from March shows a charge I did not authorize. Please help me get this reversed.",
+  "choices": [
+   {
+    "id": "route",
+    "question": "Which team should handle this message?",
+    "options": [
+     "billing",
+     "technical support",
+     "sales",
+     "account security"
+    ]
+   }
+  ],
+  "nouls": [
+   {
+    "id": "urgent",
+    "question": "Does the message ask for an urgent response?"
+   }
+  ]
+ },
+ "example_note": "Routes a billing complaint to one team and checks whether it asks for an urgent reply.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 24570,
+  "discount": 0,
+  "charged": 24570
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates text responses from a dense language model with reasoning and tool use capabilities.",
+ "use_cases": [
+  "answer a user question",
+  "reason through a multi-step problem",
+  "call external tools to complete a task",
+  "summarize or rewrite provided text"
+ ],
+ "triggers": [
+  "qwen3 32b",
+  "qwen3 32b api",
+  "qwen3 32b openrouter",
+  "qwen3 reasoning model",
+  "openrouter qwen3",
+  "qwen3 tool use",
+  "qwen3 chat completions",
+  "dense language model qwen3"
+ ],
+ "example": {
+  "text": "Explain step by step how to solve 3x + 7 = 22.",
+  "reasoning_effort": "medium",
+  "temperature": 0.6
+ },
+ "example_note": "Sends a math question with medium reasoning effort and temperature 0.6.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 23880,
+  "discount": 0,
+  "charged": 23880
+ }
+}

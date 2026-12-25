@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "provider": "OpenAI",
+  "family": "GPT",
+  "model": "GPT-6.1 Terra",
+  "version": "6.1",
+  "tier": "fast",
+  "tier_quote": "fast, efficient model",
+  "context_window": "1.05M",
+  "max_output": "128K",
+  "parameters": null,
+  "input_modalities": [
+   "text",
+   "image"
+  ],
+  "byok": null
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.2,
+ "cost": {
+  "total": 12250,
+  "discount": 0,
+  "charged": 12250
+ }
+}

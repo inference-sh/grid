@@ -1,0 +1,32 @@
+{
+ "purpose": "Generates text responses for complex reasoning, coding, and math problems using the Magistral Small 2506 model.",
+ "use_cases": [
+  "Solve multi-step math problems",
+  "Write and debug code",
+  "Answer multilingual reasoning questions"
+ ],
+ "triggers": [
+  "magistral small 2506",
+  "maku magistral small",
+  "magistral reasoning model",
+  "open-weights reasoning model",
+  "solve math problems with ai",
+  "ai coding assistant open weights",
+  "multilingual reasoning chat model",
+  "magistral 2506 api"
+ ],
+ "example": {
+  "text": "Solve this step by step: a train travels 180 km in 2.5 hours. What is its average speed in km/h?",
+  "reasoning_effort": "medium",
+  "max_tokens": 512
+ },
+ "example_note": "Sends a math question with medium reasoning effort and a 512-token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 26230,
+  "discount": 0,
+  "charged": 26230
+ }
+}

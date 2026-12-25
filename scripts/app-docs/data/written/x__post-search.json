@@ -1,0 +1,30 @@
+{
+ "purpose": "Searches recent X.com posts and returns matching posts with text, author, and engagement metrics.",
+ "use_cases": [
+  "Find replies to a specific tweet",
+  "Monitor recent posts about a keyword",
+  "Collect posts from a specific user",
+  "Review recent mentions of an account"
+ ],
+ "triggers": [
+  "x post search",
+  "search tweets on x",
+  "twitter search api",
+  "x.com recent posts search",
+  "get replies to a tweet",
+  "find tweets by keyword",
+  "x search query tool",
+  "search recent x posts by user"
+ ],
+ "example": {
+  "query": "conversation_id:1700000000000000000",
+  "max_results": 50,
+  "sort_order": "recency"
+ },
+ "example_note": "Gets up to 50 of the most recent replies to the tweet with the given ID.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "task_id": "4763hdj967qeacrsp6vnvtm2be",
+ "cost": null
+}

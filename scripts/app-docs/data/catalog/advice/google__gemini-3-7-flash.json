@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast tier model with a 1M context window and text, image, and file input",
+  "cost matters and you want $1.50 input and $7.50 output per 1M tokens",
+  "you need low, medium, or high reasoning effort with tool use and vision"
+ ],
+ "choose_other": [
+  "Pick `gemini-2-5-pro` when you need the flagship tier and can accept $1.25 input and $10.00 output per 1M tokens.",
+  "Pick `gemini-3-8-flash` when you want the same fast-tier specs and pricing but the newer 3.8 release.",
+  "Pick `gemini-4-hydrogen` when you want the same fast-tier specs and pricing from the Gemini 4 line."
+ ],
+ "dropped": [],
+ "facts_hash": "4026db015a86",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 24200,
+  "discount": 0,
+  "charged": 24200
+ }
+}

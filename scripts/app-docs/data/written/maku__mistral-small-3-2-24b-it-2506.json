@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates text responses from text and image inputs, with support for tool calling and reasoning.",
+ "use_cases": [
+  "Document understanding from images",
+  "Content generation from text prompts",
+  "Function and tool calling workflows"
+ ],
+ "triggers": [
+  "mistral small 3.2",
+  "mistral small 3.2 24b instruct",
+  "mistral 24b instruct model",
+  "mistral small vision model",
+  "mistral open weights chat model",
+  "mistral tool calling model",
+  "mistral document understanding",
+  "mistral small reasoning model"
+ ],
+ "example": {
+  "text": "Summarize the main points of the document in this image.",
+  "images": [
+   "https://example.com/invoice-scan.png"
+  ],
+  "temperature": 0.3,
+  "max_tokens": 500
+ },
+ "example_note": "Sends a text prompt with one image, sets low temperature and a 500-token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 23570,
+  "discount": 0,
+  "charged": 23570
+ }
+}

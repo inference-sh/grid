@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates a PNG or JPEG image from HTML content or a web page address.",
+ "use_cases": [
+  "render an HTML snippet as an image",
+  "capture a web page screenshot",
+  "create a full-page PNG of a site",
+  "export a styled card as JPEG"
+ ],
+ "triggers": [
+  "html to image",
+  "convert html to png",
+  "html to jpeg converter",
+  "render html as image",
+  "webpage screenshot api",
+  "capture full page screenshot",
+  "html string to image file",
+  "url to png image",
+  "html to image maku",
+  "generate image from html"
+ ],
+ "example": {
+  "url": "https://example.com/pricing-page.html",
+  "output_format": "png",
+  "full_page": true,
+  "wait_until": "networkidle"
+ },
+ "example_note": "Renders the full page at the given address as PNG, waiting for network idle before capture.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 19900,
+  "discount": 0,
+  "charged": 19900
+ }
+}

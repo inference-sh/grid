@@ -1,0 +1,28 @@
+{
+ "raw": {
+  "provider": "Meta",
+  "family": null,
+  "model": "Muse Wonder 1.0",
+  "version": "1.0",
+  "tier": "flagship",
+  "tier_quote": "Meta's most capable model",
+  "context_window": "1M",
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [
+   "text",
+   "image",
+   "video",
+   "audio",
+   "pdf"
+  ],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 12430,
+  "discount": 0,
+  "charged": 12430
+ }
+}

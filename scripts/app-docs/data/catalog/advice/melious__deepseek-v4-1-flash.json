@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a 1M context window with text, image and file input at $0.23 input per 1M tokens",
+  "you need the direct melious route for deepseek-v4-1-flash with low, medium and high reasoning effort"
+ ],
+ "choose_other": [
+  "Choose `gpt-5-6-luna` when you need the OpenAI route with a stated max output of 128K and input price $0.20.",
+  "Choose `deepseek-v4-1-flash-1017` when you need the same DeepSeek family and 552B parameters but accept higher prices of $0.34 input and $1.36 output.",
+  "Choose `gemini-3-1-flash-lite` when you need the Google route through Vertex AI with a 1M context window and input price $0.25."
+ ],
+ "dropped": [
+  "cost matters most and you want the lowest listed input and output prices among these neighbours, with cached input at $0.011"
+ ],
+ "facts_hash": "e5a2c60535fb",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 27010,
+  "discount": 0,
+  "charged": 27010
+ }
+}

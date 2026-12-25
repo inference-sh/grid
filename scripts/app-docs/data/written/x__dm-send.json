@@ -1,0 +1,31 @@
+{
+ "purpose": "Sends a text-only direct message to a recipient on X.com using the recipient's user ID.",
+ "use_cases": [
+  "Send a DM to a known user",
+  "Reply privately to a follower",
+  "Share a short text message on X"
+ ],
+ "triggers": [
+  "send x dm",
+  "x.com direct message api",
+  "send twitter dm",
+  "x direct message send",
+  "message user on x by id",
+  "twitter dm automation",
+  "send private message x.com",
+  "x dm send text message"
+ ],
+ "example": {
+  "recipient_id": "1234567890123456789",
+  "text": "Thanks for following. Happy to answer any questions about our service."
+ },
+ "example_note": "Sends a short text message to the user with the given user ID.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 16330,
+  "discount": 0,
+  "charged": 16330
+ }
+}

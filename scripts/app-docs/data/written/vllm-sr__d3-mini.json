@@ -1,0 +1,42 @@
+{
+ "purpose": "Returns probability scores for typed questions about text, images and videos, using the Decision 3.0 d3-mini model.",
+ "use_cases": [
+  "Classify text into predefined categories",
+  "Route support messages to the correct team",
+  "Moderate images and videos against policy questions"
+ ],
+ "triggers": [
+  "d3-mini",
+  "decision 3.0 model",
+  "vllm semantic router",
+  "text classification api",
+  "content moderation model",
+  "image classification with probabilities",
+  "video yes no question model",
+  "open weights routing model",
+  "probability for each answer"
+ ],
+ "example": {
+  "choices": [
+   {
+    "id": "topic",
+    "question": "Which topic does the message belong to?",
+    "options": [
+     "billing",
+     "technical support",
+     "sales"
+    ]
+   }
+  ],
+  "state": "My invoice shows a charge I do not recognise. Please check it."
+ },
+ "example_note": "Asks one choice question about a support message and gets a probability for each topic.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.7,
+ "cost": {
+  "total": 23010,
+  "discount": 0,
+  "charged": 23010
+ }
+}

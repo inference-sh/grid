@@ -1,0 +1,40 @@
+{
+ "purpose": "Generates or edits images from text prompts, using up to 10 reference images, masks, and bounding boxes.",
+ "use_cases": [
+  "text-to-image generation from a prompt",
+  "local object edit using a black-and-white mask",
+  "multi-reference image composition",
+  "inpainting of a selected image area"
+ ],
+ "triggers": [
+  "flux 3.1 image",
+  "black forest labs flux image",
+  "flux text to image",
+  "flux image editing",
+  "flux inpainting with mask",
+  "flux multi-reference image",
+  "black forest labs image generator",
+  "flux 3.1 image editing api",
+  "text to image 16mp",
+  "flux mask edit"
+ ],
+ "example": {
+  "prompt": "Replace the sofa with a green velvet sofa, keep the rest of the room unchanged.",
+  "images": [
+   "https://example.com/living-room-photo.jpg"
+  ],
+  "mask": "https://example.com/sofa-mask.png",
+  "mode": "quality",
+  "aspect_ratio": "match_first_image",
+  "output_format": "png"
+ },
+ "example_note": "Edits image 1 inside the white mask area, using quality mode and the original aspect ratio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 30390,
+  "discount": 0,
+  "charged": 30390
+ }
+}

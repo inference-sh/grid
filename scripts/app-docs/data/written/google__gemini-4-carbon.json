@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates text responses from complex reasoning, coding, vision, and science prompts using Gemini 4 Carbon.",
+ "use_cases": [
+  "Complex software engineering tasks",
+  "Multimodal knowledge work",
+  "Scientific reasoning questions",
+  "Image-based question answering"
+ ],
+ "triggers": [
+  "gemini 4 carbon",
+  "gemini 4 carbon vertex ai",
+  "google gemini 4 carbon model",
+  "gemini reasoning model",
+  "google strongest reasoning model",
+  "gemini coding model",
+  "gemini multimodal model",
+  "vertex ai gemini chat"
+ ],
+ "example": {
+  "text": "Review this Python function and list any bugs.",
+  "reasoning_effort": "high",
+  "max_tokens": 1024
+ },
+ "example_note": "Sends a coding review request with high reasoning effort and a 1024-token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 26900,
+  "discount": 0,
+  "charged": 26900
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "raw": {
+  "provider": null,
+  "family": "Gemini",
+  "model": "Gemini 3 Flash Preview",
+  "version": "3",
+  "tier": "fast",
+  "tier_quote": "high speed, high value thinking model",
+  "context_window": null,
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.4,
+ "cost": {
+  "total": 12790,
+  "discount": 0,
+  "charged": 12790
+ }
+}

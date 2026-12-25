@@ -1,0 +1,22 @@
+{
+ "raw": {
+  "provider": null,
+  "family": null,
+  "model": "Magistral Small 2506",
+  "version": "2506",
+  "tier": null,
+  "tier_quote": null,
+  "context_window": null,
+  "max_output": null,
+  "parameters": null,
+  "input_modalities": [],
+  "byok": false
+ },
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 11590,
+  "discount": 0,
+  "charged": 11590
+ }
+}

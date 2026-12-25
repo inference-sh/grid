@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a vision-capable model with text, image, and video inputs on a 0.8B GPU route",
+  "the job needs image or video input and you want the 0.8B size, billed per second of GPU time",
+  "you want the smallest parameter count in this list while keeping image and video input support"
+ ],
+ "choose_other": [
+  "Pick `d3-edge` when you need the 0.6B model with the same text, image, and video inputs and GPU billing.",
+  "Pick `d3-mini` when you need a 4B model with the same text, image, and video inputs and GPU billing.",
+  "Pick `d3-flash` when you need a 9B model with the same text, image, and video inputs and GPU billing."
+ ],
+ "dropped": [],
+ "facts_hash": "59559fe86da6",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 21360,
+  "discount": 0,
+  "charged": 21360
+ }
+}

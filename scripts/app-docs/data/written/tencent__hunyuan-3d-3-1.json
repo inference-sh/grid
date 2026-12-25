@@ -1,0 +1,39 @@
+{
+ "purpose": "Generates a 3D model from a text prompt or an image, with optional side views and PBR materials.",
+ "use_cases": [
+  "text to 3D model",
+  "image to 3D model",
+  "multi-view 3D model reconstruction",
+  "untextured GLB geometry export"
+ ],
+ "triggers": [
+  "hunyuan 3d 3.1",
+  "tencent hunyuan 3d",
+  "text to 3d",
+  "image to 3d",
+  "3d model from image",
+  "3d model from text prompt",
+  "generate 3d mesh",
+  "pbr 3d model generator"
+ ],
+ "example": {
+  "image": "https://example.com/red-ceramic-mug-front.png",
+  "views": [
+   {
+    "side": "left",
+    "file": "https://example.com/red-ceramic-mug-left.png"
+   }
+  ],
+  "generate_type": "Normal",
+  "enable_pbr": true
+ },
+ "example_note": "Creates a textured, PBR 3D model from a front image and one left side view.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 22900,
+  "discount": 0,
+  "charged": 22900
+ }
+}

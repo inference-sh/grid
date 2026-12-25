@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates videos with native audio from text, frames, or reference media using HappyWan.",
+ "use_cases": [
+  "text to video generation",
+  "image to video animation",
+  "first and last frame video",
+  "video editing from reference clip"
+ ],
+ "triggers": [
+  "happywan video model",
+  "alibaba happywan",
+  "text to video generator",
+  "image to video ai",
+  "reference to video ai",
+  "ai video editing",
+  "ai video extend clip",
+  "generate video with audio"
+ ],
+ "example": {
+  "prompt": "A red fox walks through snow at sunrise, camera slowly pans left.",
+  "video_task": "auto",
+  "resolution": "720P",
+  "ratio": "16:9",
+  "duration": 5,
+  "audio": true
+ },
+ "example_note": "Generates a 5-second 720P 16:9 video from text, with native audio enabled.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 8.3,
+ "cost": {
+  "total": 25580,
+  "discount": 0,
+  "charged": 25580
+ }
+}

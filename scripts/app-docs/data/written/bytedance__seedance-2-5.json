@@ -1,0 +1,35 @@
+{
+ "purpose": "Generates professional videos from text, image, video, and audio references using ByteDance Seedance 2.5 via BytePlus ARK.",
+ "use_cases": [
+  "text-to-video clip generation",
+  "image-to-video animation from a first frame",
+  "multimodal reference-to-video with synchronized audio"
+ ],
+ "triggers": [
+  "seedance 2.5 video generation",
+  "bytedance seedance 2.5",
+  "byteplus ark video model",
+  "text to video with seedance",
+  "image to video seedance",
+  "reference to video with audio",
+  "generate 4k video from text",
+  "seedance native audio video"
+ ],
+ "example": {
+  "prompt": "A slow dolly shot across a quiet harbor at sunrise, with gulls and light waves.",
+  "resolution": "1080p",
+  "ratio": "16:9",
+  "duration": 8,
+  "output_format": "mp4",
+  "generate_audio": true
+ },
+ "example_note": "Creates an 8-second 1080p 16:9 MP4 video from a text prompt, with synchronized audio.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 35990,
+  "discount": 0,
+  "charged": 35990
+ }
+}

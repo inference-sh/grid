@@ -1,0 +1,33 @@
+{
+ "purpose": "Generates a rigged 3D model with a predicted skeleton and skin weights from an input model file.",
+ "use_cases": [
+  "automatic 3D model rigging",
+  "skeleton and skin weight prediction",
+  "rigging GLB or FBX characters",
+  "preparing models for animation"
+ ],
+ "triggers": [
+  "tokenrig",
+  "skintokens",
+  "auto rig 3d model",
+  "automatic rigging glb",
+  "3d model skeleton generator",
+  "predict skin weights",
+  "rig fbx model online",
+  "tokenrig 3d rigging"
+ ],
+ "example": {
+  "model": "https://example.com/character-biped.glb",
+  "output_format": "fbx",
+  "keep_original": true
+ },
+ "example_note": "Rigs a GLB character and exports FBX, keeping the original textures and materials.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 21100,
+  "discount": 0,
+  "charged": 21100
+ }
+}

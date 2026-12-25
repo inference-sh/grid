@@ -1,0 +1,34 @@
+{
+ "purpose": "Removes the background from an image and returns a PNG file with a transparent background.",
+ "use_cases": [
+  "Remove background from product photo",
+  "Create transparent PNG for design",
+  "Isolate subject from photo background",
+  "Generate binary mask of foreground"
+ ],
+ "triggers": [
+  "remove background from image",
+  "background removal",
+  "birefnet background remover",
+  "maku birefnet",
+  "transparent png maker",
+  "remove image background online",
+  "isolate subject from photo",
+  "cut out object from picture",
+  "background eraser ai"
+ ],
+ "example": {
+  "image": "https://example.com/product-shoe-photo.jpg",
+  "fill_background": true,
+  "background_color": "#FFFFFF"
+ },
+ "example_note": "Removes the background of a shoe photo and fills the result with a white solid color.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 20590,
+  "discount": 0,
+  "charged": 20590
+ }
+}

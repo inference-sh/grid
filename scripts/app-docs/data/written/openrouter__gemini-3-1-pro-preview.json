@@ -1,0 +1,36 @@
+{
+ "purpose": "Generates text responses with a frontier reasoning model that accepts text, image, file, audio, and video input.",
+ "use_cases": [
+  "Solve complex coding tasks",
+  "Analyze images and documents",
+  "Run multi-step agentic workflows",
+  "Answer questions over long context"
+ ],
+ "triggers": [
+  "gemini 3.1 pro preview",
+  "google gemini 3.1 pro",
+  "gemini 3.1 pro openrouter",
+  "google reasoning model api",
+  "gemini frontier reasoning model",
+  "gemini coding model api",
+  "gemini agentic model",
+  "gemini 1m context model"
+ ],
+ "example": {
+  "text": "Review this Python function and list any bugs.",
+  "files": [
+   "https://example.com/data-parser-code.py"
+  ],
+  "reasoning_effort": "high",
+  "max_tokens": 1024
+ },
+ "example_note": "Sends a code file with a question and sets high reasoning effort and a 1024-token output limit.",
+ "problems": [],
+ "source": "anthropic/claude-haiku-5-5",
+ "seconds": 2.4,
+ "cost": {
+  "total": 28460,
+  "discount": 0,
+  "charged": 28460
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 428B model with a 1M context window and text, image, and file input",
+  "the job needs reasoning effort set to low, medium, or high at $0.45 input and $2.27 output",
+  "cost matters for cached inputs at $0.11 per 1M tokens via the direct melious API route"
+ ],
+ "choose_other": [
+  "Choose `minimax-m3` when you need video input, since it lists video as an input modality and this model does not.",
+  "Choose `deepseek-v4-1-flash-1017` when input price matters more, at $0.34 input and $0.034 cached versus $0.45 and $0.11 here.",
+  "Choose `gemini-3-1-flash-lite` when you want Google's Vertex AI route with input priced at $0.25 and output at $1.50 per 1M tokens."
+ ],
+ "dropped": [],
+ "facts_hash": "376bb32273d7",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 27630,
+  "discount": 0,
+  "charged": 27630
+ }
+}
