@@ -1,6 +1,6 @@
 ---
 name: add-llm-api-provider
-description: "Add a new LLM API provider to inference.sh grid with native SDK, streaming, shared helper, deploy, test, and pricing. Use when creating a batch of LLM model apps from a provider like Anthropic, OpenAI, Google, xAI."
+description: "Add a new LLM API provider to inference.sh grid with native SDK, streaming, shared helper, deploy, test, pricing, and app.md. Use when creating a batch of LLM model apps from a provider like Anthropic, OpenAI, Google, xAI."
 allowed-tools: Bash, Read, Write, Edit, Glob, Grep, Agent, WebFetch
 ---
 
@@ -90,6 +90,19 @@ Use when adding a new LLM provider (Anthropic, OpenAI, Google, xAI, etc.) to the
     belt chat approve <invocation-id>    # approve each publish
     ```
 
+11. **Write `app.md` for every app** — The store shows it as the "Extended description". `belt app deploy` uploads it with the version.
+    - Generator (preferred, needs the deployed app):
+      ```bash
+      cd scripts/app-docs
+      python3 gen.py fetch --refresh
+      python3 gen.py curate                      # adds the new apps to data/include.json
+      python3 gen.py build {provider}/{model-name} ...
+      python3 gen.py validate
+      ```
+      Review each `app.md` and the new files under `scripts/app-docs/data/`. Correct a wrong LLM fact with an `override` in `data/catalog/extract/` (see `scripts/app-docs/README.md`).
+    - By hand: copy the format from `scripts/app-docs/README.md`. Delete the marker line.
+    - Deploy again so the version carries `app.md`.
+
 ### Rules
 
 - **NEVER create inf.yml, inference.py, __init__.py, or app directories manually.** Always use `belt app init`. The scaffolded `__init__.py` and package structure are required for the validator. Reason: manual creation misses required fields, uses wrong field names, and breaks the deployment validator.
@@ -111,5 +124,7 @@ Use when adding a new LLM provider (Anthropic, OpenAI, Google, xAI, etc.) to the
 - **belt secrets are masked locally.** `belt secrets get` doesn't return the raw value — you can't use it for local testing env vars. Deploy and cloud-test instead.
 
 - **Pricing CEL expressions need double() casts.** `text_tokens()` returns int; dividing by a double causes a CEL type error. Always use `double(text_tokens(inputs)) / 1000000.0 * double(prices.var)`. Reason: multiple pricing agents failed on this before self-correcting.
+
+- **No prices in `app.md`.** Prices, price ranks and cost examples change; the site computes them from live pricing. Put only stable facts (family, tier, context window, max output, modalities, route) in the frontmatter.
 
 - **Group models by pricing tier** for pricing agent efficiency. Don't run 6 identical pricing agents — group the 3 Opus models, 2 Sonnet models, etc. by their $/MTok rate.
