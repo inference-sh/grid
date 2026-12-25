@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to transform the voice in an existing audio file into a different voice.",
+  "the input is audio and you already have a target voice or voice_id to apply.",
+  "you want control over the model and output_format for the converted audio."
+ ],
+ "choose_other": [
+  "Pick `elevenlabs-voice-clone` when you need to instantly clone a voice from audio samples rather than convert one.",
+  "Pick `elevenlabs-voice-design` when you have no audio and want to create a custom AI voice from a text description."
+ ],
+ "dropped": [
+  "Pick `elevenlabs-voice-isolator` when your goal is only to remove background noise from audio without changing the voice."
+ ],
+ "facts_hash": "33182a27aabb",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 17840,
+  "discount": 0,
+  "charged": 17840
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a direct API route through melious for GLM 5.3.",
+  "you need text, image, or file input with a 1M context window.",
+  "you need tool use with low, medium, or high reasoning effort."
+ ],
+ "choose_other": [
+  "Pick `glm-5-2` when you want the same 744B GLM family on the same direct melious route.",
+  "Pick `openrouter-glm-5-2` when you need GLM 5.2 served through OpenRouter instead of a direct API.",
+  "Pick `grok-4-3` when you need an xAI model with the fast tier and a 1M context window."
+ ],
+ "dropped": [],
+ "facts_hash": "6b9757dbaa76",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 19770,
+  "discount": 0,
+  "charged": 19770
+ }
+}

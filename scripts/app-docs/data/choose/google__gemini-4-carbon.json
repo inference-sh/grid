@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 1M context window with text, image, and file input.",
+  "you want Google's direct Vertex AI route with low, medium, or high reasoning.",
+  "the job needs tool use and vision from a flagship Gemini model."
+ ],
+ "choose_other": [
+  "Pick `gemini-4-argon` when you want the same Gemini flagship features with a different model version.",
+  "Pick `claude-opus-5-5` when you need a 1M context window and a 128K max output from Anthropic.",
+  "Pick `gpt-5-6-sol` when you need a 1M context window and a 128K max output from OpenAI."
+ ],
+ "dropped": [],
+ "facts_hash": "c4c8ad989901",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 22130,
+  "discount": 0,
+  "charged": 22130
+ }
+}

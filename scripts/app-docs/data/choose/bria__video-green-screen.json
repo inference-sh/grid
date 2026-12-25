@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to apply a green or blue screen effect to the foreground of a video.",
+  "the job is to isolate video foreground using a chosen green or blue shade.",
+  "the input includes a video_url and a green_shade value to set."
+ ],
+ "choose_other": [
+  "Pick `bria-video-eraser` when you need to remove unwanted objects from a video using a mask with inpainting.",
+  "Pick `bria-video-increase-resolution` when you need to upscale a video up to 8K using AI super-resolution.",
+  "Pick `bria-video-replace-background` when you need to swap a video's background with an image or another video."
+ ],
+ "dropped": [],
+ "facts_hash": "c4311490a1c2",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 17410,
+  "discount": 0,
+  "charged": 17410
+ }
+}

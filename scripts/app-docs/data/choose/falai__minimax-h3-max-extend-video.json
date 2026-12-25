@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to extend an existing video with new prompt-guided footage.",
+  "the job needs 1-15s of continuation at 480P to 2K.",
+  "the input is a video and you want optional audio references."
+ ],
+ "choose_other": [
+  "Pick `minimax-h3-max-turbo-extend-video` when you want the same video extension inputs using the Turbo variant of H3 Max.",
+  "Pick `minimax-h3-max` when you need text-to-video, image-to-video with an end frame, or reference-to-video at 480P, 768P, or 1080P.",
+  "Pick `minimax-h3-max-3d-to-video` when you have a Blender or 3D previs render to turn into photorealistic video with its layout and timing kept."
+ ],
+ "dropped": [],
+ "facts_hash": "2c91dfecd1bf",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 22910,
+  "discount": 0,
+  "charged": 22910
+ }
+}

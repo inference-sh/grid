@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a GPT-5.6 Cyber model with a 400K context window.",
+  "the input includes text, images, or files and you have an OpenAI Daybreak API key.",
+  "the task needs low, medium, or high reasoning effort and tool use."
+ ],
+ "choose_other": [
+  "Pick `gpt-5-5-cyber` when you want the earlier GPT-5.5 Cyber model with the same 400K context window and inputs.",
+  "Pick `openai-chat-latest` when you want a direct OpenAI API route with a 128K max output and no Daybreak key.",
+  "Pick `grok-4-7` when you want an xAI flagship model with a 500K context window and a direct xAI API route."
+ ],
+ "dropped": [],
+ "facts_hash": "153976e1c846",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.8,
+ "cost": {
+  "total": 21650,
+  "discount": 0,
+  "charged": 21650
+ }
+}

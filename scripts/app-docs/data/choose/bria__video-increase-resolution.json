@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to upscale video resolution up to 8K using AI super-resolution.",
+  "the job is increasing the resolution of an existing video file.",
+  "the input is a video_url and a desired_increase value."
+ ],
+ "choose_other": [
+  "Pick `bria-video-eraser` when you need to erase objects from a video using a mask with inpainting.",
+  "Pick `bria-video-green-screen` when you need to apply a green or blue screen effect to the video foreground.",
+  "Pick `bria-video-replace-background` when you need to replace the video background with an image or another video."
+ ],
+ "dropped": [],
+ "facts_hash": "978d520510e6",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 16660,
+  "discount": 0,
+  "charged": 16660
+ }
+}

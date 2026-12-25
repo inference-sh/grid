@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need fast text or image video generation at up to 1080p.",
+  "the job needs start and end frame interpolation in pro mode.",
+  "the input is a prompt with an optional image, end image, or duration."
+ ],
+ "choose_other": [
+  "Pick `kling-video-v2-6` when you need native sound, synchronized audio generation, or voice-driven character animation.",
+  "Pick `kling-avatar` when you need a talking head video generated from a single face photo with text or audio speech.",
+  "Pick `kling-lip-sync` when you need to drive mouth movements in an existing video using text or audio, such as dubbing or replacing dialogue."
+ ],
+ "dropped": [],
+ "facts_hash": "c04ae8728974",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 21140,
+  "discount": 0,
+  "charged": 21140
+ }
+}

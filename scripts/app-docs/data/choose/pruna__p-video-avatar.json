@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a talking head video from a portrait image with text or audio-driven speech.",
+  "the input is a portrait image plus a voice_script, audio, or a chosen voice.",
+  "the job needs control over voice, voice_language, resolution, and seed for speech output."
+ ],
+ "choose_other": [
+  "Pick `p-video-2-pro-avatar` when you want a talking video from one portrait with uploaded audio or a script on MiniMax H3, with lip sync.",
+  "Pick `p-video` when you need fast text-to-video or image-to-video in 720p or 1080p with audio support, without a talking avatar.",
+  "Pick `p-video-2` when you need text-to-video or image-to-video up to 20s with last-frame control and 24 or 48 fps, built on LTX-2."
+ ],
+ "dropped": [],
+ "facts_hash": "a6a2cbf2fc8d",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 23350,
+  "discount": 0,
+  "charged": 23350
+ }
+}

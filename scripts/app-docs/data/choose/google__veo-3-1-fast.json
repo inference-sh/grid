@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need fast video generation from text prompts or images with optional audio.",
+  "the input is a prompt or image and you want the Fast variant of Veo 3.1."
+ ],
+ "choose_other": [
+  "Pick `veo-3-1` when you need advanced generation with frame interpolation, reference images, and audio generation.",
+  "Pick `veo-3-1-lite` when you want a lightweight option that accepts text and image input with audio support and negative_prompt.",
+  "Pick `gemini-omni-1-2-flash` when you need 3 to 15 second videos with native audio from up to 6 reference images, at 360p to 4K."
+ ],
+ "dropped": [
+  "the job requires generating up to 11 input types, including reference images and person_generation controls."
+ ],
+ "facts_hash": "3416190f2539",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 21490,
+  "discount": 0,
+  "charged": 21490
+ }
+}

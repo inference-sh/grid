@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to change an image using a plain text instruction",
+  "the job is an edit described in words rather than a mask or canvas change",
+  "the input is an image, an instruction, and optionally a seed for repeatable results"
+ ],
+ "choose_other": [
+  "Pick `bria-ads-generate` when you need several ads in various sizes built from templates and brand assets.",
+  "Pick `bria-erase` when you need to remove objects from an image using a mask with inpainting.",
+  "Pick `bria-expand` when you need to extend the image canvas with generated content matching the original scene."
+ ],
+ "dropped": [],
+ "facts_hash": "0ce6a7cb5fd8",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 16130,
+  "discount": 0,
+  "charged": 16130
+ }
+}

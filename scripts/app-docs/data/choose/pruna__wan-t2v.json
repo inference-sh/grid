@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "the job starts from a written description with no reference image",
+  "you want to set resolution, aspect_ratio, duration and seed directly"
+ ],
+ "choose_other": [
+  "Pick `wan-i2v` when you have a static image to animate with a text prompt.",
+  "Pick `p-video` when you need audio input or 1080p output with fps control.",
+  "Pick `p-video-2` when you need clips up to 20s, last-frame control or 24/48 fps."
+ ],
+ "dropped": [
+  "you need text-only video generation at 480p or 720p"
+ ],
+ "facts_hash": "98762fba8af3",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 17150,
+  "discount": 0,
+  "charged": 17150
+ }
+}

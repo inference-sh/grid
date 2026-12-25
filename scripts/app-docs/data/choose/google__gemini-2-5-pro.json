@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a flagship model with a 1M context window.",
+  "the input includes text, images, or files and you need file input.",
+  "you need tool use plus low, medium, or high reasoning effort on the direct API (Vertex AI) route."
+ ],
+ "choose_other": [
+  "Pick `gemini-3-7-flash` when you want the fast tier with a 1M context window, image and file input, and tool use.",
+  "Pick `gemini-3-8-flash` when you want the fast tier with the same 1M context window, modalities, and reasoning efforts.",
+  "Pick `gemini-4-hydrogen` when you want the fast tier with a 1M context window and the same tool use and file input support."
+ ],
+ "dropped": [],
+ "facts_hash": "e1462aa02d7a",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 21720,
+  "discount": 0,
+  "charged": 21720
+ }
+}

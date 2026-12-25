@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need 2K, 4K or 8K output from text or image prompts.",
+  "the job uses up to 10 reference images in one request.",
+  "the job needs a related series of up to 10 images."
+ ],
+ "choose_other": [
+  "Pick `kling-image-3o` when you want element control and series-image generation with native 4K output.",
+  "Pick `kling-image-o1` when you want omni image generation with element control at 1K or 2K resolution.",
+  "Pick `kling-image-v1` when you want basic text-to-image or image-to-image generation with a simple aspect ratio and count setup."
+ ],
+ "dropped": [],
+ "facts_hash": "7425cfcf2248",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 18600,
+  "discount": 0,
+  "charged": 18600
+ }
+}

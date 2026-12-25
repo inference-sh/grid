@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text, image, or file input with tool use and vision support.",
+  "the job needs low, medium, or high reasoning effort on an OpenRouter route.",
+  "the workflow must handle image and file inputs alongside tool calls."
+ ],
+ "choose_other": [
+  "Pick `gpt-oss-safeguard-20b` when you want the same modalities and reasoning levels but a GPT family model.",
+  "Pick `deepseek-v4-flash-0731` when you need a fast tier with 304B parameters and a 1M context window via direct API.",
+  "Pick `gemini-2-5-flash-lite` when you need a fast tier with a 1M context window via direct API on Vertex AI."
+ ],
+ "dropped": [],
+ "facts_hash": "cb61d4b81442",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 20980,
+  "discount": 0,
+  "charged": 20980
+ }
+}

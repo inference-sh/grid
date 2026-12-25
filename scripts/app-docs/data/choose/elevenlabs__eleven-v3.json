@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need expressive speech in 70+ languages with audio tags for emotion and delivery",
+  "the job needs control over style, stability, similarity_boost, and speaker boost settings",
+  "the input is text that should sound emotionally varied"
+ ],
+ "choose_other": [
+  "Pick `eleven-multilingual-v2` when you need stable, long-form multilingual narration rather than audio tags.",
+  "Pick `eleven-v4` when you need 90+ languages or streaming text over a socket for real-time audio."
+ ],
+ "dropped": [
+  "Pick `eleven-flash-v2-5` when the job is long texts or high volume and speed matters most."
+ ],
+ "facts_hash": "dc6fc62a6211",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 19740,
+  "discount": 0,
+  "charged": 19740
+ }
+}

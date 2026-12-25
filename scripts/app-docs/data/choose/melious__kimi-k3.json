@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 2.8T-parameter model with a 1M context window.",
+  "the input includes text, image, or file content for tool use.",
+  "you want reasoning at low, medium, or high effort via the melious direct API route."
+ ],
+ "choose_other": [
+  "Pick `gemini-4-neon` when you want a 1M context window and a direct Google Vertex AI route.",
+  "Pick `claude-sonnet-4-6` when you want a mid-tier Claude model with a 1M context window and 64K max output.",
+  "Pick `claude-opus-5-5` when you want a flagship Claude model with a 1M context window and 128K max output."
+ ],
+ "dropped": [],
+ "facts_hash": "d353b9b39044",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 22380,
+  "discount": 0,
+  "charged": 22380
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a single still image taken from near the end of a video file.",
+  "the input is a video file and you know which nth_last_frame to save.",
+  "the job is saving one static frame rather than rendering new animation."
+ ],
+ "choose_other": [
+  "Pick `fast-wan` when you need high-quality videos generated quickly through fewer distilled steps.",
+  "Pick `html-to-video` when you need to render HTML, CSS, or JS animations, including GSAP timelines, to video.",
+  "Pick `hyperframes-render` when you need to render HeyGen Hyperframes compositions with clips, GSAP timelines, and track layering."
+ ],
+ "dropped": [],
+ "facts_hash": "cd2c45e4f869",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 18230,
+  "discount": 0,
+  "charged": 18230
+ }
+}

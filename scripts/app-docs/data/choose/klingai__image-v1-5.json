@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to keep a person's appearance across generated images.",
+  "the job uses a subject or face reference image for character consistency.",
+  "the input includes image_reference or human_fidelity controls."
+ ],
+ "choose_other": [
+  "Pick `kling-image-3o` when you need native 4K output, series-image generation, or element control.",
+  "Pick `kling-image-o1` when you need omni image generation with element control at 1K or 2K resolution."
+ ],
+ "dropped": [
+  "Pick `kling-image-v1` when you only need basic text-to-image or image-to-image generation without face or subject reference."
+ ],
+ "facts_hash": "99f108364d16",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 18450,
+  "discount": 0,
+  "charged": 18450
+ }
+}

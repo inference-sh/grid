@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to search biorxiv or medrxiv preprints within a specific date range.",
+  "the job requires filtering preprints by category or switching between the biorxiv and medrxiv servers.",
+  "the input includes a start_date, end_date, or cursor for paging through results."
+ ],
+ "choose_other": [
+  "Pick `biorxiv-paper` when you already have the doi of one specific biorxiv or medrxiv paper and want it.",
+  "Pick `archive-search` when the job is to search the internet archive rather than preprint servers.",
+  "Pick `arxiv-search` when you need to search arxiv papers by query with boolean operators or sorting."
+ ],
+ "dropped": [],
+ "facts_hash": "edfe999f593f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 17260,
+  "discount": 0,
+  "charged": 17260
+ }
+}

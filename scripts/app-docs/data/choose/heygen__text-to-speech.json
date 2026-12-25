@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need natural speech audio generated from text with configurable voice and speed.",
+  "the job requires SSML input or multiple languages for speech output.",
+  "the input includes a voice_id, input_type, language, or locale setting to control."
+ ],
+ "choose_other": [
+  "Pick `inworld-speech-to-text` when you need to transcribe audio into text with word timestamps.",
+  "Pick `inworld-text-to-speech-1-5-max` when you need low-latency text-to-speech across 15 languages, with temperature control.",
+  "Pick `inworld-text-to-speech-1-5-mini` when you need ultra-low-latency text-to-speech across 15 languages, with temperature control."
+ ],
+ "dropped": [],
+ "facts_hash": "f0e1aebd3a97",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 21650,
+  "discount": 0,
+  "charged": 21650
+ }
+}

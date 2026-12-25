@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast model with a 1M context window and image or file input.",
+  "the job requires tool use, vision, or file input with low, medium, or high reasoning effort.",
+  "you want to route the request through the direct API on Vertex AI."
+ ],
+ "choose_other": [
+  "Pick `claude-haiku-5-5` when you need a fast Anthropic model with a 128K max output.",
+  "Pick `gpt-6-luna` when you need a fast OpenAI model with a 128K max output and direct API access.",
+  "Pick `glm-5-3-flash` when you need a fast ZAI model with 320B parameters and a 1M context window."
+ ],
+ "dropped": [],
+ "facts_hash": "1bff592c3f0f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 22660,
+  "discount": 0,
+  "charged": 22660
+ }
+}

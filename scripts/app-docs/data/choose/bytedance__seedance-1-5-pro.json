@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text-to-video generation with optional first-frame image control.",
+  "the job needs control over resolution, duration, camera_fixed, or generated audio.",
+  "you want a draft pass first, using draft or draft_task_id."
+ ],
+ "choose_other": [
+  "Pick `seedance-2-5` when you need up to 4K (10-bit color), durations up to 30s, MOV output, or multimodal reference inputs.",
+  "Pick `seedance-2-5-flash` when you need reference videos or audio at 480p or 720p, up to 30s, with synchronized audio.",
+  "Pick `seedance-2-5-flash-studio` when you need reference images stored in a private asset library for character consistency."
+ ],
+ "dropped": [],
+ "facts_hash": "f7936af8872e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 22980,
+  "discount": 0,
+  "charged": 22980
+ }
+}

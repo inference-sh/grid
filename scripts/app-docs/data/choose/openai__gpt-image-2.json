@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need text-to-image, reference-image editing, mask inpainting, or transparent backgrounds with the standard gpt-image-2 model",
+  "the job requires the input fields prompt, images, mask, width, height, quality, n, output_format, output_compression, moderation, and background",
+  "you want the basic GPT Image 2 model rather than a newer GPT Image 2.5 or 2.6 variant"
+ ],
+ "choose_other": [
+  "Pick `gpt-image-2-5-flare` when you want higher quality than GPT Image 2 with 50% lower latency for everyday image work.",
+  "Pick `gpt-image-2-6-flare` when you need markup-based edits, complexity control, SVG output, or animated GIF output with frame_count and frame_duration_ms."
+ ],
+ "dropped": [
+  "Pick `gpt-image-2-5-sunburst` when you need OpenAI's most capable image model for premium creative and editing workflows with tighter control across edits."
+ ],
+ "facts_hash": "347752c0beb9",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 26890,
+  "discount": 0,
+  "charged": 26890
+ }
+}

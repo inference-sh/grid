@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to edit an existing video using a text prompt.",
+  "the input video is up to 15s and draft or standard quality is enough.",
+  "you want to guide the edit with optional reference images."
+ ],
+ "choose_other": [
+  "Pick `p-video` when you need text-to-video or image-to-video in 720p or 1080p with audio support.",
+  "Pick `p-video-2` when you need up to 1080p and 20s output with last-frame control and 24 or 48 fps."
+ ],
+ "dropped": [
+  "Pick `p-video-2-pro` when you need 5-15s clips with generated audio, from 480p to 4k, in cost, speed or quality mode."
+ ],
+ "facts_hash": "472c2beff08f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 20200,
+  "discount": 0,
+  "charged": 20200
+ }
+}

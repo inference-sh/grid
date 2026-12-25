@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to read recent direct message events with their text, sender, and timestamps.",
+  "the job is reviewing incoming or recent DMs, and you can limit results with max_results.",
+  "the input is a max_results value to control how many recent DM events are returned."
+ ],
+ "choose_other": [
+  "Pick `x-bookmarks-list` when you need to review your saved posts with their text, author, and engagement metrics.",
+  "Pick `x-followers-list` when you need profiles, bios, follower counts, and join dates for followers of a user."
+ ],
+ "dropped": [
+  "Pick `x-dm-send` when you need to send a text-only direct message to a recipient using their user ID."
+ ],
+ "facts_hash": "09d02721d332",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 17200,
+  "discount": 0,
+  "charged": 17200
+ }
+}

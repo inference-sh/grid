@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to edit an existing image with a text prompt while keeping a known subject's identity.",
+  "the input includes a prompt and images, and you want control over aspect ratio, resolution, and output format.",
+  "the job involves profile_ids so the edited subject stays consistent with a saved identity."
+ ],
+ "choose_other": [
+  "Pick `phota-generate` when you want to create new images from a text prompt rather than editing an existing image.",
+  "Pick `bria-edit` when you have one image and want to edit it using a natural language instruction and a seed value."
+ ],
+ "dropped": [
+  "Pick `phota-enhance` when you only want automatic improvement of lighting, composition, color, and sharpness on a single photo without a text prompt."
+ ],
+ "facts_hash": "28f8b4aa0518",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 18820,
+  "discount": 0,
+  "charged": 18820
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 200K context window with text, image, and file input",
+  "the job calls for tool use and reasoning at low, medium, or high effort",
+  "you want the direct minimax route for vision and file-based tasks"
+ ],
+ "choose_other": [
+  "Pick `minimax-m-2-7-highspeed` when you need the same MiniMax features in a fast tier.",
+  "Pick `qwen3-6-27b` when you need a 262K context window and the direct melious route.",
+  "Pick `minimax-m3` when you need a 1M context window and video input in addition to text, image, and file."
+ ],
+ "dropped": [],
+ "facts_hash": "c965888092c0",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 19470,
+  "discount": 0,
+  "charged": 19470
+ }
+}

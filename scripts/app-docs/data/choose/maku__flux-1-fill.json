@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to fill designated areas of an existing image using a text description",
+  "the input includes a source image and a mask marking the region to change",
+  "you want control over guidance_scale, num_inference_steps, and max_sequence_length"
+ ],
+ "choose_other": [
+  "Pick `flux-1-dev` when you need to generate a new image from a text prompt with no source image or mask.",
+  "Pick `flux-1-dev-controlnet-union` when you need to create or modify images using edge detection, depth, or pose controls in one tool.",
+  "Pick `flux-1-dev-upscaler` when you need to increase the resolution of images or videos by up to 4x."
+ ],
+ "dropped": [],
+ "facts_hash": "f61bac958e86",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 18080,
+  "discount": 0,
+  "charged": 18080
+ }
+}

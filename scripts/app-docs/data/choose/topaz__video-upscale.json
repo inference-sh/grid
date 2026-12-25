@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need precision upscaling, deinterlacing, face recovery, or cgi enhancement on a video.",
+  "the job calls for tuning focus fix, compression, noise, halo, blur, grain, or original detail recovery.",
+  "the input is a video that needs a proteus-family model with a chosen output container."
+ ],
+ "choose_other": [
+  "Pick `topaz-astra` when you want creative ai-guided upscaling driven by a text prompt and creativity controls.",
+  "Pick `topaz-denoise` when the main goal is removing noise, compression, or artifacts using nyx-family models.",
+  "Pick `topaz-frame-interpolation` when you need slowmo or a higher frame rate using apollo, chronos, or aion models."
+ ],
+ "dropped": [],
+ "facts_hash": "86255438d376",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 21280,
+  "discount": 0,
+  "charged": 21280
+ }
+}

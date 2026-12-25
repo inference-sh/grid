@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need photorealistic images or edits with fine-grained pixel-level control.",
+  "the job involves editing an existing image with an image input and a prompt.",
+  "the input includes num_images, aspect_ratio, or output_format settings to set."
+ ],
+ "choose_other": [
+  "Pick `gemini-2-5-flash-image` when you need Google Cloud Vertex AI generation with search grounding or tuning controls like temperature and top_p.",
+  "Pick `gpt-image-2-5-flare` when you need a fast everyday image model with mask inpainting, transparent backgrounds, or output_compression."
+ ],
+ "dropped": [
+  "Pick `gpt-image-2-5-sunburst` when you need OpenAI's most capable model for premium creative edits with tighter control across edits."
+ ],
+ "facts_hash": "e1c9b299034f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 23430,
+  "discount": 0,
+  "charged": 23430
+ }
+}

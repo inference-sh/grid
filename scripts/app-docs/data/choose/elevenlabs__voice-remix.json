@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to modify an existing voice's accent, gender, style, or pacing.",
+  "the input includes a voice_id plus a description of the changes you want.",
+  "you want to tune the result with prompt_strength or a fixed seed."
+ ],
+ "choose_other": [
+  "Pick `elevenlabs-voice-changer` when you have an audio file and want it transformed into a different voice.",
+  "Pick `elevenlabs-voice-clone` when you need to create a voice from audio samples and give it a name."
+ ],
+ "dropped": [
+  "Pick `elevenlabs-voice-design` when you want a new custom voice built only from a text description."
+ ],
+ "facts_hash": "761cf7e8a505",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 17790,
+  "discount": 0,
+  "charged": 17790
+ }
+}

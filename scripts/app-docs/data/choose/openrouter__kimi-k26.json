@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text, image, and file input with tool use on OpenRouter.",
+  "the job needs low, medium, or high reasoning effort with vision.",
+  "the input includes files and you want the kimi-k26 route on OpenRouter."
+ ],
+ "choose_other": [
+  "Pick `kimi-k2` when you want a Moonshot AI model with 1T parameters and a 262K context window.",
+  "Pick `kimi-k2-thinking` when you want the Kimi K2 Thinking variant with the same text, image, and file inputs.",
+  "Pick `openrouter-glm-5-2` when you need the GLM family flagship with a 1M context window."
+ ],
+ "dropped": [],
+ "facts_hash": "182d8f8ad222",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 21670,
+  "discount": 0,
+  "charged": 21670
+ }
+}

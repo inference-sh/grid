@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text, image, or file input with tool use and reasoning effort set to low, medium, or high.",
+  "the job needs vision or file input and runs on the inference.sh GPU route.",
+  "you want a fast-tier Qwen model that accepts text, image, and file inputs."
+ ],
+ "choose_other": [
+  "Pick `devstral-small-2505` when you want a fast-tier Mistral AI model with text, image, and file input.",
+  "Pick `gemma-3n-e4b-it` when your input includes audio alongside text, image, and file, on the inference.sh GPU route.",
+  "Pick `glm-45-air` when you want a fast-tier GLM model with text, image, and file input and tool use."
+ ],
+ "dropped": [],
+ "facts_hash": "b3edf4d627c0",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 22550,
+  "discount": 0,
+  "charged": 22550
+ }
+}

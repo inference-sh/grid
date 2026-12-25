@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need fast multimodal video generation with private asset library support.",
+  "you want character consistency from reference images uploaded to a BytePlus virtual portrait library.",
+  "you need synchronized audio with text-to-video, image-to-video, or reference-to-video output."
+ ],
+ "choose_other": [
+  "Choose `seedance-2-0-studio` when you need professional multimodal video generation with support for up to 4K (10-bit color).",
+  "Choose `seedance-1-0-pro` when you need high-quality videos up to 1080p from text prompts with optional first-frame image control."
+ ],
+ "dropped": [
+  "Choose `seedance-2-0-studio-mini` when you need multimodal video generation with the same asset library support at a lower-cost tier."
+ ],
+ "facts_hash": "4294eaf01eec",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 25140,
+  "discount": 0,
+  "charged": 25140
+ }
+}

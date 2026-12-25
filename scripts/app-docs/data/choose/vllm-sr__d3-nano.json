@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 2B model that accepts text, image, and video input.",
+  "the job is a fast-tier vision task on inference.sh GPU with a 2B model.",
+  "the input includes video or images alongside text."
+ ],
+ "choose_other": [
+  "Pick `d3-flash` when you need a 9B model with text, image, and video input on inference.sh GPU.",
+  "Pick `d3-mini` when you need a 4B model with text, image, and video input on inference.sh GPU.",
+  "Pick `d3-edge` when you need a 0.6B model with text, image, and video input on inference.sh GPU."
+ ],
+ "dropped": [],
+ "facts_hash": "d64cce1c3259",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 19960,
+  "discount": 0,
+  "charged": 19960
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text, image, or file input with tool use and vision in one model.",
+  "the job needs a fast tier with low, medium, or high reasoning effort on inference.sh GPU.",
+  "the input includes files and you want tool use available alongside reasoning controls."
+ ],
+ "choose_other": [
+  "Pick `devstral-small-2505` when the job is mainly code-focused, since it shares this app's fast tier, modalities, and inference.sh GPU route.",
+  "Pick `mistral-small-3-2-24b-it-2506` when you want an Instruct-tuned Mistral Small model with the same modalities, tool use, and inference.sh GPU route.",
+  "Pick `gemma-3n-e4b-it` when the input includes audio, since it adds audio to the text, image, and file modalities listed for this app."
+ ],
+ "dropped": [],
+ "facts_hash": "f5dea3cf6289",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 22870,
+  "discount": 0,
+  "charged": 22870
+ }
+}

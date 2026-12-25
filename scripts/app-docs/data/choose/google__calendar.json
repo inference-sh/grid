@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to create, update, or delete calendar events",
+  "the job involves creating or deleting calendars",
+  "you want to share a calendar with other people",
+  "you have a calendar_id to target"
+ ],
+ "choose_other": [
+  "Pick `google-analytics` when you need to read Google Analytics 4 properties or run traffic, acquisition, or realtime reports.",
+  "Pick `google-docs` when you need to read, create, or edit Google Docs documents using a document_id.",
+  "Pick `google-drive` when you need to list, upload, download, or manage files in Google Drive."
+ ],
+ "dropped": [],
+ "facts_hash": "b4b1b3326e81",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 15750,
+  "discount": 0,
+  "charged": 15750
+ }
+}

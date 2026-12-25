@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a portrait-driven talking or singing video with audio sync",
+  "the job requires choosing which character in a multi-character image to drive",
+  "the input includes a portrait image, an audio file, and a mask index"
+ ],
+ "choose_other": [
+  "Pick `seedance-1-5-pro` when you want a video generated from a text prompt with optional first-frame image control.",
+  "Pick `seedance-2-5` when you need multimodal reference inputs such as video or audio references, or durations up to 30s."
+ ],
+ "dropped": [
+  "Pick `omnihuman-1-0` when you only have a portrait image and audio and do not need to select a character."
+ ],
+ "facts_hash": "5fc193475434",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 19670,
+  "discount": 0,
+  "charged": 19670
+ }
+}

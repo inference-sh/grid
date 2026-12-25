@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text, image, or file input with tool use and vision.",
+  "you need a 1M context window with low, medium, or high reasoning effort.",
+  "you want the direct API route through Vertex AI."
+ ],
+ "choose_other": [
+  "Pick `deepseek-v4-1-flash` when you need a 552B parameter model with 1M context via the melious route.",
+  "Pick `gemini-2-5-flash` when you need the same Google Vertex AI route with 1M context and file input.",
+  "Pick `deepseek-v4-1-flash-1017` when you need the 552B parameter DeepSeek model with the melious direct API route."
+ ],
+ "dropped": [],
+ "facts_hash": "8b14bc687962",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 22480,
+  "discount": 0,
+  "charged": 22480
+ }
+}

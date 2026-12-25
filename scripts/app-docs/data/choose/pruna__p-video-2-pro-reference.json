@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need consistent characters across a clip using up to 9 image references.",
+  "the job needs motion transfer from a reference video, with up to 3 video and 3 audio references.",
+  "the input is a prompt plus references, and you want durations from 5-15s at 480p to 4k."
+ ],
+ "choose_other": [
+  "Pick `p-video` when you need fast text-to-video or image-to-video in 720p or 1080p with audio support.",
+  "Pick `p-video-2` when you need output up to 1080p and 20s, with last-frame control and 24 or 48 fps.",
+  "Pick `p-video-2-pro` when you need text-to-video or first/last-frame image-to-video without video or audio references."
+ ],
+ "dropped": [],
+ "facts_hash": "d68130cd3701",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 22350,
+  "discount": 0,
+  "charged": 22350
+ }
+}

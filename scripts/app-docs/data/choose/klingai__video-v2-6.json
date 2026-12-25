@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need native synchronized audio generated with the video.",
+  "you want voice-driven character animation with a voice_id input.",
+  "you need start and end frame control for image-to-video."
+ ],
+ "choose_other": [
+  "Pick `kling-video-v2-5` when you need fast video generation from text or images without native sound or voice inputs.",
+  "Pick `kling-avatar` when you want a talking head video generated from a single face photo with text or audio speech.",
+  "Pick `kling-lip-sync` when you already have a video and need mouth movements driven by text or audio, such as dubbing."
+ ],
+ "dropped": [],
+ "facts_hash": "c5c3d6af9085",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 18690,
+  "discount": 0,
+  "charged": 18690
+ }
+}

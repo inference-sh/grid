@@ -1,0 +1,17 @@
+{
+ "choose_this": [
+  "you need Claude Opus 4.7 running through Claude Code with BYOK billing.",
+  "you want tool use, vision, and file input in a flagship Claude model.",
+  "the job needs low, medium, or high reasoning effort on text, images, or files."
+ ],
+ "choose_other": [
+  "Pick `claude-code-opus-4-5` when you want the earlier Opus 4.5 model through Claude Code.",
+  "Pick `claude-code-opus-4-6` when you want the Opus 4.6 model through Claude Code instead of 4.7.",
+  "Pick `claude-opus-4-7` when you want Opus 4.7 through the direct Anthropic API route with a 1M context window and 128K max output."
+ ],
+ "dropped": [],
+ "facts_hash": "c0190d78e37a",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": null
+}

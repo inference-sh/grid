@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need an image upscaled to 4K, 8K, 12K, 16K, 24K, 32K or 36K on the long edge.",
+  "the input is a photo or render that needs fine detail reconstruction.",
+  "you want to control the output resolution and strength settings."
+ ],
+ "choose_other": [
+  "Pick `flux-1-dev-upscaler` when you need to increase the resolution of videos as well as images.",
+  "Pick `flux-1-dev-upscaler` when you want resolution increased by up to 4x, enhancing clarity and detail.",
+  "Pick `flux-1-dev-upscaler` when your target is a modest scale-up rather than a specific long-edge pixel size."
+ ],
+ "dropped": [],
+ "facts_hash": "af81d4134f00",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 16540,
+  "discount": 0,
+  "charged": 16540
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text-to-image generation with optional LoRA weights.",
+  "the job needs prompt enhancement or fine control over steps, guidance, and seed.",
+  "the input includes an image with a strength setting or custom LoRA scale."
+ ],
+ "choose_other": [
+  "Pick `pruna-qwen-image-edit-plus` when you want to edit images with text instructions, multi-image support, or pose transfer.",
+  "Pick `qwen-image-fast` when you need Qwen-based generation with creativity control and explicit width and height values.",
+  "Pick `flux-2-klein-4b` when you want a lightweight 4B model with output megapixels and output quality settings."
+ ],
+ "dropped": [],
+ "facts_hash": "3ffc034c710d",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 20610,
+  "discount": 0,
+  "charged": 20610
+ }
+}

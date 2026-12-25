@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need high-quality video generation from text or an image.",
+  "the job needs a duration between 2 and 10 seconds with multiple aspect ratios.",
+  "the input is a prompt or image and you want a seed for repeatable output."
+ ],
+ "choose_other": [
+  "Pick `gen-4-turbo` when you need fast image-to-video generation that animates an image with text guidance.",
+  "Pick `aleph-2` when the input is an existing video that needs transformation with text, aspect ratio targeting, or reference keyframes.",
+  "Pick `runway-act-two` when you need to animate a character using a reference performance video with facial expressions, gestures, and body control."
+ ],
+ "dropped": [],
+ "facts_hash": "f386dbe1679a",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 19790,
+  "discount": 0,
+  "charged": 19790
+ }
+}

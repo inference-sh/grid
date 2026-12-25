@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast tier model with 1M context and reasoning efforts low, medium, or high.",
+  "the job involves tool use plus text, image, or file input from the direct API via melious.",
+  "the input includes a 552B parameter model with vision and file input support."
+ ],
+ "choose_other": [
+  "Pick `deepseek-v4-1-flash` when you want the same DeepSeek V4.1 Flash specs through the same melious route.",
+  "Pick `gemini-3-1-flash-lite` when you need Google's fast tier with 1M context and text, image, or file input via Vertex AI.",
+  "Pick `minimax-m3` when your input includes video, since it adds video to text, image, and file modalities."
+ ],
+ "dropped": [],
+ "facts_hash": "79e194bb55d0",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 23430,
+  "discount": 0,
+  "charged": 23430
+ }
+}

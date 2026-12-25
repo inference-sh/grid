@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need ultra-low-latency speech output with about 120ms P50.",
+  "the job is text-to-speech across 15 languages with per-request voice and speaking rate control.",
+  "the input is text and you want voice_id, temperature, and audio encoding options."
+ ],
+ "choose_other": [
+  "Pick `inworld-text-to-speech-1-5-max` when you need 15 languages with a P50 latency under 200ms rather than about 120ms.",
+  "Pick `inworld-speech-to-text` when the input is audio and you need transcription with word timestamps.",
+  "Pick `inworld-text-to-speech-2` when you need 100+ languages or natural-language steering of delivery."
+ ],
+ "dropped": [],
+ "facts_hash": "afa7bd5d4ffb",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 20310,
+  "discount": 0,
+  "charged": 20310
+ }
+}

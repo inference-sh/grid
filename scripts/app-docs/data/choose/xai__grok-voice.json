@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a live spoken conversation with Grok where it answers while you talk.",
+  "the job needs both sides of a voice exchange transcribed as the conversation happens.",
+  "the input is streamed microphone audio and the output is the conversation itself."
+ ],
+ "choose_other": [
+  "Pick `xai-grok-tts` when you start with written text and need it converted into natural speech.",
+  "Pick `elevenlabs-voice-changer` when you need existing audio re-rendered in a different voice rather than a conversation."
+ ],
+ "dropped": [
+  "Pick `xai-grok-stt` when you only need speech transcribed, with word timings and speakers, not a spoken reply."
+ ],
+ "facts_hash": "4acfbd14bb5c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 19780,
+  "discount": 0,
+  "charged": 19780
+ }
+}

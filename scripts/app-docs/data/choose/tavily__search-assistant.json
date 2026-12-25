@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need web search with configurable depth, domain filters, and AI-generated answers.",
+  "the job needs images, detailed sources, or raw page content returned with search results.",
+  "the input includes a query and optional topic, max_results, or include_domains or exclude_domains filters."
+ ],
+ "choose_other": [
+  "Pick `search-assistant` when you want help creating and refining queries and getting summaries of the results.",
+  "Pick `tavily-extract` when you already have specific URLs and need clean readable content from those pages in batches.",
+  "Pick `archive-search` when you need to search the Internet Archive rather than the open web."
+ ],
+ "dropped": [],
+ "facts_hash": "321cd0eed780",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 17530,
+  "discount": 0,
+  "charged": 17530
+ }
+}

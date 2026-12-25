@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need fast everyday image generation with higher quality than GPT Image 2 at 50% lower latency.",
+  "the job needs mask inpainting or transparent backgrounds with reference-image editing.",
+  "the input includes a mask, reference images, or a target width and height for generation."
+ ],
+ "choose_other": [
+  "Pick `gpt-image-2-5-sunburst` when you need premium creative and editing workflows with tighter control across edits.",
+  "Pick `gpt-image-2-6-flare` when you need edits with markup, complexity control, or SVG and animated GIF output.",
+  "Pick `gpt-image-2` when you need the GPT Image 2 model specifically for text-to-image, reference editing, or inpainting."
+ ],
+ "dropped": [],
+ "facts_hash": "bacdb01a09b3",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 22990,
+  "discount": 0,
+  "charged": 22990
+ }
+}

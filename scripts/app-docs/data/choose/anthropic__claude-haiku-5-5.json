@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast model with a 1M context window and up to 128K output.",
+  "you want tool use, vision, and file input through the direct Anthropic API route.",
+  "the job needs low, medium, or high reasoning effort on text, image, or file inputs."
+ ],
+ "choose_other": [
+  "Pick `gpt-6-luna` when you want a fast OpenAI model with the same 1M context and 128K output through the direct OpenAI API.",
+  "Pick `gemini-2-5-flash-lite` when you want a fast Google model with a 1M context window through the direct Vertex AI route.",
+  "Pick `claude-code-haiku-5-5` when you want the same Claude Haiku 5.5 model accessed through BYOK with Claude Code instead of the direct API."
+ ],
+ "dropped": [],
+ "facts_hash": "6ee203a76be1",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 25370,
+  "discount": 0,
+  "charged": 25370
+ }
+}

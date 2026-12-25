@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to animate a static image using a prompt, optional audio, and a chosen resolution.",
+  "the job calls for a negative prompt, prompt expansion, or a fixed seed alongside an image input.",
+  "the input is a single image and you want high-quality video generated from it."
+ ],
+ "choose_other": [
+  "Pick `wan-2-5` when you want to set aspect_ratio and duration instead of supplying a start image.",
+  "Pick `fabric-1-0` when the goal is making an image appear to talk with lip-sync from audio.",
+  "Pick `flux-3-max` when you need an end_image, keyframes, or generate_audio with a 5-20s duration."
+ ],
+ "dropped": [],
+ "facts_hash": "3d284458fb70",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 19690,
+  "discount": 0,
+  "charged": 19690
+ }
+}

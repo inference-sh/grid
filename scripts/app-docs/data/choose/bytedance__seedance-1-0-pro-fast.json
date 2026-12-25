@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need fast video generation up to 1080p from text prompts.",
+  "the job requires optional first-frame image control with a prompt.",
+  "the input includes prompt, image, resolution, duration, or camera_fixed settings."
+ ],
+ "choose_other": [
+  "Pick `seedance-1-0-pro` when you want high-quality video generation up to 1080p from text prompts with optional first-frame image control.",
+  "Pick `seedance-2-0` when you need up to 4K with 10-bit color, or reference videos, reference audios, or synchronized audio.",
+  "Pick `seedance-2-0-fast` when you need fast multimodal generation from text, images, video, or audio references with synchronized audio."
+ ],
+ "dropped": [],
+ "facts_hash": "1fdfa156b131",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 22170,
+  "discount": 0,
+  "charged": 22170
+ }
+}

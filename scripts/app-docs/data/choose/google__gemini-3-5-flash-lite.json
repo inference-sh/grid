@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast model that accepts text, image, and file input.",
+  "you want tool use with low, medium, or high reasoning effort.",
+  "you plan to call the model through the direct Vertex AI API route."
+ ],
+ "choose_other": [
+  "Pick `gemini-2-5-flash` when you need a 1M context window with the same modalities and direct Vertex AI route.",
+  "Pick `gemini-3-1-flash-lite` when you need a 1M context window and the same direct Vertex AI route in the Flash-Lite line.",
+  "Pick `gemini-3-flash-preview` when you plan to reach the model through the OpenRouter route instead of direct API access."
+ ],
+ "dropped": [],
+ "facts_hash": "fb41ba4b1dc1",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 21330,
+  "discount": 0,
+  "charged": 21330
+ }
+}

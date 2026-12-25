@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to create a new HeyGen avatar from video footage, a photo, or a text prompt.",
+  "the job is to get a look ID for later use with avatar-video.",
+  "the input is a type, name, file, prompt, or avatar_group_id for creating an avatar."
+ ],
+ "choose_other": [
+  "Pick `heygen-avatar-6` when you want a talking-head video from a photo or reference video plus speech audio.",
+  "Pick `heygen-avatar-video` when you already have an avatar and want a talking avatar video with voice and resolution options.",
+  "Pick `heygen-lipsync` when you have an existing video and need its lip movements re-synced to new audio."
+ ],
+ "dropped": [],
+ "facts_hash": "750172546fe5",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 20420,
+  "discount": 0,
+  "charged": 20420
+ }
+}

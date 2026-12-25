@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to generate a 3D model from a text prompt, an image, or up to four views.",
+  "the job needs PBR textures up to 8K, Ultra geometry, or quad and smart low-poly topology.",
+  "the input requires part segmentation or fine control over texture and face limit settings."
+ ],
+ "choose_other": [
+  "Pick `tripo-rig` when you already have a 3D model and need auto rigging with bipeds, quadrupeds, or other creatures.",
+  "Pick `tripo-rig` when you need Mixamo, Unity, Unreal, or VRM bone naming for the model.",
+  "Pick `tripo-rig` when you want up to five preset animations with GLB or FBX output."
+ ],
+ "dropped": [],
+ "facts_hash": "fd69ba603c46",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 18570,
+  "discount": 0,
+  "charged": 18570
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need 2K-4K images from text prompts using the Seedream 4.5 model.",
+  "the job includes optional image-to-image generation with prompt, image, size and watermark inputs.",
+  "the input is a text prompt and you want ByteDance's Seedream 4.5 model via BytePlus ARK API."
+ ],
+ "choose_other": [
+  "Pick `seedream-4-0` when you need the Seedream 4.0 model for 2K-4K text-to-image or image-to-image generation.",
+  "Pick `seedream-5-5` when you need up to 10 reference images, transparent PNG output, or 1K to 2K resolution.",
+  "Pick `seedream-5-lite` when you need 2K-3K images with multi-reference blending and aspect_ratio or output_format controls."
+ ],
+ "dropped": [],
+ "facts_hash": "0c264a13b6d3",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 22130,
+  "discount": 0,
+  "charged": 22130
+ }
+}

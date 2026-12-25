@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to remove background noise from an audio file",
+  "the input is audio and the goal is cleaner speech",
+  "you want the output to keep the original voice unchanged"
+ ],
+ "choose_other": [
+  "Pick `elevenlabs-voice-changer` when you need to transform the voice in audio into a different voice.",
+  "Pick `elevenlabs-voice-clone` when you want to instantly clone a voice from audio samples.",
+  "Pick `elevenlabs-voice-design` when you want to create a custom AI voice from a text description."
+ ],
+ "dropped": [],
+ "facts_hash": "21b8ed359c1b",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 16290,
+  "discount": 0,
+  "charged": 16290
+ }
+}

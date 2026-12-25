@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to remove a background from an image quickly and accurately.",
+  "the job is to isolate a subject from its backdrop with an optional return_mask output.",
+  "the input is an image and you want a fill_background or background_color applied afterward."
+ ],
+ "choose_other": [
+  "Pick `bagel` when you want to edit an image or generate new visuals using simple language instead of removing a background.",
+  "Pick `bytedance-uso` when you need to combine a content image with a style image while preserving identity and consistency.",
+  "Pick `chroma-1-hd` when you want to create a high-definition image from a text prompt rather than process an existing image."
+ ],
+ "dropped": [],
+ "facts_hash": "937a20115133",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 18330,
+  "discount": 0,
+  "charged": 18330
+ }
+}

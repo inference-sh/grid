@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need multimodal video from text, images, video, and audio references with synchronized audio.",
+  "the job needs first and last frame control, or reference images, videos, and audios combined.",
+  "the input includes a reference video or audio clip alongside the prompt."
+ ],
+ "choose_other": [
+  "Pick `seedance-2-0-studio-mini` when you want reference images automatically uploaded to a private BytePlus virtual portrait library for character consistency.",
+  "Pick `seedance-1-0-pro-fast` when you need up to 1080p text or first-frame video generation with optional fixed camera and faster generation."
+ ],
+ "dropped": [
+  "Pick `seedance-1-0-pro` when you only need text-to-video or first-frame image-to-video at up to 1080p with optional fixed camera."
+ ],
+ "facts_hash": "ec49b2b06d95",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 23730,
+  "discount": 0,
+  "charged": 23730
+ }
+}

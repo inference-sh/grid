@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to convert written text into spoken audio.",
+  "the input is text and you want a voice from a reference or target style.",
+  "the job involves tuning exaggeration or cfg_weight for speech output."
+ ],
+ "choose_other": [
+  "Pick `audio-x` when you need to generate audio from a prompt or a video_file using a unified framework.",
+  "Pick `audioseal` when you need to embed or detect an inaudible 16-bit watermark in an existing audio file.",
+  "Pick `diffrythm` when you need to generate a complete song from lyrics and a style_prompt."
+ ],
+ "dropped": [],
+ "facts_hash": "52136362aac4",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 18210,
+  "discount": 0,
+  "charged": 18210
+ }
+}

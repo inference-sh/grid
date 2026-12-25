@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a 27B model that accepts text and image inputs.",
+  "the job involves image understanding and runs on inference.sh GPU routing.",
+  "the input mixes text and images and you want a Perplexity-provided model."
+ ],
+ "choose_other": [
+  "Pick `jev-27b-vl` when you want a vision-capable 27B model from AutoTrust on inference.sh GPU.",
+  "Pick `jev-27b-v1-1` when you need an AutoTrust 27B model that accepts text and image inputs."
+ ],
+ "dropped": [
+  "Pick `decision-2-0-vega-27b` when your input is text only and you need a 32K context window."
+ ],
+ "facts_hash": "59720339e2d8",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 18060,
+  "discount": 0,
+  "charged": 18060
+ }
+}

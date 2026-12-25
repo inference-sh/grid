@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to re-sync existing video lip movements to new audio",
+  "the job involves optional captioning or a speed or precision mode choice",
+  "you already have a source video and replacement audio ready to supply"
+ ],
+ "choose_other": [
+  "Pick `heygen-avatar-6` when you want a talking-head video generated from a photo or reference video plus speech audio.",
+  "Pick `heygen-avatar-video` when you want a talking avatar from a digital or photo avatar with a script and voice choice.",
+  "Pick `heygen-create-avatar` when you first need to build a new avatar from footage, a photo, or a text prompt."
+ ],
+ "dropped": [],
+ "facts_hash": "20ebbb724701",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 19670,
+  "discount": 0,
+  "charged": 19670
+ }
+}

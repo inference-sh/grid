@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need fast Qwen-based image generation with creativity control.",
+  "the job needs quick text-to-image output where creativity should be adjusted.",
+  "the input includes aspect_ratio, width, height, or seed for controlled image sizing."
+ ],
+ "choose_other": [
+  "Pick `pruna-qwen-image` when you need optional LoRA weights, prompt enhancement, or an image input with strength control.",
+  "Pick `pruna-qwen-image-edit-plus` when you need to edit existing images with text instructions, multiple images, or pose transfer.",
+  "Pick `flux-2-klein-4b` when you need a lightweight 4B model with output_megapixels control and image inputs."
+ ],
+ "dropped": [],
+ "facts_hash": "8097d2d7323e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 22210,
+  "discount": 0,
+  "charged": 22210
+ }
+}

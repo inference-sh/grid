@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need high-quality 2K-4K images from text prompts.",
+  "you want optional image-to-image generation with a prompt, image, size, and watermark input.",
+  "the job calls for ByteDance Seedream 4.0 via the BytePlus ARK API."
+ ],
+ "choose_other": [
+  "Pick `seedream-3-0-t2i` when you need cinematic quality images from text prompts with accurate text rendering, without image input.",
+  "Pick `seedream-4-5` when you need 2K-4K images from text prompts with optional image-to-image generation via the BytePlus ARK API.",
+  "Pick `seedream-5-5` when you need text-to-image, editing, or multi-reference generation with up to 10 images, transparent PNG output, and 1K to 2K resolution."
+ ],
+ "dropped": [],
+ "facts_hash": "0521abf33966",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 23030,
+  "discount": 0,
+  "charged": 23030
+ }
+}

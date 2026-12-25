@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a video generated from a still image, with optional first and last frames.",
+  "you want to continue an existing clip or drive motion with an audio file.",
+  "you need 720P or 1080P output with a prompt, negative prompt, and seed control."
+ ],
+ "choose_other": [
+  "Pick `wan-2-7-r2v` when you need characters from reference images or videos, multi-character interaction, or voice timbre cloning.",
+  "Pick `wan-2-7-videoedit` when you want to edit an existing video with instructions or apply a style transfer to it."
+ ],
+ "dropped": [
+  "Pick `wan-2-7-t2v` when you have only a text prompt and no image, and you want output up to 15 seconds long."
+ ],
+ "facts_hash": "09f2affa95d6",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 23940,
+  "discount": 0,
+  "charged": 23940
+ }
+}

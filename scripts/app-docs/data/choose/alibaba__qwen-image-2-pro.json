@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need enhanced text rendering, fine-grained realism, and photorealistic scenes for professional output.",
+  "the job calls for stronger semantic adherence to the prompt in image generation or editing.",
+  "the input includes reference_images and you want width and height set directly for the result."
+ ],
+ "choose_other": [
+  "Pick `qwen-image-2` when you want the same multimodal generation and editing with a base Qwen-Image-2.0 model.",
+  "Pick `wan-2-7-image` when you need fast text-to-image, editing, or multi-reference generation with up to 2K resolution.",
+  "Pick `wan-2-7-image-pro` when you need professional generation or editing with up to 4K high-definition output."
+ ],
+ "dropped": [],
+ "facts_hash": "9743913d35b4",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 23380,
+  "discount": 0,
+  "charged": 23380
+ }
+}

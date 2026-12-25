@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to generate new images from a text prompt.",
+  "the job involves keeping a known subject's identity via [[profile_id]] syntax.",
+  "the input is a text prompt with no source image to edit."
+ ],
+ "choose_other": [
+  "Pick `phota-edit` when you need to change an existing image using a text prompt while preserving known subjects.",
+  "Pick `phota-enhance` when you want automatic improvements to lighting, composition, color, or sharpness of a photo.",
+  "Pick `bria-ads-generate` when you need multiple ads in various sizes built from templates and brand assets."
+ ],
+ "dropped": [],
+ "facts_hash": "e07efcfbd231",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 16940,
+  "discount": 0,
+  "charged": 16940
+ }
+}

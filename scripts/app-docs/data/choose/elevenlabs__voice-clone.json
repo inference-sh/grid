@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to clone a voice from audio samples",
+  "the input is audio plus a name, description, and preview_text",
+  "you want background noise removed during cloning"
+ ],
+ "choose_other": [
+  "Choose `elevenlabs-voice-changer` when you already have audio and want it transformed into a different voice.",
+  "Choose `elevenlabs-voice-design` when you have no audio and want a custom voice created from a text description."
+ ],
+ "dropped": [
+  "Choose `elevenlabs-voice-isolator` when you only need background noise removed from an audio file."
+ ],
+ "facts_hash": "7ed8a0bdb6a4",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 16140,
+  "discount": 0,
+  "charged": 16140
+ }
+}

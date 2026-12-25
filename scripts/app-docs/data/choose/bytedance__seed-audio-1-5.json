@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need synced sound effects or music generated from a video",
+  "the job involves video translation, dubbing, or separating audio tracks",
+  "you want text or a voice reference turned into audio with speech rate or pitch control"
+ ],
+ "choose_other": [
+  "Pick `audio-x` when you need audio generated from a prompt with fine sampling controls such as seed, steps, or sigma values.",
+  "Pick `eleven-flash-v2-5` when you need text to speech with specific ElevenLabs voice settings like stability and similarity boost.",
+  "Pick `higgs-audio` when you need expressive text to speech and do not need video-based or track separation features."
+ ],
+ "dropped": [],
+ "facts_hash": "bb828d022fa3",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 19710,
+  "discount": 0,
+  "charged": 19710
+ }
+}

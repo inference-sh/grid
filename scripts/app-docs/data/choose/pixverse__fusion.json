@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a video built from 1-3 reference images composed into one scene.",
+  "the job calls for text-guided motion across subject and background images.",
+  "the input is a set of reference images rather than a single portrait or video."
+ ],
+ "choose_other": [
+  "Pick `pixverse-avatar` when you need a talking avatar video from a portrait image, with audio or text-to-speech input.",
+  "Pick `pixverse-c1` when you need text-to-video or image-to-video generation at up to 1080p and 15s duration.",
+  "Pick `pixverse-extend` when you need to continue an existing video with a 5s or 8s AI-generated extension."
+ ],
+ "dropped": [],
+ "facts_hash": "42822679d496",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 19710,
+  "discount": 0,
+  "charged": 19710
+ }
+}

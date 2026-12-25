@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need video generation that combines text, image references, start and end frames, element references, and video references for editing or style transfer.",
+  "the input includes a reference video that you want to edit or restyle."
+ ],
+ "choose_other": [
+  "Pick `kling-avatar` when you want a broadcast-style talking head video generated from a single face photo with text or audio.",
+  "Pick `kling-lip-sync` when you need to drive mouth movements in an existing video for dubbing, added speech, or replaced dialogue.",
+  "Pick `kling-video-v2-5` when you need fast text and image video generation at up to 1080p, with start and end frame interpolation in pro mode."
+ ],
+ "dropped": [
+  "the job calls for the most capable Kling model across several reference types."
+ ],
+ "facts_hash": "5e948e54aff4",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 21140,
+  "discount": 0,
+  "charged": 21140
+ }
+}

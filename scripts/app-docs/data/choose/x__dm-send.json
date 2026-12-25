@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you already have the recipient's user ID rather than their username.",
+  "the job is sending a DM and you do not need media attachments."
+ ],
+ "choose_other": [
+  "Pick `x-dm-list` when you need to read recent direct message text, senders, and timestamps instead of sending one.",
+  "Pick `x-article-publish` when you need to publish long-form markdown articles with tables, LaTeX, or cover images on X.com.",
+  "Pick `x-bookmark-add` when you need to save an existing post on X.com by its tweet ID."
+ ],
+ "dropped": [
+  "you need to send a text-only direct message on X.com."
+ ],
+ "facts_hash": "f817844b2ca9",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 17120,
+  "discount": 0,
+  "charged": 17120
+ }
+}

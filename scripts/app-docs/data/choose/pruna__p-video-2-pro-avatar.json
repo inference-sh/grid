@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a talking video from one portrait with lip sync.",
+  "the input is a script to voice in one of 30 voices across 10 languages.",
+  "you need output from 480p up to 4k lasting 1s to 3 min."
+ ],
+ "choose_other": [
+  "Pick `p-video-avatar` when you want talking head videos from a portrait and do not need the 30-voice, 10-language option.",
+  "Pick `p-video` when you need fast text-to-video or image-to-video in 720p or 1080p with audio support.",
+  "Pick `p-video-2` when you need text-to-video or image-to-video up to 1080p and 20s with last-frame control and 24/48 fps."
+ ],
+ "dropped": [],
+ "facts_hash": "f860347e528f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 21450,
+  "discount": 0,
+  "charged": 21450
+ }
+}

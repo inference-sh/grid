@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to edit an existing video with natural language instructions",
+  "the job requires keeping the original motion dynamics of a source video",
+  "you have a video plus up to 5 reference images to guide the edit"
+ ],
+ "choose_other": [
+  "Pick `happyhorse-1-0-i2v` when you want to generate a video from a single starting image and an optional text description.",
+  "Pick `happyhorse-1-0-r2v` when you need to generate new video that preserves subject characters from up to 9 reference images.",
+  "Pick `happyhorse-1-0-t2v` when you want to generate a video from text prompts alone, with no source video or images."
+ ],
+ "dropped": [],
+ "facts_hash": "4219051d7aa4",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 20430,
+  "discount": 0,
+  "charged": 20430
+ }
+}

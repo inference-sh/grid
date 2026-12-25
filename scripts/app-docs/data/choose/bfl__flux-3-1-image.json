@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need fast text-to-image generation or editing up to 16MP.",
+  "the job uses up to 10 reference images, mask edits, or bounding boxes.",
+  "the input needs a choice between fast or quality mode."
+ ],
+ "choose_other": [
+  "Pick `flux-1-dev` when you need text-to-image generation for non-commercial purposes using steps, guidance scale, seed, or LoRAs.",
+  "Pick `flux-1-dev-controlnet-union` when the job needs edge detection, depth, or pose control in a single tool.",
+  "Pick `flux-1-dev-upscaler` when the job is to increase image or video resolution by up to 4x with more clarity and detail."
+ ],
+ "dropped": [],
+ "facts_hash": "c3078c18b72f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 19750,
+  "discount": 0,
+  "charged": 19750
+ }
+}

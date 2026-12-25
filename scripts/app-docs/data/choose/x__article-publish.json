@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to publish a long-form article on X.com from markdown.",
+  "the job includes tables, LaTeX, code blocks, or embedded tweets in the article."
+ ],
+ "choose_other": [
+  "Pick `x-bookmark-remove` when you need to remove a bookmarked post on X.com by its tweet_id.",
+  "Pick `x-bookmarks-list` when you need to list your saved posts with text, author, and engagement metrics."
+ ],
+ "dropped": [
+  "the input includes an optional cover image or you want draft-only mode.",
+  "Pick `x-bookmark-add` when you only need to bookmark a single post on X.com by its tweet_id."
+ ],
+ "facts_hash": "23c4d01c6e20",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 17630,
+  "discount": 0,
+  "charged": 17630
+ }
+}

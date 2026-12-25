@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need fast responses with text, image, or file input.",
+  "the job needs tool use with low, medium, or high reasoning effort.",
+  "the route should go through OpenRouter."
+ ],
+ "choose_other": [
+  "Pick `kimi-k2` when you want a 1T-parameter model with a 262K context window through OpenRouter.",
+  "Pick `kimi-k2-thinking` when the job needs the Kimi family with low, medium, or high reasoning effort and tool use.",
+  "Pick `melious-minimax-m3` when you need a 1M context window and can use the direct melious API route."
+ ],
+ "dropped": [],
+ "facts_hash": "2b8d379c24b9",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 19290,
+  "discount": 0,
+  "charged": 19290
+ }
+}

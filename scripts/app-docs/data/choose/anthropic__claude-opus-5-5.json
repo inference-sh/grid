@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 1M context window with up to 128K output.",
+  "the input includes text, images, or files and you want direct Anthropic API access.",
+  "you want reasoning effort set to low, medium, or high with tool use and vision."
+ ],
+ "choose_other": [
+  "Pick `gpt-5-6-sol` when you want a 1M context window through the direct OpenAI API.",
+  "Pick `gemini-4-argon` when you need a 1M context window and direct access through Vertex AI.",
+  "Pick `claude-code-opus-5-5` when you already run Claude Code and want to bring your own key."
+ ],
+ "dropped": [],
+ "facts_hash": "fe1c36ab6f16",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 22380,
+  "discount": 0,
+  "charged": 22380
+ }
+}

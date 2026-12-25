@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a talking-head video from a portrait image or video reference plus audio.",
+  "the job needs natural lip sync, eye contact and micro-expressions in the output.",
+  "the input includes a video reference alongside the image and audio tracks."
+ ],
+ "choose_other": [
+  "Pick `mirage-text-overlays` when you need up to 4 static text variants rendered onto one video.",
+  "Pick `mirage-video-captions` when you need styled animated captions burned onto a vertical video."
+ ],
+ "dropped": [
+  "Pick `mirage-video-1` when you only have a portrait image and an audio track for a talking-head video."
+ ],
+ "facts_hash": "2e89f0a77dcc",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 17890,
+  "discount": 0,
+  "charged": 17890
+ }
+}

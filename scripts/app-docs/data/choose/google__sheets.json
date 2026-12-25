@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to read, write, or manage a Google Sheets spreadsheet.",
+  "the job involves spreadsheet data and you have a spreadsheet_id.",
+  "the input is a spreadsheet_id for an existing Google Sheets file."
+ ],
+ "choose_other": [
+  "Pick `google-analytics` when you need to read Google Analytics 4 properties or run traffic, acquisition, or realtime reports.",
+  "Pick `google-calendar` when you need to manage events or calendars, or share calendars with other people.",
+  "Pick `google-docs` when you need to read, create, or edit Google Docs documents instead of spreadsheets."
+ ],
+ "dropped": [],
+ "facts_hash": "56ffa769fd90",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 16820,
+  "discount": 0,
+  "charged": 16820
+ }
+}

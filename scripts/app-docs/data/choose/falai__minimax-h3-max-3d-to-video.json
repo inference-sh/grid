@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to turn a Blender or 3D previs render into photorealistic video",
+  "the input video's layout, camera and timing must be preserved",
+  "optional reference images should set the look of the output"
+ ],
+ "choose_other": [
+  "Pick `minimax-h3-max` when you want text-to-video, image-to-video with an end frame, or reference-to-video with audio pinning.",
+  "Pick `minimax-h3-max-camera-controls` when you have a single image and want a keyframed camera orbit while the scene stays frozen.",
+  "Pick `minimax-h3-max-extend-video` when you need to continue an existing video with 1-15 seconds of new prompt-guided footage."
+ ],
+ "dropped": [],
+ "facts_hash": "537bcf3add8d",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 21780,
+  "discount": 0,
+  "charged": 21780
+ }
+}

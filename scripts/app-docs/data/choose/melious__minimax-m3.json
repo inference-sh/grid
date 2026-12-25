@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text, image, and file input in one model with a 1M context window.",
+  "the job needs tool use, vision, and low, medium, or high reasoning effort through the melious direct API route.",
+  "the input is a 428B-parameter model's workload routed through the melious direct API."
+ ],
+ "choose_other": [
+  "Pick `gemini-2-5-flash` when you need a fast Gemini-family model routed through Vertex AI with the same modalities.",
+  "Pick `deepseek-v4-1-flash-1017` when you want a fast DeepSeek-family model with 552B parameters and a 1M context window.",
+  "Pick `minimax-m3` when your input includes video, since it accepts video in addition to text, image, and file."
+ ],
+ "dropped": [],
+ "facts_hash": "2dfbbc461d7f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 23920,
+  "discount": 0,
+  "charged": 23920
+ }
+}

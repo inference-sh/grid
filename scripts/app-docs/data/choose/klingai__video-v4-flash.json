@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text-to-video or first-frame image-to-video at 720p with native audio.",
+  "the job needs 3-20s clips billed per second with automatic shot-splitting.",
+  "the input is a prompt or a single image plus aspect_ratio and duration settings."
+ ],
+ "choose_other": [
+  "Pick `kling-video-v4` when you need 1080p output, an end_image frame, or clips up to 30s.",
+  "Pick `kling-avatar` when you have a single face photo and want a talking head video with speech.",
+  "Pick `kling-lip-sync` when you already have a video and need mouth movements driven by text or audio."
+ ],
+ "dropped": [],
+ "facts_hash": "7355934e81ad",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 20780,
+  "discount": 0,
+  "charged": 20780
+ }
+}

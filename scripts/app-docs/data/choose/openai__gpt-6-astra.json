@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a flagship model with a 1M context window and 128K max output.",
+  "the job needs text, image, or file input with tool use and vision via the direct OpenAI route.",
+  "the input is a large document set that fits in a 1M context window."
+ ],
+ "choose_other": [
+  "Pick `claude-fable-5` when you want a flagship Anthropic model with the same 1M context window and direct API route.",
+  "Pick `claude-mythos-5` when you want a flagship Anthropic Claude model with 1M context, 128K output, and direct API access.",
+  "Pick `gpt-6-astra-daybreak` when you already hold an OpenAI Daybreak API key and want to bring your own key rather than use the direct route."
+ ],
+ "dropped": [],
+ "facts_hash": "f7fad1e16306",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 24520,
+  "discount": 0,
+  "charged": 24520
+ }
+}

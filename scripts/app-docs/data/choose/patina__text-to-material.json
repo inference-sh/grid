@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "the job requires up to 8K output with tiling controls like tile_size and tile_stride.",
+  "the input is a prompt, optionally refined with an image or inpainting mask."
+ ],
+ "choose_other": [
+  "Pick `patina-image-to-material` when you have a single input image and need basecolor, normal, roughness, metalness, and height maps.",
+  "Pick `patina-extract-material` when you want a tiling texture pulled from a described region of a source image rather than generated fresh."
+ ],
+ "dropped": [
+  "you need a seamlessly tiling PBR material generated from a text prompt."
+ ],
+ "facts_hash": "aeddf7d23a20",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 18320,
+  "discount": 0,
+  "charged": 18320
+ }
+}

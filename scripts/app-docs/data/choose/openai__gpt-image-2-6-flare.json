@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need fast iteration on images with OpenAI's GPT Image 2.6.",
+  "you want markup-based edits plus complexity control on a generated image.",
+  "you need transparent backgrounds, SVG output, or an animated GIF from one app."
+ ],
+ "choose_other": [
+  "Pick `gpt-image-2-5-flare` when you need mask inpainting and quality up to max for everyday image work.",
+  "Pick `gpt-image-2-6-sunburst` when your job is detailed visual work that needs masks or markup edits.",
+  "Pick `gpt-image-2` when you want text-to-image, reference-image editing, and mask-based inpainting without the GPT Image 2.6 extras."
+ ],
+ "dropped": [],
+ "facts_hash": "fabdf4253f35",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 22920,
+  "discount": 0,
+  "charged": 22920
+ }
+}

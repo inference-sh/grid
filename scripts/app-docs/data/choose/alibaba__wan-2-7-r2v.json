@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need videos featuring characters from reference images or videos.",
+  "the job requires multi-character interaction in a generated video.",
+  "the input includes a reference voice for voice timbre cloning."
+ ],
+ "choose_other": [
+  "Pick `wan-2-7-i2v` when you need to generate video from a starting image with first-frame, first-plus-last-frame, or video continuation control.",
+  "Pick `wan-2-7-videoedit` when you need instruction-based editing or style transfer applied to an existing input video."
+ ],
+ "dropped": [
+  "Pick `wan-2-7-t2v` when you only have a text prompt and want video generated without any reference images, videos, or voice."
+ ],
+ "facts_hash": "8f925056bfbc",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 21890,
+  "discount": 0,
+  "charged": 21890
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need zero-shot text-to-speech with voice cloning across 600+ languages.",
+  "the job is speech from text using a reference voice, with controls for speed or duration.",
+  "the input includes text plus ref_audio or ref_text for cloning a voice."
+ ],
+ "choose_other": [
+  "Pick `audio-x` when you need audio generated from a prompt, optionally guided by a video_file or audio_prompt_file.",
+  "Pick `audioseal` when you need to embed or detect an inaudible 16-bit watermark in an existing audio file.",
+  "Pick `chatterbox` when you need text converted to spoken audio with exaggeration or cfg_weight tuning."
+ ],
+ "dropped": [],
+ "facts_hash": "86aa2226c33f",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 19640,
+  "discount": 0,
+  "charged": 19640
+ }
+}

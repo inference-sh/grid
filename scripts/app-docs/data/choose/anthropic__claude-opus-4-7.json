@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 1M context window with up to 128K output tokens.",
+  "the input includes text, images, or files and you want tool use via the direct Anthropic API.",
+  "you want reasoning effort set to low, medium, or high."
+ ],
+ "choose_other": [
+  "Pick `claude-opus-4-6` when you want the same 1M context, 128K output, and direct Anthropic API route from the prior Opus 4.6 version.",
+  "Pick `claude-opus-4-8` when you want the same 1M context, 128K output, and direct Anthropic API route from the Opus 4.8 version.",
+  "Pick `claude-code-opus-4-7` when you want Opus 4.7 through the BYOK Claude Code route instead of the direct Anthropic API."
+ ],
+ "dropped": [],
+ "facts_hash": "36ee8b8537b2",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 25210,
+  "discount": 0,
+  "charged": 25210
+ }
+}

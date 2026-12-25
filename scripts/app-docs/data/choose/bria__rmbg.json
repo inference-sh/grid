@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a general-purpose background removal that produces a transparent cutout.",
+  "the job is to remove the background so the output can feed replace-background or blur-background.",
+  "the input is an image and you want to keep its alpha channel with preserve_alpha."
+ ],
+ "choose_other": [
+  "Pick `bria-ads-generate` when you need multiple ads in various sizes built from templates and brand assets.",
+  "Pick `bria-edit` when you want to change an image using natural language text instructions.",
+  "Pick `bria-erase` when you need to remove objects from an image using mask-based inpainting."
+ ],
+ "dropped": [],
+ "facts_hash": "b2ca9bae9065",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 16560,
+  "discount": 0,
+  "charged": 16560
+ }
+}

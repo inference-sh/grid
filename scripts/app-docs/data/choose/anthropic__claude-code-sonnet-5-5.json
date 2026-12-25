@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need Claude Sonnet 5.5 through Claude Code with BYOK routing.",
+  "the job needs tool use with text, image, or file inputs at low, medium, or high reasoning effort.",
+  "the input includes images or files and you want Claude Code's BYOK route."
+ ],
+ "choose_other": [
+  "Pick `claude-code-sonnet-4-6` when you want the earlier Sonnet 4.6 model through the same Claude Code BYOK route.",
+  "Pick `claude-code-sonnet-5` when you want the Sonnet 5 model through Claude Code with the same modalities and reasoning levels.",
+  "Pick `claude-sonnet-5-5` when you want the direct Anthropic API route with a 1M context window and 128K max output."
+ ],
+ "dropped": [],
+ "facts_hash": "c3473f0ed6f2",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 25100,
+  "discount": 0,
+  "charged": 25100
+ }
+}

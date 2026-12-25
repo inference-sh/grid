@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need text or image input through the direct OpenAI API route.",
+  "the job requires vision on the OpenAI GPT family via the openai route.",
+  "the input is text or image and you want the openai direct route."
+ ],
+ "choose_other": [
+  "Pick `jev-27b-v1-1` when you need image input on a 27B model running on inference.sh GPU.",
+  "Pick `gpt-6-luna-daybreak` when you need text, image, or file input with a 1M context window through BYOK OpenAI Daybreak."
+ ],
+ "dropped": [
+  "Pick `decision-2-0-nox-4b` when you need a text-only 4.21B model with a 16,384 context window on inference.sh GPU."
+ ],
+ "facts_hash": "7c28d6b42b7e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 24250,
+  "discount": 0,
+  "charged": 24250
+ }
+}

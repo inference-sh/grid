@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need 90+ languages with a text-to-audio or socket streaming workflow.",
+  "the job calls for streaming text over a socket and hearing it as written."
+ ],
+ "choose_other": [
+  "Pick `eleven-v4-turbo` when you need the low-latency v4 model with the same text and streaming options.",
+  "Pick `eleven-multilingual-v2` when you need stable, high-quality multilingual speech for long-form content."
+ ],
+ "dropped": [
+  "you need the newest, most expressive model with audio tags.",
+  "Pick `eleven-flash-v2-5` when you have long texts or high volume and want the fastest ElevenLabs model."
+ ],
+ "facts_hash": "a8b483408d0d",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 19940,
+  "discount": 0,
+  "charged": 19940
+ }
+}

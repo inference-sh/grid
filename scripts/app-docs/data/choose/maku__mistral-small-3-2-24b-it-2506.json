@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text, image, or file input with tool use and reasoning effort set to low, medium, or high.",
+  "the job runs on an inference.sh GPU route and needs vision with file input in one fast model.",
+  "the input includes an image or file and you want tool use without audio input."
+ ],
+ "choose_other": [
+  "Choose `devstral-small-2505` when you want the same modalities and tool use from the Mistral AI provider.",
+  "Choose `magistral-small-2506` when you want the same text, image, and file inputs with the same reasoning effort levels.",
+  "Choose `gemma-3n-e4b-it` when the input includes audio alongside text, image, and file, from the Gemma family."
+ ],
+ "dropped": [],
+ "facts_hash": "feb671ff2cf2",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 3.9,
+ "cost": {
+  "total": 20420,
+  "discount": 0,
+  "charged": 20420
+ }
+}

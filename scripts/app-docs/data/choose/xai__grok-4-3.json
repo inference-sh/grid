@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast tier model with a 1M context window.",
+  "the input includes text, image, or file content and tool use is required.",
+  "you want low, medium, or high reasoning effort on a direct xAI API route."
+ ],
+ "choose_other": [
+  "Pick `glm-5-3` when you need a 744B parameter GLM model with a 1M context window through the direct melious API route.",
+  "Pick `glm-5-2` when you need the 744B parameter GLM family model with a 1M context window via the direct melious API route.",
+  "Pick `openrouter-glm-5-2` when you need the flagship GLM 5.2 model with a 1M context window through the OpenRouter route."
+ ],
+ "dropped": [],
+ "facts_hash": "8fa7f7c42ffa",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 21120,
+  "discount": 0,
+  "charged": 21120
+ }
+}

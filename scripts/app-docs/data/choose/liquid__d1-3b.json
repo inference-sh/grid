@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 3B model that accepts both text and image input.",
+  "you want image-capable inference on the inference.sh GPU route with a smaller 3B parameter count.",
+  "the job pairs written prompts with pictures and the 3B size fits your requirements."
+ ],
+ "choose_other": [
+  "Pick `decider-v1-1-27b` when you need a 27B vision-capable model from Perplexity that accepts text and image input.",
+  "Pick `jev-27b-v1-1` when you need a 27B vision-capable model from AutoTrust that accepts text and image input.",
+  "Pick `jev-27b-vl` when you need an AutoTrust vision-language model that accepts text and image input on the inference.sh GPU route."
+ ],
+ "dropped": [],
+ "facts_hash": "c844d4e8f920",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 20600,
+  "discount": 0,
+  "charged": 20600
+ }
+}

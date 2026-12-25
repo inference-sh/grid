@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to search for available domains and check their registration status.",
+  "the job involves domain research through a domain search api.",
+  "the input is a list of domains plus a scope to check."
+ ],
+ "choose_other": [
+  "Pick `archive-search` when you need to search the internet archive rather than check domain availability.",
+  "Pick `arxiv-search` when you need to find arxiv papers by query, field prefixes, category, or sort order.",
+  "Pick `biorxiv-search` when you need biorxiv or medrxiv preprints filtered by date range and optional category."
+ ],
+ "dropped": [],
+ "facts_hash": "23f3f45423ee",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 15490,
+  "discount": 0,
+  "charged": 15490
+ }
+}

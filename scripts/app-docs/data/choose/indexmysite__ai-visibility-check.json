@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to know whether ChatGPT, Google AI Mode or AI Overviews cite your site for a question",
+  "the job is checking AI citation of a site, using a site, a question and a brand as inputs",
+  "you want to see how a brand appears in AI answers to a specific question"
+ ],
+ "choose_other": [
+  "Pick `indexmysite-indexing` when you need to submit URLs for Google and Bing indexing or check a job's status by id."
+ ],
+ "dropped": [
+  "Pick `indexmysite-google-index-check` when you only need to see whether exact URLs show up in a Google search, up to 10 per request.",
+  "Pick `indexmysite-google-index-check` instead of this app when your only input is a list of exact URLs to test in Google."
+ ],
+ "facts_hash": "bff55baa998d",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 18530,
+  "discount": 0,
+  "charged": 18530
+ }
+}

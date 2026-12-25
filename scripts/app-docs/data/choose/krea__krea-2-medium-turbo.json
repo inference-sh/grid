@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need fast image generation at about 3s per generation",
+  "you want 1.5K native resolution with the full set of Krea 2 Medium Turbo inputs",
+  "you want to use styles or image_style_references with a quick turnaround"
+ ],
+ "choose_other": [
+  "Pick `krea-2-medium-turbo-train` when you need to train custom LoRA styles for Krea 2 Medium Turbo generation.",
+  "Pick `krea-2-medium` when you want expressive illustrations and can accept about 10s per generation.",
+  "Pick `krea-2-medium-train` when you need to train custom LoRA styles for Krea 2 Medium generation."
+ ],
+ "dropped": [],
+ "facts_hash": "f948d8d1408c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 19890,
+  "discount": 0,
+  "charged": 19890
+ }
+}

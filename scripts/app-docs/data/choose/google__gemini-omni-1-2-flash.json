@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need 3 to 15 second videos with native audio from text, an image, first and last frames, or up to 6 reference images.",
+  "the job needs output anywhere from 360p to 4K resolution.",
+  "the input includes a prompt, an image, a last_frame, reference_images, aspect_ratio, resolution, or duration."
+ ],
+ "choose_other": [
+  "Pick `veo-3-1` when you need a video input or the generate_audio, num_videos, or person_generation options.",
+  "Pick `veo-3-1-fast` when you want Veo 3.1 Fast via Vertex AI for text or image prompts with optional audio.",
+  "Pick `veo-3-1-lite` when you need a lightweight Vertex AI option with text and image input and a negative_prompt field."
+ ],
+ "dropped": [],
+ "facts_hash": "49ec1e2fc072",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 22490,
+  "discount": 0,
+  "charged": 22490
+ }
+}

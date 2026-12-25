@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text-instruction image edits that also support multi-image input and pose transfer.",
+  "the job calls for control over go_fast, output_format, and output_quality settings.",
+  "the input includes an image set you want processed with an aspect_ratio and seed you can fix."
+ ],
+ "choose_other": [
+  "Pick `p-image-edit` when you need fast text-instruction edits with multi-image support and a turbo option, without pose transfer or output format settings.",
+  "Pick `p-image-edit-lora` when you want custom LoRA styles for unique transformations, using lora_preset, lora_url, or lora_scale inputs.",
+  "Pick `pruna-qwen-image` when your job is text-to-image generation rather than editing an existing image, or when you want prompt enhancement and LoRA weights."
+ ],
+ "dropped": [],
+ "facts_hash": "f704e8ba717b",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 22270,
+  "discount": 0,
+  "charged": 22270
+ }
+}

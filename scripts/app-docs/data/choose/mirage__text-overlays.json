@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need up to 4 static text variants rendered onto one video.",
+  "the job is testing ad hooks or headlines against the same footage.",
+  "the input is a video plus texts, fonts, sizes and colours per variant."
+ ],
+ "choose_other": [
+  "Pick `mirage-avatar-x` when you need a talking-head video from a portrait image or video reference plus audio.",
+  "Pick `mirage-video-1` when you have a portrait image and an audio track and want a talking-head video.",
+  "Pick `mirage-video-captions` when you need styled animated captions burned onto a vertical video."
+ ],
+ "dropped": [],
+ "facts_hash": "74fb99efe70e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 19190,
+  "discount": 0,
+  "charged": 19190
+ }
+}

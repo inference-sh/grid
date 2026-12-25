@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need Search Console performance data, URL index status, or sitemaps for a verified site.",
+  "the input is a site_url for a site you have verified in Search Console.",
+  "the job is checking how a site appears in Google Search rather than tracking visitor behavior."
+ ],
+ "choose_other": [
+  "Pick `google-analytics` when you need GA4 traffic, acquisition, or realtime reports for a property.",
+  "Pick `google-calendar` when the job is managing events, calendars, or sharing calendars with other people.",
+  "Pick `google-docs` when you need to read, create, or edit a Google Docs document."
+ ],
+ "dropped": [],
+ "facts_hash": "4a1c275971ca",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.2,
+ "cost": {
+  "total": 16230,
+  "discount": 0,
+  "charged": 16230
+ }
+}

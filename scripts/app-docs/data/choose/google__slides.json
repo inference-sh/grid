@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to read, create, or edit a Google Slides presentation.",
+  "the job involves a presentation and you have its presentation_id.",
+  "the input is a presentation_id for a slide deck to modify."
+ ],
+ "choose_other": [
+  "Pick `google-analytics` when you need to read Google Analytics 4 properties or run traffic, acquisition, or realtime reports.",
+  "Pick `google-calendar` when you need to manage events or calendars, or share a calendar with other people.",
+  "Pick `google-docs` when the task is to read, create, or edit a Google Docs document instead of slides."
+ ],
+ "dropped": [],
+ "facts_hash": "31fdcabf5120",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 15880,
+  "discount": 0,
+  "charged": 15880
+ }
+}

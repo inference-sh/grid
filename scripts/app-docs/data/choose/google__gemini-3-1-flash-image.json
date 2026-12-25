@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need image generation with a resolution setting and Google Search grounding enabled",
+  "the job needs multiple images with aspect ratio control via Vertex AI",
+  "you want reference images passed as inputs alongside a text prompt"
+ ],
+ "choose_other": [
+  "Pick `gemini-2-5-flash-image` when you need temperature, top_p, top_k, or max_output_tokens controls.",
+  "Pick `gemini-3-1-flash-lite-image` when ultra-low latency image generation is the main requirement.",
+  "Pick `gemini-3-pro-image` when you want the NanoBanana Pro model with the same inputs as this app."
+ ],
+ "dropped": [],
+ "facts_hash": "50cc3b8db57d",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 21410,
+  "discount": 0,
+  "charged": 21410
+ }
+}

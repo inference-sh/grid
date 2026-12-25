@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to clone a voice from 5-15 seconds of audio.",
+  "the job requires a cloned voice ID usable with any Inworld TTS model.",
+  "the input includes audio and you want background noise removed."
+ ],
+ "choose_other": [
+  "Pick `inworld-voice-design` when you want to create a voice from a text description and choose among up to 3 previews.",
+  "Pick `inworld-speech-to-text` when you need to transcribe speech and get word timestamps instead of making a voice.",
+  "Pick `inworld-text-to-speech-1-5-max` when you already have a voice ID and need low-latency speech across 15 languages."
+ ],
+ "dropped": [],
+ "facts_hash": "a0ac93416587",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 19260,
+  "discount": 0,
+  "charged": 19260
+ }
+}

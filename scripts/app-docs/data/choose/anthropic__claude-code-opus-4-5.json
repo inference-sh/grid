@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need Claude Opus 4.5 through the BYOK Claude Code route with text, image, and file input.",
+  "the job involves tool use and vision with low, medium, or high reasoning effort.",
+  "the input includes images or files alongside text and you want the claude-code-opus-4-5 skill."
+ ],
+ "choose_other": [
+  "Pick `claude-code-opus-4-6` when you want the Claude Opus 4.6 version with the same modalities and reasoning efforts.",
+  "Pick `claude-code-opus-4-7` when you want the Claude Opus 4.7 version with the same tool use, vision, and file input support.",
+  "Pick `claude-code-opus-4-8` when you want the Claude Opus 4.8 version with the same BYOK Claude Code route and features."
+ ],
+ "dropped": [],
+ "facts_hash": "a072467a4f90",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 23460,
+  "discount": 0,
+  "charged": 23460
+ }
+}

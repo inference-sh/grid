@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need audio or video input alongside text, image, and file input.",
+  "you need tool use and vision in a single flagship model with a 1M context window.",
+  "you want reasoning effort set to low, medium, or high on a direct API route through meta-ai."
+ ],
+ "choose_other": [
+  "Pick `claude-opus-5-5` when you need a 128K max output and a direct Anthropic API route instead of audio or video input.",
+  "Pick `gemini-4-argon` when you want a Gemini flagship with a 1M context window and text, image, and file input via Vertex AI.",
+  "Pick `gemini-4-carbon` when you want a Gemini flagship with a 1M context window and text, image, and file input via Vertex AI."
+ ],
+ "dropped": [],
+ "facts_hash": "437dc4674fb9",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 22490,
+  "discount": 0,
+  "charged": 22490
+ }
+}

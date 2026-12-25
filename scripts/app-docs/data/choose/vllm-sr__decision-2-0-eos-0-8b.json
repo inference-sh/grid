@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast text model with a 0.75B parameter size and a 16,384 token context window."
+ ],
+ "choose_other": [
+  "Pick `decision-2-0-sol-2b` when you need a larger 1.88B parameter model that still has a 16,384 token context window.",
+  "Pick `decision-2-0-kai-0-6b` when your text input fits within an 8,192 token context window and a 0.60B parameter model is enough."
+ ],
+ "dropped": [
+  "the job is text-only and you want the tier marked fast from the Decision family.",
+  "Pick `decision-2-0-lux-9b` when you need the biggest model here at 7.94B parameters with a 16,384 token context window."
+ ],
+ "facts_hash": "af547ba6bcdc",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 19500,
+  "discount": 0,
+  "charged": 19500
+ }
+}

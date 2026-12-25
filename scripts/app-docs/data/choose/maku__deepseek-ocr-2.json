@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need structured markdown from an image or PDF with improved math, tables, and reading order.",
+  "the job is document OCR where table layout and reading order must be preserved.",
+  "the input is an image or PDF and you want markdown output with a mode and auto-rotate option."
+ ],
+ "choose_other": [
+  "Pick `deepseek-ocr` when you need text from photos, handwriting, charts, or graphs.",
+  "Pick `agent-browser` when you need to navigate web pages, take screenshots, or record browser video.",
+  "Pick `bounce-repeat-videos` when you need a video segment played forward and then backward to loop."
+ ],
+ "dropped": [],
+ "facts_hash": "f7042eb4e553",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.5,
+ "cost": {
+  "total": 19250,
+  "discount": 0,
+  "charged": 19250
+ }
+}

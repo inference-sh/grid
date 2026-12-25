@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need 2K-3K images from text prompts.",
+  "the job needs text-to-image, image-to-image, or multi-reference blending.",
+  "the input includes a prompt, images, aspect_ratio, or output_format."
+ ],
+ "choose_other": [
+  "Pick `seedream-4-5` when you need images up to 4K from a prompt with optional single image-to-image input.",
+  "Pick `seedream-5-5` when you need transparent PNG output or a background option, at 1K to 2K resolution.",
+  "Pick `seedream-5-pro` when you need pixel-level regional edits, infographic generation, or native text rendering in 14 languages."
+ ],
+ "dropped": [],
+ "facts_hash": "5225434ea78b",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 20480,
+  "discount": 0,
+  "charged": 20480
+ }
+}

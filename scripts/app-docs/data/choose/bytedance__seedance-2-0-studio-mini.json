@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need private asset library support with automatic reference image uploads for character consistency.",
+  "the job requires text-to-video, image-to-video, or multimodal reference-to-video with synchronized audio.",
+  "the input includes a safety_filter or safety_identifier setting you want to control."
+ ],
+ "choose_other": [
+  "Pick `seedance-2-0-studio` when you need professional multimodal generation that supports up to 4K with 10-bit color.",
+  "Pick `seedance-2-0-mini` when you want multimodal generation from text, images, video, and audio references without private asset library support.",
+  "Pick `seedance-2-0-studio-fast` when you need fast multimodal video generation with private asset library support."
+ ],
+ "dropped": [],
+ "facts_hash": "69ec3551d482",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 24280,
+  "discount": 0,
+  "charged": 24280
+ }
+}

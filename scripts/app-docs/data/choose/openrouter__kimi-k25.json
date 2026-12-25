@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text, image, or file input with tool use on OpenRouter.",
+  "the job needs low, medium, or high reasoning effort with vision support.",
+  "the input includes images or files that the agent must read alongside text."
+ ],
+ "choose_other": [
+  "Pick `melious-minimax-m3` when you need a 1M context window and a direct API route through melious.",
+  "Pick `kimi-k2` when you want the Moonshot AI Kimi family with a 262K context window on OpenRouter.",
+  "Pick `glm-46` when you want the GLM family with the same modalities and tool use, routed through OpenRouter."
+ ],
+ "dropped": [],
+ "facts_hash": "d752a4fcc3d3",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 19530,
+  "discount": 0,
+  "charged": 19530
+ }
+}

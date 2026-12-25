@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need premium creative and editing workflows with tighter control across edits",
+  "the job involves text-to-image, reference-image editing, or mask inpainting at quality up to max",
+  "you want transparent backgrounds and quality up to max"
+ ],
+ "choose_other": [
+  "Pick `gpt-image-2-5-flare` when you want a fast, high-quality everyday image model with higher quality than GPT Image 2 at 50% lower latency.",
+  "Pick `gpt-image-2-6-sunburst` when the job is detailed visual work needing complexity control, SVG output, or animated GIF output.",
+  "Pick `gpt-image-2` when you need text-to-image, reference-image editing, mask-based inpainting, or transparent backgrounds without the premium control focus."
+ ],
+ "dropped": [],
+ "facts_hash": "19d525bf4c86",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 23770,
+  "discount": 0,
+  "charged": 23770
+ }
+}

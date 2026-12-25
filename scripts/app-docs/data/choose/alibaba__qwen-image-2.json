@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need image generation or editing with enhanced text-rendering and realistic textures.",
+  "the job calls for photorealistic scenes and you want the standard qwen-image-2 model.",
+  "the input includes a prompt, optional reference images, and width and height settings."
+ ],
+ "choose_other": [
+  "Pick `qwen-image-2-pro` when you need professional image generation with fine-grained realism and stronger semantic adherence.",
+  "Pick `wan-2-7-image` when you need fast text-to-image, editing, or multi-reference generation with up to 2K resolution.",
+  "Pick `wan-2-7-image-pro` when you need professional generation with up to 4K high-definition output."
+ ],
+ "dropped": [],
+ "facts_hash": "8782dadf6f6b",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 21530,
+  "discount": 0,
+  "charged": 21530
+ }
+}

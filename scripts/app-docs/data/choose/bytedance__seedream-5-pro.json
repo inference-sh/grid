@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need pixel-level regional edits or intelligent layer understanding in your images.",
+  "the job involves complex infographic generation or native text rendering in 14 languages.",
+  "the input includes up to 10 reference images that must be blended together."
+ ],
+ "choose_other": [
+  "Pick `seedream-4-5` when you need 2K-4K text-to-image or image-to-image generation with a single image input.",
+  "Pick `seedream-5-5` when you need transparent PNG output or a background option at 1K to 2K resolution.",
+  "Pick `seedream-5-lite` when you need 2K-3K images from single or multi-image input with a lighter model."
+ ],
+ "dropped": [],
+ "facts_hash": "fd3f271dee18",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 21830,
+  "discount": 0,
+  "charged": 21830
+ }
+}

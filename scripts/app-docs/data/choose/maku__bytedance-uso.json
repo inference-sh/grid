@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to combine any subject with any style while preserving identity and consistency.",
+  "the job involves a content image plus one or two style images with control over size and steps.",
+  "the input includes a prompt, a content image, and style references such as style_image or extra_style_image."
+ ],
+ "choose_other": [
+  "Pick `bagel` when you want to edit images with simple language or generate high-quality images from a combined understanding task.",
+  "Pick `chroma-1-hd` when you need to create high-definition images from text prompts and plan to customize the model further."
+ ],
+ "dropped": [
+  "Pick `birefnet` when your only goal is removing or replacing an image background."
+ ],
+ "facts_hash": "1f45a148862a",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 18080,
+  "discount": 0,
+  "charged": 18080
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need SVG or animated GIF output from a text prompt or edit.",
+  "the job calls for complexity control, markup-based edits, or frame-based animation settings.",
+  "the input includes a markup overlay or a mask along with reference images."
+ ],
+ "choose_other": [
+  "Pick `gpt-image-2-6-flare` when your main need is fast iteration and you do not need a mask input.",
+  "Pick `gpt-image-2` when you need standard text-to-image, reference-image editing, or mask-based inpainting without markup, complexity, or animation inputs."
+ ],
+ "dropped": [
+  "Pick `gpt-image-2-5-sunburst` when you want the model described as OpenAI's most capable image model for premium creative and editing workflows, with quality up to max."
+ ],
+ "facts_hash": "baf139364684",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 23550,
+  "discount": 0,
+  "charged": 23550
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a generated answer grounded in exa search results",
+  "the input is a natural-language query you want answered",
+  "you want optional full text or streamed output with the answer"
+ ],
+ "choose_other": [
+  "Pick `exa-extract` when you already have a specific url and need its page content, summary, or links.",
+  "Pick `exa-search` when you need a list of web results filtered by domain, date, or category rather than a single answer.",
+  "Pick `exa-search` when you want to control search type, result count, or text inclusion and exclusion."
+ ],
+ "dropped": [],
+ "facts_hash": "2b53de64b741",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 15710,
+  "discount": 0,
+  "charged": 15710
+ }
+}

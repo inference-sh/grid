@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text-to-speech with 15 languages and latency under 200ms P50.",
+  "the job needs voice_id, temperature, and speaking_rate control over generated speech.",
+  "the input is text and you want audio_encoding and sample_rate_hertz set explicitly."
+ ],
+ "choose_other": [
+  "Pick `inworld-text-to-speech-1-5-mini` when you need ultra-low-latency text-to-speech at around 120ms P50 with 15 languages.",
+  "Pick `inworld-speech-to-text` when the input is audio and you need transcription with word timestamps.",
+  "Pick `inworld-text-to-speech-2` when you need text-to-speech across 100+ languages or natural-language steering via delivery_mode."
+ ],
+ "dropped": [],
+ "facts_hash": "753a7867b368",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 22760,
+  "discount": 0,
+  "charged": 22760
+ }
+}

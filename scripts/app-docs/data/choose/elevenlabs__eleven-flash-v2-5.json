@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need fast text to speech for long texts or high volume",
+  "the input includes text, voice settings, and an output format you want to control"
+ ],
+ "choose_other": [
+  "Pick `eleven-multilingual-v2` when you want stable, high-quality multilingual speech for long-form content.",
+  "Pick `eleven-v3` when you need expressive speech in 70+ languages with audio tags for emotion and delivery.",
+  "Pick `eleven-v4` when you want the newest model with 90+ languages, audio tags, or streaming text over a socket."
+ ],
+ "dropped": [
+  "the job favors a fast, low-cost ElevenLabs model over maximum expressiveness"
+ ],
+ "facts_hash": "d32b7311313c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 20090,
+  "discount": 0,
+  "charged": 20090
+ }
+}

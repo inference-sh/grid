@@ -1,0 +1,20 @@
+{
+ "choose_this": [
+  "you need a mid-sized Decision model with 4.21B parameters for text input.",
+  "you want a 16,384 token context window and run on the inference.sh GPU route."
+ ],
+ "choose_other": [
+  "Pick `decision-2-0-lux-9b` when you need the larger 7.94B parameter model with the same 16,384 context window.",
+  "Pick `decision-2-0-sol-2b` when you need a smaller 1.88B parameter model with the same 16,384 context window.",
+  "Pick `decision-2-0-eos-0-8b` when you need the fast tier model with 0.75B parameters and the same 16,384 context window."
+ ],
+ "dropped": [],
+ "facts_hash": "c9efa2e22a78",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 18960,
+  "discount": 0,
+  "charged": 18960
+ }
+}

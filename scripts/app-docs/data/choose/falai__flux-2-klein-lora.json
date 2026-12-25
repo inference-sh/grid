@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need FLUX.2 [klein] LoRA with 4B or 9B model sizes.",
+  "the job needs custom style adaptation or fine-tuned model variations.",
+  "the input requires image-to-image with an images list and negative prompts."
+ ],
+ "choose_other": [
+  "Pick `flux-dev-lora` when you want FLUX.1 [dev] LoRA with a single image input and a strength setting.",
+  "Pick `flux-2-klein-4b` when you want the lightweight 4B model with aspect ratio and output megapixel controls."
+ ],
+ "dropped": [
+  "Pick `imagine-art-1-5-pro-preview` when you only need a text-to-image model with prompt, aspect ratio, and seed inputs."
+ ],
+ "facts_hash": "dc5f8e538b16",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 22360,
+  "discount": 0,
+  "charged": 22360
+ }
+}

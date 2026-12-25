@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need the users who liked a specific post, with their follower counts.",
+  "the job is to list likers of one post using a tweet_id and max_results.",
+  "the input is a single tweet_id and you want profiles back."
+ ],
+ "choose_other": [
+  "Pick `x-post-analytics` when you need impressions and engagement metrics over a time period for posts.",
+  "Pick `x-post-create` when you need to publish a new post, reply, or quote, with text and optional media.",
+  "Pick `x-post-delete` when you need to remove a post from X.com by its post ID, authored by the authenticated account."
+ ],
+ "dropped": [],
+ "facts_hash": "7dd19e4e6370",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 18520,
+  "discount": 0,
+  "charged": 18520
+ }
+}

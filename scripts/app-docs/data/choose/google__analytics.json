@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to read Google Analytics 4 properties",
+  "the job is traffic, acquisition, or realtime reporting",
+  "the input is a GA4 report request with no extra IDs required"
+ ],
+ "choose_other": [
+  "Pick `google-calendar` when the job is managing events, calendars, or sharing a calendar with other people.",
+  "Pick `google-docs` when the job is reading, creating, or editing a Google Docs document using a document_id.",
+  "Pick `google-drive` when the job is listing, uploading, downloading, or managing files in Google Drive."
+ ],
+ "dropped": [],
+ "facts_hash": "8ec0071662b7",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 15650,
+  "discount": 0,
+  "charged": 15650
+ }
+}

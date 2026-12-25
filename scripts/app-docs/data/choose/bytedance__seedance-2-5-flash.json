@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need 480p or 720p video up to 30 seconds with synchronized audio.",
+  "the job mixes text, image, video, or audio references in one generation.",
+  "you want to control seed, watermark, or safety_identifier settings."
+ ],
+ "choose_other": [
+  "Pick `seedance-2-5-flash-studio` when you need character consistency through a private asset library and portrait library.",
+  "Pick `seedance-1-5-pro` when you want text-to-video with optional first-frame control, camera_fixed, or draft previews.",
+  "Pick `seedance-2-5` when you need up to 4K output with 10-bit color or MOV output format."
+ ],
+ "dropped": [],
+ "facts_hash": "d5e212b81207",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 22320,
+  "discount": 0,
+  "charged": 22320
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to insert a newly generated scene into an existing video at a chosen start time.",
+  "the job requires setting where the original video resumes after the inserted scene.",
+  "the input is an existing video you want to guide with a prompt and references."
+ ],
+ "choose_other": [
+  "Pick `minimax-h3-max` when you want text-to-video or image-to-video generation rather than editing an existing video.",
+  "Pick `minimax-h3-max-3d-to-video` when your input is a Blender or 3D previs render to convert into photorealistic video.",
+  "Pick `minimax-h3-max-camera-controls` when you have a single image and want keyframed camera orbit, elevation and distance while the scene stays frozen."
+ ],
+ "dropped": [],
+ "facts_hash": "e78478d324e2",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 22390,
+  "discount": 0,
+  "charged": 22390
+ }
+}

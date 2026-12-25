@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to transfer facial expressions, gestures, and body control from a reference performance video onto a character.",
+  "the input is a character image or video plus a reference_video, and you want body_control and expression_intensity tuning.",
+  "the job is character performance transfer rather than general text-to-video generation."
+ ],
+ "choose_other": [
+  "Pick `aleph-2` when you have an existing video to transform and need video-to-video edits with up to 5 reference keyframes.",
+  "Pick `gen-4-5` when you want to generate a new clip from a text prompt or image with a chosen duration between 2 and 10 seconds."
+ ],
+ "dropped": [
+  "Pick `gen-4-turbo` when you only need fast image-to-video animation guided by a text prompt, without a reference performance video."
+ ],
+ "facts_hash": "19f38cf7e60e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 21290,
+  "discount": 0,
+  "charged": 21290
+ }
+}

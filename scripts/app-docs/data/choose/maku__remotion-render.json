@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to render a video from React or Remotion component code and get an MP4 back.",
+  "the input is TSX component code with a composition_id, props, and video settings like width, height, fps, and codec.",
+  "you want to pass code in and get an MP4 file as output."
+ ],
+ "choose_other": [
+  "Pick `hyperframes-render` when your source is HeyGen Hyperframes HTML that uses clips, GSAP timelines, or track layering, or when you need transparent output or an audio_url.",
+  "Pick `fast-wan` when your goal is generating videos quickly through a process that distills generation into fewer steps."
+ ],
+ "dropped": [
+  "Pick `extract-last-frame` when you already have a video file and only need one static image saved from a frame counted from the end."
+ ],
+ "facts_hash": "a40ccc481c96",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 19550,
+  "discount": 0,
+  "charged": 19550
+ }
+}

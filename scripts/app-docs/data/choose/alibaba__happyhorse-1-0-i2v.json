@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to animate a single image into a video with smooth, physically realistic motion",
+  "the input is one first frame, with an optional text prompt describing the motion",
+  "you want 720P or 1080P output from a single image"
+ ],
+ "choose_other": [
+  "Pick `happyhorse-1-0-r2v` when you need to keep the same subject characters across a video using up to 9 reference images.",
+  "Pick `happyhorse-1-0-t2v` when you have no starting image and want to generate a video from a text prompt alone, up to 15 seconds long.",
+  "Pick `happyhorse-1-0-video-edit` when you already have a video and want to change it using natural language instructions and up to 5 reference images."
+ ],
+ "dropped": [],
+ "facts_hash": "8e32958831c6",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 21480,
+  "discount": 0,
+  "charged": 21480
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to follow a user on X.com by user ID.",
+  "the job is a silent follow that succeeds even if already following.",
+  "the input is a user_id value."
+ ],
+ "choose_other": [
+  "Pick `x-user-get` when you need a profile by ID or username, including bio, counts, verified status, and profile image URL.",
+  "Pick `x-user-mentions` when you need recent posts that mention the authenticated user.",
+  "Pick `x-user-posts` when you need to list posts by a user, including text, timestamps, engagement metrics, and article metadata."
+ ],
+ "dropped": [],
+ "facts_hash": "dbc4669102c4",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.3,
+ "cost": {
+  "total": 15790,
+  "discount": 0,
+  "charged": 15790
+ }
+}

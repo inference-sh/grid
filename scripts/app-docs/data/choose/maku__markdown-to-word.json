@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to convert Markdown text or files into a Word (.docx) document.",
+  "the input is Markdown and you want a Word output.",
+  "you want to apply a reference document when creating the Word file."
+ ],
+ "choose_other": [
+  "Pick `html-to-image` when you need PNG or JPEG images generated from web content or HTML rather than a Word document.",
+  "Pick `text-to-file` when you want to create a new document from plain text and a file name you specify.",
+  "Pick `agent-browser` when you need browser automation such as navigating pages, taking screenshots, or recording video."
+ ],
+ "dropped": [],
+ "facts_hash": "d90899ce28a3",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 16870,
+  "discount": 0,
+  "charged": 16870
+ }
+}

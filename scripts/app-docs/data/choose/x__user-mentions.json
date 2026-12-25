@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need recent posts that mention the authenticated user.",
+  "the job is to review your latest mentions on X.",
+  "the input is max_results to limit how many mentions return."
+ ],
+ "choose_other": [
+  "Pick `x-user-follow` when you need to follow a user on X.com using their user ID.",
+  "Pick `x-user-get` when you need a user's profile, such as bio, follower counts, or verified status.",
+  "Pick `x-user-posts` when you need to list a specific user's posts with text, timestamps, and engagement metrics."
+ ],
+ "dropped": [],
+ "facts_hash": "2dc0066736ae",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.4,
+ "cost": {
+  "total": 15440,
+  "discount": 0,
+  "charged": 15440
+ }
+}

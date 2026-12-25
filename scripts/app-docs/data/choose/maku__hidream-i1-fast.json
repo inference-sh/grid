@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need quick image generation in various styles.",
+  "the job needs fast output and you want to tune width, height, seed, or steps.",
+  "the input is a prompt and you want control over guidance_scale and scheduler_type."
+ ],
+ "choose_other": [
+  "Pick `hidream-i1` when you want an open-source tool for generating high-quality images in seconds.",
+  "Pick `hidream-i1-dev` when you want high-quality images generated quickly with a development-focused option."
+ ],
+ "dropped": [
+  "Pick `hidream-i1-full` when you want high-quality images with state-of-the-art results."
+ ],
+ "facts_hash": "550cc2df97b5",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.1,
+ "cost": {
+  "total": 15610,
+  "discount": 0,
+  "charged": 15610
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need high-quality multilingual speech across 100+ languages.",
+  "the job needs natural-language steering of how the speech is delivered.",
+  "the input includes a delivery_mode or fine control over audio_encoding and sample_rate_hertz."
+ ],
+ "choose_other": [
+  "Pick `inworld-speech-to-text` when the task is transcribing audio and you need word timestamps.",
+  "Pick `inworld-text-to-speech-1-5-max` when you need text-to-speech in 15 languages with low latency under 200ms P50.",
+  "Pick `inworld-text-to-speech-1-5-mini` when you need text-to-speech in 15 languages with ultra-low latency around 120ms P50."
+ ],
+ "dropped": [],
+ "facts_hash": "7442c4696ce3",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 20860,
+  "discount": 0,
+  "charged": 20860
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a 256K context window with text, image, and file input",
+  "you want tool use and vision through the direct xai API",
+  "you want low, medium, or high reasoning effort options"
+ ],
+ "choose_other": [
+  "Pick `kimi-k2` when you want the OpenRouter route and a listed parameter count of 1T.",
+  "Pick `claude-haiku-4-5` when you need a 200K context window and a listed max output of 64K.",
+  "Pick `grok-4-3` when you need a 1M context window and the fast tier through the xAI API."
+ ],
+ "dropped": [],
+ "facts_hash": "522fb0e60c60",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.4,
+ "cost": {
+  "total": 19230,
+  "discount": 0,
+  "charged": 19230
+ }
+}

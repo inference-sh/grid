@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need a mid-tier model with a 1M context window and 128K max output.",
+  "the input includes text, images, or files and you want direct API routing through Anthropic.",
+  "you want low, medium, or high reasoning effort with tool use and vision support."
+ ],
+ "choose_other": [
+  "Pick `claude-sonnet-5` when you want the same Anthropic mid-tier setup but do not need the listed 128K max output.",
+  "Pick `gpt-6-sol` when you prefer OpenAI's mid-tier model with a 1M context window and 128K max output.",
+  "Pick `gpt-6-1-sol` when you need OpenAI's flagship tier with a 1M context window and 128K max output.",
+  "Pick `claude-code-sonnet-5-5` when you want to bring your own key through Claude Code instead of the direct API."
+ ],
+ "dropped": [],
+ "facts_hash": "d18a5127c141",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 7.3,
+ "cost": {
+  "total": 27940,
+  "discount": 0,
+  "charged": 27940
+ }
+}

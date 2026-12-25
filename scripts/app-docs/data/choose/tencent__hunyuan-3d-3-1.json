@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need 3D models from a text prompt, an image, or up to seven side views.",
+  "the job needs PBR materials or a face count up to 1.5M."
+ ],
+ "choose_other": [
+  "Pick `hunyuan-3d-auto-rigging` when you already have a T-posed character in FBX or OBJ and need rigging, skinning, or one of 48 preset animations.",
+  "Pick `hunyuan-image-to-3d` when you want detailed, high-resolution 3D assets quickly from a simple text description or reference image.",
+  "Pick `hunyuan-image-to-3d-2` when you want high-quality, photorealistic 3D models and textures from a text prompt or a 2D image."
+ ],
+ "dropped": [
+  "the input is a front image plus side views and you want textured or geometry-only output."
+ ],
+ "facts_hash": "e9d6412814fd",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 20650,
+  "discount": 0,
+  "charged": 20650
+ }
+}

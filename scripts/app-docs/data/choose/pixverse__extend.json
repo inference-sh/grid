@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to extend an existing video with a continuation of 5s or 8s",
+  "the input is a video and you want output up to 1080p",
+  "you want control over motion_mode, seed, or negative_prompt on the continuation"
+ ],
+ "choose_other": [
+  "Pick `pixverse-avatar` when your input is a portrait image and you need a talking avatar with audio or text-to-speech.",
+  "Pick `pixverse-c1` when you need text-to-video or image-to-video generation with a duration up to 15s.",
+  "Pick `pixverse-fusion` when you want to compose 1-3 reference images into a new video scene with text-guided motion."
+ ],
+ "dropped": [],
+ "facts_hash": "3a5d94160ec1",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 19810,
+  "discount": 0,
+  "charged": 19810
+ }
+}

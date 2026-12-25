@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need stylized portraits generated instantly without specific training data.",
+  "the input includes a base_image, style_image, or identity_image with a strength value to guide the result.",
+  "you want control over seed, prompt, negative_prompt, guidance_scale, and number_of_steps."
+ ],
+ "choose_other": [
+  "Pick `omni-try` when you want to try on clothing and accessories virtually before buying.",
+  "Pick `bagel` when you need image understanding combined with generation and editing using simple language.",
+  "Pick `birefnet` when your job is removing backgrounds from images, with optional mask return or background fill."
+ ],
+ "dropped": [],
+ "facts_hash": "d0ce09db6a37",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 17420,
+  "discount": 0,
+  "charged": 17420
+ }
+}

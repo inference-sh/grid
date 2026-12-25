@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need general web search powered by Ceramic AI using a query.",
+  "the job needs results with a max_description_length limit on descriptions.",
+  "the input is a plain query and you want web results rather than papers or archives."
+ ],
+ "choose_other": [
+  "Pick `archive-search` when you need to search the internet archive instead of the general web.",
+  "Pick `arxiv-search` when you need arXiv papers filtered by field prefixes, boolean operators, or category, with sorting.",
+  "Pick `biorxiv-search` when you need biorxiv or medrxiv preprints within a date range, optionally filtered by category."
+ ],
+ "dropped": [],
+ "facts_hash": "08f75e096ce9",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 16530,
+  "discount": 0,
+  "charged": 16530
+ }
+}

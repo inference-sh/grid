@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need fast responses from a model with a 1M context window.",
+  "the input includes text, images, or files and you want tool use with vision support.",
+  "you want to tune reasoning effort across low, medium, or high."
+ ],
+ "choose_other": [
+  "Pick `gemini-3-8-flash` when you want the newer flash release with the same modalities, reasoning levels, and 1M context window.",
+  "Pick `gemini-4-hydrogen` when you want the Gemini 4 family with the same fast tier, 1M context window, and tool use support.",
+  "Pick `gemini-2-5-pro` when you need the flagship tier with the same 1M context window and input modalities."
+ ],
+ "dropped": [],
+ "facts_hash": "2fb9b809fe48",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 21470,
+  "discount": 0,
+  "charged": 21470
+ }
+}

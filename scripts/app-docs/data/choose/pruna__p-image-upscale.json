@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to upscale an image up to 128 megapixels.",
+  "the job is enhancing detail and realism in an existing image.",
+  "the input is an image and you want a megapixels setting."
+ ],
+ "choose_other": [
+  "Pick `p-image` when you need to generate a new image from a text prompt with multiple aspect ratios.",
+  "Pick `p-image-edit` when you need to change an image with text instructions or combine multiple images.",
+  "Pick `p-image-edit-lora` when you need to edit an image using custom LoRA styles for unique transformations."
+ ],
+ "dropped": [],
+ "facts_hash": "c4b83ec711ea",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 19410,
+  "discount": 0,
+  "charged": 19410
+ }
+}

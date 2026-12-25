@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a fast-tier model with a 200K context window.",
+  "the input includes text, images, or files and you want low, medium, or high reasoning effort.",
+  "you want tool use and vision through the direct minimax API route."
+ ],
+ "choose_other": [
+  "Pick `minimax-m-2-7` when you need the same 200K context and inputs but the standard tier rather than fast.",
+  "Pick `qwen3-6-27b` when you need a 262K context window or a 27B parameter model routed through melious.",
+  "Pick `minimax-m3` when you need a 1M context window or video input in addition to text, images, and files."
+ ],
+ "dropped": [],
+ "facts_hash": "398ad554715e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 20070,
+  "discount": 0,
+  "charged": 20070
+ }
+}

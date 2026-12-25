@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to change an existing image using a natural language instruction.",
+  "the input is an image and the job is editing it with optional upscaling or background removal.",
+  "you want control over aspect ratio, version, and test time scaling for an edit."
+ ],
+ "choose_other": [
+  "Pick `reve-remix` when you want to combine a text prompt with between one and six reference images."
+ ],
+ "dropped": [
+  "Pick `reve-create` when you have only a text prompt and need a new image generated from scratch.",
+  "Pick `bria-edit` when you only need a natural language edit using an image, a seed, and no other settings."
+ ],
+ "facts_hash": "c5aa92879f20",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.8,
+ "cost": {
+  "total": 17310,
+  "discount": 0,
+  "charged": 17310
+ }
+}

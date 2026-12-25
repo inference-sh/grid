@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to guide the video with reference images, videos or audio clips cited as @Image1, @Video1 or @Audio1.",
+  "the job needs up to 9 images, 3 videos and 3 audio clips as references.",
+  "the input is a set of reference media and you want output from 480p to 4K with 3-15s duration."
+ ],
+ "choose_other": [
+  "Pick `pika-h3-flex-oss` when you want the open-weights Pika H3 Flex running on the provider's GPUs, with 5-15s duration and native 480p or 768p output.",
+  "Pick `pika-h3-flex-upscale` when you already have a 480p or 768p video and need it upscaled to 1080p, 2K or 4K while keeping frames, frame rate and audio."
+ ],
+ "dropped": [
+  "Pick `pika-h3-flex` when you only have a text prompt or a first and last frame image and do not need reference media."
+ ],
+ "facts_hash": "803c1faa9010",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 25600,
+  "discount": 0,
+  "charged": 25600
+ }
+}

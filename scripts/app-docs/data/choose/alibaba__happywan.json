@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need text, first/last frame, or reference-based video generation in one app.",
+  "you need clips up to 45s at 480P-1080P with native audio."
+ ],
+ "choose_other": [
+  "Pick `happyhorse-1-0-i2v` when you want to animate a single image with optional text at 720P or 1080P.",
+  "Pick `happyhorse-1-0-r2v` when you need to keep subject characters consistent using up to 9 reference images."
+ ],
+ "dropped": [
+  "the job includes video edit or extend, not only new generation.",
+  "Pick `happyhorse-1-0-t2v` when you only have a text prompt and need up to 15 seconds of video."
+ ],
+ "facts_hash": "81db3e7ecc53",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 20940,
+  "discount": 0,
+  "charged": 20940
+ }
+}

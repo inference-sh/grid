@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a transcript of a recorded audio file with word timings and speakers",
+  "you need live transcription of microphone speech streamed over a socket as it is spoken",
+  "the input is audio and you want keyterms or filler words handled in the transcript"
+ ],
+ "choose_other": [
+  "Pick `xai-grok-tts` when you need to convert text into natural speech rather than transcribe audio.",
+  "Pick `xai-grok-voice` when you want a spoken conversation with Grok that answers as it speaks.",
+  "Pick `elevenlabs-stt` when your task is transcription with diarization and you want to tag audio events."
+ ],
+ "dropped": [],
+ "facts_hash": "23c3850933e9",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 19430,
+  "discount": 0,
+  "charged": 19430
+ }
+}

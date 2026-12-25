@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need fast video generation from text, images, video, or audio references.",
+  "the job needs synchronized audio generated with the video.",
+  "the input includes an end_image, reference_images, reference_videos, or reference_audios."
+ ],
+ "choose_other": [
+  "Pick `seedance-1-0-pro` when you need high-quality text-to-video output up to 1080p with optional first-frame image control and a camera_fixed option.",
+  "Pick `seedance-1-0-pro-fast` when you need fast 1080p generation from a text prompt with optional first-frame image control and a camera_fixed option.",
+  "Pick `seedance-2-0` when you need professional multimodal generation with support for up to 4K (10-bit color) output."
+ ],
+ "dropped": [],
+ "facts_hash": "4b8dd21fb6ea",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 24020,
+  "discount": 0,
+  "charged": 24020
+ }
+}

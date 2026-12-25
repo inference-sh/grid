@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to animate a still image using a text prompt.",
+  "the input is a starting image and you want motion added from a description.",
+  "you want to control the seed and clip duration for an image-to-video result."
+ ],
+ "choose_other": [
+  "Pick `p-video` when you need audio input or a fast draft at 720p or 1080p with fps and aspect ratio options.",
+  "Pick `p-video-2` when you need clips up to 20s, last-frame image control, or 24/48 fps output built on LTX-2."
+ ],
+ "dropped": [
+  "Pick `wan-t2v` when you only have a text description and want a video generated in 480p or 720p."
+ ],
+ "facts_hash": "0c67749fade3",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 18750,
+  "discount": 0,
+  "charged": 18750
+ }
+}

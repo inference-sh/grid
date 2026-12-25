@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need LoRA styles for unique or personalized image outputs.",
+  "the job calls for fast generation with a custom LoRA weight stack.",
+  "the input includes lora_weights and lora_scales for style control."
+ ],
+ "choose_other": [
+  "Pick `pruna-z-image-turbo` when you need turbo generation with minimal latency and a go_fast input, without LoRA.",
+  "Pick `p-image-edit-lora` when the job starts from an existing image and needs fast editing with a LoRA style.",
+  "Pick `p-image-lora` when you want fast text-to-image with LoRA presets, a Hugging Face token, or prompt upsampling."
+ ],
+ "dropped": [],
+ "facts_hash": "37593e96092a",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 20420,
+  "discount": 0,
+  "charged": 20420
+ }
+}

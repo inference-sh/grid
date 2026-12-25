@@ -1,0 +1,20 @@
+{
+ "choose_this": [],
+ "choose_other": [
+  "Pick `decision-2-0-eos-0-8b` when you need the fast tier at 0.75B parameters with the same 16,384 context window.",
+  "Pick `decision-2-0-sol-2b` when you want a 1.88B model with 16,384 context window running on inference.sh GPU.",
+  "Pick `decision-2-0-nox-4b` when you want a middle-size 4.21B model with 16,384 context window on inference.sh GPU."
+ ],
+ "dropped": [
+  "you need the largest parameter count in this family, 7.94B.",
+  "you want text-only input with a 16,384 context window and run it on inference.sh GPU."
+ ],
+ "facts_hash": "af62b1b4b3e7",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.7,
+ "cost": {
+  "total": 19160,
+  "discount": 0,
+  "charged": 19160
+ }
+}

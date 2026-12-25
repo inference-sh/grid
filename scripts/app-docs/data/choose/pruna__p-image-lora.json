@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need fast text-to-image generation with custom LoRA style support",
+  "the job requires setting a lora_url or lora_preset to apply a custom style",
+  "the input needs precise control via width and height or prompt_upsampling"
+ ],
+ "choose_other": [
+  "Pick `p-image-edit-lora` when you need to edit an existing image with custom LoRA styles.",
+  "Pick `p-image` when you want text-to-image with multiple aspect ratios and prompt enhancement but no LoRA style editing.",
+  "Pick `p-image-edit` when you need fast image editing from text instructions across multiple images."
+ ],
+ "dropped": [],
+ "facts_hash": "7a08a4995b09",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 19200,
+  "discount": 0,
+  "charged": 19200
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need fast text-to-speech with lower latency than HD.",
+  "the job is text-to-speech and speed matters more than top-tier quality.",
+  "the input is text and you want 40 languages, 9 emotions, or custom voices."
+ ],
+ "choose_other": [
+  "Pick `minimax-speech-2-8-hd` when you need high-quality text-to-speech and latency is less important.",
+  "Pick `minimax-music-3-0` when you want AI music up to 5 minutes, with vocals from lyrics or instrumentals.",
+  "Pick `minimax-music-cover` when you have a reference track and want a cover with a new style or new lyrics."
+ ],
+ "dropped": [],
+ "facts_hash": "360b5b5ee250",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.0,
+ "cost": {
+  "total": 21590,
+  "discount": 0,
+  "charged": 21590
+ }
+}

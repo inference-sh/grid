@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need text-to-video, image-to-video, or video editing in one app.",
+  "the job requires configurable duration, aspect_ratio, and resolution inputs.",
+  "the input includes an existing video you want to edit rather than extend."
+ ],
+ "choose_other": [
+  "Pick `grok-imagine-video-1-5` when you need generated audio or reference_images alongside text-to-video and image-to-video.",
+  "Pick `xai-grok-extend-video` when you have an existing video and want additional frames generated to continue it.",
+  "Pick `xai-grok-reference-video` when you want reference images to guide the visual style of the generated video."
+ ],
+ "dropped": [],
+ "facts_hash": "f3088a0bf680",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 19490,
+  "discount": 0,
+  "charged": 19490
+ }
+}

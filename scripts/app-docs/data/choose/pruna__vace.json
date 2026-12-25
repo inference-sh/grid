@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need VACE-14B video generation or editing from a prompt.",
+  "the job uses a source video, mask or up to 3 reference images for consistent characters.",
+  "the input includes src_video, src_mask or src_ref_images settings."
+ ],
+ "choose_other": [
+  "Pick `p-video` when you need fast text-to-video or image-to-video in 720p or 1080p with audio support.",
+  "Pick `p-video-2` when you need up to 1080p and 20s output, audio conditioning, last-frame control or 24/48 fps."
+ ],
+ "dropped": [
+  "Pick `p-video-2-pro` when you need 5-15s clips with generated audio, 480p to 4k, or a cost, speed or quality mode."
+ ],
+ "facts_hash": "7ca8969d0431",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 23250,
+  "discount": 0,
+  "charged": 23250
+ }
+}

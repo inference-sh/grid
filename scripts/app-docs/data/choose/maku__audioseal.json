@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need to embed an inaudible 16-bit watermark in an audio file.",
+  "you need to detect an existing 16-bit watermark in an audio file.",
+  "the job requires setting watermark strength and output format."
+ ],
+ "choose_other": [
+  "Pick `audio-x` when you need to generate audio from a text prompt, optionally guided by video or audio input.",
+  "Pick `chatterbox` when you need to convert written text into spoken audio.",
+  "Pick `diffrythm` when you need to generate a complete song from lyrics and a style prompt."
+ ],
+ "dropped": [],
+ "facts_hash": "0d0ebeaf2d4d",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.6,
+ "cost": {
+  "total": 19210,
+  "discount": 0,
+  "charged": 19210
+ }
+}

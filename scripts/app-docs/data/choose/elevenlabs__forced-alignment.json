@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need word timestamps aligned to existing audio and text",
+  "the input is an audio file plus a matching transcript",
+  "the job is syncing a script to a recording rather than generating speech"
+ ],
+ "choose_other": [
+  "Pick `eleven-flash-v2-5` when you need text to speech for long texts or high volume.",
+  "Pick `eleven-multilingual-v2` when you need stable, high-quality multilingual speech for long-form content.",
+  "Pick `eleven-v3` when you need expressive speech in 70+ languages with audio tags for emotion and delivery."
+ ],
+ "dropped": [],
+ "facts_hash": "9b6484a0518c",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 18420,
+  "discount": 0,
+  "charged": 18420
+ }
+}

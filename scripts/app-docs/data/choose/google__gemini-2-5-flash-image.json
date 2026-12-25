@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need image generation with the temperature, top_p, and top_k sampling controls.",
+  "you want the gemini-2-5-flash-image model's standard set of inputs without a resolution option."
+ ],
+ "choose_other": [
+  "Pick `gemini-3-1-flash-image` when you need a resolution input along with prompt, images, and aspect_ratio controls.",
+  "Pick `gemini-3-1-flash-lite-image` when the description's ultra-low latency image generation is the main requirement.",
+  "Pick `gemini-3-pro-image` when you want the NanoBanana Pro model with a resolution input and Google Cloud powering it."
+ ],
+ "dropped": [
+  "the job requires setting max_output_tokens or using enable_google_search with 12 configurable inputs."
+ ],
+ "facts_hash": "b5066386d103",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 2.3,
+ "cost": {
+  "total": 23060,
+  "discount": 0,
+  "charged": 23060
+ }
+}

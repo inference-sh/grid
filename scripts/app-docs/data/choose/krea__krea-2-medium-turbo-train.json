@@ -1,0 +1,21 @@
+{
+ "choose_this": [
+  "you need a custom LoRA trained for Krea 2 Medium Turbo generation.",
+  "the job requires training with a trigger_word and a max_train_steps setting.",
+  "the input includes a name, images, and a type for the style you want to train."
+ ],
+ "choose_other": [
+  "Pick `krea-2-medium-turbo` instead when you want to generate images directly, using a prompt, aspect_ratio, or image input rather than training.",
+  "Pick `krea-2-medium-train` instead when you want to train a custom LoRA style for the standard Krea 2 Medium model rather than Medium Turbo.",
+  "Pick `krea-2-large-train` instead when you want to train a custom LoRA style for Krea 2 Large generation."
+ ],
+ "dropped": [],
+ "facts_hash": "4a9861de966e",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.9,
+ "cost": {
+  "total": 20590,
+  "discount": 0,
+  "charged": 20590
+ }
+}

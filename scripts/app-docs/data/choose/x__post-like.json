@@ -1,0 +1,22 @@
+{
+ "choose_this": [
+  "you need to like a specific X post using its post ID.",
+  "the input is a single tweet_id and no other fields are required."
+ ],
+ "choose_other": [
+  "Pick `x-post-analytics` when you need impressions and engagement metrics for specific posts over a time period.",
+  "Pick `x-post-create` when you need to write a new post, reply, quote, or attach media.",
+  "Pick `x-post-delete` when you need to remove a post authored by the authenticated account."
+ ],
+ "dropped": [
+  "the job is only to add a like, and repeat calls succeed silently."
+ ],
+ "facts_hash": "54b979b31e0d",
+ "llm": "anthropic/claude-haiku-5-5",
+ "seconds": 1.5,
+ "cost": {
+  "total": 16200,
+  "discount": 0,
+  "charged": 16200
+ }
+}
