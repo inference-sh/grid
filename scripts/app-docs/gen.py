@@ -94,10 +94,17 @@ def curate_decision(app):
 def redirect_target(app):
     """`belt app get <id>` follows redirects. A listed app that resolves to another app is an alias."""
     app_id = f"{app['namespace']}/{app['name']}"
-    try:
-        a = get_app(app_id)["app"]
-    except Exception:
-        return None
+    last = None
+    for attempt in range(3):
+        try:
+            a = get_app(app_id)["app"]
+            break
+        except (RuntimeError, subprocess.TimeoutExpired, json.JSONDecodeError) as e:
+            last = e
+            print(f"  belt app get {app_id} failed (attempt {attempt + 1}/3): {e}", file=sys.stderr)
+            time.sleep(2 * (attempt + 1))
+    else:
+        raise RuntimeError(f"cannot resolve {app_id}; stopping so it is not counted as a non-redirect: {last}")
     real = f"{a['namespace']}/{a['name']}"
     return real if real != app_id else None
 

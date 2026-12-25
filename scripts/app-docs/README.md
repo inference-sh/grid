@@ -23,6 +23,7 @@ Run all commands from `scripts/app-docs/`.
 | Write `app.md` for one group | `python3 gen.py build --filter group=llm` |
 | Preview, write nothing | `python3 gen.py build --all --dry-run` |
 | Check generated `app.md` files | `python3 gen.py validate` |
+| Cross-check every `app.md` claim against the app data (independent of the generator) | `python3 verify.py` |
 | Write SKILL.md files | `APP_DOCS_OUT=/tmp/skills python3 gen.py build --mode skill --filter group=llm` |
 | Check SKILL.md files | `APP_DOCS_OUT=/tmp/skills python3 gen.py validate --mode skill` |
 
