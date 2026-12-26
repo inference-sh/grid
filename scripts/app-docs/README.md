@@ -24,6 +24,7 @@ Run all commands from `scripts/app-docs/`.
 | Preview, write nothing | `python3 gen.py build --all --dry-run` |
 | Check generated `app.md` files | `python3 gen.py validate` |
 | Cross-check every `app.md` claim against the app data (independent of the generator) | `python3 verify.py` |
+| Write registry skills (maku/<skill>) from the app.md files | `python3 registry_skills.py --out /tmp/maku-skills --all` |
 | Write SKILL.md files | `APP_DOCS_OUT=/tmp/skills python3 gen.py build --mode skill --filter group=llm` |
 | Check SKILL.md files | `APP_DOCS_OUT=/tmp/skills python3 gen.py validate --mode skill` |
 
@@ -114,3 +115,14 @@ Rules:
 2. If you edit a file and keep the marker, the hash no longer matches. The generator reports the file as `hand-edited` and skips it.
 3. `--force` overwrites hand-edited files. Use it only after you review the edits.
 4. A hand-written `app.md` needs no marker. Keep the frontmatter keys from the table above.
+
+## Registry skills
+
+Each `app.md` becomes a public skill `maku/<skill>`. The store links it per listing (`store_listings.skill_id`, admin action `skill`), and the app page shows its body as the Extended description.
+
+1. `python3 registry_skills.py --out /tmp/maku-skills --all` writes `<skill>/SKILL.md` and `index.json` (skill -> app).
+2. `maku skill publish /tmp/maku-skills/<skill> --no-input` in the maku workspace. Same name = new version; identical content is skipped.
+3. A new skill is team-visible: `maku api /knowledge/<id>/visibility -f visibility=public`.
+4. Link it: `maku api /admin/store/listings/<listing-id> -f action=skill -f skill_id=<id> -f reason="app docs"`.
+
+The skill body is the app.md body with maku commands, `maku/` skill refs and a Run section. No prices: the app page shows live pricing.
