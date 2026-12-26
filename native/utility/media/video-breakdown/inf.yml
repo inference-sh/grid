@@ -1,0 +1,33 @@
+namespace: infsh
+name: video-breakdown
+title: Video Breakdown
+description: Splits a video into scenes, transcribes it and describes every shot, then returns a recreation guide, shot list and subtitles someone could use to remake the video.
+metadata:
+    tags:
+        - video-analysis
+        - scene-detection
+        - transcription
+category: video
+default_function: breakdown_video
+images:
+    card: ""
+    thumbnail: ""
+    banner: ""
+env: {}
+kernel: python-3.11
+credentials:
+    elevenlabs:
+        secrets: [ELEVENLABS_KEY]
+        auth:
+            kind: api_key
+            in: header
+            param_name: xi-api-key
+            hosts: [api.elevenlabs.io]
+    gcp:
+        capabilities: [gcp.vertex_ai]
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 4
