@@ -5,13 +5,13 @@ Serving follows the model card. The repository's SGLang kit (sglang/) is the onl
 runtime: SGLang plus the `flint_sglang` model package, FlashInfer 0.6.16.post1, CUTLASS DSL 4.6.2
 and, on Blackwell, a patch to SGLang's FA4 attention kernel. The author ships it as a Docker image
 on SGLang 0.5.16; here requirements.txt installs SGLang 0.5.20 (0.5.16's torch 2.11.0 is flagged)
-and its CUDA 13 stack from PyPI, and setup() runs flint_kit/install.sh against this venv once per
-app version. That is the kit's install.sh with only the FA4 kernel path and hashes moved to
-SGLang 0.5.20's layout; it reads the patch and the wheel from the downloaded kit. On Blackwell it
-runs flint_kit/serve_b300.sh, the kit's script with --disable-piecewise-cuda-graph (removed in
-0.5.20) spelled as the flag it aliased, --cuda-graph-backend-prefill disabled. It
-force-reinstalls the pinned FlashInfer / CUTLASS wheels with --no-deps, which a lock file cannot
-express, applies the FA4 patch and installs the wheel shipped in the repository.
+and its CUDA 13 stack from PyPI. What the kit's install.sh did to that image is in the app's install
+step: requirements.txt installs SGLang with the kit's FA4 patch and FlashInfer pin, and flint_sglang
+with our 0.5.20 port, from the wheels flint_kit/build_wheels.sh builds into flint_kit/whl/, and the
+kit's FlashInfer 0.6.16.post1 / CUTLASS DSL 4.6.2. setup() writes nothing into the venv, which is
+read-only once installed (engine install_mode enforce, INF-1522). On Blackwell it runs
+flint_kit/serve_b300.sh, the kit's script with --disable-piecewise-cuda-graph (removed in 0.5.20)
+spelled as the flag it aliased, --cuda-graph-backend-prefill disabled.
 
 setup() then starts the kit's serve script for this GPU (serve_h200.sh or serve_b300.sh, the
 configurations the model was evaluated with) as a child process on localhost and waits for
@@ -34,11 +34,11 @@ Model: https://huggingface.co/RecursiveSI/flint (Apache 2.0)
 """
 
 import asyncio
+import hashlib
 import json
 import logging
 import os
 import re
-import shutil
 import socket
 import sys
 import time
@@ -61,8 +61,8 @@ from inferencesh.openai import OpenAIChatMixin
 from pydantic import Field
 
 MODEL_ID = "RecursiveSI/flint"
-# setup() executes the repository's install.sh, serve scripts and flint_sglang wheel.
-# Review the diff before moving this.
+# setup() executes the repository's serve scripts; flint_kit/build_wheels.sh builds the kit's patch
+# and flint_sglang wheel at this revision into flint_kit/whl/. Review the diff before moving this.
 REVISION = "2a247be0c0aec895ccb0ac7ca92229ec6df37288"
 SERVED_MODEL_NAME = "flint"
 CONTEXT_LENGTH = 262144
@@ -72,7 +72,8 @@ MIN_VRAM_GB = 140
 # Driver 580 is the first with CUDA 13. Below it the kit needs forward-compatibility libraries.
 MIN_DRIVER_MAJOR = 580
 SERVER_LOG_TAIL = 60
-KIT_MARKER = "flint-kit-installed-sglang0.5.20"
+# The builds of flint_kit/build_wheels.sh that requirements.txt installs.
+PATCHED_BUILDS = {"sglang": "0.5.20+flint1", "flint-sglang": "0.1.4+inf1", "flashinfer-python": "0.6.16.post1"}
 
 # GPU name substring -> serve script in sglang/. Blackwell uses FA4 + trtllm MoE, Hopper FA3 + Triton.
 SERVE_SCRIPTS = [
@@ -334,24 +335,23 @@ def pick_serve_script(gpu: Dict[str, Any]) -> str:
 # SGLang 0.5.20 layout (0.5.16 had it under jit_kernel/flash_attn/cute/).
 FA4_KERNEL = os.path.join("kernels", "ops", "attention", "flash_attn", "cute", "flash_fwd_sm100.py")
 KIT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "flint_kit")
-KIT_INSTALL = os.path.join(KIT_DIR, "install.sh")
 
 
-def unlink_patched_kernel() -> None:
-    """Replace the FA4 kernel file install.sh patches with a regular copy. Worker venvs link
-    package files into the shared uv cache (UV_LINK_MODE=symlink), and `patch` refuses to edit a
-    symlink. Copying keeps the cache's file untouched."""
-    import importlib.util
-
-    spec = importlib.util.find_spec("sglang")
-    if spec is None or not spec.submodule_search_locations:
-        raise RuntimeError("sglang is not installed in this environment")
-    path = os.path.join(list(spec.submodule_search_locations)[0], FA4_KERNEL)
-    if os.path.islink(path):
-        target = os.path.realpath(path)
-        tmp = path + ".copy"
-        shutil.copyfile(target, tmp)
-        os.replace(tmp, path)
+def check_patched_builds() -> None:
+    """Refuse to start without the builds requirements.txt installs: a venv with PyPI's SGLang has
+    neither the FA4 fix nor the flint model package, and nothing may patch it at run time."""
+    from importlib.metadata import PackageNotFoundError, version
+    wrong = []
+    for dist, want in PATCHED_BUILDS.items():
+        try:
+            have = version(dist)
+        except PackageNotFoundError:
+            have = "missing"
+        if have != want:
+            wrong.append(f"{dist} {have} (want {want})")
+    if wrong:
+        raise RuntimeError("this venv does not hold flint_kit/whl's builds: " + ", ".join(wrong) +
+                           "; requirements.txt installs them")
 
 
 def serve_script_path(model_dir: str, script: str) -> str:
@@ -375,6 +375,14 @@ def venv_cuda_home() -> Optional[str]:
         if entry.name == "nvcc" and entry.parent.name == "bin":
             return os.path.dirname(os.path.dirname(os.path.abspath(entry.locate())))
     return None
+
+
+def cuda_toolkit_view_dir(pip_root: str) -> str:
+    """Where the CUDA_HOME view of pip_root goes: the app's cache, not the venv (read-only once
+    installed). One per venv, so a new version's links never meet an old version's."""
+    cache = os.environ.get("XDG_CACHE_HOME") or os.path.join(os.path.expanduser("~"), ".cache")
+    digest = hashlib.sha256(os.path.realpath(pip_root).encode()).hexdigest()[:16]
+    return os.path.join(cache, "flint", f"cuda-toolkit-{digest}")
 
 
 def cuda_toolkit_view(pip_root: str, view: str) -> str:
@@ -420,6 +428,7 @@ class App(OpenAIChatMixin, BaseApp):
         logging.getLogger("httpx").setLevel(logging.WARNING)
         started = time.monotonic()
 
+        check_patched_builds()
         gpu = await self._check_gpu()
         script = pick_serve_script(gpu)
 
@@ -431,7 +440,6 @@ class App(OpenAIChatMixin, BaseApp):
 
         self.server_log: deque = deque(maxlen=SERVER_LOG_TAIL)
         env = self._server_env()
-        await self._install_kit(model_dir, env)
         await self._start_server(model_dir, script, env)
         self.logger.info(f"Flint ready on {gpu['name']} with {script} in {time.monotonic() - started:.1f}s")
 
@@ -459,7 +467,7 @@ class App(OpenAIChatMixin, BaseApp):
         cuda_home = venv_cuda_home()
         if cuda_home is None:
             raise RuntimeError("nvidia-cuda-nvcc is not installed in this venv; requirements.txt must bring it")
-        cuda_home = cuda_toolkit_view(cuda_home, os.path.join(sys.prefix, "cuda-toolkit"))
+        cuda_home = cuda_toolkit_view(cuda_home, cuda_toolkit_view_dir(cuda_home))
         path.append(os.path.join(cuda_home, "bin"))
         env = {**os.environ, "PATH": ":".join(path + [os.environ.get("PATH", "")]), "CUDA_HOME": cuda_home}
         env.pop("CUDA_PATH", None)
@@ -470,36 +478,6 @@ class App(OpenAIChatMixin, BaseApp):
         env["FLASHINFER_USE_CUDA_NORM"] = "1"
         env["SGLANG_EXTERNAL_MODEL_PACKAGE"] = "flint_sglang"
         return env
-
-    async def _install_kit(self, model_dir: str, env: Dict[str, str]) -> None:
-        """Run the kit's install.sh (flint_kit/, adapted to SGLang 0.5.20) against this venv once per
-        app version (the venv persists). The patch and the flint_sglang wheel come from the kit."""
-        marker = os.path.join(sys.prefix, f"{KIT_MARKER}-{REVISION[:12]}")
-        if os.path.exists(marker):
-            self.logger.info("Flint SGLang kit already installed")
-            return
-        if shutil.which("patch", path=env["PATH"]) is None:
-            raise RuntimeError("the `patch` command is missing; packages.txt must list it")
-        kit_dir = os.path.join(model_dir, "sglang")
-        unlink_patched_kernel()
-        started = time.monotonic()
-        self.logger.info("installing the Flint SGLang kit (flint_kit/install.sh)")
-        proc = await asyncio.create_subprocess_exec(
-            "bash", KIT_INSTALL, kit_dir,
-            stdout=asyncio.subprocess.PIPE, stderr=asyncio.subprocess.STDOUT, env=env,
-        )
-        tail: deque = deque(maxlen=SERVER_LOG_TAIL)
-        async for raw in proc.stdout:
-            line = raw.decode(errors="replace").rstrip()
-            if line:
-                tail.append(line)
-                self.logger.info(f"[install] {line}")
-        await proc.wait()
-        if proc.returncode != 0:
-            raise RuntimeError(f"Flint install.sh exited with code {proc.returncode}:\n" + "\n".join(tail))
-        with open(marker, "w") as f:
-            f.write(REVISION)
-        self.logger.info(f"kit installed in {time.monotonic() - started:.1f}s")
 
     async def _start_server(self, model_dir: str, script: str, env: Dict[str, str]) -> None:
         with socket.socket() as s:

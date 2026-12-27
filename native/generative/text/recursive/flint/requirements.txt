@@ -6,14 +6,30 @@ huggingface_hub
 # (GHSA-rrmf-rvhw-rf47, fixed in 2.13.0) and caps setuptools below 82, so this runs SGLang 0.5.20
 # (torch 2.13.0, still transformers 5.12.1), the newest release the kit's flint_sglang 0.1.4 wheel
 # imports against: 0.5.21 moved sglang.srt.layers.communicator. PyPI's torch 2.13.0 is the CUDA 13
-# build. setup() runs flint_kit/install.sh, the kit's install.sh with the FA4 kernel path and hashes
-# of SGLang 0.5.20; it force-reinstalls FlashInfer 0.6.16.post1 and CUTLASS DSL 4.6.2 over SGLang's
-# pins with --no-deps and installs flint_sglang; it calls `pip`, so pip is in the venv.
-sglang==0.5.20
+# build.
+#
+# The kit's install.sh force-reinstalled FlashInfer 0.6.16.post1 over SGLang's pin, patched SGLang's FA4 kernel and installed flint_sglang; setup() ran it into the venv. The
+# venv is read-only after the install step (INF-1522), so all of it is installed here instead:
+# flint_kit/whl/ holds SGLang with the kit's FA4 fix and FlashInfer pin, and flint_sglang with our
+# 0.5.20 port, both built by flint_kit/build_wheels.sh (reproducible: same inputs, same sha256).
+# The paths are relative to this directory: uv reads them from the working directory, and both the
+# CLI's compile (infsh app deploy) and the kernel's install run here.
+sglang @ ./flint_kit/whl/sglang-0.5.20+flint1-cp312-cp312-manylinux_2_34_x86_64.whl
+flint-sglang @ ./flint_kit/whl/flint_sglang-0.1.4+inf1-py3-none-any.whl
+# FlashInfer 0.6.16.post1 (0.6.14 can hang trtllm MoE kernels on Blackwell); its python, cubin and
+# jit-cache wheels move together. cubin and jit-cache are not on PyPI: FlashInfer's release assets,
+# pinned by hash.
+flashinfer-python==0.6.16.post1
+flashinfer-cubin @ https://github.com/flashinfer-ai/flashinfer/releases/download/v0.6.16.post1/flashinfer_cubin-0.6.16.post1-py3-none-any.whl#sha256=19056bac1c9ab84372458504f24c8c06f3447809eb0ce47cd78e9caae0108c00
+flashinfer-jit-cache @ https://github.com/flashinfer-ai/flashinfer/releases/download/v0.6.16.post1/flashinfer_jit_cache-0.6.16.post1+cu130-cp39-abi3-manylinux_2_28_x86_64.whl#sha256=7ec18644d20d5520701086bef4910d0afeb8d4326f8954189256e2beb74b4109
+# CuTe-DSL runtime for the FA4 kernels (4.6.0/4.6.1 hang on sm_103), as the kit pins it.
+nvidia-cutlass-dsl[cu13]==4.6.2
+quack-kernels==0.6.4
+# The kit forced apache-tvm-ffi 0.1.12; SGLang 0.5.20, sgl-deep-gemm and tilelang pin 0.1.11.
+apache-tvm-ffi==0.1.11
 # sglang 0.5.20 needs flash-attn-4>=4.0.0b18, which exists only as a pre-release; pinned so the
 # install resolves without --prerelease allow.
 flash-attn-4==4.0.0b19
 # sglang 0.5.20 pins cuda-tile==1.6.0rc5, also a pre-release; pinned here for the same reason.
 cuda-tile==1.6.0rc5
 sglang-router==0.3.2
-pip
