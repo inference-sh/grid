@@ -125,8 +125,31 @@ def test_kit_files_follow_sglang_0_5_20(tmp_path):
     b300 = open(os.path.join(flint.KIT_DIR, "serve_b300.sh")).read()
     assert "--disable-piecewise-cuda-graph" not in b300.split("exec python3", 1)[1]
     assert "--cuda-graph-backend-prefill disabled" in b300
-    install = open(flint.KIT_INSTALL).read()
-    assert flint.FA4_KERNEL.replace(os.sep, "/") in install
+    build = open(os.path.join(flint.KIT_DIR, "build_wheels.sh")).read()
+    assert flint.FA4_KERNEL.replace(os.sep, "/") in build
+    assert f"REVISION={flint.REVISION}" in build
+
+
+def test_requirements_install_the_kit_builds():
+    here = os.path.join(HERE, "flint")
+    reqs = open(os.path.join(here, "requirements.txt")).read()
+    compiled = open(os.path.join(here, "requirements.txt.compiled")).read()
+    for wheel in ("sglang-0.5.20+flint1-cp312-cp312-manylinux_2_34_x86_64.whl", "flint_sglang-0.1.4+inf1-py3-none-any.whl"):
+        assert f"./flint_kit/whl/{wheel}" in reqs and f"./flint_kit/whl/{wheel}" in compiled
+        assert os.path.exists(os.path.join(here, "flint_kit", "whl", wheel)), wheel
+    assert "flashinfer-python==0.6.16.post1" in compiled
+    # setup() installs nothing: no pip, no patch.
+    assert "\npip==" not in compiled and not os.path.exists(os.path.join(here, "packages.txt"))
+
+
+def test_check_patched_builds(monkeypatch):
+    import importlib.metadata as md
+    have = dict(flint.PATCHED_BUILDS)
+    monkeypatch.setattr(md, "version", lambda dist: have[dist])
+    flint.check_patched_builds()
+    have["sglang"] = "0.5.20"
+    with pytest.raises(RuntimeError, match=r"sglang 0\.5\.20 \(want 0\.5\.20\+flint1\)"):
+        flint.check_patched_builds()
 
 
 def test_fa4_kernel_path_exists_in_installed_sglang():
@@ -154,11 +177,13 @@ def test_server_env_uses_the_venv_cuda_toolkit(tmp_path, monkeypatch):
     lib.mkdir()
     (lib / "libcudart.so.13").touch()
     (lib / "libcudadevrt.a").touch()
-    monkeypatch.setattr(sys, "prefix", str(tmp_path / "venv"))
+    monkeypatch.setenv("XDG_CACHE_HOME", str(tmp_path / "cache"))
     home = str(tmp_path / "nvidia" / "cu13")
     assert flint.venv_cuda_home() == home
     env = flint.App()._server_env()
-    view = str(tmp_path / "venv" / "cuda-toolkit")
+    view = flint.cuda_toolkit_view_dir(home)
+    # In the app's cache, never in the venv (read-only once installed).
+    assert view.startswith(str(tmp_path / "cache" / "flint" / "cuda-toolkit-"))
     assert env["CUDA_HOME"] == view and "CUDA_PATH" not in env
     assert env["PATH"].split(":")[1] == os.path.join(view, "bin")
     assert os.path.realpath(os.path.join(view, "bin", "nvcc")) == str(nvcc)

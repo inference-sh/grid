@@ -1,0 +1,56 @@
+Modified third-party wheels, built by ../build_wheels.sh. Each wheel keeps its own license files in
+its .dist-info directory.
+
+sglang-0.5.20+flint1: SGLang 0.5.20 (https://github.com/sgl-project/sglang, Apache License 2.0),
+modified by inference.sh: the FlashAttention-4 kernel it vendors
+(sglang/kernels/ops/attention/flash_attn/cute/flash_fwd_sm100.py) carries RecursiveSI's
+fa4-learned-sink-fix.patch, and its METADATA pins flashinfer_python[cu13]==0.6.16.post1 where 0.5.20
+pins 0.6.18.
+
+flint_sglang-0.1.4+inf1: flint_sglang 0.1.4 from https://huggingface.co/RecursiveSI/flint (Apache
+License 2.0), modified by inference.sh: flint_sglang/model.py ported to SGLang 0.5.20
+(../flint_sglang-sglang-0.5.20.patch).
+
+The kit's NOTICE, as shipped at revision 2a247be0c0aec895ccb0ac7ca92229ec6df37288:
+
+flint_sglang builds on SGLang (https://github.com/sgl-project/sglang).
+Copyright 2023-2024 SGLang Team. Licensed under the Apache License, Version 2.0 (see LICENSE).
+Portions of flint_sglang/model.py are adapted from SGLang and modified.
+
+fa4-learned-sink-fix.patch modifies the FlashAttention-4 kernel vendored in SGLang
+(https://github.com/Dao-AILab/flash-attention). It fixes learned-sink normalization and includes
+the TMEM-allocation barrier change from Dao-AILab/flash-attention#2913. That code is distributed
+under the following license:
+
+BSD 3-Clause License
+
+Copyright (c) 2022, the respective contributors, as shown by the AUTHORS file.
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice,
+  this list of conditions and the following disclaimer in the documentation
+  and/or other materials provided with the distribution.
+
+* Neither the name of the copyright holder nor the names of its
+  contributors may be used to endorse or promote products derived from
+  this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+install.sh downloads third-party packages at build time (including nvidia-cutlass-dsl, distributed
+under the NVIDIA Software License Agreement); they are governed by their own licenses.
