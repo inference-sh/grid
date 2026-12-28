@@ -21,4 +21,3 @@ native/generative/text/jev/jev-27b-v1-1 transformers  # vllm 0.31.0 caps transfo
 native/generative/text/jev/jev-27b-vl transformers  # vllm 0.32.0 caps transformers < 5.20 (latest vllm 0.34.0: < 5.23)
 native/generative/text/jev/jev-9b transformers  # vllm 0.32.0 caps transformers < 5.20 (latest vllm 0.34.0: < 5.23)
 native/generative/audio/live-transcribe av  # kernel python-3.11; av 19.1.0 needs Python >= 3.12 (faster-whisper -> av)
-native/generative/text/recursive/flint urllib3  # not re-locked: its lock carries the local-wheel lines the CLI lock-format change rewrites; re-lock once that lands
