@@ -23,7 +23,7 @@ kernel: python-3.12
 resources:
     gpu:
         count: 1
-        vram: 15032385536
+        vram: 19327352832  # + the KV cache of a 32k context (CONTEXT_SIZE)
         type: any
     ram: 34359738368
 title: Qwen3 30B A3B
