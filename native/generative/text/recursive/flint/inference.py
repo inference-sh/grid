@@ -1,17 +1,18 @@
 """
 Recursive Flint: a 40B-A2.5B mixture-of-experts coding-agent model, run on our own GPUs.
 
-Serving follows the model card. The repository's SGLang kit (sglang/) is the only supported
-runtime: SGLang plus the `flint_sglang` model package, FlashInfer 0.6.16.post1, CUTLASS DSL 4.6.2
-and, on Blackwell, a patch to SGLang's FA4 attention kernel. The author ships it as a Docker image
-on SGLang 0.5.16; here requirements.txt installs SGLang 0.5.20 (0.5.16's torch 2.11.0 is flagged)
-and its CUDA 13 stack from PyPI. What the kit's install.sh did to that image is in the app's install
-step: requirements.txt installs SGLang with the kit's FA4 patch and FlashInfer pin, and flint_sglang
-with our 0.5.20 port, from the wheels flint_kit/build_wheels.sh builds into flint_kit/whl/, and the
-kit's FlashInfer 0.6.16.post1 / CUTLASS DSL 4.6.2. setup() writes nothing into the venv, which is
-read-only once installed (engine install_mode enforce, INF-1522). On Blackwell it runs
-flint_kit/serve_b300.sh, the kit's script with --disable-piecewise-cuda-graph (removed in 0.5.20)
-spelled as the flag it aliased, --cuda-graph-backend-prefill disabled.
+Serving follows the model card. The repository's SGLang kit (sglang/) is the supported runtime:
+SGLang plus the `flint_sglang` package (parsers, grammar backend, startup checks) and, on
+Blackwell, a patch to SGLang's FA4 attention kernel. The author ships it as a Docker image on
+SGLang 0.5.16; here requirements.txt installs SGLang 1.0.1 (every SGLang advisory affecting 0.5.20
+is fixed by 1.0.0) and its CUDA 13 stack from PyPI. SGLang ships Flint's model from 1.0.0, so
+flint_sglang's model module subclasses SGLang's. What the kit's install.sh did to that image is in
+the app's install step: requirements.txt installs SGLang with the kit's FA4 patch, and flint_sglang
+with flint_kit/flint_sglang-sglang-1.0.1.patch, from the wheels flint_kit/build_wheels.sh builds
+into flint_kit/whl/, with SGLang 1.0.1's FlashInfer 0.7.7 and CUTLASS DSL 4.8.0. setup() writes
+nothing into the venv, which is read-only once installed (engine install_mode enforce, INF-1522).
+On Blackwell it runs flint_kit/serve_b300.sh, the kit's script with --disable-piecewise-cuda-graph
+(removed in 0.5.20) spelled as the flag it aliased, --cuda-graph-backend-prefill disabled.
 
 setup() then starts the kit's serve script for this GPU (serve_h200.sh or serve_b300.sh, the
 configurations the model was evaluated with) as a child process on localhost and waits for
@@ -73,7 +74,7 @@ MIN_VRAM_GB = 140
 MIN_DRIVER_MAJOR = 580
 SERVER_LOG_TAIL = 60
 # The builds of flint_kit/build_wheels.sh that requirements.txt installs.
-PATCHED_BUILDS = {"sglang": "0.5.20+flint1", "flint-sglang": "0.1.4+inf1", "flashinfer-python": "0.6.16.post1"}
+PATCHED_BUILDS = {"sglang": "1.0.1+flint1", "flint-sglang": "0.1.4+inf2", "flashinfer-python": "0.7.7"}
 
 # GPU name substring -> serve script in sglang/. Blackwell uses FA4 + trtllm MoE, Hopper FA3 + Triton.
 SERVE_SCRIPTS = [
@@ -332,7 +333,7 @@ def pick_serve_script(gpu: Dict[str, Any]) -> str:
     )
 
 
-# SGLang 0.5.20 layout (0.5.16 had it under jit_kernel/flash_attn/cute/).
+# SGLang's layout since 0.5.20 (0.5.16 had it under jit_kernel/flash_attn/cute/).
 FA4_KERNEL = os.path.join("kernels", "ops", "attention", "flash_attn", "cute", "flash_fwd_sm100.py")
 KIT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "flint_kit")
 

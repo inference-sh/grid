@@ -2,34 +2,36 @@ pydantic>=2.0.0
 inferencesh>=0.27.4
 httpx>=0.27.0,<1.0
 huggingface_hub
-# The Flint kit is validated on SGLang 0.5.16 (torch 2.11.0+cu130). 0.5.16's torch 2.11.0 is flagged
-# (GHSA-rrmf-rvhw-rf47, fixed in 2.13.0) and caps setuptools below 82, so this runs SGLang 0.5.20
-# (torch 2.13.0, still transformers 5.12.1), the newest release the kit's flint_sglang 0.1.4 wheel
-# imports against: 0.5.21 moved sglang.srt.layers.communicator. PyPI's torch 2.13.0 is the CUDA 13
-# build.
+# The Flint kit is validated on SGLang 0.5.16 (torch 2.11.0+cu130). This runs SGLang 1.0.1: every
+# SGLang advisory that affects 0.5.20 is fixed by 1.0.0 (GHSA-fm7p-7wpc-xq28, GHSA-cpqq-22v3-2wfm,
+# GHSA-r8xv-p3w3-58q4, GHSA-5jxr-6mc9-56hw, GHSA-7rjx-jh4w-pgw6 and the earlier 0.5.21-0.5.23
+# fixes). SGLang ships Flint's model, config and "flint" parsers from 1.0.0; the kit's flint_sglang
+# 0.1.4 still adds the "flint" grammar backend and its own parsers. 1.0.1 brings torch 2.15.0,
+# transformers 5.19.0, FlashInfer 0.7.7 and CUTLASS DSL 4.8.0. PyPI's torch is the CUDA 13 build.
 #
-# The kit's install.sh force-reinstalled FlashInfer 0.6.16.post1 over SGLang's pin, patched SGLang's FA4 kernel and installed flint_sglang; setup() ran it into the venv. The
-# venv is read-only after the install step (INF-1522), so all of it is installed here instead:
-# flint_kit/whl/ holds SGLang with the kit's FA4 fix and FlashInfer pin, and flint_sglang with our
-# 0.5.20 port, both built by flint_kit/build_wheels.sh (reproducible: same inputs, same sha256).
-# The paths are relative to this directory: uv reads them from the working directory, and both the
-# CLI's compile (infsh app deploy) and the kernel's install run here.
-sglang @ ./flint_kit/whl/sglang-0.5.20+flint1-cp312-cp312-manylinux_2_34_x86_64.whl
-flint-sglang @ ./flint_kit/whl/flint_sglang-0.1.4+inf1-py3-none-any.whl
-# FlashInfer 0.6.16.post1 (0.6.14 can hang trtllm MoE kernels on Blackwell); its python, cubin and
-# jit-cache wheels move together. cubin and jit-cache are not on PyPI: FlashInfer's release assets,
-# pinned by hash.
-flashinfer-python==0.6.16.post1
-flashinfer-cubin @ https://github.com/flashinfer-ai/flashinfer/releases/download/v0.6.16.post1/flashinfer_cubin-0.6.16.post1-py3-none-any.whl#sha256=19056bac1c9ab84372458504f24c8c06f3447809eb0ce47cd78e9caae0108c00
-flashinfer-jit-cache @ https://github.com/flashinfer-ai/flashinfer/releases/download/v0.6.16.post1/flashinfer_jit_cache-0.6.16.post1+cu130-cp39-abi3-manylinux_2_28_x86_64.whl#sha256=7ec18644d20d5520701086bef4910d0afeb8d4326f8954189256e2beb74b4109
-# CuTe-DSL runtime for the FA4 kernels (4.6.0/4.6.1 hang on sm_103), as the kit pins it.
-nvidia-cutlass-dsl[cu13]==4.6.2
-quack-kernels==0.6.4
-# The kit forced apache-tvm-ffi 0.1.12; SGLang 0.5.20, sgl-deep-gemm and tilelang pin 0.1.11.
-apache-tvm-ffi==0.1.11
-# sglang 0.5.20 needs flash-attn-4>=4.0.0b18, which exists only as a pre-release; pinned so the
-# install resolves without --prerelease allow.
-flash-attn-4==4.0.0b19
-# sglang 0.5.20 pins cuda-tile==1.6.0rc5, also a pre-release; pinned here for the same reason.
-cuda-tile==1.6.0rc5
+# The kit's install.sh patched SGLang's FA4 kernel and installed flint_sglang into the image; the
+# venv is read-only after the install step (INF-1522), so both are installed here instead:
+# flint_kit/whl/ holds SGLang with the kit's FA4 fix, and flint_sglang with
+# flint_sglang-sglang-1.0.1.patch, both built by flint_kit/build_wheels.sh (reproducible: same
+# inputs, same sha256). The paths are relative to this directory: uv reads them from the working
+# directory, and both the CLI's compile (infsh app deploy) and the kernel's install run here.
+sglang @ ./flint_kit/whl/sglang-1.0.1+flint1-cp312-cp312-manylinux_2_34_x86_64.whl
+flint-sglang @ ./flint_kit/whl/flint_sglang-0.1.4+inf2-py3-none-any.whl
+# FlashInfer at SGLang 1.0.1's pin, 0.7.7 (the kit's 0.6.16.post1 replaced 0.6.14, which can hang
+# trtllm MoE kernels on Blackwell); its python, cubin and jit-cache wheels move together. cubin and
+# jit-cache are not on PyPI: FlashInfer's release assets, pinned by hash. From 0.7 jit-cache is a
+# meta wheel that requires one wheel per GPU architecture (1.6 GB together, as the one 0.6 wheel).
+flashinfer-python==0.7.7
+flashinfer-cubin @ https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.7/flashinfer_cubin-0.7.7-py3-none-any.whl#sha256=713a28645f6ca3a46fd7b78311a1a432aef63e80b59caf71a4c7166443be4a33
+flashinfer-jit-cache @ https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.7/flashinfer_jit_cache-0.7.7+cu130-cp39-abi3-manylinux_2_28_x86_64.whl#sha256=7dc8f5fef8f61542f12314684107b61909dcf271e749879133d1ccd135736e9c
+flashinfer-jit-cache-sm80 @ https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.7/flashinfer_jit_cache_sm80-0.7.7+cu130-cp39-abi3-manylinux_2_28_x86_64.whl#sha256=17b4ecaf15c4167a4102e8c403ea4ae2fa48b07de7974c00054eca5dce3a26c0
+flashinfer-jit-cache-sm89 @ https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.7/flashinfer_jit_cache_sm89-0.7.7+cu130-cp39-abi3-manylinux_2_28_x86_64.whl#sha256=0cdc8cb122541b86abc60482d99252ac719ea28eb850109d403dc67eb7701d7d
+flashinfer-jit-cache-sm90a @ https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.7/flashinfer_jit_cache_sm90a-0.7.7+cu130-cp39-abi3-manylinux_2_28_x86_64.whl#sha256=2d484adbca8c7cc55dcffc116fca89cfc8eb02899125bad63d59dd4343b67896
+flashinfer-jit-cache-sm100a @ https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.7/flashinfer_jit_cache_sm100a-0.7.7+cu130-cp39-abi3-manylinux_2_28_x86_64.whl#sha256=084012e7a4929dc8433619d9cd35c114f9fc274f731b81eaefcca83844803432
+flashinfer-jit-cache-sm103a @ https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.7/flashinfer_jit_cache_sm103a-0.7.7+cu130-cp39-abi3-manylinux_2_28_x86_64.whl#sha256=de6df71158d66249edf6b3a0b63518eed55531d3aade8620cc64f0e4205017f1
+flashinfer-jit-cache-sm120f @ https://github.com/flashinfer-ai/flashinfer/releases/download/v0.7.7/flashinfer_jit_cache_sm120f-0.7.7+cu130-cp39-abi3-manylinux_2_28_x86_64.whl#sha256=fc3b7c02fa94c8dfe63b84e491298aa2d5b1ca72aaafe40440984ce7a640ef21
+# CuTe-DSL runtime for the FA4 kernels at SGLang 1.0.1's pins (the kit's 4.6.2 avoided 4.6.0/4.6.1,
+# which hang on sm_103).
+nvidia-cutlass-dsl[cu13]==4.8.0
+quack-kernels==0.6.5
 sglang-router==0.3.2

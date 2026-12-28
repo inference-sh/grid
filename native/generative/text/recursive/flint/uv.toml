@@ -1,0 +1,6 @@
+# sglang 1.0.1 caps pillow below 13 so its Rust multimodal image pipeline matches Pillow 12.x bicubic
+# resizing (still capped on sglang main). Flint is text only and the app refuses images, so that
+# pipeline never runs; pillow 13.0.0 fixes the Pillow advisories 12.3.0 carries.
+override-dependencies = [
+    "pillow>=13.0.0",
+]

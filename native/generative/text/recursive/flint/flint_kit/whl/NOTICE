@@ -1,15 +1,15 @@
 Modified third-party wheels, built by ../build_wheels.sh. Each wheel keeps its own license files in
 its .dist-info directory.
 
-sglang-0.5.20+flint1: SGLang 0.5.20 (https://github.com/sgl-project/sglang, Apache License 2.0),
+sglang-1.0.1+flint1: SGLang 1.0.1 (https://github.com/sgl-project/sglang, Apache License 2.0),
 modified by inference.sh: the FlashAttention-4 kernel it vendors
 (sglang/kernels/ops/attention/flash_attn/cute/flash_fwd_sm100.py) carries RecursiveSI's
-fa4-learned-sink-fix.patch, and its METADATA pins flashinfer_python[cu13]==0.6.16.post1 where 0.5.20
-pins 0.6.18.
+fa4-learned-sink-fix.patch.
 
-flint_sglang-0.1.4+inf1: flint_sglang 0.1.4 from https://huggingface.co/RecursiveSI/flint (Apache
-License 2.0), modified by inference.sh: flint_sglang/model.py ported to SGLang 0.5.20
-(../flint_sglang-sglang-0.5.20.patch).
+flint_sglang-0.1.4+inf2: flint_sglang 0.1.4 from https://huggingface.co/RecursiveSI/flint (Apache
+License 2.0), modified by inference.sh: flint_sglang/model.py subclasses SGLang 1.0's Flint model
+and flint_sglang/plugin.py registers over SGLang 1.0's Flint parsers
+(../flint_sglang-sglang-1.0.1.patch).
 
 The kit's NOTICE, as shipped at revision 2a247be0c0aec895ccb0ac7ca92229ec6df37288:
 
