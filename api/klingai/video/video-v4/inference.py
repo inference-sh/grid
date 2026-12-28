@@ -148,7 +148,7 @@ class App(BaseApp):
 
         # Kling bills usage.output_duration (the target length), not the file length.
         usage = result.usage or {}
-        self.logger.info(f"Usage: {usage}, billing: {result.billing}, file duration: {video_out.duration}")
+        self.logger.info(f"Output duration: {usage.get('output_duration')}, file duration: {video_out.duration}")
         try:
             billed_seconds = float(usage.get("output_duration") or input_data.duration)
         except (TypeError, ValueError):
