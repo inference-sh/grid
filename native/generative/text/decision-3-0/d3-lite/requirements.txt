@@ -4,8 +4,9 @@ inferencesh>=0.23.0
 # workers whose NVIDIA driver stops at CUDA 12; the CUDA 12.6 builds have no kernels for newer GPUs.
 torch @ https://download.pytorch.org/whl/cu129/torch-2.13.0%2Bcu129-cp312-cp312-manylinux_2_28_x86_64.whl
 torchvision @ https://download.pytorch.org/whl/cu129/torchvision-0.28.0%2Bcu129-cp312-cp312-manylinux_2_28_x86_64.whl
-# The runtime's own pins (requirements.txt of the repository).
-transformers==5.17.0
+# The runtime's own pins (requirements.txt of the repository), except transformers:
+# the repository pins 5.17.0; 5.27.1 fixes CVE-2026-145808 (transformers serve).
+transformers==5.27.1
 flash-linear-attention==0.5.2
 einops
 accelerate

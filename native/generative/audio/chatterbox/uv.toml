@@ -4,7 +4,7 @@ override-dependencies = [
     "gradio ; sys_platform == 'never'",
     "torch==2.15.0",
     "torchaudio==2.11.1",
-    "transformers==5.22.1",
+    "transformers==5.27.1",
     "safetensors==0.8.0",
     "diffusers>=0.42.1",
     # chatterbox-tts caps numpy below 2 on Python < 3.13 only; its 3.13 range is numpy 2

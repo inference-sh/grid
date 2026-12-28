@@ -34,7 +34,7 @@ SECURITY_FLOORS = {
     "anthropic": Version("1.10.0"),  # AIKIDO-2026-451947, -480854 (0.117.0), -859572 (1.10.0)
     "matplotlib": Version("3.10.9"),  # AIKIDO-2026-10536 (eval in axes.prop_cycle)
     "requests": Version("2.34.0"),  # AIKIDO-2026-106840, CVE-2026-25645
-    "urllib3": Version("2.8.0"),  # CVE-2026-44431 (2.7.0), CVE-2026-97687/97688/97689 (2.8.0)
+    "urllib3": Version("2.8.1"),  # CVE-2026-44431 (2.7.0), CVE-2026-97687/97688/97689 (2.8.0), CVE-2026-141412/141413/141414 (2.8.1)
     "numpy": Version("2.5.5"),  # AIKIDO-2026-795744 (2.4.5), -125890 (2.5.2), -344675, -775417 (2.5.3), Aikido group 36116263 (2.5.5); 2.5 needs Python 3.12
     "scipy": Version("1.18.1"),  # AIKIDO-2026-950571; 1.18 needs Python 3.12
     "timm": Version("1.0.28"),  # AIKIDO-2026-873810
@@ -47,7 +47,8 @@ SECURITY_FLOORS = {
     "regex": Version("2026.8.31"),  # AIKIDO-2026-447516
     "fsspec": Version("2026.6.0"),  # CVE-2026-104851
     "oauthlib": Version("4.0.0"),  # CVE-2026-118669
-    "transformers": Version("5.15.0"),  # CVE-2026-4372 (5.3.0), AIKIDO-2026-295187 (5.13.0), -614493 (5.14.0), -391542 (5.15.0)
+    "transformers": Version("5.25.0"),  # CVE-2026-4372 (5.3.0), AIKIDO-2026-295187 (5.13.0), -614493 (5.14.0), -391542 (5.15.0), CVE-2026-145808 (5.25.0)
+    "av": Version("19.1.0"),  # AIKIDO-2026-409945, -381574 (bundled FFmpeg dynaudnorm/deband, fixed in FFmpeg 9.1); 19.1 needs Python 3.12
     # Aikido groups open on 2026-12-07 (each line: the "update to" version Aikido names).
     "grpcio": Version("1.84.2"),  # Aikido group 59388762
     "scrapy": Version("2.20.0"),  # Aikido group 67208183

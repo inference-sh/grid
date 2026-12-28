@@ -59,7 +59,7 @@ idna==3.21
     #   httpx2
     #   requests
     #   yarl
-inferencesh==0.50.0
+inferencesh==0.60.0
     # via -r requirements.txt
 msgpack==1.2.4
     # via fal-client
@@ -114,7 +114,7 @@ typing-extensions==4.16.0
     #   typing-inspection
 typing-inspection==0.4.5
     # via pydantic
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
 websockets==17.4
     # via

@@ -5,5 +5,5 @@ numpy>=1.23.5
 audioseal==0.2.1
 omegaconf==2.3.0
 einops==0.8.1
-av>=19.0.2
+av>=19.1.0
 huggingface-hub==2.4.0 # audioseal downloads its checkpoints through it

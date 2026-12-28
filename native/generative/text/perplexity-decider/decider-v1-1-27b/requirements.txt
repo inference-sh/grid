@@ -5,10 +5,11 @@ inferencesh>=0.20.0
 # CUDA 12.9 build; its CUDA 12.6 build has no kernels for newer GPUs.
 torch @ https://download.pytorch.org/whl/cu129/torch-2.13.0%2Bcu129-cp312-cp312-manylinux_2_28_x86_64.whl
 torchvision @ https://download.pytorch.org/whl/cu129/torchvision-0.28.0%2Bcu129-cp312-cp312-manylinux_2_28_x86_64.whl
-transformers==5.17.0
+transformers==5.27.1
 accelerate
 pillow>=13.0.0
 safetensors
 huggingface_hub
-kernels==0.16.1
+# The model card pins kernels 0.16.1 with transformers 5.17.0; transformers 5.27.1 (CVE-2026-145808) needs kernels>=0.19.1,<0.20.
+kernels>=0.19.1,<0.20
 flash-linear-attention==0.5.2

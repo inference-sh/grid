@@ -4,7 +4,7 @@ torch==2.15.0
 gguf>=0.13.0
 tqdm
 diffusers>=0.38.0
-transformers>=5.5.0
+transformers>=5.25.0
 huggingface_hub
 accelerate
 sentencepiece

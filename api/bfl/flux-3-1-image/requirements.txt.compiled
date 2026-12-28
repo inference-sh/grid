@@ -22,7 +22,7 @@ idna==3.21
     #   anyio
     #   httpx
     #   requests
-inferencesh==0.45.0
+inferencesh==0.60.0
     # via -r requirements.txt
 pillow==13.0.0
     # via inferencesh
@@ -44,5 +44,5 @@ typing-extensions==4.16.0
     #   typing-inspection
 typing-inspection==0.4.5
     # via pydantic
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests

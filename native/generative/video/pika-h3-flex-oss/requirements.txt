@@ -7,10 +7,10 @@ torchvision @ https://download.pytorch.org/whl/cu129/torchvision-0.28.0%2Bcu129-
 # Pika H3 Flex ships in Diffusers main only (modular pipeline + MiniMax-H3 blocks). This is the commit the
 # official examples (examples/_common.py CODE_REVISION) were validated against.
 diffusers @ https://github.com/huggingface/diffusers/archive/d0b9b1b5a540e5f9df2f8ec236347bf9c5aa7d1f.tar.gz
-transformers==5.15.0
+transformers==5.27.1
 peft==0.20.0
 accelerate==1.14.0
-av==19.0.2
+av==19.1.0
 safetensors==0.8.0
 huggingface_hub>=1.32.0
 numpy
