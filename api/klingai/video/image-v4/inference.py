@@ -183,9 +183,7 @@ class App(BaseApp):
         image_outs = [o for o in (result.outputs or []) if o.type == "image" and o.url]
         if not image_outs:
             raise RuntimeError("No image URL in the result: %s" % (result.message or "no outputs"))
-        self.logger.info(
-            "Outputs: %d, usage: %s, billing: %s" % (len(image_outs), result.usage, result.billing)
-        )
+        self.logger.info("Outputs: %d" % len(image_outs))
 
         files = []
         width = height = 0
