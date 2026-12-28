@@ -1,45 +1,26 @@
-{{ '<bos>' }}
-{%- if messages[0]['role'] == 'system' -%}
-    {%- if messages[0]['content'] is string -%}
-        {%- set first_user_prefix = messages[0]['content'] + '\n\n' -%}
+{#- Mistral's chat format for Magistral Small 2506: the template embedded in the
+    GGUF (lmstudio-community/Magistral-Small-2506-GGUF), with content given as a
+    string or as a list of text parts. The app always sends a system message
+    (system_prompt defaults to templates/system_prompt.txt). -#}
+{%- macro text(content) -%}
+    {%- if content is string -%}
+        {{- content -}}
     {%- else -%}
-        {%- set first_user_prefix = messages[0]['content'][0]['text'] + '\n\n' -%}
-    {%- endif -%}
-    {%- set loop_messages = messages[1:] -%}
-{%- else -%}
-    {%- set first_user_prefix = "" -%}
-    {%- set loop_messages = messages -%}
-{%- endif -%}
-
-{%- for message in loop_messages -%}
-    {%- if (message['role'] == 'user') != (loop.index0 % 2 == 0) -%}
-        {{ raise_exception("Conversation roles must alternate user/assistant/user/assistant/...") }}
-    {%- endif -%}
-
-    {%- if (message['role'] == 'assistant') -%}
-        {%- set role = "model" -%}
-    {%- else -%}
-        {%- set role = message['role'] -%}
-    {%- endif -%}
-
-    {{ '<start_of_turn>' + role + '\n' + (first_user_prefix if loop.first else "") }}
-
-    {%- if message['content'] is string -%}
-        {{ message['content'] | trim }}
-    {%- elif message['content'] is iterable -%}
-        {%- for item in message['content'] -%}
-            {%- if item['type'] == 'image_url' -%}
-                {{ '<start_of_image>' }}
-            {%- elif item['type'] == 'text' -%}
-                {{ item['text'] | trim }}
-            {%- endif -%}
+        {%- for item in content if item['type'] == 'text' -%}
+            {{- item['text'] -}}
         {%- endfor -%}
-    {%- else -%}
-        {{ raise_exception("Invalid content type") }}
     {%- endif -%}
-    {{ '<end_of_turn>\n' }}
-{%- endfor -%}
+{%- endmacro -%}
 
-{%- if add_generation_prompt -%}
-    {{ '<start_of_turn>model\n' }}
-{%- endif -%}
+{{- bos_token -}}
+{%- for message in messages -%}
+    {%- if message['role'] == 'system' -%}
+        {{- '[SYSTEM_PROMPT]' + text(message['content']) + '[/SYSTEM_PROMPT]' -}}
+    {%- elif message['role'] == 'user' -%}
+        {{- '[INST]' + text(message['content']) + '[/INST]' -}}
+    {%- elif message['role'] == 'assistant' -%}
+        {{- text(message['content']) + eos_token -}}
+    {%- else -%}
+        {{- raise_exception('Only user, system and assistant roles are supported!') -}}
+    {%- endif -%}
+{%- endfor -%}

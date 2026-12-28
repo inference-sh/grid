@@ -39,8 +39,8 @@ with open(os.path.join(os.path.dirname(__file__), "templates/system_prompt.txt")
 
 jinja_formatter = Jinja2ChatFormatter(
     MAGISTRAL_JINJA_TEMPLATE,
-    eos_token="<end_of_turn>",
-    bos_token="<bos>"
+    eos_token="</s>",
+    bos_token="<s>"
 )
 
 # Mistral recommended (https://huggingface.co/mistralai/Magistral-Small-2506).
@@ -144,7 +144,7 @@ class App(OpenAIChatMixin, BaseApp):
             # generic defaults never apply.
             kwargs=sampling_params(input_data, SAMPLING_DEFAULTS, fields=LLAMA_SAMPLING_FIELDS),
             response_format=input_data.response_format,
-            stop=['<end_of_turn>'],
+            stop=['</s>'],
             output_cls=AppOutput,
             with_deltas=True,
         )
