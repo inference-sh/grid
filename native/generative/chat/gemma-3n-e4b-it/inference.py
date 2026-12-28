@@ -32,6 +32,11 @@ import os.path
 MODEL_REPO = "unsloth/gemma-3n-E4B-it-GGUF"
 MODEL_FILENAME = "gemma-3n-E4B-it-F16.gguf"
 
+# The context window the model loads with, and the size agents compact
+# against (context_size). 32k: a 4096 window is smaller than an agent's own
+# system prompt and tools, and compacted on every turn.
+CONTEXT_SIZE = 32768
+
 # Google recommended for Gemma 3n (https://huggingface.co/unsloth/gemma-3n-E4B-it-GGUF).
 SAMPLING_DEFAULTS = {"temperature": 1.0, "top_k": 64, "top_p": 0.95, "min_p": 0.0}
 # The LLMInput sampling fields llama.cpp's create_chat_completion takes by the same name.
@@ -43,7 +48,7 @@ class AppInput(LLMInput):
         description="The system prompt to use for the model",
         default="You are Gemma, a helpful and knowledgeable AI assistant.",
     )
-    pass
+    context_size: int = Field(default=CONTEXT_SIZE)
 
 class AppOutput(LLMOutput):
     """Gemma 3N E4B IT output model with token usage and timing information."""
@@ -81,8 +86,7 @@ class App(OpenAIChatMixin, BaseApp):
         self.last_context_size = None
 
     async def setup(self, metadata):
-        # Use context_size from input if provided, else default
-        n_ctx = 4096
+        n_ctx = CONTEXT_SIZE
         # We don't have the projection model for this model yet
         # Download CLIP model from Hugging Face Hub
         # print(f"Downloading CLIP model from {vision_config['mmproj_repo']}...")
@@ -96,7 +100,6 @@ class App(OpenAIChatMixin, BaseApp):
         # print(f"Initializing Gemma3ChatHandler with clip model: {clip_model_path}")
         # self.chat_handler = Gemma3ChatHandler(clip_model_path=clip_model_path)
         
-        # Use context_size from input if provided, else default
         self.last_context_size = n_ctx
 
         print("Downloading and initializing Gemma model...")

@@ -31,6 +31,11 @@ vision_config = {
 MODEL_REPO = "unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF"
 MODEL_FILENAME = "Mistral-Small-3.2-24B-Instruct-2506-BF16.gguf"
 
+# The context window the model loads with, and the size agents compact
+# against (context_size). 32k: a 4096 window is smaller than an agent's own
+# system prompt and tools, and compacted on every turn.
+CONTEXT_SIZE = 32768
+
 # Load the template and system prompt
 with open(os.path.join(os.path.dirname(__file__), "templates/template.jinja"), "r") as f:
     MAGISTRAL_JINJA_TEMPLATE = f.read()
@@ -49,7 +54,7 @@ class AppInput(LLMInput):
         description="The system prompt to use for the model",
         default=SYSTEM_PROMPT,
     )
-    pass
+    context_size: int = Field(default=CONTEXT_SIZE)
 
 class AppOutput(LLMOutput):
     """Mistral Small 3.2 24B IT 2506 output model with token usage and timing information."""
@@ -76,8 +81,7 @@ class App(OpenAIChatMixin, BaseApp):
         self.last_context_size = None
 
     async def setup(self, metadata):
-        # Use context_size from input if provided, else default
-        n_ctx = 4096
+        n_ctx = CONTEXT_SIZE
         self.last_context_size = n_ctx
         try:
             # Download CLIP model from Hugging Face Hub

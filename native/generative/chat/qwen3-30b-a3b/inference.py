@@ -23,6 +23,11 @@ import os.path
 MODEL_REPO = "lmstudio-community/Qwen3-30B-A3B-GGUF"
 MODEL_FILENAME = "Qwen3-30B-A3B-Q8_0.gguf"
 
+# The context window the model loads with, and the size agents compact
+# against (context_size). 32k: a 4096 window is smaller than an agent's own
+# system prompt and tools, and compacted on every turn.
+CONTEXT_SIZE = 32768
+
 # Qwen3 model card, thinking mode (https://huggingface.co/Qwen/Qwen3-30B-A3B).
 SAMPLING_DEFAULTS = {"temperature": 0.6, "top_p": 0.95, "top_k": 20, "min_p": 0.0}
 # The LLMInput sampling fields llama.cpp's create_chat_completion takes by the same name.
@@ -34,7 +39,7 @@ class AppInput(LLMInput):
         description="The system prompt to use for the model",
         default="You are Qwen3, a helpful and knowledgeable AI assistant.",
     )
-    pass
+    context_size: int = Field(default=CONTEXT_SIZE)
 
 class AppOutput(LLMOutput):
     """Qwen3 30B A3B output model with token usage and timing information."""
@@ -65,8 +70,7 @@ class App(OpenAIChatMixin, BaseApp):
         self.last_context_size = None
 
     async def setup(self, metadata):
-        # Use context_size from input if provided, else default
-        n_ctx = 4096
+        n_ctx = CONTEXT_SIZE
         self.last_context_size = n_ctx
 
         print("Downloading and initializing Qwen3 model...")
