@@ -27,7 +27,7 @@ pytorch_msssim
 tensorboard
 calflops
 # pinned: --prerelease allow otherwise pulls dev/rc builds
-transformers==5.22.1
+transformers==5.27.1
 tokenizers==0.23.3
 safetensors==0.8.0
 protobuf==7.36.2
@@ -37,5 +37,5 @@ tqdm
 timm
 scipy
 ffmpeg-python
-av>=19.0.2 # AIKIDO high fixed in 19.0.2 (dd19d6ce)
+av>=19.1.0 # AIKIDO-2026-409945, -381574 (FFmpeg dynaudnorm/deband) fixed in 19.1.0 (bundles FFmpeg 9.1)
 huggingface-hub==2.4.0 # imported directly; the engine base no longer provides it

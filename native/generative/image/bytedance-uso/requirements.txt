@@ -10,7 +10,7 @@ torchvision==0.29.1
 accelerate>=1.1.1
 # transformers 5.x drops slow tokenizers: the T5 sentencepiece conversion needs protobuf.
 # tokenizers pinned to a final release (0.23 prereleases break RobertaProcessing(cls=...))
-transformers==5.22.1
+transformers==5.27.1
 tokenizers==0.23.3
 protobuf
 

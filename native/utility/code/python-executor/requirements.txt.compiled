@@ -33,7 +33,7 @@ attrs==26.1.0
     #   twisted
 automat==25.4.16
     # via twisted
-av==19.0.2
+av==19.1.0
     # via -r requirements.txt
 backports-zstd==1.8.0
     # via scrapy
@@ -187,7 +187,7 @@ importlib-metadata==10.1.0
     # via dash
 incremental==24.11.0
     # via twisted
-inferencesh==0.51.0
+inferencesh==0.60.0
     # via -r requirements.txt
 iniconfig==2.3.1
     # via pytest
@@ -635,7 +635,7 @@ typing-inspection==0.4.4
     # via pydantic
 tzdata==2026.6
     # via python-dateutil
-urllib3==2.8.0
+urllib3==2.8.1
     # via
     #   requests
     #   selenium

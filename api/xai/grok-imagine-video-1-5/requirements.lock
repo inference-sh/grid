@@ -13,7 +13,7 @@ h11==0.16.0
 httpcore==1.0.9
 httpx==0.28.1
 idna==3.20
-inferencesh==0.38.10
+inferencesh==0.60.0
 multidict==6.9.1
 opentelemetry-api==1.44.0
 opentelemetry-sdk==1.44.0
@@ -22,12 +22,12 @@ packaging==25.0
 pillow==13.0.0
 propcache==0.5.4
 protobuf==6.33.6
-pydantic==2.14.0b2
-pydantic-core==2.49.0
+pydantic==2.14.4
+pydantic-core==2.50.5
 requests==2.34.2
 tqdm==4.70.1
 typing-extensions==4.16.0
 typing-inspection==0.4.4
-urllib3==2.8.0
+urllib3==2.8.1
 xai-sdk==1.19.0
 yarl==1.25.1

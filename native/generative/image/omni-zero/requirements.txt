@@ -14,7 +14,7 @@ Pillow>=13.0.0
 # (`CUDA error: no kernel image is available for execution on the device`)
 torch==2.15.0
 torchsde==0.2.6
-transformers==5.22.1
+transformers==5.27.1
 # pinned to the deployed version: 1.27 fails to load its CUDA libs on the
 # GPU-less deploy host, and insightface imports onnxruntime at module scope
 onnxruntime-gpu==1.22.0

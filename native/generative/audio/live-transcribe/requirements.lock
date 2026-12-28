@@ -15,11 +15,11 @@ httpcore2==2.18.0
 httpx2==2.18.0
 huggingface-hub==2.5.0
 idna==3.20
-inferencesh==0.43.1
+inferencesh==0.60.0
 numpy==2.4.6
 onnxruntime==1.32.0
 packaging==26.4
-protobuf==7.37.0rc3
+protobuf==7.37.1
 pydantic==2.14.4
 pydantic-core==2.50.5
 pyyaml==6.0.4
@@ -29,4 +29,4 @@ tqdm==4.70.1
 truststore==0.10.5
 typing-extensions==4.16.0
 typing-inspection==0.4.5
-urllib3==2.8.0
+urllib3==2.8.1

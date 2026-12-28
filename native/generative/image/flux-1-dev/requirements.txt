@@ -4,7 +4,7 @@ torch==2.15.0 # must match the prebuilt flash-attn wheel below (cu132torch2.15)
 gguf>=0.13.0
 tqdm
 diffusers>=0.38.0
-transformers==5.22.1
+transformers==5.27.1
 tokenizers==0.23.3 # transformers >= 5.22 passes RobertaProcessing args positionally (0.23 dropped the cls kwarg)
 huggingface_hub
 accelerate

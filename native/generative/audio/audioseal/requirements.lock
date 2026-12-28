@@ -2,7 +2,7 @@ annotated-types==0.8.0
 antlr4-python3-runtime==4.9.3
 anyio==4.16.0
 audioseal==0.2.1
-av==19.0.2
+av==19.1.0
 certifi==2026.11.20
 charset-normalizer==3.5.3
 click==8.5.1
@@ -18,10 +18,10 @@ httpcore2==2.18.0
 httpx2==2.18.0
 huggingface-hub==2.4.0
 idna==3.20
-inferencesh==0.43.1
+inferencesh==0.60.0
 jinja2==3.1.6
 markupsafe==3.0.4
-mpmath==1.4.1
+mpmath==1.3.0
 networkx==3.7
 numpy==2.5.5
 nvidia-cublas==13.4.1.3
@@ -46,11 +46,11 @@ pydantic-core==2.50.5
 pyyaml==6.0.4
 requests==2.34.2
 setuptools==84.2.1
-sympy==1.15.0rc3
+sympy==1.14.0
 torch==2.15.0
 tqdm==4.70.1
 triton==3.9.0
 truststore==0.10.5
 typing-extensions==4.16.0
 typing-inspection==0.4.5
-urllib3==2.8.0
+urllib3==2.8.1

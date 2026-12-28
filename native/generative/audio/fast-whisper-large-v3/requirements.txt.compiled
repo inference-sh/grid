@@ -68,7 +68,7 @@ idna==3.20
     #   anyio
     #   httpx2
     #   requests
-inferencesh==0.58.0
+inferencesh==0.60.0
     # via -r requirements.txt
 jinja2==3.1.6
     # via torch
@@ -261,7 +261,7 @@ typing-inspection==0.4.5
     # via pydantic
 tzdata==2026.6
     # via python-dateutil
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
 whisper-timestamped==1.15.9
     # via -r requirements.txt
