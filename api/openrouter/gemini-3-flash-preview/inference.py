@@ -1,13 +1,13 @@
 from typing import AsyncGenerator, Optional, Union
 from pydantic import Field
 
-from inferencesh.models.llm import LLMDelta, LLMInput
-from .openrouter import OpenRouterChatApp, OpenRouterOutput
+from inferencesh.models.llm import LLMDelta
+from .openrouter import OpenRouterChatApp, OpenRouterInput, OpenRouterOutput
 
 DEFAULT_MODEL = "google/gemini-3-flash-preview"
 
 
-class AppInput(LLMInput):
+class AppInput(OpenRouterInput):
     """OpenRouter input model with reasoning and tools support."""
     reasoning_exclude: bool = Field(default=False, description="Exclude reasoning tokens from response")
     context_size: int = Field(default=1048576, description="The context size for the model.")

@@ -26,7 +26,7 @@ If `app-dir` is omitted, it derives one from the model ID (e.g. `anthropic/claud
 
 ## How it works
 
-All apps share a single `openrouter.py` helper (symlinked into each app dir) that handles streaming, tool calls, reasoning, and usage tracking. It also defines the app base: `OpenRouterChatApp` (setup, the delta-streaming run body, and the `openai` function) and `OpenRouterOutput`. Each app's `inference.py` only sets `DEFAULT_MODEL`, declares `AppInput` (context size, sampling defaults) and a typed `run` that delegates to `self._stream`. A change to the run protocol edits `openrouter.py` and `or-scaffold.sh`, not every app.
+All apps share a single `openrouter.py` helper (symlinked into each app dir) that handles streaming, tool calls, reasoning, and usage tracking. It also defines the app base: `OpenRouterChatApp` (setup, the delta-streaming run body, and the `openai` function), `OpenRouterInput` (LLMInput plus `cache_key`) and `OpenRouterOutput`. Each app's `inference.py` only sets `DEFAULT_MODEL`, declares `AppInput` (context size, sampling defaults) and a typed `run` that delegates to `self._stream`. A change to the run protocol edits `openrouter.py` and `or-scaffold.sh`, not every app.
 
 ## After scaffolding
 
@@ -75,7 +75,7 @@ constant and pass them to `_stream`:
 # Moonshot recommended (https://huggingface.co/moonshotai/Kimi-K2-Thinking).
 SAMPLING_DEFAULTS = {"temperature": 1.0}
 
-class AppInput(LLMInput):
+class AppInput(OpenRouterInput):
     temperature: Optional[float] = Field(default=None, ge=0.0, le=2.0, description="Sampling temperature. Unset: 1.0, Moonshot's recommendation.")
 
 class App(OpenRouterChatApp):
@@ -95,6 +95,16 @@ qwen3-32b and kimi-k25.
 | Kimi K2 Thinking | temperature 1.0 | [HF model card](https://huggingface.co/moonshotai/Kimi-K2-Thinking) |
 | Kimi K2.5, K2.6 | thinking 1.0, instant 0.6; top_p 0.95 | [K2.5](https://huggingface.co/moonshotai/Kimi-K2.5), [K2.6](https://huggingface.co/moonshotai/Kimi-K2.6) model cards |
 | Gemini, GLM, DeepSeek, others | none: OpenRouter applies the author's defaults | OpenRouter models API |
+
+## Conversation cache key
+
+The platform sets `cache_key` to the chat id on each of an agent's model
+calls. `_build_request_body` sends it as `session_id` and `prompt_cache_key`
+(at most 256 characters, OpenRouter's limit for `session_id`). OpenRouter
+routes a session to one provider, unless `provider.order` is set, and passes
+the provider a key derived from it, so the calls of one chat share a prompt
+cache. `OpenRouterInput` declares the field until the apps' `inferencesh`
+declares it on `LLMInput`.
 
 ## See also
 

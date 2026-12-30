@@ -1,8 +1,8 @@
 from typing import AsyncGenerator, Optional, Union
 from pydantic import Field
 
-from inferencesh.models.llm import LLMDelta, LLMInput
-from .openrouter import OpenRouterChatApp, OpenRouterOutput
+from inferencesh.models.llm import LLMDelta
+from .openrouter import OpenRouterChatApp, OpenRouterInput, OpenRouterOutput
 
 DEFAULT_MODEL = "qwen/qwen3-32b"
 # Qwen3 model-card recommended sampling (https://huggingface.co/Qwen/Qwen3-32B).
@@ -14,7 +14,7 @@ def sampling_defaults(input_data) -> dict:
     return NON_THINKING_SAMPLING if input_data.reasoning_effort == "none" else THINKING_SAMPLING
 
 
-class AppInput(LLMInput):
+class AppInput(OpenRouterInput):
     """OpenRouter input model with reasoning and tools support."""
     reasoning_exclude: bool = Field(default=False, description="Exclude reasoning tokens from response")
     context_size: int = Field(default=131072, description="The context size for the model.")

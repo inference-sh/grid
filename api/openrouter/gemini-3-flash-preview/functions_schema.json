@@ -2306,6 +2306,19 @@
             }
           ],
           "default": null
+        },
+        "cache_key": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Stable id of the conversation, the same on each of its calls. Sent to OpenRouter as session_id and prompt_cache_key, so the conversation's calls share one provider route and prompt cache.",
+          "title": "Cache Key"
         }
       },
       "title": "AppInput",

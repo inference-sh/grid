@@ -1,13 +1,13 @@
 from typing import AsyncGenerator, Optional, Union
 from pydantic import Field
 
-from inferencesh.models.llm import LLMDelta, LLMInput
-from .openrouter import OpenRouterChatApp, OpenRouterOutput
+from inferencesh.models.llm import LLMDelta
+from .openrouter import OpenRouterChatApp, OpenRouterInput, OpenRouterOutput
 
 DEFAULT_MODEL = "z-ai/glm-5.2"
 
 
-class AppInput(LLMInput):
+class AppInput(OpenRouterInput):
     """OpenRouter input model for GLM 5.2."""
     context_size: int = Field(default=1048576, description="The context size for the model.")
     # Unset sampling is Z.ai's model default, which OpenRouter applies (temperature 1, top_p 0.95).
