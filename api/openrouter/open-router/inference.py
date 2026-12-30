@@ -1,11 +1,11 @@
 from typing import AsyncGenerator, Optional, Union
 from pydantic import Field
 
-from inferencesh.models.llm import LLMDelta, LLMInput
-from .openrouter import OpenRouterChatApp, OpenRouterOutput, ProviderRouting
+from inferencesh.models.llm import LLMDelta
+from .openrouter import OpenRouterChatApp, OpenRouterInput, OpenRouterOutput, ProviderRouting
 
 
-class AppInput(LLMInput):
+class AppInput(OpenRouterInput):
     """OpenRouter input model with reasoning and tools support."""
     model: str = Field(default="openai/gpt-6-luna", description="The OpenRouter model id to use for the inference, e.g. openai/gpt-6-luna or anthropic/claude-sonnet-5.5.")
     context_size: int = Field(

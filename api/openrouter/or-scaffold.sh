@@ -127,13 +127,13 @@ with open(os.path.join(out_dir, "inference.py"), "w") as f:
     f.write(f'''from typing import AsyncGenerator, Union
 from pydantic import Field
 
-from inferencesh.models.llm import LLMDelta, LLMInput
-from .openrouter import OpenRouterChatApp, OpenRouterOutput
+from inferencesh.models.llm import LLMDelta
+from .openrouter import OpenRouterChatApp, OpenRouterInput, OpenRouterOutput
 
 DEFAULT_MODEL = "{model_id}"
 
 
-class AppInput(LLMInput):
+class AppInput(OpenRouterInput):
     """OpenRouter input model for {name}."""{reasoning_field}
     context_size: int = Field(default={context_length}, description="The context size for the model.")
 

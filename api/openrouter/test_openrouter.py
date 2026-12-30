@@ -115,6 +115,44 @@ class TestProviderRouting:
         assert app.AppInput(text="hi").provider is None
 
 
+class TestCacheKey:
+    MODEL = "deepseek/deepseek-v4.1-flash"
+
+    def test_cache_key_sent_as_session_id_and_prompt_cache_key(self):
+        inp = openrouter.OpenRouterInput(text="hi", cache_key="01JH7Q3Z5W8XKX9V2M4N6P8R0T")
+        body = openrouter._build_request_body(inp, self.MODEL, provider_routing=HEALTH)
+        assert body["session_id"] == "01JH7Q3Z5W8XKX9V2M4N6P8R0T"
+        assert body["prompt_cache_key"] == "01JH7Q3Z5W8XKX9V2M4N6P8R0T"
+
+    def test_no_cache_key_sends_neither(self):
+        body = openrouter._build_request_body(openrouter.OpenRouterInput(text="hi"), self.MODEL, provider_routing=HEALTH)
+        assert "session_id" not in body and "prompt_cache_key" not in body
+
+    def test_input_without_the_field_sends_neither(self):
+        # An LLMInput from an SDK that predates cache_key.
+        body = openrouter._build_request_body(_input(), self.MODEL, provider_routing=HEALTH)
+        assert "session_id" not in body and "prompt_cache_key" not in body
+
+    def test_key_over_openrouter_limit_not_sent(self):
+        inp = openrouter.OpenRouterInput(text="hi", cache_key="k" * (openrouter.SESSION_ID_MAX_LEN + 1))
+        body = openrouter._build_request_body(inp, self.MODEL, provider_routing=HEALTH)
+        assert "session_id" not in body and "prompt_cache_key" not in body
+
+    def test_every_app_input_keeps_cache_key(self):
+        import importlib
+        import types
+        root = Path(__file__).parent
+        for d in sorted(p for p in root.iterdir() if (p / "inference.py").exists()):
+            name = "or_app_" + d.name.replace("-", "_")
+            pkg = types.ModuleType(name)
+            pkg.__path__ = [str(d)]
+            sys.modules[name] = pkg
+            sys.modules[name + ".openrouter"] = openrouter
+            app = importlib.import_module(name + ".inference")
+            assert app.AppInput.model_validate({"text": "hi", "cache_key": "chat-1"}).cache_key == "chat-1", d.name
+            assert "cache_key" in app.AppInput.model_json_schema()["properties"], d.name
+
+
 class TestContextLength:
     def test_health_records_largest_endpoint_window(self, monkeypatch):
         import asyncio

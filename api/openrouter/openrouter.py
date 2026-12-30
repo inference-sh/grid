@@ -23,6 +23,7 @@ from pydantic import BaseModel, ConfigDict, Field
 from inferencesh import BaseApp, File, OutputMeta
 from inferencesh.models.llm import (
     LLMDelta,
+    LLMInput,
     LLMOutput,
     LLMUsage,
     build_openai_messages,
@@ -496,6 +497,11 @@ def _build_output(state: Dict[str, Any]) -> Dict[str, Any]:
 # Request building
 # ---------------------------------------------------------------------------
 
+# OpenRouter refuses a session_id longer than this
+# (https://openrouter.ai/docs/guides/best-practices/prompt-caching).
+SESSION_ID_MAX_LEN = 256
+
+
 def _build_request_body(
     input_data,
     model: str,
@@ -557,6 +563,15 @@ def _build_request_body(
         if provider_routing:
             provider_config.update({k: v for k, v in provider_routing.items() if not k.startswith("_")})
         body["provider"] = provider_config
+
+    # One key per conversation. OpenRouter routes on session_id (sticky to
+    # one provider unless provider.order is set) and passes the provider a
+    # key derived from it; prompt_cache_key goes to providers that key their
+    # prompt cache on it. getattr: an SDK before cache_key has no field.
+    cache_key = getattr(input_data, "cache_key", None)
+    if cache_key and len(cache_key) <= SESSION_ID_MAX_LEN:
+        body["session_id"] = cache_key
+        body["prompt_cache_key"] = cache_key
 
     # Model-specific hooks (e.g. Qwen /no_think injection)
     body = _apply_model_hooks(body, input_data, model)
@@ -717,6 +732,18 @@ async def stream_completion(
 # Every app in this namespace subclasses these. inference.py keeps only the
 # model-specific config and a typed run() (function discovery and the openai
 # adapter read AppInput/AppOutput from run's hints).
+
+class OpenRouterInput(LLMInput):
+    # Declared here until the apps' inferencesh declares it on LLMInput:
+    # an undeclared key is dropped on validation.
+    cache_key: Optional[str] = Field(
+        default=None,
+        description=(
+            "Stable id of the conversation, the same on each of its calls. Sent to OpenRouter as "
+            "session_id and prompt_cache_key, so the conversation's calls share one provider route and prompt cache."
+        ),
+    )
+
 
 class OpenRouterOutput(LLMOutput):
     images: Optional[List[File]] = None
