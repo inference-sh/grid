@@ -105,7 +105,11 @@ async def _fetch_provider_health(model: str) -> Dict[str, Any]:
             # of a small model dipping below the uptime bar) makes OpenRouter
             # reject every request with "All providers have been ignored".
             # `ignore` is reserved for confirmed 429s in the retry loop.
-            if healthy:
+            # `order` turns OpenRouter's sticky routing (which keeps a
+            # conversation on the provider holding its prompt cache) off, so it
+            # is sent only when some provider is unhealthy and the order
+            # changes where requests go.
+            if healthy and unhealthy:
                 result["order"] = healthy + unhealthy
             return result
     except Exception as e:

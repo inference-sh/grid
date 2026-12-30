@@ -130,7 +130,25 @@ class TestContextLength:
         monkeypatch.setattr(httpx, "AsyncClient", lambda **kw: real(transport=httpx.MockTransport(handler), **kw))
         cfg = asyncio.run(openrouter._fetch_provider_health("deepseek/deepseek-v4.1-flash"))
         assert cfg["_context_length"] == 1048576
-        assert cfg["order"] == ["deepinfra", "alibaba"]
+        # All endpoints healthy: no order, so OpenRouter's sticky routing applies.
+        assert "order" not in cfg
+
+    def test_health_orders_only_around_unhealthy_providers(self, monkeypatch):
+        import asyncio
+        import httpx
+
+        real = httpx.AsyncClient
+
+        def run(endpoints):
+            def handler(request):
+                return httpx.Response(200, json={"data": {"endpoints": endpoints}})
+            monkeypatch.setattr(httpx, "AsyncClient", lambda **kw: real(transport=httpx.MockTransport(handler), **kw))
+            return asyncio.run(openrouter._fetch_provider_health("deepseek/deepseek-v4.1-flash"))
+
+        one = [{"provider_name": "DeepInfra", "tag": "deepinfra/fp8", "status": 0, "uptime_last_5m": 100}]
+        assert "order" not in run(one)
+        down = one + [{"provider_name": "Alibaba", "tag": "alibaba", "status": -1, "uptime_last_5m": 10}]
+        assert run(down)["order"] == ["deepinfra", "alibaba"]
 
     def test_caller_routing_429_retries_as_given(self, monkeypatch):
         import asyncio
