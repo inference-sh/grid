@@ -1,0 +1,40 @@
+namespace: maku
+name: inkling-2-mini-tweet-writer-v5
+title: Inkling 2 Mini Tweet Writer v5
+description: "Turns a rough idea into a tweet that reads like a person wrote it. Inkling-2-Mini tweet v5 LoRA on Tinker, with each draft filtered by the voice_gate_v5 anti-AI-slop check."
+metadata:
+    provider: tinker
+    tags:
+        - text-generation
+        - social-media
+        - copywriting
+category: text
+default_function: write_tweet
+images:
+    card: ""
+    thumbnail: ""
+    banner: ""
+env: {}
+kernel: python-3.11
+credentials:
+    tinker:
+        secrets: [TINKER_API_KEY]
+        provider: {name: Tinker, website: thinkingmachines.ai, docs_uri: https://tinker-docs.thinkingmachines.ai}
+        auth:
+            kind: api_key
+            in: header
+            param_name: Authorization
+            value_prefix: "Bearer "
+            hosts: [tinker.thinkingmachines.dev]
+        display_name: Tinker API key
+        docs_url: https://tinker-docs.thinkingmachines.ai/tinker/howto/test_checkpoints/
+        instructions: |
+            1. Sign up for Tinker by Thinking Machines Lab at [thinkingmachines.ai/tinker](https://thinkingmachines.ai/tinker).
+            2. Create an API key in the Tinker console (see "Getting a TINKER_API_KEY" in the [Tinker docs](https://tinker-docs.thinkingmachines.ai)).
+            3. Paste it into `TINKER_API_KEY`. Sampling is billed per token to that Tinker account.
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 1

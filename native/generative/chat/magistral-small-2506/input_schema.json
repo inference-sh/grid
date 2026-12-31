@@ -545,7 +545,7 @@
       "title": "Tool Call Id"
     },
     "system_prompt": {
-      "default": "A user will ask you to solve a task. You should first draft your thinking process (inner monologue) until you have derived the final answer. Afterwards, write a self-contained summary of your thoughts (i.e. your summary should be succinct but contain all the critical steps you needed to reach the conclusion). You should use Markdown and Latex to format your response. Write both your thoughts and summary in the same language as the task posed by the user.\n\nYour thinking process must follow the template below:\n<think>\nYour thoughts or/and draft, like working through an exercise on scratch paper. Be as casual and as long as you want until you are confident to generate a correct answer.\n</think>\n\nHere, provide a concise summary that reflects your reasoning and presents a clear final answer to the user.\n\nProblem:",
+      "default": "A user will ask you to solve a task. First draft your thinking process (inner monologue) until you have derived the final answer. Then write your reply to the user, in the same language as the task. Use Markdown to format your reply.\n\nYour thinking process must follow the template below:\n<think>\nYour thoughts or/and draft, like working through an exercise on scratch paper. Be as casual and as long as you want until you are confident to generate a correct answer. Settle on one final answer here.\n</think>\n\nHere, write only the reply the user asked for, once, in the form they asked for. Do not weigh options, offer alternatives, add a summary or a \"Final Answer\" heading, or use \\boxed{}.",
       "description": "The system prompt to use for the model",
       "title": "System Prompt",
       "type": "string"
