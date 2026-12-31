@@ -1,0 +1,32 @@
+namespace: maku
+name: qwen-image-3-5
+title: Qwen-Image 3.5
+description: Alibaba Qwen-Image 3.5 text-to-image and image editing with up to 10 reference images, iterative consistent editing, transparent RGBA output and strong text rendering.
+metadata:
+    tags:
+        - text-to-image
+        - image-editing
+    provider: dashscope
+category: image
+images:
+    card: ""
+    thumbnail: ""
+    banner: ""
+env: {}
+kernel: python-3.11
+default_function: text_to_image
+credentials:
+    dashscope:
+        secrets: [DASHSCOPE_API_KEY]
+        auth:
+            kind: api_key
+            in: header
+            param_name: Authorization
+            value_prefix: "Bearer "
+            hosts: [dashscope-intl.aliyuncs.com]
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 1

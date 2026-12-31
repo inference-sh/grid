@@ -1,0 +1,3 @@
+pydantic >= 2.4.0, < 3 # required for inference.sh
+inferencesh[images] >= 0.26.0, < 1 # required for inference.sh; [images] for fit_image
+httpx >= 0.27, < 1
