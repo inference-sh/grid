@@ -14,7 +14,7 @@ images:
     thumbnail: ""
     banner: ""
 env: {}
-kernel: python-3.11
+kernel: python-3.12
 credentials:
     elevenlabs:
         secrets: [ELEVENLABS_KEY]
