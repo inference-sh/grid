@@ -1,0 +1,22 @@
+namespace: maku
+name: tinyasr
+title: TinyASR
+description: Telegram's TinyASR speech-to-text on CPU. 75 languages with punctuation and word timestamps, plus spoken language detection with tinylid.
+metadata:
+    tags:
+        - speech-to-text
+        - open-weights
+category: audio
+images:
+    card: ""
+    thumbnail: ""
+    banner: ""
+env: {}
+kernel: python-3.12
+default_function: transcribe
+resources:
+    gpu:
+        count: 0
+        vram: 0
+        type: none
+    ram: 2
